@@ -202,3 +202,13 @@ Nov 28 18:19:33 ubuntu-1gb-fsn1-1 python[24348]: 2026-11-28 18:19:33,545 [INFO] 
 Nov 28 18:34:53 ubuntu-1gb-fsn1-1 python[24348]: 2026-11-28 18:34:53,156 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 8 coin tarandi; kurulum olusmadi.
 Nov 28 18:50:16 ubuntu-1gb-fsn1-1 python[24348]: 2026-11-28 18:50:16,474 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 8 coin tarandi; kurulum olusmadi.
 Nov 28 19:05:39 ubuntu-1gb-fsn1-1 python[24348]: 2026-11-28 19:05:39,975 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 8 coin tarandi; kurulum olusmadi.
+Nov 28 19:21:01 ubuntu-1gb-fsn1-1 python[24348]: 2026-11-28 19:21:01,023 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 8 coin tarandi; kurulum olusmadi.
+Nov 28 19:32:58 ubuntu-1gb-fsn1-1 systemd[1]: Stopping gemibot.service - Gemini BingX DEMO Vadeli Islem Botu...
+Nov 28 19:32:58 ubuntu-1gb-fsn1-1 systemd[1]: gemibot.service: Deactivated successfully.
+Nov 28 19:32:58 ubuntu-1gb-fsn1-1 systemd[1]: Stopped gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
+Nov 28 19:32:58 ubuntu-1gb-fsn1-1 systemd[1]: gemibot.service: Consumed 3.947s CPU time over 3h 1min 26.989s wall clock time, 19.3M memory peak.
+Nov 28 19:32:58 ubuntu-1gb-fsn1-1 systemd[1]: Started gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
+Nov 28 19:32:59 ubuntu-1gb-fsn1-1 python[31936]: 2026-11-28 19:32:59,960 [INFO] Hibrit Bot v2 baslatildi | DEMO=https://open-api-vst.bingx.com | Hedge=True | MaxLev=5x | DryRun=False
+Nov 28 19:33:18 ubuntu-1gb-fsn1-1 python[31936]: 2026-11-28 19:33:18,194 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 8 coin tarandi; kurulum olusmadi.
+Nov 28 19:48:38 ubuntu-1gb-fsn1-1 python[31936]: 2026-11-28 19:48:38,467 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 8 coin tarandi; kurulum olusmadi.
+Nov 28 20:03:58 ubuntu-1gb-fsn1-1 python[31936]: 2026-11-28 20:03:58,676 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 7 coin tarandi; kurulum olusmadi.
