@@ -2,17 +2,30 @@
   "gun": "2026-11-28",
   "gun_basi_equity": 20211.8647,
   "bot_positions": {
-    "O-USDT:LONG": {
-      "symbol": "O-USDT",
-      "yon": "LONG",
-      "qty": 2784.12,
+    "DYM-USDT:SHORT": {
+      "symbol": "DYM-USDT",
+      "yon": "SHORT",
+      "qty": 642618.9,
       "kurulum": "firsat_cebi_runner",
       "slot": "runner",
-      "sl": 1.0954,
-      "sl_id": "2126702054872801280",
+      "sl": 0.01073,
+      "sl_id": "2126715740274384896",
       "tp_id": "",
-      "r_dist": 0.12133007041922214
+      "r_dist": 0.0002668791655107434
+    },
+    "XRP-USDT:SHORT": {
+      "symbol": "XRP-USDT",
+      "yon": "SHORT",
+      "qty": 64225.0,
+      "kurulum": "trend_geri_cekilme",
+      "slot": "core",
+      "sl": 0.9488,
+      "sl_id": "2126719611109466112",
+      "tp_id": "2126719612099321856",
+      "r_dist": 0.007529600000000001
     }
   },
-  "cooldowns": {}
+  "cooldowns": {
+    "O-USDT": 1795883166.9816482
+  }
 }

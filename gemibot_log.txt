@@ -183,3 +183,14 @@ Nov 28 15:55:25 ubuntu-1gb-fsn1-1 systemd[1]: Stopped gemibot.service - Gemini B
 Nov 28 15:55:25 ubuntu-1gb-fsn1-1 systemd[1]: Started gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
 Nov 28 15:55:26 ubuntu-1gb-fsn1-1 python[23902]: 2026-11-28 15:55:26,609 [INFO] Hibrit Bot v2 baslatildi | DEMO=https://open-api-vst.bingx.com | Hedge=True | MaxLev=5x | DryRun=False
 Nov 28 15:55:45 ubuntu-1gb-fsn1-1 python[23902]: 2026-11-28 15:55:45,072 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 10 coin tarandi; kurulum olusmadi.
+Nov 28 16:11:06 ubuntu-1gb-fsn1-1 python[23902]: 2026-11-28 16:11:06,980 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 11 coin tarandi; kurulum olusmadi.
+Nov 28 16:26:07 ubuntu-1gb-fsn1-1 python[23902]: 2026-11-28 16:26:07,596 [INFO] Kapanan pozisyon temizlendi (4s soguma basladi): O-USDT:LONG
+Nov 28 16:26:32 ubuntu-1gb-fsn1-1 python[23902]: 2026-11-28 16:26:32,000 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 11 coin tarandi; kurulum olusmadi.
+Nov 28 16:31:31 ubuntu-1gb-fsn1-1 systemd[1]: Stopping gemibot.service - Gemini BingX DEMO Vadeli Islem Botu...
+Nov 28 16:31:31 ubuntu-1gb-fsn1-1 systemd[1]: gemibot.service: Deactivated successfully.
+Nov 28 16:31:31 ubuntu-1gb-fsn1-1 systemd[1]: Stopped gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
+Nov 28 16:31:31 ubuntu-1gb-fsn1-1 systemd[1]: Started gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
+Nov 28 16:31:32 ubuntu-1gb-fsn1-1 python[24348]: 2026-11-28 16:31:32,260 [INFO] Hibrit Bot v2 baslatildi | DEMO=https://open-api-vst.bingx.com | Hedge=True | MaxLev=5x | DryRun=False
+Nov 28 16:31:59 ubuntu-1gb-fsn1-1 python[24348]: 2026-11-28 16:31:59,715 [INFO] KARAR [DEMO_CANLI]: AC | coin=DYM-USDT yon=SHORT lev=2 SL=0.01073 TP=None | ACILDI: DYM-USDT:SHORT (firsat_cebi_runner) qty=642618.9 2x SL_ID=2126715740274384896 TP_ID=IZ_SUREN
+Nov 28 16:47:22 ubuntu-1gb-fsn1-1 python[24348]: 2026-11-28 16:47:22,815 [INFO] KARAR [DEMO_CANLI]: AC | coin=XRP-USDT yon=SHORT lev=3 SL=0.9488 TP=0.9225 | ACILDI: XRP-USDT:SHORT (trend_geri_cekilme) qty=64225.0 3x SL_ID=2126719611109466112 TP_ID=2126719612099321856
+Nov 28 17:02:46 ubuntu-1gb-fsn1-1 python[24348]: 2026-11-28 17:02:46,167 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 8 coin tarandi; kurulum olusmadi.
