@@ -2,16 +2,17 @@
   "gun": "2026-11-28",
   "gun_basi_equity": 20211.8647,
   "bot_positions": {
-    "BLESS-USDT:LONG": {
-      "symbol": "BLESS-USDT",
+    "O-USDT:LONG": {
+      "symbol": "O-USDT",
       "yon": "LONG",
-      "qty": 476003.7,
-      "kurulum": "parabolik_fitil_donusu",
+      "qty": 2784.12,
+      "kurulum": "firsat_cebi_runner",
       "slot": "runner",
-      "sl": 0.014505,
-      "sl_id": "2126690354417197056",
+      "sl": 1.0954,
+      "sl_id": "2126702054872801280",
       "tp_id": "",
-      "r_dist": 0.00016242500000000076
+      "r_dist": 0.12133007041922214
     }
-  }
+  },
+  "cooldowns": {}
 }
