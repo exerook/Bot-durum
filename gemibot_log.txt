@@ -219,3 +219,9 @@ Nov 28 21:05:34 ubuntu-1gb-fsn1-1 python[31936]: 2026-11-28 21:05:34,191 [INFO] 
 Nov 28 21:20:54 ubuntu-1gb-fsn1-1 python[31936]: 2026-11-28 21:20:54,169 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 8 coin tarandi; kurulum olusmadi.
 Nov 28 21:36:20 ubuntu-1gb-fsn1-1 python[31936]: 2026-11-28 21:36:20,829 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 8 coin tarandi; kurulum olusmadi.
 Nov 28 21:51:40 ubuntu-1gb-fsn1-1 python[31936]: 2026-11-28 21:51:40,699 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 9 coin tarandi; kurulum olusmadi.
+Nov 28 22:07:22 ubuntu-1gb-fsn1-1 python[31936]: 2026-11-28 22:07:22,736 [ERROR] KARAR [DEMO_CANLI]: ACIL_KAPATILDI: SL konamadi (BingX API hata (/openApi/swap/v2/trade/order): code=110424 msg=The order size must be less than the available amount of 9770 INJ)
+Nov 28 22:07:22 ubuntu-1gb-fsn1-1 python[31936]: 2026-11-28 22:07:22,736 [INFO] KARAR [DEMO_CANLI]: BEKLE | Sinyal adaylari filtre veya pozisyon siniri nedeniyle acilmadi.
+Nov 28 22:22:43 ubuntu-1gb-fsn1-1 python[31936]: 2026-11-28 22:22:43,611 [INFO] KARAR [DEMO_CANLI]: AC | coin=INJ-USDT yon=SHORT lev=3 SL=6.249 TP=6.035 | ACILDI: INJ-USDT:SHORT (trend_geri_cekilme) qty=9666.321 3x SL_ID=2126804003840417792 TP_ID=2126804004834467840
+Nov 28 22:32:45 ubuntu-1gb-fsn1-1 python[31936]: 2026-11-28 22:32:45,103 [INFO] [HIZLI KONTROL] Kapanan pozisyon temizlendi: INJ-USDT:SHORT
+Nov 28 22:38:02 ubuntu-1gb-fsn1-1 python[31936]: 2026-11-28 22:38:02,477 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 9 coin tarandi; kurulum olusmadi.
+Nov 28 22:53:21 ubuntu-1gb-fsn1-1 python[31936]: 2026-11-28 22:53:21,302 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 9 coin tarandi; kurulum olusmadi.
