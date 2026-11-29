@@ -1,18 +1,18 @@
-# Bot durumu — 2026-11-29 17:07 UTC
+# Bot durumu — 2026-11-29 18:07 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 66,105.50 USDT · kullanılabilir 58,455.53 USDT
+Bakiye (özsermaye): 66,231.02 USDT · kullanılabilir 58,455.53 USDT
 Çalışan bot: GEMINI (gemibot) · kararlar 15 dk'da bir · ayrıntı: gemibot_kararlar.jsonl, gemibot_log.txt
-Son karar: 2026-11-29T16:52:35Z · BEKLE   · BEKLE
+Son karar: 2026-11-29T17:52:53Z · BEKLE   · BEKLE
 
 ## Borsadaki açık pozisyonlar
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| APE-USDT | SHORT | 169497 | 0.0672 | 0.0697 | -423.91 | elle/diğer |
-| AVAX-USDT | SHORT | 2222 | 6.313 | 6.492 | -397.72 | elle/diğer |
+| APE-USDT | SHORT | 169497 | 0.0672 | 0.0693 | -363.04 | elle/diğer |
+| AVAX-USDT | SHORT | 2222 | 6.313 | 6.467 | -342.16 | elle/diğer |
 
-Toplam anlık K/Z: -821.63 USDT
+Toplam anlık K/Z: -705.20 USDT
 
 ## Açık emirler (özet)
 
