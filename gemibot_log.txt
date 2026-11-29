@@ -273,3 +273,21 @@ Nov 29 08:24:12 ubuntu-1gb-fsn1-1 python[43349]: 2026-11-29 08:24:12,790 [INFO] 
 Nov 29 08:33:39 ubuntu-1gb-fsn1-1 python[43349]: 2026-11-29 08:33:39,913 [INFO] KARAR [DEMO_CANLI]: AC | coin=ETH-USDT yon=SHORT lev=3 SL=1642.88 TP=1597.25 | ACILDI: ETH-USDT:SHORT (trend_geri_cekilme) qty=36.466 3x SL_ID=2126957751527104512 TP_ID=2126957752512765952
 Nov 29 08:48:42 ubuntu-1gb-fsn1-1 python[43349]: 2026-11-29 08:48:42,128 [INFO] KARAR [DEMO_CANLI]: BEKLE | Gunluk kilit=False (%1.08) veya tum slotlar dolu (ana=2/2, firsat=1/1).
 Nov 29 09:03:44 ubuntu-1gb-fsn1-1 python[43349]: 2026-11-29 09:03:44,228 [INFO] KARAR [DEMO_CANLI]: BEKLE | Gunluk kilit=False (%1.43) veya tum slotlar dolu (ana=2/2, firsat=1/1).
+Nov 29 09:12:26 ubuntu-1gb-fsn1-1 systemd[1]: Stopping gemibot.service - Gemini BingX DEMO Vadeli Islem Botu...
+Nov 29 09:12:26 ubuntu-1gb-fsn1-1 systemd[1]: gemibot.service: Deactivated successfully.
+Nov 29 09:12:26 ubuntu-1gb-fsn1-1 systemd[1]: Stopped gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
+Nov 29 09:12:26 ubuntu-1gb-fsn1-1 systemd[1]: gemibot.service: Consumed 5.057s CPU time over 4h 14min 59.307s wall clock time, 19.4M memory peak.
+Nov 29 09:12:26 ubuntu-1gb-fsn1-1 systemd[1]: Started gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
+Nov 29 09:12:27 ubuntu-1gb-fsn1-1 python[49093]: 2026-11-29 09:12:27,715 [INFO] Hibrit Bot v2 baslatildi | DEMO=https://open-api-vst.bingx.com | Hedge=True | MaxLev=5x | DryRun=False
+Nov 29 09:12:28 ubuntu-1gb-fsn1-1 python[49093]: 2026-11-29 09:12:28,295 [INFO] KARAR [DEMO_CANLI]: BEKLE | Gunluk kilit=False (%1.25) veya tum slotlar dolu (ana=2/2, firsat=1/1).
+Nov 29 09:14:29 ubuntu-1gb-fsn1-1 python[49093]: 2026-11-29 09:14:29,038 [INFO] [HIZLI IZ SUREN] DYM-USDT:SHORT (+0.67R) SL -> 0.01053
+Nov 29 09:18:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopping gemibot.service - Gemini BingX DEMO Vadeli Islem Botu...
+Nov 29 09:18:16 ubuntu-1gb-fsn1-1 systemd[1]: gemibot.service: Deactivated successfully.
+Nov 29 09:18:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopped gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
+Nov 29 09:18:16 ubuntu-1gb-fsn1-1 systemd[1]: Started gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
+Nov 29 09:18:18 ubuntu-1gb-fsn1-1 python[49140]: 2026-11-29 09:18:18,120 [INFO] Hibrit Bot v2 baslatildi | DEMO=https://open-api-vst.bingx.com | Hedge=True | MaxLev=5x | DryRun=False
+Nov 29 09:18:18 ubuntu-1gb-fsn1-1 python[49140]: 2026-11-29 09:18:18,715 [INFO] KARAR [DEMO_CANLI]: BEKLE | Gunluk kilit=False (%1.49) veya tum slotlar dolu (ana=2/2, firsat=1/1).
+Nov 29 09:33:21 ubuntu-1gb-fsn1-1 python[49140]: 2026-11-29 09:33:21,169 [INFO] KARAR [DEMO_CANLI]: BEKLE | Gunluk kilit=False (%1.68) veya tum slotlar dolu (ana=2/2, firsat=1/1).
+Nov 29 09:48:23 ubuntu-1gb-fsn1-1 python[49140]: 2026-11-29 09:48:23,301 [INFO] KARAR [DEMO_CANLI]: BEKLE | Gunluk kilit=False (%2.12) veya tum slotlar dolu (ana=2/2, firsat=1/1).
+Nov 29 10:02:25 ubuntu-1gb-fsn1-1 python[49140]: 2026-11-29 10:02:25,222 [INFO] [HIZLI IZ SUREN] TIA-USDT:SHORT (+0.61R) SL -> 0.3284
+Nov 29 10:03:25 ubuntu-1gb-fsn1-1 python[49140]: 2026-11-29 10:03:25,840 [INFO] KARAR [DEMO_CANLI]: BEKLE | Gunluk kilit=False (%2.15) veya tum slotlar dolu (ana=2/2, firsat=1/1).
