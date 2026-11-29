@@ -1,22 +1,21 @@
-# Bot durumu — 2026-11-29 10:07 UTC
+# Bot durumu — 2026-11-29 11:07 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 66,726.72 USDT · kullanılabilir 24,064.04 USDT
+Bakiye (özsermaye): 67,342.03 USDT · kullanılabilir 55,825.09 USDT
 Çalışan bot: GEMINI (gemibot) · kararlar 15 dk'da bir · ayrıntı: gemibot_kararlar.jsonl, gemibot_log.txt
-Son karar: 2026-11-29T10:03:25Z · BEKLE   · BEKLE
+Son karar: 2026-11-29T11:03:55Z · BEKLE   · BEKLE
 
 ## Borsadaki açık pozisyonlar
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| DYM-USDT | SHORT | 642618.9 | 0.01042 | 0.01017 | +163.83 | elle/diğer |
-| TIA-USDT | SHORT | 173936.914 | 0.3269 | 0.3249 | +364.06 | elle/diğer |
-| ETH-USDT | SHORT | 36.466 | 1629.08 | 1628.10 | +35.75 | elle/diğer |
+| DYM-USDT | SHORT | 321309.5 | 0.01042 | 0.01013 | +94.70 | elle/diğer |
+| TIA-USDT | SHORT | 86968.457 | 0.3269 | 0.3241 | +250.18 | elle/diğer |
 
-Toplam anlık K/Z: +563.64 USDT
+Toplam anlık K/Z: +344.88 USDT
 
 ## Açık emirler (özet)
 
-Coin/yön başına stop sayısı: {'TIA-USDT SHORT': 2, 'DYM-USDT SHORT': 1, 'ETH-USDT SHORT': 2}
+Coin/yön başına stop sayısı: {'TIA-USDT SHORT': 1, 'DYM-USDT SHORT': 1}
 Örnek emir alanları: ['actPrice', 'advanceAttr', 'avgPrice', 'clientOrderId', 'closePosition', 'commission', 'cumQuote', 'executedQty', 'is_twap', 'leverage', 'mainOrderId', 'onlyOnePosition', 'orderId', 'orderType', 'origQty', 'positionID', 'positionSide', 'postOnly', 'price', 'priceRate', 'profit', 'reduceOnly', 'side', 'status', 'stopGuaranteed', 'stopLoss', 'stopLossEntrustPrice', 'stopPrice', 'symbol', 'takeProfit', 'takeProfitEntrustPrice', 'time', 'trailingStopDistance', 'trailingStopRate', 'triggerOrderId', 'type', 'updateTime', 'workingType']
 Örnek etiket: None

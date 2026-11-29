@@ -5,50 +5,38 @@
     "DYM-USDT:SHORT": {
       "symbol": "DYM-USDT",
       "yon": "SHORT",
-      "qty": 642618.9,
+      "qty": 321309.5,
       "kurulum": "firsat_cebi_runner",
       "slot": "runner",
-      "sl": 0.01053,
-      "sl_id": "2126968023662813184",
+      "sl": 0.01041,
+      "sl_id": "2126983874403196928",
       "tp_id": "",
       "r_dist": 0.0002668791655107434,
       "en_yuksek": 0.01026,
-      "en_dusuk": 0.01016,
-      "en_iyi_r": 0.97,
-      "en_kotu_r": 0.6
+      "en_dusuk": 0.01008,
+      "en_iyi_r": 1.27,
+      "en_kotu_r": 0.6,
+      "partial_done": true
     },
     "TIA-USDT:SHORT": {
       "symbol": "TIA-USDT",
       "yon": "SHORT",
-      "qty": 173936.914,
+      "qty": 86968.457,
       "kurulum": "trend_geri_cekilme",
       "slot": "core",
-      "sl": 0.3284,
-      "sl_id": "2126980087596802048",
-      "tp_id": "2126953859540148224",
+      "sl": 0.3266,
+      "sl_id": "2126984637737164800",
+      "tp_id": "",
       "r_dist": 0.0037975954883963958,
       "en_yuksek": 0.3279,
-      "en_dusuk": 0.3244,
-      "en_iyi_r": 0.66,
-      "en_kotu_r": -0.26
-    },
-    "ETH-USDT:SHORT": {
-      "symbol": "ETH-USDT",
-      "yon": "SHORT",
-      "qty": 36.466,
-      "kurulum": "trend_geri_cekilme",
-      "slot": "core",
-      "sl": 1642.88,
-      "sl_id": "2126957751527104512",
-      "tp_id": "2126957752512765952",
-      "r_dist": 13.03688,
-      "en_yuksek": 1629.05,
-      "en_dusuk": 1625.14,
-      "en_iyi_r": 0.3,
-      "en_kotu_r": 0.0
+      "en_dusuk": 0.3223,
+      "en_iyi_r": 1.21,
+      "en_kotu_r": -0.26,
+      "partial_done": true
     }
   },
   "cooldowns": {
-    "XRP-USDT": 1795940652.3999524
+    "XRP-USDT": 1795940652.3999524,
+    "ETH-USDT": 1795950157.195389
   }
 }
