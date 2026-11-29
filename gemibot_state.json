@@ -14,10 +14,10 @@
       "r_dist": 0.30143341256782585,
       "open_ts": 1795953934.3668873,
       "partial_done": false,
-      "en_yuksek": 6.511,
+      "en_yuksek": 6.551,
       "en_dusuk": 6.319,
       "en_iyi_r": -0.02,
-      "en_kotu_r": -0.66
+      "en_kotu_r": -0.79
     },
     "APE-USDT:SHORT": {
       "symbol": "APE-USDT",
@@ -31,10 +31,27 @@
       "r_dist": 0.003949178182700612,
       "open_ts": 1795954873.9187684,
       "partial_done": false,
-      "en_yuksek": 0.0699,
+      "en_yuksek": 0.0702,
       "en_dusuk": 0.0672,
       "en_iyi_r": 0.0,
-      "en_kotu_r": -0.68
+      "en_kotu_r": -0.76
+    },
+    "DYDX-USDT:LONG": {
+      "symbol": "DYDX-USDT",
+      "yon": "LONG",
+      "qty": 94075.0,
+      "kurulum": "firsat_cebi_runner",
+      "slot": "runner",
+      "sl": 0.06833,
+      "sl_id": "2127102374119563264",
+      "tp_id": "",
+      "r_dist": 0.0020725771225726043,
+      "open_ts": 1795975700.4016898,
+      "partial_done": false,
+      "en_yuksek": 0.07085,
+      "en_dusuk": 0.07011,
+      "en_iyi_r": 0.2,
+      "en_kotu_r": -0.15
     }
   },
   "cooldowns": {}

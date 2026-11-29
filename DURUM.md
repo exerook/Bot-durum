@@ -1,21 +1,22 @@
-# Bot durumu — 2026-11-29 18:07 UTC
+# Bot durumu — 2026-11-29 19:07 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 66,231.02 USDT · kullanılabilir 58,455.53 USDT
+Bakiye (özsermaye): 66,081.32 USDT · kullanılabilir 55,139.27 USDT
 Çalışan bot: GEMINI (gemibot) · kararlar 15 dk'da bir · ayrıntı: gemibot_kararlar.jsonl, gemibot_log.txt
-Son karar: 2026-11-29T17:52:53Z · BEKLE   · BEKLE
+Son karar: 2026-11-29T18:53:26Z · BEKLE   · BEKLE
 
 ## Borsadaki açık pozisyonlar
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| APE-USDT | SHORT | 169497 | 0.0672 | 0.0693 | -363.04 | elle/diğer |
-| AVAX-USDT | SHORT | 2222 | 6.313 | 6.467 | -342.16 | elle/diğer |
+| APE-USDT | SHORT | 169497 | 0.0672 | 0.0697 | -418.93 | elle/diğer |
+| AVAX-USDT | SHORT | 2222 | 6.313 | 6.518 | -455.49 | elle/diğer |
+| DYDX-USDT | LONG | 94075.0 | 0.07043 | 0.07060 | +15.56 | elle/diğer |
 
-Toplam anlık K/Z: -705.20 USDT
+Toplam anlık K/Z: -858.86 USDT
 
 ## Açık emirler (özet)
 
-Coin/yön başına stop sayısı: {'APE-USDT SHORT': 1, 'AVAX-USDT SHORT': 1}
+Coin/yön başına stop sayısı: {'DYDX-USDT LONG': 1, 'APE-USDT SHORT': 1, 'AVAX-USDT SHORT': 1}
 Örnek emir alanları: ['actPrice', 'advanceAttr', 'avgPrice', 'clientOrderId', 'closePosition', 'commission', 'cumQuote', 'executedQty', 'is_twap', 'leverage', 'mainOrderId', 'onlyOnePosition', 'orderId', 'orderType', 'origQty', 'positionID', 'positionSide', 'postOnly', 'price', 'priceRate', 'profit', 'reduceOnly', 'side', 'status', 'stopGuaranteed', 'stopLoss', 'stopLossEntrustPrice', 'stopPrice', 'symbol', 'takeProfit', 'takeProfitEntrustPrice', 'time', 'trailingStopDistance', 'trailingStopRate', 'triggerOrderId', 'type', 'updateTime', 'workingType']
 Örnek etiket: None
