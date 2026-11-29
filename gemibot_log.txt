@@ -1,21 +1,3 @@
-Nov 27 21:41:17 ubuntu-1gb-fsn1-1 systemd[1]: Started gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
-Nov 27 21:41:19 ubuntu-1gb-fsn1-1 python[118075]: 2026-11-27 21:41:19,281 [INFO] Gemibot baslatildi | DEMO=https://open-api-vst.bingx.com | HedgeMod=True | MaxKaldirac=5x | Model=gemini-flash-latest | DryRun=False
-Nov 27 21:41:58 ubuntu-1gb-fsn1-1 python[118075]: 2026-11-27 21:41:58,643 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None yon=None lev=None SL=None TP=None | Sonuc: BEKLE | Gerekce: Piyasa genelinde majör coinler yatay ve kararsız seyretmektedir. Teknik indikatörler net bir trend veya momentum göstermiyor, ayrıca haber akışında ayı piyasası endişeleri ve vadeli opsiyon expiry etkileri belirsizliği artırıyor. Yüksek olasılıklı bir fırsat bulunmadığından nakit korunmaktadır.
-Nov 27 21:53:09 ubuntu-1gb-fsn1-1 systemd[1]: Stopping gemibot.service - Gemini BingX DEMO Vadeli Islem Botu...
-Nov 27 21:53:09 ubuntu-1gb-fsn1-1 systemd[1]: gemibot.service: Deactivated successfully.
-Nov 27 21:53:09 ubuntu-1gb-fsn1-1 systemd[1]: Stopped gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
--- Boot 50a6a6790b634753834c2f0c45b15b42 --
-Nov 27 21:54:01 ubuntu-1gb-fsn1-1 systemd[1]: Started gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
-Nov 27 21:54:03 ubuntu-1gb-fsn1-1 python[1100]: 2026-11-27 21:54:03,539 [INFO] Gemibot baslatildi | DEMO=https://open-api-vst.bingx.com | HedgeMod=True | MaxKaldirac=5x | Model=gemini-flash-latest | DryRun=False
-Nov 27 21:54:08 ubuntu-1gb-fsn1-1 python[1100]: 2026-11-27 21:54:08,372 [WARNING] Veri alinamadi (BNB-USDT): BingX API hata (/openApi/swap/v3/quote/klines): code=100410 msg=请稍后重试
-Nov 27 21:54:31 ubuntu-1gb-fsn1-1 python[1100]: 2026-11-27 21:54:31,992 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None yon=None lev=None SL=None TP=None | Sonuc: BEKLE | Gerekce: Piyasa genelinde trendler yatay ve belirsiz, hacim oranlari dusuk. Ayrica piyasada ayi piyasasi endiseleri ve guvenlik aciklari gibi olumsuz haber basliklari mevcut oldugundan yuksek olasilikli bir firsat bulunmuyor.
-Nov 27 22:03:56 ubuntu-1gb-fsn1-1 systemd[1]: Stopping gemibot.service - Gemini BingX DEMO Vadeli Islem Botu...
-Nov 27 22:03:56 ubuntu-1gb-fsn1-1 systemd[1]: gemibot.service: Deactivated successfully.
-Nov 27 22:03:56 ubuntu-1gb-fsn1-1 systemd[1]: Stopped gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
-Nov 27 22:03:56 ubuntu-1gb-fsn1-1 systemd[1]: Started gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
-Nov 27 22:03:58 ubuntu-1gb-fsn1-1 python[1578]: 2026-11-27 22:03:58,135 [INFO] Gemibot baslatildi | DEMO=https://open-api-vst.bingx.com | HedgeMod=True | MaxKaldirac=5x | Model=gemini-flash-latest | DryRun=False
-Nov 27 22:04:03 ubuntu-1gb-fsn1-1 python[1578]: 2026-11-27 22:04:03,572 [WARNING] Veri alinamadi (BNB-USDT): BingX API hata (/openApi/swap/v3/quote/klines): code=100410 msg=请稍后重试
-Nov 27 22:04:15 ubuntu-1gb-fsn1-1 python[1578]: 2026-11-27 22:04:15,251 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None yon=None lev=None SL=None TP=None | Sonuc: BEKLE | Gerekce: Piyasa genelinde hacim oranlari son derece zayif (BTC tf_1h hacim orani 0.01). BTC ve ETH 1h/15m zaman dilimlerinde asiri satim bolgelerine (RSI ~32-36) yaklasmis durumda; dipte short acmak risk/odul acisindan elverissiz, long icin ise henuz dip olusumu ve donus teyidi bulunmuyor.
 Nov 27 22:12:05 ubuntu-1gb-fsn1-1 systemd[1]: Stopping gemibot.service - Gemini BingX DEMO Vadeli Islem Botu...
 Nov 27 22:12:05 ubuntu-1gb-fsn1-1 systemd[1]: gemibot.service: Deactivated successfully.
 Nov 27 22:12:05 ubuntu-1gb-fsn1-1 systemd[1]: Stopped gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
@@ -342,3 +324,8 @@ Nov 29 20:08:37 ubuntu-1gb-fsn1-1 python[49140]: 2026-11-29 20:08:37,410 [INFO] 
 Nov 29 20:23:39 ubuntu-1gb-fsn1-1 python[49140]: 2026-11-29 20:23:39,603 [INFO] KARAR [DEMO_CANLI]: BEKLE | Gunluk kilit=False (%1.44) veya tum slotlar dolu (ana=2/2, firsat=1/1).
 Nov 29 20:38:41 ubuntu-1gb-fsn1-1 python[49140]: 2026-11-29 20:38:41,783 [INFO] KARAR [DEMO_CANLI]: BEKLE | Gunluk kilit=False (%1.44) veya tum slotlar dolu (ana=2/2, firsat=1/1).
 Nov 29 20:53:43 ubuntu-1gb-fsn1-1 python[49140]: 2026-11-29 20:53:43,880 [INFO] KARAR [DEMO_CANLI]: BEKLE | Gunluk kilit=False (%1.42) veya tum slotlar dolu (ana=2/2, firsat=1/1).
+Nov 29 21:08:45 ubuntu-1gb-fsn1-1 python[49140]: 2026-11-29 21:08:45,995 [INFO] KARAR [DEMO_CANLI]: BEKLE | Gunluk kilit=False (%1.60) veya tum slotlar dolu (ana=2/2, firsat=1/1).
+Nov 29 21:23:48 ubuntu-1gb-fsn1-1 python[49140]: 2026-11-29 21:23:48,111 [INFO] KARAR [DEMO_CANLI]: BEKLE | Gunluk kilit=False (%1.72) veya tum slotlar dolu (ana=2/2, firsat=1/1).
+Nov 29 21:33:49 ubuntu-1gb-fsn1-1 python[49140]: 2026-11-29 21:33:49,353 [INFO] [HIZLI KONTROL] Kapanan pozisyon temizlendi: DYDX-USDT:LONG | EnYuksek=0.07085 EnDusuk=0.06873 EnIyiR=0.2 EnKotuR=-0.82
+Nov 29 21:38:54 ubuntu-1gb-fsn1-1 python[49140]: 2026-11-29 21:38:54,113 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 6 coin tarandi; kurulum olusmadi.
+Nov 29 21:53:59 ubuntu-1gb-fsn1-1 python[49140]: 2026-11-29 21:53:59,891 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 7 coin tarandi; kurulum olusmadi.
