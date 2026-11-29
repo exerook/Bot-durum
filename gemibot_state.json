@@ -13,17 +13,30 @@
       "tp_id": "",
       "r_dist": 0.0002668791655107434
     },
-    "XRP-USDT:SHORT": {
-      "symbol": "XRP-USDT",
+    "TIA-USDT:SHORT": {
+      "symbol": "TIA-USDT",
       "yon": "SHORT",
-      "qty": 64225.0,
+      "qty": 173936.914,
       "kurulum": "trend_geri_cekilme",
       "slot": "core",
-      "sl": 0.9488,
-      "sl_id": "2126719611109466112",
-      "tp_id": "2126719612099321856",
-      "r_dist": 0.007529600000000001
+      "sl": 0.3318,
+      "sl_id": "2126953858583846912",
+      "tp_id": "2126953859540148224",
+      "r_dist": 0.0037975954883963958
+    },
+    "ETH-USDT:SHORT": {
+      "symbol": "ETH-USDT",
+      "yon": "SHORT",
+      "qty": 36.466,
+      "kurulum": "trend_geri_cekilme",
+      "slot": "core",
+      "sl": 1642.88,
+      "sl_id": "2126957751527104512",
+      "tp_id": "2126957752512765952",
+      "r_dist": 13.03688
     }
   },
-  "cooldowns": {}
+  "cooldowns": {
+    "XRP-USDT": 1795940652.3999524
+  }
 }
