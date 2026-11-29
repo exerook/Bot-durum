@@ -2,22 +2,6 @@
   "gun": "2026-11-29",
   "gun_basi_equity": 65240.8768,
   "bot_positions": {
-    "DYM-USDT:SHORT": {
-      "symbol": "DYM-USDT",
-      "yon": "SHORT",
-      "qty": 321309.5,
-      "kurulum": "firsat_cebi_runner",
-      "slot": "runner",
-      "sl": 0.01041,
-      "sl_id": "2126983874403196928",
-      "tp_id": "",
-      "r_dist": 0.0002668791655107434,
-      "en_yuksek": 0.01033,
-      "en_dusuk": 0.01008,
-      "en_iyi_r": 1.27,
-      "en_kotu_r": 0.34,
-      "partial_done": true
-    },
     "AVAX-USDT:SHORT": {
       "symbol": "AVAX-USDT",
       "yon": "SHORT",
@@ -29,12 +13,33 @@
       "tp_id": "",
       "r_dist": 0.30143341256782585,
       "open_ts": 1795953934.3668873,
-      "partial_done": false
+      "partial_done": false,
+      "en_yuksek": 6.358,
+      "en_dusuk": 6.319,
+      "en_iyi_r": -0.02,
+      "en_kotu_r": -0.15
+    },
+    "APE-USDT:SHORT": {
+      "symbol": "APE-USDT",
+      "yon": "SHORT",
+      "qty": 169497.0,
+      "kurulum": "hacimli_kirilim",
+      "slot": "core",
+      "sl": 0.0714,
+      "sl_id": "2127015021560553472",
+      "tp_id": "",
+      "r_dist": 0.003949178182700612,
+      "open_ts": 1795954873.9187684,
+      "partial_done": false,
+      "en_yuksek": 0.0678,
+      "en_dusuk": 0.0672,
+      "en_iyi_r": 0.0,
+      "en_kotu_r": -0.15
     }
   },
   "cooldowns": {
-    "XRP-USDT": 1795940652.3999524,
     "ETH-USDT": 1795950157.195389,
-    "TIA-USDT": 1795953711.8808067
+    "TIA-USDT": 1795953711.8808067,
+    "DYM-USDT": 1795957158.8326051
   }
 }
