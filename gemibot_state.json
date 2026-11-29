@@ -12,31 +12,29 @@
       "sl_id": "2126983874403196928",
       "tp_id": "",
       "r_dist": 0.0002668791655107434,
-      "en_yuksek": 0.01026,
+      "en_yuksek": 0.01033,
       "en_dusuk": 0.01008,
       "en_iyi_r": 1.27,
-      "en_kotu_r": 0.6,
+      "en_kotu_r": 0.34,
       "partial_done": true
     },
-    "TIA-USDT:SHORT": {
-      "symbol": "TIA-USDT",
+    "AVAX-USDT:SHORT": {
+      "symbol": "AVAX-USDT",
       "yon": "SHORT",
-      "qty": 86968.457,
-      "kurulum": "trend_geri_cekilme",
+      "qty": 2222.0,
+      "kurulum": "hacimli_kirilim",
       "slot": "core",
-      "sl": 0.3266,
-      "sl_id": "2126984637737164800",
+      "sl": 6.621,
+      "sl_id": "2127011080789647360",
       "tp_id": "",
-      "r_dist": 0.0037975954883963958,
-      "en_yuksek": 0.3279,
-      "en_dusuk": 0.3223,
-      "en_iyi_r": 1.21,
-      "en_kotu_r": -0.26,
-      "partial_done": true
+      "r_dist": 0.30143341256782585,
+      "open_ts": 1795953934.3668873,
+      "partial_done": false
     }
   },
   "cooldowns": {
     "XRP-USDT": 1795940652.3999524,
-    "ETH-USDT": 1795950157.195389
+    "ETH-USDT": 1795950157.195389,
+    "TIA-USDT": 1795953711.8808067
   }
 }
