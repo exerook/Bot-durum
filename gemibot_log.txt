@@ -1,25 +1,3 @@
-Nov 28 15:21:46 ubuntu-1gb-fsn1-1 python[22420]: 2026-11-28 15:21:46,061 [INFO] Kapanan pozisyon temizlendi: BLESS-USDT:LONG
-Nov 28 15:22:10 ubuntu-1gb-fsn1-1 python[22420]: 2026-11-28 15:22:10,146 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 7 coin tarandi; kurulum olusmadi.
-Nov 28 15:37:36 ubuntu-1gb-fsn1-1 python[22420]: 2026-11-28 15:37:36,848 [INFO] KARAR [DEMO_CANLI]: AC | coin=O-USDT yon=LONG lev=2 SL=1.0954 TP=None | ACILDI: O-USDT:LONG (firsat_cebi_runner) qty=2784.12 2x SL_ID=2126702054872801280 TP_ID=IZ_SUREN
-Nov 28 15:39:22 ubuntu-1gb-fsn1-1 systemd[1]: Stopping gemibot.service - Gemini BingX DEMO Vadeli Islem Botu...
-Nov 28 15:39:22 ubuntu-1gb-fsn1-1 systemd[1]: gemibot.service: Deactivated successfully.
-Nov 28 15:39:22 ubuntu-1gb-fsn1-1 systemd[1]: Stopped gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
-Nov 28 15:39:22 ubuntu-1gb-fsn1-1 systemd[1]: gemibot.service: Consumed 2.255s CPU time over 1h 34min 23.717s wall clock time, 19.1M memory peak.
-Nov 28 15:39:22 ubuntu-1gb-fsn1-1 systemd[1]: Started gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
-Nov 28 15:39:24 ubuntu-1gb-fsn1-1 python[23394]: 2026-11-28 15:39:24,182 [INFO] Hibrit Bot (Runner dahil) baslatildi | DEMO=https://open-api-vst.bingx.com | Hedge=True | MaxLev=5x | DryRun=False
-Nov 28 15:39:43 ubuntu-1gb-fsn1-1 python[23394]: 2026-11-28 15:39:43,104 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 11 coin tarandi; kurulum olusmadi.
-Nov 28 15:49:00 ubuntu-1gb-fsn1-1 systemd[1]: Stopping gemibot.service - Gemini BingX DEMO Vadeli Islem Botu...
-Nov 28 15:49:00 ubuntu-1gb-fsn1-1 systemd[1]: gemibot.service: Deactivated successfully.
-Nov 28 15:49:00 ubuntu-1gb-fsn1-1 systemd[1]: Stopped gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
-Nov 28 15:49:00 ubuntu-1gb-fsn1-1 systemd[1]: Started gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
-Nov 28 15:49:01 ubuntu-1gb-fsn1-1 python[23771]: 2026-11-28 15:49:01,632 [INFO] Hibrit Bot (Runner dahil) baslatildi | DEMO=https://open-api-vst.bingx.com | Hedge=True | MaxLev=5x | DryRun=False
-Nov 28 15:49:23 ubuntu-1gb-fsn1-1 python[23771]: 2026-11-28 15:49:23,664 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 11 coin tarandi; kurulum olusmadi.
-Nov 28 15:55:25 ubuntu-1gb-fsn1-1 systemd[1]: Stopping gemibot.service - Gemini BingX DEMO Vadeli Islem Botu...
-Nov 28 15:55:25 ubuntu-1gb-fsn1-1 systemd[1]: gemibot.service: Deactivated successfully.
-Nov 28 15:55:25 ubuntu-1gb-fsn1-1 systemd[1]: Stopped gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
-Nov 28 15:55:25 ubuntu-1gb-fsn1-1 systemd[1]: Started gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
-Nov 28 15:55:26 ubuntu-1gb-fsn1-1 python[23902]: 2026-11-28 15:55:26,609 [INFO] Hibrit Bot v2 baslatildi | DEMO=https://open-api-vst.bingx.com | Hedge=True | MaxLev=5x | DryRun=False
-Nov 28 15:55:45 ubuntu-1gb-fsn1-1 python[23902]: 2026-11-28 15:55:45,072 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 10 coin tarandi; kurulum olusmadi.
 Nov 28 16:11:06 ubuntu-1gb-fsn1-1 python[23902]: 2026-11-28 16:11:06,980 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 11 coin tarandi; kurulum olusmadi.
 Nov 28 16:26:07 ubuntu-1gb-fsn1-1 python[23902]: 2026-11-28 16:26:07,596 [INFO] Kapanan pozisyon temizlendi (4s soguma basladi): O-USDT:LONG
 Nov 28 16:26:32 ubuntu-1gb-fsn1-1 python[23902]: 2026-11-28 16:26:32,000 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 11 coin tarandi; kurulum olusmadi.
@@ -300,3 +278,21 @@ Nov 30 14:06:41 ubuntu-1gb-fsn1-1 python[89831]: 2026-11-30 14:06:41,937 [INFO] 
 Nov 30 14:23:21 ubuntu-1gb-fsn1-1 python[89831]: 2026-11-30 14:23:21,515 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Top 30 coin tarandi (v4.6 + BTC1d | Carpan 1.00x); kurulum olusmadi.
 Nov 30 14:39:59 ubuntu-1gb-fsn1-1 python[89831]: 2026-11-30 14:39:59,227 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Top 30 coin tarandi (v4.6 + BTC1d | Carpan 1.00x); kurulum olusmadi.
 Nov 30 14:56:43 ubuntu-1gb-fsn1-1 python[89831]: 2026-11-30 14:56:43,710 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Top 30 coin tarandi (v4.6 + BTC1d | Carpan 1.00x); kurulum olusmadi.
+Nov 30 15:13:20 ubuntu-1gb-fsn1-1 python[89831]: 2026-11-30 15:13:20,497 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Top 30 coin tarandi (v4.6 + BTC1d | Carpan 1.00x); kurulum olusmadi.
+Nov 30 15:27:19 ubuntu-1gb-fsn1-1 systemd[1]: Stopping gemibot.service - Gemini BingX DEMO Vadeli Islem Botu...
+Nov 30 15:27:19 ubuntu-1gb-fsn1-1 systemd[1]: gemibot.service: Deactivated successfully.
+Nov 30 15:27:19 ubuntu-1gb-fsn1-1 systemd[1]: Stopped gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
+Nov 30 15:27:19 ubuntu-1gb-fsn1-1 systemd[1]: gemibot.service: Consumed 3.161s CPU time over 1h 37min 55.489s wall clock time, 22.4M memory peak.
+Nov 30 15:27:19 ubuntu-1gb-fsn1-1 systemd[1]: Started gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
+Nov 30 15:27:19 ubuntu-1gb-fsn1-1 python[90853]: 2026-11-30 15:27:19,711 [INFO] Hibrit Bot v5.0 (Tum Stratejiler B+A+T+P + Gemini Haber/Rejim Yoneticisi | DEMO | Lev 3x) baslatildi.
+Nov 30 15:27:23 ubuntu-1gb-fsn1-1 python[90853]: 2026-11-30 15:27:23,863 [WARNING] Gemini plan hatasi (gemini-2.5-flash-lite): HTTPError
+Nov 30 15:27:23 ubuntu-1gb-fsn1-1 python[90853]: 2026-11-30 15:27:23,961 [WARNING] Gemini plan hatasi (gemini-2.5-flash): HTTPError
+Nov 30 15:27:57 ubuntu-1gb-fsn1-1 python[90853]: 2026-11-30 15:27:57,758 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Gemini Plan [A,B|SHORT|x1.00] tarandi; taze kurulum yok.
+Nov 30 15:38:31 ubuntu-1gb-fsn1-1 systemd[1]: Stopping gemibot.service - Gemini BingX DEMO Vadeli Islem Botu...
+Nov 30 15:38:31 ubuntu-1gb-fsn1-1 systemd[1]: gemibot.service: Deactivated successfully.
+Nov 30 15:38:31 ubuntu-1gb-fsn1-1 systemd[1]: Stopped gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
+Nov 30 15:38:31 ubuntu-1gb-fsn1-1 systemd[1]: Started gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
+Nov 30 15:38:32 ubuntu-1gb-fsn1-1 python[91094]: 2026-11-30 15:38:32,069 [INFO] Hibrit Bot v5.0 (Tum Stratejiler B+A+T+P + Gemini Haber/Rejim Yoneticisi | DEMO | Lev 3x) baslatildi.
+Nov 30 15:38:36 ubuntu-1gb-fsn1-1 python[91094]: 2026-11-30 15:38:36,463 [INFO] KARAR [DEMO_CANLI]: GEMINI_PLAN | coin=None | Sonuc: A | Gerekce: [gemini-flash-lite-latest] x0.80 | Negatif BTC trendi, guclenmeyen ADX ve FED faiz artisi baskisi altindaki piyasada kisa vadeli short odakli strateji secildi.
+Nov 30 15:39:01 ubuntu-1gb-fsn1-1 python[91094]: 2026-11-30 15:39:01,153 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Gemini Plan [A|SHORT|x0.80] tarandi; taze kurulum yok.
+Nov 30 15:55:33 ubuntu-1gb-fsn1-1 python[91094]: 2026-11-30 15:55:33,921 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Gemini Plan [A|SHORT|x0.80] tarandi; taze kurulum yok.

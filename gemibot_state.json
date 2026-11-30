@@ -12,10 +12,10 @@
       "qty": 1390.0,
       "open_ts": 1796047601.9369693,
       "be_done": false,
-      "last_r": 0.086,
+      "last_r": 0.095,
       "en_yuksek": 5.82,
-      "en_dusuk": 5.704,
-      "en_iyi_r": 0.09,
+      "en_dusuk": 5.678,
+      "en_iyi_r": 0.2,
       "en_kotu_r": -0.44
     }
   },
@@ -23,5 +23,15 @@
   "day": "2026-11-30",
   "day_start_eq": 51229.4654,
   "recent_r": [],
-  "bot_day_realized": 0.0
+  "bot_day_realized": 0.0,
+  "gemini_plan": {
+    "ts": 1796053115.0314066,
+    "aktif_stratejiler": [
+      "A"
+    ],
+    "izinli_yon": "SHORT",
+    "risk_carpani": 0.8,
+    "gerekce": "Negatif BTC trendi, guclenmeyen ADX ve FED faiz artisi baskisi altindaki piyasada kisa vadeli short odakli strateji secildi.",
+    "kaynak": "gemini-flash-lite-latest"
+  }
 }
