@@ -1,41 +1,6 @@
 {
-  "gun": "2026-11-30",
-  "gun_basi_equity": 66330.2901,
-  "bot_positions": {
-    "AVAX-USDT:SHORT": {
-      "symbol": "AVAX-USDT",
-      "yon": "SHORT",
-      "qty": 2222.0,
-      "kurulum": "hacimli_kirilim",
-      "slot": "core",
-      "sl": 6.621,
-      "sl_id": "2127011080789647360",
-      "tp_id": "",
-      "r_dist": 0.30143341256782585,
-      "open_ts": 1795953934.3668873,
-      "partial_done": false,
-      "en_yuksek": 6.551,
-      "en_dusuk": 6.269,
-      "en_iyi_r": 0.15,
-      "en_kotu_r": -0.79
-    },
-    "APE-USDT:SHORT": {
-      "symbol": "APE-USDT",
-      "yon": "SHORT",
-      "qty": 169497.0,
-      "kurulum": "hacimli_kirilim",
-      "slot": "core",
-      "sl": 0.0714,
-      "sl_id": "2127015021560553472",
-      "tp_id": "",
-      "r_dist": 0.003949178182700612,
-      "open_ts": 1795954873.9187684,
-      "partial_done": false,
-      "en_yuksek": 0.0702,
-      "en_dusuk": 0.0671,
-      "en_iyi_r": 0.03,
-      "en_kotu_r": -0.76
-    }
-  },
-  "cooldowns": {}
+  "positions": {},
+  "cooldown": {},
+  "day": "2026-11-30",
+  "day_start_eq": 92493.6273
 }
