@@ -1,0 +1,5 @@
+# /etc/systemd/system/gemibot.service
+WorkingDirectory=/opt/gemibot
+ExecStart=/opt/tradingbot/.venv/bin/python -u /opt/gemibot/hibrit_bot.py
+# /etc/systemd/system/manuel-bekci.service
+ExecStart=/usr/bin/python3 /opt/gemibot/manuel_bekci.py

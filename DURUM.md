@@ -1,17 +1,17 @@
-# Bot durumu — 2026-11-30 18:08 UTC
+# Bot durumu — 2026-11-30 18:45 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 51,005.17 USDT · kullanılabilir 48,573.83 USDT
-Çalışan bot: GEMINI (gemibot) · kararlar 15 dk'da bir · ayrıntı: gemibot_kararlar.jsonl, gemibot_log.txt
-Son karar: 2026-11-30T17:52:33Z · -   · 
+Bakiye (özsermaye): 51,010.73 USDT · kullanılabilir 48,573.83 USDT
+R3 ağırlık: v1.0 %40 / M2 %60 (son güncelleme 2026-11-25)
+Son tarama: 2026-11-30T18:25:49+00:00 · M2 son dengeleme: 2026-11-27
 
 ## Borsadaki açık pozisyonlar
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| INJ-USDT | SHORT | 1390.000 | 5.723 | 5.881 | -219.63 | elle/diğer |
+| INJ-USDT | SHORT | 1390.000 | 5.723 | 5.879 | -216.29 | elle/diğer |
 
-Toplam anlık K/Z: -219.63 USDT
+Toplam anlık K/Z: -216.29 USDT
 
 ## Açık emirler (özet)
 
