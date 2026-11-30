@@ -1,9 +1,9 @@
-# Bot durumu — 2026-11-30 10:07 UTC
+# Bot durumu — 2026-11-30 11:07 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 51,229.47 USDT · kullanılabilir 51,229.47 USDT
 Çalışan bot: GEMINI (gemibot) · kararlar 15 dk'da bir · ayrıntı: gemibot_kararlar.jsonl, gemibot_log.txt
-Son karar: 2026-11-30T10:04:27Z · -   · 
+Son karar: 2026-11-30T10:54:53Z · -   · 
 
 ## Borsadaki açık pozisyonlar
 
