@@ -13,10 +13,10 @@
       "open_ts": 1796047601.9369693,
       "be_done": false,
       "last_r": 0.095,
-      "en_yuksek": 5.822,
+      "en_yuksek": 5.888,
       "en_dusuk": 5.678,
       "en_iyi_r": 0.2,
-      "en_kotu_r": -0.45
+      "en_kotu_r": -0.75
     }
   },
   "cooldown": {},
@@ -25,30 +25,29 @@
   "recent_r": [],
   "bot_day_realized": 0.0,
   "gemini_plan": {
-    "ts": 1796057380.647995,
+    "ts": 1796061053.185002,
     "aktif_stratejiler": [
-      "B",
-      "T"
+      "B"
     ],
     "izinli_yon": "SHORT",
     "risk_carpani": 0.7,
-    "gerekce": "Dusus trendi, zayif ADX ve Fed faiz artis baskisi altinda dusuk riskli short odakli portfoy.",
+    "gerekce": "BTC gunluk trend dusus yonunde, ADX zayif ve haberler Fed faiz artis baskasina odaklandigi icin temkinli short stratejisi.",
     "kaynak": "gemini-flash-lite-latest",
     "news": [
       "How will Fed rate hikes impact markets? - UBS",
-      "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path - Bloomberg.com",
+      "What a wobbling stock market means for Fed rate hikes - Axios",
+      "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path - Bloomberg",
       "Markets All But Certain Of December Fed Rate Hike, See Another Likely In January - CU Today",
       "Behind Fed Policy Divergence Sits a Resilient U.S. Jobs Market - StoneX",
       "Stock Market Forecast for December 2026: Wall Street Weighs Fed Rate Hikes Against AI Turmoil - Barron's",
       "Market Minute: RSM’s Federal Reserve outlook for 2027 - The Real Economy Blog",
-      "Dollar nears 20-month peak; US data, stocks in focus - Reuters",
-      "The Fed Is All but Guaranteed to Hike Rates in December. Here's the Good News for Investors. - Yahoo Finance"
+      "Fed divisions over inflation cloud mortgage rate outlook for 2027 - Mortgage Professional America"
     ],
     "btc_ctx": {
       "tr1d": -1,
       "adx4": 18.5,
-      "btc_chg": -2.08,
-      "greens": 7
+      "btc_chg": -1.75,
+      "greens": 12
     }
   }
 }

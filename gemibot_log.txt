@@ -1,7 +1,3 @@
-Nov 28 17:18:07 ubuntu-1gb-fsn1-1 python[24348]: 2026-11-28 17:18:07,268 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 8 coin tarandi; kurulum olusmadi.
-Nov 28 17:33:28 ubuntu-1gb-fsn1-1 python[24348]: 2026-11-28 17:33:28,184 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 8 coin tarandi; kurulum olusmadi.
-Nov 28 17:48:50 ubuntu-1gb-fsn1-1 python[24348]: 2026-11-28 17:48:50,760 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 8 coin tarandi; kurulum olusmadi.
-Nov 28 18:04:11 ubuntu-1gb-fsn1-1 python[24348]: 2026-11-28 18:04:11,817 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 8 coin tarandi; kurulum olusmadi.
 Nov 28 18:19:33 ubuntu-1gb-fsn1-1 python[24348]: 2026-11-28 18:19:33,545 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 8 coin tarandi; kurulum olusmadi.
 Nov 28 18:34:53 ubuntu-1gb-fsn1-1 python[24348]: 2026-11-28 18:34:53,156 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 8 coin tarandi; kurulum olusmadi.
 Nov 28 18:50:16 ubuntu-1gb-fsn1-1 python[24348]: 2026-11-28 18:50:16,474 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 8 coin tarandi; kurulum olusmadi.
@@ -297,3 +293,31 @@ Nov 30 16:49:38 ubuntu-1gb-fsn1-1 python[91731]: 2026-11-30 16:49:38,362 [INFO] 
 Nov 30 16:49:42 ubuntu-1gb-fsn1-1 python[91731]: 2026-11-30 16:49:42,342 [INFO] KARAR [DEMO_CANLI]: GEMINI_PLAN | coin=None | Sonuc: B,T | Gerekce: [gemini-flash-lite-latest] x0.70 | Dusus trendi, zayif ADX ve Fed faiz artis baskisi altinda dusuk riskli short odakli portfoy.
 Nov 30 16:50:16 ubuntu-1gb-fsn1-1 python[91731]: 2026-11-30 16:50:16,244 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Gemini Plan [B,T|SHORT|x0.70] tarandi (31 coin); taze kurulum yok.
 Nov 30 17:06:59 ubuntu-1gb-fsn1-1 python[91731]: 2026-11-30 17:06:59,531 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Gemini Plan [B,T|SHORT|x0.70] tarandi (31 coin); taze kurulum yok.
+Nov 30 17:14:59 ubuntu-1gb-fsn1-1 systemd[1]: Stopping gemibot.service - Gemini BingX DEMO Vadeli Islem Botu...
+Nov 30 17:14:59 ubuntu-1gb-fsn1-1 systemd[1]: gemibot.service: Deactivated successfully.
+Nov 30 17:14:59 ubuntu-1gb-fsn1-1 systemd[1]: Stopped gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
+Nov 30 17:14:59 ubuntu-1gb-fsn1-1 systemd[1]: gemibot.service: Consumed 1.239s CPU time over 25min 21.282s wall clock time, 20.8M memory peak.
+Nov 30 17:14:59 ubuntu-1gb-fsn1-1 systemd[1]: Started gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
+Nov 30 17:14:59 ubuntu-1gb-fsn1-1 python[92243]: 2026-11-30 17:14:59,645 [INFO] Hibrit Bot v5.2 (Tum BingX Paralel + B+A+T+P + Gemini Haber/Rejim | DEMO | Lev 3x) baslatildi.
+Nov 30 17:17:31 ubuntu-1gb-fsn1-1 python[92243]: 2026-11-30 17:17:31,728 [INFO] Tum BingX taramasi tamamlandi: 463 coin | 150.1 sn
+Nov 30 17:17:32 ubuntu-1gb-fsn1-1 python[92243]: 2026-11-30 17:17:32,281 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Gemini Plan [B,T|SHORT|x0.70] tum piyasa (463 coin) tarandi; taze kurulum yok.
+Nov 30 17:23:28 ubuntu-1gb-fsn1-1 systemd[1]: Stopping gemibot.service - Gemini BingX DEMO Vadeli Islem Botu...
+Nov 30 17:23:28 ubuntu-1gb-fsn1-1 systemd[1]: gemibot.service: Deactivated successfully.
+Nov 30 17:23:28 ubuntu-1gb-fsn1-1 systemd[1]: Stopped gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
+Nov 30 17:23:28 ubuntu-1gb-fsn1-1 systemd[1]: gemibot.service: Consumed 7.585s CPU time over 8min 29.024s wall clock time, 61.9M memory peak.
+Nov 30 17:23:28 ubuntu-1gb-fsn1-1 systemd[1]: Started gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
+Nov 30 17:23:28 ubuntu-1gb-fsn1-1 python[92420]: 2026-11-30 17:23:28,676 [INFO] Hibrit Bot v5.2 (Tum BingX Paralel + B+A+T+P + Gemini Haber/Rejim | DEMO | Lev 3x) baslatildi.
+Nov 30 17:23:33 ubuntu-1gb-fsn1-1 python[92420]: 2026-11-30 17:23:33,384 [INFO] KARAR [DEMO_CANLI]: GEMINI_PLAN | coin=None | Sonuc: B | Gerekce: [gemini-flash-lite-latest] x0.70 | Gunluk trend dusus yonunde ve ADX zayif, makro haberler Fed faiz artis fiyatlamasiyla baski yaratiyor.
+Nov 30 17:25:48 ubuntu-1gb-fsn1-1 python[92420]: 2026-11-30 17:25:48,666 [INFO] Tum BingX taramasi tamamlandi: 470 coin | 135.3 sn
+Nov 30 17:25:48 ubuntu-1gb-fsn1-1 python[92420]: 2026-11-30 17:25:48,696 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Gemini Plan [B|SHORT|x0.70] tum piyasa (470 coin) tarandi; taze kurulum yok.
+Nov 30 17:42:36 ubuntu-1gb-fsn1-1 python[92420]: 2026-11-30 17:42:36,146 [INFO] Tum BingX taramasi tamamlandi: 475 coin | 44.2 sn
+Nov 30 17:42:36 ubuntu-1gb-fsn1-1 python[92420]: 2026-11-30 17:42:36,174 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Gemini Plan [B|SHORT|x0.70] tum piyasa (475 coin) tarandi; taze kurulum yok.
+Nov 30 17:50:50 ubuntu-1gb-fsn1-1 systemd[1]: Stopping gemibot.service - Gemini BingX DEMO Vadeli Islem Botu...
+Nov 30 17:50:50 ubuntu-1gb-fsn1-1 systemd[1]: gemibot.service: Deactivated successfully.
+Nov 30 17:50:50 ubuntu-1gb-fsn1-1 systemd[1]: Stopped gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
+Nov 30 17:50:50 ubuntu-1gb-fsn1-1 systemd[1]: gemibot.service: Consumed 10.584s CPU time over 27min 21.640s wall clock time, 63.5M memory peak.
+Nov 30 17:50:50 ubuntu-1gb-fsn1-1 systemd[1]: Started gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
+Nov 30 17:50:50 ubuntu-1gb-fsn1-1 python[92726]: 2026-11-30 17:50:50,318 [INFO] Hibrit Bot v5.2 (Tum BingX Paralel + B+A+T+P + Gemini Haber/Rejim | DEMO | Lev 3x) baslatildi.
+Nov 30 17:50:54 ubuntu-1gb-fsn1-1 python[92726]: 2026-11-30 17:50:54,822 [INFO] KARAR [DEMO_CANLI]: GEMINI_PLAN | coin=None | Sonuc: B | Gerekce: [gemini-flash-lite-latest] x0.70 | BTC gunluk trend dusus yonunde, ADX zayif ve haberler Fed faiz artis baskasina odaklandigi icin temkinli short stratejisi.
+Nov 30 17:52:33 ubuntu-1gb-fsn1-1 python[92726]: 2026-11-30 17:52:33,452 [INFO] Tum BingX taramasi tamamlandi: 475 coin | 98.6 sn
+Nov 30 17:52:33 ubuntu-1gb-fsn1-1 python[92726]: 2026-11-30 17:52:33,483 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Gemini Plan [B|SHORT|x0.70] tum piyasa (475 coin) tarandi; taze kurulum yok.
