@@ -1,6 +1,27 @@
 {
-  "positions": {},
+  "positions": {
+    "INJ-USDT:SHORT": {
+      "symbol": "INJ-USDT",
+      "side": "SHORT",
+      "setup": "A_1s_kirilim",
+      "risk_pct": 0.006,
+      "risk_usdt": 307.3319,
+      "entry": 5.723,
+      "sl": 5.944102084356706,
+      "r_dist": 0.22110208435670592,
+      "qty": 1390.0,
+      "open_ts": 1796047601.9369693,
+      "be_done": false,
+      "last_r": null,
+      "en_yuksek": 5.723,
+      "en_dusuk": 5.723,
+      "en_iyi_r": 0.0,
+      "en_kotu_r": 0.0
+    }
+  },
   "cooldown": {},
   "day": "2026-11-30",
-  "day_start_eq": 51229.4654
+  "day_start_eq": 51229.4654,
+  "recent_r": [],
+  "bot_day_realized": 0.0
 }
