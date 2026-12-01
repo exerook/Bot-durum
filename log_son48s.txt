@@ -61,3 +61,16 @@ Dec 01 20:01:14 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piram
 Dec 01 20:01:14 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 25.678s CPU time over 6h 34min 23.798s wall clock time, 66.2M memory peak.
 Dec 01 20:01:14 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 01 20:01:16 ubuntu-1gb-fsn1-1 python[118225]: 2026-12-01 20:01:16 Bot basladi | DEMO (VST) | bakiye 23.78 USDT | risk/islem: Y %1.0, B %1.0 | birlesik kip: M2 (skor 3+14) sabit pay %50 | ayni anda en cok acik islem: Y 4, B 3
+Dec 01 20:07:02 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 01 20:07:03 ubuntu-1gb-fsn1-1 python[118225]: 2026-12-01 20:07:03 Bot durduruldu (guvenli kapanis)
+Dec 01 20:07:03 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 01 20:07:03 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 01 20:07:03 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 01 20:07:05 ubuntu-1gb-fsn1-1 python[118328]: 2026-12-01 20:07:05 Bot basladi | DEMO (VST) | bakiye 23.81 USDT | risk/islem: Y %1.0, B %1.0 | birlesik kip: M2 (skor 3+14) sabit pay %50 | ayni anda en cok acik islem: Y 4, B 3
+Dec 01 20:49:38 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 01 20:49:38 ubuntu-1gb-fsn1-1 python[118328]: 2026-12-01 20:49:38 Bot durduruldu (guvenli kapanis)
+Dec 01 20:49:38 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 01 20:49:38 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 01 20:49:38 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 3.435s CPU time over 42min 34.676s wall clock time, 61.9M memory peak.
+Dec 01 20:49:38 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 01 20:49:40 ubuntu-1gb-fsn1-1 python[118723]: 2026-12-01 20:49:40 Bot basladi | DEMO (VST) | bakiye 23.72 USDT | risk/islem: Y %1.0, B %1.0 | birlesik kip: M2 (skor 3+14) sabit pay %50 | ayni anda en cok acik islem: Y 4, B 3

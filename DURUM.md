@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-01 20:07 UTC
+# Bot durumu — 2026-12-01 21:07 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 23.81 USDT · kullanılabilir 12.01 USDT
@@ -10,11 +10,11 @@ Giriş seviyesi bekleyen sinyaller: ETH-USDT SHORT giriş 1706.96 stop 1757.81 h
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| COMP-USDT | SHORT | 0.53 | 18.33 | 18.46 | -0.07 | Y (sahte kırılım) |
-| ORDI-USDT | SHORT | 2.45 | 2.660 | 2.642 | +0.04 | Y (sahte kırılım) |
-| SOL-USDT | SHORT | 0.10 | 73.725 | 73.508 | +0.02 | Y (sahte kırılım) |
+| COMP-USDT | SHORT | 0.53 | 18.33 | 18.48 | -0.08 | Y (sahte kırılım) |
+| ORDI-USDT | SHORT | 2.45 | 2.660 | 2.645 | +0.04 | Y (sahte kırılım) |
+| SOL-USDT | SHORT | 0.10 | 73.725 | 73.326 | +0.04 | Y (sahte kırılım) |
 
-Toplam anlık K/Z: -0.00 USDT
+Toplam anlık K/Z: -0.01 USDT
 
 ## Açık emirler (özet)
 
