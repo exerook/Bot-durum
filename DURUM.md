@@ -1,9 +1,9 @@
-# Bot durumu — 2026-11-30 23:07 UTC
+# Bot durumu — 2026-12-01 00:07 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 50,949.63 USDT · kullanılabilir 50,949.63 USDT
 R3 ağırlık: v1.0 %40 / M2 %60 (son güncelleme 2026-11-25)
-Son tarama: 2026-11-30T20:00:24+00:00 · M2 son dengeleme: 2026-11-27
+Son tarama: 2026-12-01T00:00:40+00:00 · M2 son dengeleme: 2026-11-27
 
 ## Borsadaki açık pozisyonlar
 
