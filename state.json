@@ -2,47 +2,19 @@
  "trades": {},
  "last_bar": {
   "A": 498765,
-  "B": 124729
+  "B": 124731,
+  "Y": 124731
  },
  "day": "2026-12-01",
  "trades_today": 0,
  "pct_today": 0.0,
- "last_scan": "2026-12-01T04:00:33+00:00",
+ "last_scan": "2026-12-01T12:00:40+00:00",
  "r3": {
   "w": 0.4,
   "w_day": "2026-11-25"
  },
- "m2_day": "2026-11-27",
- "m2": {
-  "BCH-USDT": {
-   "side": "LONG",
-   "qty": 18.54,
-   "entry": 210.55,
-   "key": "cb1M295737706BCH",
-   "day": "2026-11-27"
-  },
-  "ZEC-USDT": {
-   "side": "SHORT",
-   "qty": 4.09,
-   "entry": 684.41,
-   "key": "cb1M295737706ZEC",
-   "day": "2026-11-27"
-  },
-  "TAO-USDT": {
-   "side": "SHORT",
-   "qty": 29.10458,
-   "entry": 184.05,
-   "key": "cb1M295737706TAO",
-   "day": "2026-11-27"
-  },
-  "UNI-USDT": {
-   "side": "SHORT",
-   "qty": 905.0,
-   "entry": 4.66,
-   "key": "cb1M295737706UNI",
-   "day": "2026-11-27"
-  }
- },
+ "m2_day": "2026-12-01",
+ "m2": {},
  "m2_rec_ms": 1795786880542,
  "m2_rank": {
   "day": "2026-11-27",
@@ -163,5 +135,60 @@
   "gun": "2026-11-28",
   "bas": 21281.5869,
   "dur": true
- }
+ },
+ "m2_sabit_bas": "2026-12-01",
+ "bekleyen": [
+  {
+   "symbol": "DOGE-USDT",
+   "side": "SHORT",
+   "strat": "Y",
+   "L": 0.05960938364257234,
+   "stop": 0.06175815092771701,
+   "hedef": 0.05752,
+   "son_ms": 1796140800000,
+   "reasons": [
+    "Y: yatay sahte kirilim (4s ADX 12.4)",
+    "hedef kanalin ortasi"
+   ]
+  },
+  {
+   "symbol": "ORDI-USDT",
+   "side": "SHORT",
+   "strat": "Y",
+   "L": 2.6614166672371504,
+   "stop": 2.7539166706600544,
+   "hedef": 2.556,
+   "son_ms": 1796140800000,
+   "reasons": [
+    "Y: yatay sahte kirilim (4s ADX 19.8)",
+    "hedef kanalin ortasi"
+   ]
+  },
+  {
+   "symbol": "COMP-USDT",
+   "side": "SHORT",
+   "strat": "Y",
+   "L": 18.338897341591476,
+   "stop": 18.752281391140343,
+   "hedef": 17.855,
+   "son_ms": 1796155200000,
+   "reasons": [
+    "Y: yatay sahte kirilim (4s ADX 10.6)",
+    "hedef kanalin ortasi"
+   ]
+  },
+  {
+   "symbol": "BNB-USDT",
+   "side": "SHORT",
+   "strat": "Y",
+   "L": 566.7507688009988,
+   "stop": 579.4153816069916,
+   "hedef": 553.27,
+   "son_ms": 1796155200000,
+   "reasons": [
+    "Y: yatay sahte kirilim (4s ADX 15.5)",
+    "hedef kanalin ortasi"
+   ]
+  }
+ ]
 }
