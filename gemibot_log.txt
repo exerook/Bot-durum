@@ -1,9 +1,3 @@
-Nov 29 08:10:28 ubuntu-1gb-fsn1-1 python[43349]: 2026-11-29 08:10:28,991 [INFO] [HIZLI IZ SUREN] XRP-USDT:SHORT SL -> 0.9369
-Nov 29 08:18:11 ubuntu-1gb-fsn1-1 python[43349]: 2026-11-29 08:18:11,757 [INFO] KARAR [DEMO_CANLI]: AC | coin=TIA-USDT yon=SHORT lev=3 SL=0.3318 TP=0.3185 | ACILDI: TIA-USDT:SHORT (trend_geri_cekilme) qty=173936.914 3x SL_ID=2126953858583846912 TP_ID=2126953859540148224
-Nov 29 08:24:12 ubuntu-1gb-fsn1-1 python[43349]: 2026-11-29 08:24:12,790 [INFO] [HIZLI KONTROL] Kapanan pozisyon temizlendi: XRP-USDT:SHORT
-Nov 29 08:33:39 ubuntu-1gb-fsn1-1 python[43349]: 2026-11-29 08:33:39,913 [INFO] KARAR [DEMO_CANLI]: AC | coin=ETH-USDT yon=SHORT lev=3 SL=1642.88 TP=1597.25 | ACILDI: ETH-USDT:SHORT (trend_geri_cekilme) qty=36.466 3x SL_ID=2126957751527104512 TP_ID=2126957752512765952
-Nov 29 08:48:42 ubuntu-1gb-fsn1-1 python[43349]: 2026-11-29 08:48:42,128 [INFO] KARAR [DEMO_CANLI]: BEKLE | Gunluk kilit=False (%1.08) veya tum slotlar dolu (ana=2/2, firsat=1/1).
-Nov 29 09:03:44 ubuntu-1gb-fsn1-1 python[43349]: 2026-11-29 09:03:44,228 [INFO] KARAR [DEMO_CANLI]: BEKLE | Gunluk kilit=False (%1.43) veya tum slotlar dolu (ana=2/2, firsat=1/1).
 Nov 29 09:12:26 ubuntu-1gb-fsn1-1 systemd[1]: Stopping gemibot.service - Gemini BingX DEMO Vadeli Islem Botu...
 Nov 29 09:12:26 ubuntu-1gb-fsn1-1 systemd[1]: gemibot.service: Deactivated successfully.
 Nov 29 09:12:26 ubuntu-1gb-fsn1-1 systemd[1]: Stopped gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
@@ -291,3 +285,7 @@ Dec 01 07:05:56 ubuntu-1gb-fsn1-1 python[107342]: 2026-12-01 07:05:56,489 [INFO]
 Dec 01 07:21:16 ubuntu-1gb-fsn1-1 python[107342]: 2026-12-01 07:21:16,994 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: 15 coin tarandi; aktif kurulum (hacimli_kirilim) olusmadi.
 Dec 01 07:36:37 ubuntu-1gb-fsn1-1 python[107342]: 2026-12-01 07:36:37,837 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: 15 coin tarandi; aktif kurulum (hacimli_kirilim) olusmadi.
 Dec 01 07:51:57 ubuntu-1gb-fsn1-1 python[107342]: 2026-12-01 07:51:57,320 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: 15 coin tarandi; aktif kurulum (hacimli_kirilim) olusmadi.
+Dec 01 08:07:22 ubuntu-1gb-fsn1-1 python[107342]: 2026-12-01 08:07:22,184 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: 15 coin tarandi; aktif kurulum (hacimli_kirilim) olusmadi.
+Dec 01 08:22:47 ubuntu-1gb-fsn1-1 python[107342]: 2026-12-01 08:22:47,160 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: 15 coin tarandi; aktif kurulum (hacimli_kirilim) olusmadi.
+Dec 01 08:38:14 ubuntu-1gb-fsn1-1 python[107342]: 2026-12-01 08:38:14,459 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: 15 coin tarandi; aktif kurulum (hacimli_kirilim) olusmadi.
+Dec 01 08:53:33 ubuntu-1gb-fsn1-1 python[107342]: 2026-12-01 08:53:33,367 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: 15 coin tarandi; aktif kurulum (hacimli_kirilim) olusmadi.
