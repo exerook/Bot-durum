@@ -14,7 +14,7 @@
    "risk_pct": 0.9395218511954814,
    "opened_ms": 1796137520882,
    "be": false,
-   "best": 18.33,
+   "best": 18.17,
    "trail_bar": 124731,
    "stop_id": "2127781110640893952",
    "tp_id": "2127781111827881984",
@@ -30,17 +30,48 @@
     ]
    ],
    "sure_bas": 1796126400000
+  },
+  "cb1Y96140536ORDI": {
+   "symbol": "ORDI-USDT",
+   "side": "SHORT",
+   "strat": "Y",
+   "entry": 2.66,
+   "stop": 2.7539166706600544,
+   "stop0": 2.7539166706600544,
+   "target": 2.556,
+   "dist": 0.09391667066005427,
+   "qty": 2.45,
+   "risk_usdt": 0.23009584311713296,
+   "risk_pct": 0.9674030293048654,
+   "opened_ms": 1796140536274,
+   "be": false,
+   "best": 2.66,
+   "trail_bar": 124731,
+   "stop_id": "2127793758413611008",
+   "tp_id": "2127793759680290816",
+   "reasons": [
+    "Y: yatay sahte kirilim (4s ADX 19.8)",
+    "hedef kanalin ortasi"
+   ],
+   "unit_qty": 2.45,
+   "units": [
+    [
+     2.66,
+     2.45
+    ]
+   ],
+   "sure_bas": 1796126400000
   }
  },
  "last_bar": {
   "A": 498765,
-  "B": 124731,
-  "Y": 124731
+  "B": 124732,
+  "Y": 124732
  },
  "day": "2026-12-01",
- "trades_today": 1,
+ "trades_today": 2,
  "pct_today": 0.0,
- "last_scan": "2026-12-01T12:00:40+00:00",
+ "last_scan": "2026-12-01T16:00:38+00:00",
  "r3": {
   "w": 0.4,
   "w_day": "2026-11-25"
@@ -171,32 +202,6 @@
  "m2_sabit_bas": "2026-12-01",
  "bekleyen": [
   {
-   "symbol": "DOGE-USDT",
-   "side": "SHORT",
-   "strat": "Y",
-   "L": 0.05960938364257234,
-   "stop": 0.06175815092771701,
-   "hedef": 0.05752,
-   "son_ms": 1796140800000,
-   "reasons": [
-    "Y: yatay sahte kirilim (4s ADX 12.4)",
-    "hedef kanalin ortasi"
-   ]
-  },
-  {
-   "symbol": "ORDI-USDT",
-   "side": "SHORT",
-   "strat": "Y",
-   "L": 2.6614166672371504,
-   "stop": 2.7539166706600544,
-   "hedef": 2.556,
-   "son_ms": 1796140800000,
-   "reasons": [
-    "Y: yatay sahte kirilim (4s ADX 19.8)",
-    "hedef kanalin ortasi"
-   ]
-  },
-  {
    "symbol": "BNB-USDT",
    "side": "SHORT",
    "strat": "Y",
@@ -206,6 +211,45 @@
    "son_ms": 1796155200000,
    "reasons": [
     "Y: yatay sahte kirilim (4s ADX 15.5)",
+    "hedef kanalin ortasi"
+   ]
+  },
+  {
+   "symbol": "SOL-USDT",
+   "side": "SHORT",
+   "strat": "Y",
+   "L": 73.7735345422176,
+   "stop": 75.95474179552326,
+   "hedef": 71.5745,
+   "son_ms": 1796169600000,
+   "reasons": [
+    "Y: yatay sahte kirilim (4s ADX 13.0)",
+    "hedef kanalin ortasi"
+   ]
+  },
+  {
+   "symbol": "AAVE-USDT",
+   "side": "SHORT",
+   "strat": "Y",
+   "L": 98.34563405607764,
+   "stop": 101.67943839254346,
+   "hedef": 93.43,
+   "son_ms": 1796169600000,
+   "reasons": [
+    "Y: yatay sahte kirilim (4s ADX 17.0)",
+    "hedef kanalin ortasi"
+   ]
+  },
+  {
+   "symbol": "ETH-USDT",
+   "side": "SHORT",
+   "strat": "Y",
+   "L": 1706.9643978862616,
+   "stop": 1757.8107852038306,
+   "hedef": 1655.27,
+   "son_ms": 1796169600000,
+   "reasons": [
+    "Y: yatay sahte kirilim (4s ADX 18.2)",
     "hedef kanalin ortasi"
    ]
   }

@@ -38,3 +38,11 @@ Dec 01 13:26:50 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 7.882s 
 Dec 01 13:26:50 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 01 13:26:52 ubuntu-1gb-fsn1-1 python[112321]: 2026-12-01 13:26:52 Bot basladi | DEMO (VST) | bakiye 23.82 USDT | risk/islem: Y %1.0, B %1.0 | birlesik kip: M2 (skor 3+14) sabit pay %50 | ayni anda en cok acik islem: Y 4, B 3
 Dec 01 15:05:24 ubuntu-1gb-fsn1-1 python[112321]: 2026-12-01 15:05:24 ACILDI [Y] COMP-USDT SHORT | giris 18.33 stop 18.7523 hedef 17.855 | 0.53 adet, 2x, risk 0.22 USDT (%0.94)
+Dec 01 15:55:39 ubuntu-1gb-fsn1-1 python[112321]: 2026-12-01 15:55:39 ACILDI [Y] ORDI-USDT SHORT | giris 2.66 stop 2.75392 hedef 2.556 | 2.45 adet, 2x, risk 0.23 USDT (%0.97)
+Dec 01 16:00:18 ubuntu-1gb-fsn1-1 python[112321]: 2026-12-01 16:00:18 [Y] DOGE-USDT SHORT: fiyat 0.0596094 seviyesine gelmedi, sinyal dustu
+Dec 01 16:01:11 ubuntu-1gb-fsn1-1 python[112321]: 2026-12-01 16:01:11 Evren (30 gun ort. hacim, 80 aday): BTC-USDT, ETH-USDT, SOL-USDT, ZEC-USDT, XRP-USDT, NEAR-USDT, 1000PEPE-USDT, HYPE-USDT, AAVE-USDT, AVAX-USDT, EVAA-USDT, UNI-USDT, INJ-USDT, SUI-USDT, BNB-USDT, DOGE-USDT, LINK-USDT, ADA-USDT, BCH-USDT, TRB-USDT, WLD-USDT, ORDI-USDT, JTO-USDT, ONDO-USDT, ARB-USDT, LTC-USDT, TAO-USDT, COMP-USDT, DYM-USDT, CRV-USDT
+Dec 01 16:01:28 ubuntu-1gb-fsn1-1 python[112321]: 2026-12-01 16:01:28 Y taramasi bitti: 3 sinyal
+Dec 01 16:01:28 ubuntu-1gb-fsn1-1 python[112321]: 2026-12-01 16:01:28 [Y] SOL-USDT SHORT sinyal: giris seviyesi 73.7735, stop 75.9547, hedef 71.5745 (8.0 saat gecerli)
+Dec 01 16:01:28 ubuntu-1gb-fsn1-1 python[112321]: 2026-12-01 16:01:28 [Y] AAVE-USDT SHORT sinyal: giris seviyesi 98.3456, stop 101.679, hedef 93.43 (8.0 saat gecerli)
+Dec 01 16:01:28 ubuntu-1gb-fsn1-1 python[112321]: 2026-12-01 16:01:28 [Y] ETH-USDT SHORT sinyal: giris seviyesi 1706.96, stop 1757.81, hedef 1655.27 (8.0 saat gecerli)
+Dec 01 16:01:57 ubuntu-1gb-fsn1-1 python[112321]: 2026-12-01 16:01:57 B taramasi bitti: 0 sinyal
