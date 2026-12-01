@@ -45,7 +45,7 @@
    "risk_pct": 0.9674030293048654,
    "opened_ms": 1796140536274,
    "be": false,
-   "best": 2.643,
+   "best": 2.641,
    "trail_bar": 124731,
    "stop_id": "2127793758413611008",
    "tp_id": "2127793759680290816",
@@ -76,7 +76,7 @@
    "risk_pct": 0.9440817828374288,
    "opened_ms": 1796150806459,
    "be": false,
-   "best": 73.662,
+   "best": 73.52,
    "trail_bar": 124732,
    "stop_id": "2127836836344193024",
    "tp_id": "2127836837313077248",
@@ -96,13 +96,13 @@
  },
  "last_bar": {
   "A": 498765,
-  "B": 124732,
-  "Y": 124732
+  "B": 124733,
+  "Y": 124733
  },
  "day": "2026-12-01",
  "trades_today": 3,
  "pct_today": 0.0,
- "last_scan": "2026-12-01T16:00:38+00:00",
+ "last_scan": "2026-12-01T20:00:30+00:00",
  "r3": {
   "w": 0.4,
   "w_day": "2026-11-25"
@@ -233,19 +233,6 @@
  "m2_sabit_bas": "2026-12-01",
  "bekleyen": [
   {
-   "symbol": "BNB-USDT",
-   "side": "SHORT",
-   "strat": "Y",
-   "L": 566.7507688009988,
-   "stop": 579.4153816069916,
-   "hedef": 553.27,
-   "son_ms": 1796155200000,
-   "reasons": [
-    "Y: yatay sahte kirilim (4s ADX 15.5)",
-    "hedef kanalin ortasi"
-   ]
-  },
-  {
    "symbol": "ETH-USDT",
    "side": "SHORT",
    "strat": "Y",
@@ -255,6 +242,45 @@
    "son_ms": 1796169600000,
    "reasons": [
     "Y: yatay sahte kirilim (4s ADX 18.2)",
+    "hedef kanalin ortasi"
+   ]
+  },
+  {
+   "symbol": "INJ-USDT",
+   "side": "SHORT",
+   "strat": "Y",
+   "L": 6.303649684364536,
+   "stop": 6.595547790551749,
+   "hedef": 5.9885,
+   "son_ms": 1796184000000,
+   "reasons": [
+    "Y: yatay sahte kirilim (4s ADX 12.6)",
+    "hedef kanalin ortasi"
+   ]
+  },
+  {
+   "symbol": "SUI-USDT",
+   "side": "SHORT",
+   "strat": "Y",
+   "L": 0.6837801838744025,
+   "stop": 0.7058612871208177,
+   "hedef": 0.6615500000000001,
+   "son_ms": 1796184000000,
+   "reasons": [
+    "Y: yatay sahte kirilim (4s ADX 15.7)",
+    "hedef kanalin ortasi"
+   ]
+  },
+  {
+   "symbol": "AAVE-USDT",
+   "side": "SHORT",
+   "strat": "Y",
+   "L": 98.92773162350066,
+   "stop": 102.21412136450463,
+   "hedef": 93.935,
+   "son_ms": 1796184000000,
+   "reasons": [
+    "Y: yatay sahte kirilim (4s ADX 17.1)",
     "hedef kanalin ortasi"
    ]
   }
