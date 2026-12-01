@@ -30,3 +30,10 @@ Dec 01 12:00:59 ubuntu-1gb-fsn1-1 python[111193]: 2026-12-01 12:00:59 Y taramasi
 Dec 01 12:00:59 ubuntu-1gb-fsn1-1 python[111193]: 2026-12-01 12:00:59 [Y] COMP-USDT SHORT sinyal: giris seviyesi 18.3389, stop 18.7523, hedef 17.855 (8.0 saat gecerli)
 Dec 01 12:00:59 ubuntu-1gb-fsn1-1 python[111193]: 2026-12-01 12:00:59 [Y] BNB-USDT SHORT sinyal: giris seviyesi 566.751, stop 579.415, hedef 553.27 (8.0 saat gecerli)
 Dec 01 12:01:28 ubuntu-1gb-fsn1-1 python[111193]: 2026-12-01 12:01:28 B taramasi bitti: 0 sinyal
+Dec 01 13:26:49 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 01 13:26:50 ubuntu-1gb-fsn1-1 python[111193]: 2026-12-01 13:26:50 Bot durduruldu (guvenli kapanis)
+Dec 01 13:26:50 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 01 13:26:50 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 01 13:26:50 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 7.882s CPU time over 1h 41min 36.950s wall clock time, 69.4M memory peak.
+Dec 01 13:26:50 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 01 13:26:52 ubuntu-1gb-fsn1-1 python[112321]: 2026-12-01 13:26:52 Bot basladi | DEMO (VST) | bakiye 23.82 USDT | risk/islem: Y %1.0, B %1.0 | birlesik kip: M2 (skor 3+14) sabit pay %50 | ayni anda en cok acik islem: Y 4, B 3
