@@ -6,3 +6,8 @@ Nov 30 20:01:01 ubuntu-1gb-fsn1-1 python[93246]: 2026-11-30 20:01:01 B taramasi 
 Dec 01 00:01:05 ubuntu-1gb-fsn1-1 python[93246]: 2026-12-01 00:01:05 Evren (30 gun ort. hacim, 80 aday): BTC-USDT, ETH-USDT, SOL-USDT, ZEC-USDT, XRP-USDT, NEAR-USDT, 1000PEPE-USDT, HYPE-USDT, AAVE-USDT, AVAX-USDT, EVAA-USDT, UNI-USDT, INJ-USDT, SUI-USDT, BNB-USDT, DOGE-USDT, LINK-USDT, ADA-USDT, BCH-USDT, TRB-USDT, WLD-USDT, ORDI-USDT, JTO-USDT, ONDO-USDT, ARB-USDT, LTC-USDT, TAO-USDT, COMP-USDT, DYM-USDT, CRV-USDT
 Dec 01 00:01:36 ubuntu-1gb-fsn1-1 python[93246]: 2026-12-01 00:01:36 B taramasi bitti: 0 sinyal
 Dec 01 04:01:09 ubuntu-1gb-fsn1-1 python[93246]: 2026-12-01 04:01:09 B taramasi bitti: 0 sinyal
+Dec 01 05:08:10 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 01 05:08:11 ubuntu-1gb-fsn1-1 python[93246]: 2026-12-01 05:08:11 Bot durduruldu (guvenli kapanis)
+Dec 01 05:08:11 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 01 05:08:11 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 01 05:08:11 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 14.869s CPU time over 10h 42min 23.299s wall clock time, 63.8M memory peak.

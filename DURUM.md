@@ -1,9 +1,9 @@
-# Bot durumu — 2026-12-01 05:07 UTC
+# Bot durumu — 2026-12-01 06:07 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 50,949.63 USDT · kullanılabilir 50,949.63 USDT
-R3 ağırlık: v1.0 %40 / M2 %60 (son güncelleme 2026-11-25)
-Son tarama: 2026-12-01T04:00:33+00:00 · M2 son dengeleme: 2026-11-27
+Çalışan bot: GEMINI (gemibot) · kararlar 15 dk'da bir · ayrıntı: gemibot_kararlar.jsonl, gemibot_log.txt
+Son karar: 2026-12-01T06:03:37Z · BEKLE   · BEKLE
 
 ## Borsadaki açık pozisyonlar
 
