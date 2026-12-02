@@ -31,37 +31,6 @@
    ],
    "sure_bas": 1796126400000
   },
-  "cb1Y96140536ORDI": {
-   "symbol": "ORDI-USDT",
-   "side": "SHORT",
-   "strat": "Y",
-   "entry": 2.66,
-   "stop": 2.7539166706600544,
-   "stop0": 2.7539166706600544,
-   "target": 2.556,
-   "dist": 0.09391667066005427,
-   "qty": 2.45,
-   "risk_usdt": 0.23009584311713296,
-   "risk_pct": 0.9674030293048654,
-   "opened_ms": 1796140536274,
-   "be": false,
-   "best": 2.589,
-   "trail_bar": 124731,
-   "stop_id": "2127793758413611008",
-   "tp_id": "2127793759680290816",
-   "reasons": [
-    "Y: yatay sahte kirilim (4s ADX 19.8)",
-    "hedef kanalin ortasi"
-   ],
-   "unit_qty": 2.45,
-   "units": [
-    [
-     2.66,
-     2.45
-    ]
-   ],
-   "sure_bas": 1796126400000
-  },
   "cb1Y96150806SOL": {
    "symbol": "SOL-USDT",
    "side": "SHORT",
@@ -132,7 +101,7 @@
  },
  "day": "2026-12-02",
  "trades_today": 1,
- "pct_today": 0.0,
+ "pct_today": -0.711,
  "last_scan": "2026-12-02T16:00:32+00:00",
  "r3": {
   "w": 0.4,
@@ -240,8 +209,8 @@
    "APT-USDT": 0.3806
   }
  },
- "streak": 6,
- "pause_until": 0,
+ "streak": 0,
+ "pause_until": 1796248648.359,
  "t_son": {
   "BNB-USDT": 1795802053726,
   "BTC-USDT": 1795805956944,

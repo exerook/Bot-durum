@@ -165,3 +165,11 @@ Dec 02 12:01:03 ubuntu-1gb-fsn1-1 python[133463]: 2026-12-02 12:01:03 Y taramasi
 Dec 02 12:01:32 ubuntu-1gb-fsn1-1 python[133463]: 2026-12-02 12:01:32 B taramasi bitti: 0 sinyal
 Dec 02 16:00:45 ubuntu-1gb-fsn1-1 python[133463]: 2026-12-02 16:00:45 Y taramasi bitti: 0 sinyal
 Dec 02 16:01:08 ubuntu-1gb-fsn1-1 python[133463]: 2026-12-02 16:01:08 B taramasi bitti: 0 sinyal
+Dec 02 17:36:27 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 02 17:36:27 ubuntu-1gb-fsn1-1 python[133463]: 2026-12-02 17:36:27 Bot durduruldu (guvenli kapanis)
+Dec 02 17:36:27 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 02 17:36:27 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 02 17:36:27 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 34.043s CPU time over 9h 28min 10.907s wall clock time, 64.1M memory peak.
+Dec 02 17:36:27 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 02 17:36:29 ubuntu-1gb-fsn1-1 python[139659]: 2026-12-02 17:36:29 Bot basladi | DEMO (VST) | bakiye 23.96 USDT | risk/islem: Y %1.0, B %1.0 | birlesik kip: M2 (skor 3+14) sabit pay %50 | ayni anda en cok acik islem: Y 4, B 3
+Dec 02 17:57:29 ubuntu-1gb-fsn1-1 python[139659]: 2026-12-02 17:57:29 KAPANDI [Y] ORDI-USDT SHORT | yaklasik -0.73R (-0.17 USDT) | bugun %-0.71
