@@ -1,21 +1,21 @@
-# Bot durumu — 2026-12-02 03:07 UTC
+# Bot durumu — 2026-12-02 04:07 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 24.20 USDT · kullanılabilir 9.16 USDT
+Bakiye (özsermaye): 24.24 USDT · kullanılabilir 9.16 USDT
 Çalışan sistem: BİRLEŞİK · Y+B · Y (yatay sahte kırılım, işlem başı %1 risk, en çok 4 işlem) + B (4 saatlik kırılım, işlem başı %1 risk, en çok 3 işlem) + M2 skor 3+14 (pay %50)
-Son tarama: 2026-12-02T00:00:24+00:00 · M2 son dengeleme: 2026-12-02
-Giriş seviyesi bekleyen sinyaller: INJ-USDT SHORT giriş 6.30365 stop 6.59555 hedef 5.9885; SUI-USDT SHORT giriş 0.68378 stop 0.705861 hedef 0.66155; AAVE-USDT SHORT giriş 98.9277 stop 102.214 hedef 93.935; AAVE-USDT SHORT giriş 97.5525 stop 100.928 hedef 93.935
+Son tarama: 2026-12-02T04:00:36+00:00 · M2 son dengeleme: 2026-12-02
+Giriş seviyesi bekleyen sinyaller: AAVE-USDT SHORT giriş 97.5525 stop 100.928 hedef 93.935
 
 ## Borsadaki açık pozisyonlar
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| COMP-USDT | SHORT | 0.53 | 18.33 | 18.13 | +0.11 | Y (sahte kırılım) |
-| ORDI-USDT | SHORT | 2.45 | 2.660 | 2.607 | +0.13 | Y (sahte kırılım) |
-| SOL-USDT | SHORT | 0.10 | 73.725 | 72.381 | +0.13 | Y (sahte kırılım) |
-| BNB-USDT | SHORT | 0.01 | 568.01 | 566.22 | +0.02 | Y (sahte kırılım) |
+| COMP-USDT | SHORT | 0.53 | 18.33 | 18.05 | +0.15 | Y (sahte kırılım) |
+| ORDI-USDT | SHORT | 2.45 | 2.660 | 2.612 | +0.12 | Y (sahte kırılım) |
+| SOL-USDT | SHORT | 0.10 | 73.725 | 72.554 | +0.12 | Y (sahte kırılım) |
+| BNB-USDT | SHORT | 0.01 | 568.01 | 565.44 | +0.03 | Y (sahte kırılım) |
 
-Toplam anlık K/Z: +0.39 USDT
+Toplam anlık K/Z: +0.41 USDT
 
 ## Açık emirler (özet)
 
