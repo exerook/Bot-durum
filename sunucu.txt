@@ -1,13 +1,13 @@
-Wed Dec  2 06:07:09 AM UTC 2026
- 06:07:09 up 4 days,  8:13,  0 users,  load average: 0.10, 0.09, 0.09
+Wed Dec  2 07:07:10 AM UTC 2026
+ 07:07:10 up 4 days,  9:13,  1 user,  load average: 0.06, 0.07, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         271         122           4         559         656
-Swap:           2047          34        2013
+Mem:             927         273         119           4         559         653
+Swap:           2047          36        2011
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.5G   14G  26% /
 ActiveState=active
-ActiveEnterTimestamp=Wed 2026-12-02 04:58:02 UTC
+ActiveEnterTimestamp=Wed 2026-12-02 07:02:23 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-02T06:07:02+00:00
-kod: d8209cd İleriye dönük test güncelleme [skip ci]
+heartbeat: 2026-12-02T07:06:49+00:00
+kod: 34ee57f Panel: acik islemlerde bugunku sonuc (gun basi fiyatindan) + bugun toplam
