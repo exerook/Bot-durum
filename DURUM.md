@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-02 18:07 UTC
+# Bot durumu — 2026-12-02 19:07 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 23.78 USDT · kullanılabilir 12.05 USDT
@@ -10,11 +10,11 @@ Giriş seviyesi bekleyen sinyaller: yok
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| COMP-USDT | SHORT | 0.53 | 18.33 | 18.07 | +0.14 | Y (sahte kırılım) |
-| BNB-USDT | SHORT | 0.01 | 568.01 | 564.15 | +0.04 | Y (sahte kırılım) |
-| SOL-USDT | SHORT | 0.10 | 73.725 | 72.098 | +0.16 | Y (sahte kırılım) |
+| COMP-USDT | SHORT | 0.53 | 18.33 | 18.01 | +0.17 | Y (sahte kırılım) |
+| BNB-USDT | SHORT | 0.01 | 568.01 | 564.29 | +0.04 | Y (sahte kırılım) |
+| SOL-USDT | SHORT | 0.10 | 73.725 | 72.325 | +0.14 | Y (sahte kırılım) |
 
-Toplam anlık K/Z: +0.34 USDT
+Toplam anlık K/Z: +0.35 USDT
 
 ## Açık emirler (özet)
 
