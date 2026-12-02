@@ -81,3 +81,11 @@ Dec 01 22:14:48 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piram
 Dec 01 22:14:48 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 6.461s CPU time over 1h 25min 10.132s wall clock time, 62.3M memory peak.
 Dec 01 22:14:48 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 01 22:14:50 ubuntu-1gb-fsn1-1 python[120312]: 2026-12-01 22:14:50 Bot basladi | DEMO (VST) | bakiye 23.91 USDT | risk/islem: Y %1.0, B %1.0 | birlesik kip: M2 (skor 3+14) sabit pay %50 | ayni anda en cok acik islem: Y 4, B 3
+Dec 02 00:00:04 ubuntu-1gb-fsn1-1 python[120312]: 2026-12-02 00:00:04 [Y] ETH-USDT SHORT: fiyat 1706.96 seviyesine gelmedi, sinyal dustu
+Dec 02 00:00:54 ubuntu-1gb-fsn1-1 python[120312]: 2026-12-02 00:00:54 Evren (30 gun ort. hacim, 80 aday): BTC-USDT, ETH-USDT, SOL-USDT, ZEC-USDT, XRP-USDT, NEAR-USDT, 1000PEPE-USDT, HYPE-USDT, AAVE-USDT, AVAX-USDT, EVAA-USDT, UNI-USDT, SUI-USDT, INJ-USDT, BNB-USDT, DOGE-USDT, LINK-USDT, ADA-USDT, BCH-USDT, WLD-USDT, TRB-USDT, ORDI-USDT, ONDO-USDT, JTO-USDT, ARB-USDT, TAO-USDT, CFX-USDT, LTC-USDT, DYM-USDT, APT-USDT
+Dec 02 00:01:05 ubuntu-1gb-fsn1-1 python[120312]: 2026-12-02 00:01:05 Y taramasi bitti: 2 sinyal
+Dec 02 00:01:05 ubuntu-1gb-fsn1-1 python[120312]: 2026-12-02 00:01:05 [Y] BNB-USDT SHORT sinyal: giris seviyesi 567.781, stop 580.39, hedef 554.54 (8.0 saat gecerli)
+Dec 02 00:01:05 ubuntu-1gb-fsn1-1 python[120312]: 2026-12-02 00:01:05 [Y] AAVE-USDT SHORT sinyal: giris seviyesi 97.5525, stop 100.928, hedef 93.935 (8.0 saat gecerli)
+Dec 02 00:01:37 ubuntu-1gb-fsn1-1 python[120312]: 2026-12-02 00:01:37 B taramasi bitti: 0 sinyal
+Dec 02 00:02:07 ubuntu-1gb-fsn1-1 python[120312]: 2026-12-02 00:02:07 M2 sira (skor 3+14): ilk3 ['EVAA-USDT', 'HYPE-USDT', 'DOGE-USDT'] | son3 ['ONDO-USDT', 'APT-USDT', 'INJ-USDT'] | M2 payi %50 (sabit)
+Dec 02 00:02:07 ubuntu-1gb-fsn1-1 python[120312]: 2026-12-02 00:02:07 M2: kasa cok kucuk (24.06 USDT; bacak basi 2.00 < 20) -> bugun yeni M2 girisi yok
