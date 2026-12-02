@@ -96,13 +96,13 @@
  },
  "last_bar": {
   "A": 498765,
-  "B": 124738,
-  "Y": 124738
+  "B": 124739,
+  "Y": 124739
  },
  "day": "2026-12-02",
  "trades_today": 1,
  "pct_today": -0.711,
- "last_scan": "2026-12-02T16:00:32+00:00",
+ "last_scan": "2026-12-02T20:00:22+00:00",
  "r3": {
   "w": 0.4,
   "w_day": "2026-11-25"
@@ -231,5 +231,19 @@
   "dur": true
  },
  "m2_sabit_bas": "2026-12-01",
- "bekleyen": []
+ "bekleyen": [
+  {
+   "symbol": "ORDI-USDT",
+   "side": "SHORT",
+   "strat": "Y",
+   "L": 2.6843262906633236,
+   "stop": 2.805978871989971,
+   "hedef": 2.5700000000000003,
+   "son_ms": 1796270400000,
+   "reasons": [
+    "Y: yatay sahte kirilim (4s ADX 16.1)",
+    "hedef kanalin ortasi"
+   ]
+  }
+ ]
 }
