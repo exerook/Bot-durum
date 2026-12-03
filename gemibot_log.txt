@@ -1,12 +1,3 @@
-Dec 01 06:18:58 ubuntu-1gb-fsn1-1 python[106013]: 2026-12-01 06:18:58,980 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: Ana 15 + firsat cebi 6 coin tarandi; kurulum olusmadi.
-Dec 01 06:19:22 ubuntu-1gb-fsn1-1 systemd[1]: Stopping gemibot.service - Gemini BingX DEMO Vadeli Islem Botu...
-Dec 01 06:19:22 ubuntu-1gb-fsn1-1 systemd[1]: gemibot.service: Deactivated successfully.
-Dec 01 06:19:22 ubuntu-1gb-fsn1-1 systemd[1]: Stopped gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
-Dec 01 06:19:22 ubuntu-1gb-fsn1-1 systemd[1]: gemibot.service: Consumed 1.717s CPU time over 1h 2min 36.130s wall clock time, 19.7M memory peak.
-Dec 01 06:19:22 ubuntu-1gb-fsn1-1 systemd[1]: Started gemibot.service - Gemini BingX DEMO Vadeli Islem Botu.
-Dec 01 06:19:24 ubuntu-1gb-fsn1-1 python[107342]: 2026-12-01 06:19:24,329 [INFO] Hibrit Bot v2d (duzeltilmis) baslatildi | DEMO=https://open-api-vst.bingx.com | Hedge=True | MaxLev=5x | DryRun=False | Kurulumlar=['hacimli_kirilim']
-Dec 01 06:19:44 ubuntu-1gb-fsn1-1 python[107342]: 2026-12-01 06:19:44,389 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: 15 coin tarandi; aktif kurulum (hacimli_kirilim) olusmadi.
-Dec 01 06:35:05 ubuntu-1gb-fsn1-1 python[107342]: 2026-12-01 06:35:05,362 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: 15 coin tarandi; aktif kurulum (hacimli_kirilim) olusmadi.
 Dec 01 06:50:29 ubuntu-1gb-fsn1-1 python[107342]: 2026-12-01 06:50:29,939 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: 15 coin tarandi; aktif kurulum (hacimli_kirilim) olusmadi.
 Dec 01 07:05:56 ubuntu-1gb-fsn1-1 python[107342]: 2026-12-01 07:05:56,489 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: 15 coin tarandi; aktif kurulum (hacimli_kirilim) olusmadi.
 Dec 01 07:21:16 ubuntu-1gb-fsn1-1 python[107342]: 2026-12-01 07:21:16,994 [INFO] KARAR [DEMO_CANLI]: BEKLE | coin=None | Sonuc: BEKLE | Gerekce: 15 coin tarandi; aktif kurulum (hacimli_kirilim) olusmadi.

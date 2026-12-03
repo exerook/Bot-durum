@@ -1,36 +1,5 @@
 {
  "trades": {
-  "cb1Y96273178LINK": {
-   "symbol": "LINK-USDT",
-   "side": "LONG",
-   "strat": "Y",
-   "entry": 8.865,
-   "stop": 8.593081784853565,
-   "stop0": 8.593081784853565,
-   "target": 9.1525,
-   "dist": 0.2719182151464352,
-   "qty": 0.8,
-   "risk_usdt": 0.2175345721171482,
-   "risk_pct": 0.9086960805588666,
-   "opened_ms": 1796273178312,
-   "be": false,
-   "best": 8.865,
-   "trail_bar": 124741,
-   "stop_id": "2128350100874420224",
-   "tp_id": "2128350102065602560",
-   "reasons": [
-    "Y: yatay sahte kirilim (4s ADX 18.4)",
-    "hedef kanalin ortasi"
-   ],
-   "unit_qty": 0.8,
-   "units": [
-    [
-     8.865,
-     0.8
-    ]
-   ],
-   "sure_bas": 1796270400000
-  },
   "cb1Y962743021000PE": {
    "symbol": "1000PEPE-USDT",
    "side": "LONG",
@@ -70,7 +39,7 @@
  },
  "day": "2026-12-03",
  "trades_today": 2,
- "pct_today": 1.576,
+ "pct_today": 0.697,
  "last_scan": "2026-12-03T04:00:29+00:00",
  "r3": {
   "w": 0.4,
@@ -178,7 +147,7 @@
    "ZRO-USDT": 1.0635
   }
  },
- "streak": 0,
+ "streak": 1,
  "pause_until": 1796248648.359,
  "t_son": {
   "BNB-USDT": 1795802053726,

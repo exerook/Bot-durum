@@ -1,13 +1,13 @@
-Thu Dec  3 06:07:13 AM UTC 2026
- 06:07:13 up 5 days,  8:13,  0 users,  load average: 0.03, 0.07, 0.08
+Thu Dec  3 06:48:14 AM UTC 2026
+ 06:48:14 up 5 days,  8:54,  1 user,  load average: 0.19, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         263          97           4         592         664
+Mem:             927         280         145           4         527         646
 Swap:           2047          41        2006
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.5G   14G  26% /
 ActiveState=active
-ActiveEnterTimestamp=Thu 2026-12-03 05:52:40 UTC
+ActiveEnterTimestamp=Thu 2026-12-03 06:47:37 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-03T06:07:08+00:00
-kod: 32ca7e5 Panel: kagit kartlarda elle 'kari al' dugmesi
+heartbeat: 2026-12-03T06:48:00+00:00
+kod: 354c0b6 durum.sh: elle kar al kayitlari da rapora (panel_karal.json)
