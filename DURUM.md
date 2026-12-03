@@ -1,21 +1,17 @@
-# Bot durumu — 2026-12-03 07:07 UTC
+# Bot durumu — 2026-12-03 08:07 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 23.55 USDT · kullanılabilir 18.61 USDT
-Çalışan sistem: BİRLEŞİK · Y+B · Y (yatay sahte kırılım, işlem başı %1 risk, en çok 4 işlem) + B (4 saatlik kırılım, işlem başı %1 risk, en çok 3 işlem) + M2 skor 3+14 (pay %50)
-Son tarama: 2026-12-03T04:00:29+00:00 · M2 son dengeleme: 2026-12-03
-Giriş seviyesi bekleyen sinyaller: yok
+Bakiye (özsermaye): 23.44 USDT · kullanılabilir 23.44 USDT
+Çalışan sistem: Y (long+short) · en çok 3 işlem · tek işlem en çok kasanın %25'i
+Son tarama: 2026-12-03T08:00:25+00:00
 
 ## Borsadaki açık pozisyonlar
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| 1000PEPE-USDT | LONG | 1509 | 0.0034217 | 0.0032756 | -0.22 | Y (sahte kırılım) |
 
-Toplam anlık K/Z: -0.22 USDT
+Toplam anlık K/Z: +0.00 USDT
 
 ## Açık emirler (özet)
 
-Coin/yön başına stop sayısı: {'1000PEPE-USDT LONG': 2}
-Örnek emir alanları: ['actPrice', 'advanceAttr', 'avgPrice', 'clientOrderId', 'closePosition', 'commission', 'cumQuote', 'executedQty', 'is_twap', 'leverage', 'mainOrderId', 'onlyOnePosition', 'orderId', 'orderType', 'origQty', 'positionID', 'positionSide', 'postOnly', 'price', 'priceRate', 'profit', 'reduceOnly', 'side', 'status', 'stopGuaranteed', 'stopLoss', 'stopLossEntrustPrice', 'stopPrice', 'symbol', 'takeProfit', 'takeProfitEntrustPrice', 'time', 'trailingStopDistance', 'trailingStopRate', 'triggerOrderId', 'type', 'updateTime', 'workingType']
-Örnek etiket: cb1y962743021000pet
+Coin/yön başına stop sayısı: {}
