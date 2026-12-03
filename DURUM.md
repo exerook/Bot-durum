@@ -1,9 +1,9 @@
-# Bot durumu — 2026-12-03 11:07 UTC
+# Bot durumu — 2026-12-03 12:07 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 23.44 USDT · kullanılabilir 23.44 USDT
 Çalışan sistem: Y (long+short) · en çok 3 işlem · tek işlem en çok kasanın %25'i
-Son tarama: 2026-12-03T08:00:25+00:00
+Son tarama: 2026-12-03T12:00:28+00:00
 
 ## Borsadaki açık pozisyonlar
 

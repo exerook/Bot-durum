@@ -1,22 +1,3 @@
-Dec 01 11:36:31 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 01 11:36:33 ubuntu-1gb-fsn1-1 python[110753]: 2026-12-01 11:36:33 Bot basladi | DEMO (VST) | bakiye 50949.63 USDT | risk/islem: Y %1.0 | birlesik kip: M2 (skor 3+14) sabit pay %50 | ayni anda en cok acik islem: Y 4
-Dec 01 11:36:49 ubuntu-1gb-fsn1-1 python[110753]: 2026-12-01 11:36:49 Evren (30 gun ort. hacim, 80 aday): BTC-USDT, ETH-USDT, SOL-USDT, ZEC-USDT, XRP-USDT, NEAR-USDT, 1000PEPE-USDT, HYPE-USDT, AAVE-USDT, AVAX-USDT, EVAA-USDT, UNI-USDT, INJ-USDT, SUI-USDT, BNB-USDT, DOGE-USDT, LINK-USDT, ADA-USDT, BCH-USDT, TRB-USDT, WLD-USDT, ORDI-USDT, JTO-USDT, ONDO-USDT, ARB-USDT, LTC-USDT, TAO-USDT, COMP-USDT, DYM-USDT, CRV-USDT
-Dec 01 11:37:01 ubuntu-1gb-fsn1-1 python[110753]: 2026-12-01 11:37:01 Y taramasi bitti: 2 sinyal
-Dec 01 11:37:01 ubuntu-1gb-fsn1-1 python[110753]: 2026-12-01 11:37:01 [Y] DOGE-USDT SHORT sinyal: giris seviyesi 0.0596094, stop 0.0617582, hedef 0.05752 (4.4 saat gecerli)
-Dec 01 11:37:01 ubuntu-1gb-fsn1-1 python[110753]: 2026-12-01 11:37:01 [Y] ORDI-USDT SHORT sinyal: giris seviyesi 2.66142, stop 2.75392, hedef 2.556 (4.4 saat gecerli)
-Dec 01 11:45:13 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 01 11:45:13 ubuntu-1gb-fsn1-1 python[110753]: 2026-12-01 11:45:13 Bot durduruldu (guvenli kapanis)
-Dec 01 11:45:13 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 01 11:45:13 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 01 11:45:13 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 1.349s CPU time over 8min 42.363s wall clock time, 62.2M memory peak.
-Dec 01 11:45:13 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 01 11:45:15 ubuntu-1gb-fsn1-1 python[111193]: 2026-12-01 11:45:15 Bot basladi | DEMO (VST) | bakiye 50949.63 USDT | risk/islem: Y %1.0, B %1.0 | birlesik kip: M2 (skor 3+14) sabit pay %50 | ayni anda en cok acik islem: Y 4, B 3
-Dec 01 11:45:40 ubuntu-1gb-fsn1-1 python[111193]: 2026-12-01 11:45:40 Evren (30 gun ort. hacim, 80 aday): BTC-USDT, ETH-USDT, SOL-USDT, ZEC-USDT, XRP-USDT, NEAR-USDT, 1000PEPE-USDT, HYPE-USDT, AAVE-USDT, AVAX-USDT, EVAA-USDT, UNI-USDT, INJ-USDT, SUI-USDT, BNB-USDT, DOGE-USDT, LINK-USDT, ADA-USDT, BCH-USDT, TRB-USDT, WLD-USDT, ORDI-USDT, JTO-USDT, ONDO-USDT, ARB-USDT, LTC-USDT, TAO-USDT, COMP-USDT, DYM-USDT, CRV-USDT
-Dec 01 11:46:02 ubuntu-1gb-fsn1-1 python[111193]: 2026-12-01 11:46:02 B taramasi bitti: 0 sinyal
-Dec 01 12:00:59 ubuntu-1gb-fsn1-1 python[111193]: 2026-12-01 12:00:59 Y taramasi bitti: 2 sinyal
-Dec 01 12:00:59 ubuntu-1gb-fsn1-1 python[111193]: 2026-12-01 12:00:59 [Y] COMP-USDT SHORT sinyal: giris seviyesi 18.3389, stop 18.7523, hedef 17.855 (8.0 saat gecerli)
-Dec 01 12:00:59 ubuntu-1gb-fsn1-1 python[111193]: 2026-12-01 12:00:59 [Y] BNB-USDT SHORT sinyal: giris seviyesi 566.751, stop 579.415, hedef 553.27 (8.0 saat gecerli)
-Dec 01 12:01:28 ubuntu-1gb-fsn1-1 python[111193]: 2026-12-01 12:01:28 B taramasi bitti: 0 sinyal
 Dec 01 13:26:49 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 01 13:26:50 ubuntu-1gb-fsn1-1 python[111193]: 2026-12-01 13:26:50 Bot durduruldu (guvenli kapanis)
 Dec 01 13:26:50 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
@@ -219,3 +200,4 @@ Dec 03 07:42:13 ubuntu-1gb-fsn1-1 python[153665]: 2026-12-03 07:42:13 Bot baslad
 Dec 03 07:42:14 ubuntu-1gb-fsn1-1 python[153665]: 2026-12-03 07:42:14 KAPANDI [Y] 1000PEPE-USDT LONG | yaklasik -0.79R (-0.24 USDT) | bugun %-0.31
 Dec 03 08:00:50 ubuntu-1gb-fsn1-1 python[153665]: 2026-12-03 08:00:50 Evren (30 gun ort. hacim, 80 aday): BTC-USDT, ETH-USDT, SOL-USDT, ZEC-USDT, XRP-USDT, NEAR-USDT, 1000PEPE-USDT, HYPE-USDT, EVAA-USDT, AAVE-USDT, AVAX-USDT, UNI-USDT, SUI-USDT, INJ-USDT, BNB-USDT, DOGE-USDT, LINK-USDT, ADA-USDT, BCH-USDT, WLD-USDT, ORDI-USDT, ONDO-USDT, ARB-USDT, JTO-USDT, TAO-USDT, LTC-USDT, APT-USDT, CRV-USDT, OP-USDT, JUP-USDT
 Dec 03 08:01:07 ubuntu-1gb-fsn1-1 python[153665]: 2026-12-03 08:01:07 Y taramasi bitti: 0 sinyal
+Dec 03 12:00:46 ubuntu-1gb-fsn1-1 python[153665]: 2026-12-03 12:00:46 Y taramasi bitti: 0 sinyal
