@@ -1,7 +1,7 @@
-# Bot durumu — 2026-12-03 06:48 UTC
+# Bot durumu — 2026-12-03 07:07 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 23.59 USDT · kullanılabilir 18.61 USDT
+Bakiye (özsermaye): 23.55 USDT · kullanılabilir 18.61 USDT
 Çalışan sistem: BİRLEŞİK · Y+B · Y (yatay sahte kırılım, işlem başı %1 risk, en çok 4 işlem) + B (4 saatlik kırılım, işlem başı %1 risk, en çok 3 işlem) + M2 skor 3+14 (pay %50)
 Son tarama: 2026-12-03T04:00:29+00:00 · M2 son dengeleme: 2026-12-03
 Giriş seviyesi bekleyen sinyaller: yok
@@ -10,9 +10,9 @@ Giriş seviyesi bekleyen sinyaller: yok
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| 1000PEPE-USDT | LONG | 1509 | 0.0034217 | 0.0033018 | -0.18 | Y (sahte kırılım) |
+| 1000PEPE-USDT | LONG | 1509 | 0.0034217 | 0.0032756 | -0.22 | Y (sahte kırılım) |
 
-Toplam anlık K/Z: -0.18 USDT
+Toplam anlık K/Z: -0.22 USDT
 
 ## Açık emirler (özet)
 
