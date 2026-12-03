@@ -14,7 +14,7 @@
    "risk_pct": 0.9395218511954814,
    "opened_ms": 1796137520882,
    "be": false,
-   "best": 17.95,
+   "best": 17.89,
    "trail_bar": 124731,
    "stop_id": "2127781110640893952",
    "tp_id": "2127781111827881984",
@@ -45,7 +45,7 @@
    "risk_pct": 0.514110599070221,
    "opened_ms": 1796179416796,
    "be": false,
-   "best": 557.79,
+   "best": 555.95,
    "trail_bar": 124734,
    "stop_id": "2127956839273947136",
    "tp_id": "2127956840498683904",
@@ -61,6 +61,68 @@
     ]
    ],
    "sure_bas": 1796169600000
+  },
+  "cb1Y96273178LINK": {
+   "symbol": "LINK-USDT",
+   "side": "LONG",
+   "strat": "Y",
+   "entry": 8.865,
+   "stop": 8.593081784853565,
+   "stop0": 8.593081784853565,
+   "target": 9.1525,
+   "dist": 0.2719182151464352,
+   "qty": 0.8,
+   "risk_usdt": 0.2175345721171482,
+   "risk_pct": 0.9086960805588666,
+   "opened_ms": 1796273178312,
+   "be": false,
+   "best": 8.865,
+   "trail_bar": 124741,
+   "stop_id": "2128350100874420224",
+   "tp_id": "2128350102065602560",
+   "reasons": [
+    "Y: yatay sahte kirilim (4s ADX 18.4)",
+    "hedef kanalin ortasi"
+   ],
+   "unit_qty": 0.8,
+   "units": [
+    [
+     8.865,
+     0.8
+    ]
+   ],
+   "sure_bas": 1796270400000
+  },
+  "cb1Y962743021000PE": {
+   "symbol": "1000PEPE-USDT",
+   "side": "LONG",
+   "strat": "Y",
+   "entry": 0.0034217,
+   "stop": 0.0032182337447108087,
+   "stop0": 0.0032182337447108087,
+   "target": 0.00361155,
+   "dist": 0.0002034662552891915,
+   "qty": 1509.0,
+   "risk_usdt": 0.30703057923139,
+   "risk_pct": 1.282013016069038,
+   "opened_ms": 1796274302275,
+   "be": false,
+   "best": 0.0034217,
+   "trail_bar": 124741,
+   "stop_id": "2128354815511191552",
+   "tp_id": "2128354816752705536",
+   "reasons": [
+    "Y: yatay sahte kirilim (4s ADX 13.9)",
+    "hedef kanalin ortasi"
+   ],
+   "unit_qty": 1509.0,
+   "units": [
+    [
+     0.0034217,
+     1509.0
+    ]
+   ],
+   "sure_bas": 1796270400000
   }
  },
  "last_bar": {
@@ -69,7 +131,7 @@
   "Y": 124741
  },
  "day": "2026-12-03",
- "trades_today": 0,
+ "trades_today": 2,
  "pct_today": 0.0,
  "last_scan": "2026-12-03T04:00:29+00:00",
  "r3": {
@@ -200,32 +262,5 @@
   "dur": true
  },
  "m2_sabit_bas": "2026-12-01",
- "bekleyen": [
-  {
-   "symbol": "1000PEPE-USDT",
-   "side": "LONG",
-   "strat": "Y",
-   "L": 0.00337154767781583,
-   "stop": 0.0032182337447108087,
-   "hedef": 0.00361155,
-   "son_ms": 1796299200000,
-   "reasons": [
-    "Y: yatay sahte kirilim (4s ADX 13.9)",
-    "hedef kanalin ortasi"
-   ]
-  },
-  {
-   "symbol": "LINK-USDT",
-   "side": "LONG",
-   "strat": "Y",
-   "L": 8.857011683550509,
-   "stop": 8.593081784853565,
-   "hedef": 9.1525,
-   "son_ms": 1796299200000,
-   "reasons": [
-    "Y: yatay sahte kirilim (4s ADX 18.4)",
-    "hedef kanalin ortasi"
-   ]
-  }
- ]
+ "bekleyen": []
 }
