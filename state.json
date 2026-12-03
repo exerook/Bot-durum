@@ -65,13 +65,13 @@
  },
  "last_bar": {
   "A": 498765,
-  "B": 124740,
-  "Y": 124740
+  "B": 124741,
+  "Y": 124741
  },
  "day": "2026-12-03",
  "trades_today": 0,
  "pct_today": 0.0,
- "last_scan": "2026-12-03T00:00:21+00:00",
+ "last_scan": "2026-12-03T04:00:29+00:00",
  "r3": {
   "w": 0.4,
   "w_day": "2026-11-25"
@@ -202,18 +202,30 @@
  "m2_sabit_bas": "2026-12-01",
  "bekleyen": [
   {
-   "symbol": "ORDI-USDT",
-   "side": "SHORT",
+   "symbol": "1000PEPE-USDT",
+   "side": "LONG",
    "strat": "Y",
-   "L": 2.6843262906633236,
-   "stop": 2.805978871989971,
-   "hedef": 2.5700000000000003,
-   "son_ms": 1796270400000,
+   "L": 0.00337154767781583,
+   "stop": 0.0032182337447108087,
+   "hedef": 0.00361155,
+   "son_ms": 1796299200000,
    "reasons": [
-    "Y: yatay sahte kirilim (4s ADX 16.1)",
+    "Y: yatay sahte kirilim (4s ADX 13.9)",
     "hedef kanalin ortasi"
-   ],
-   "neden": "ust uste kayip molasi"
+   ]
+  },
+  {
+   "symbol": "LINK-USDT",
+   "side": "LONG",
+   "strat": "Y",
+   "L": 8.857011683550509,
+   "stop": 8.593081784853565,
+   "hedef": 9.1525,
+   "son_ms": 1796299200000,
+   "reasons": [
+    "Y: yatay sahte kirilim (4s ADX 18.4)",
+    "hedef kanalin ortasi"
+   ]
   }
  ]
 }
