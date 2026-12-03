@@ -1,67 +1,5 @@
 {
  "trades": {
-  "cb1Y96137520COMP": {
-   "symbol": "COMP-USDT",
-   "side": "SHORT",
-   "strat": "Y",
-   "entry": 18.33,
-   "stop": 18.752281391140343,
-   "stop0": 18.752281391140343,
-   "target": 17.855,
-   "dist": 0.4222813911403449,
-   "qty": 0.53,
-   "risk_usdt": 0.22380913730438282,
-   "risk_pct": 0.9395218511954814,
-   "opened_ms": 1796137520882,
-   "be": false,
-   "best": 17.89,
-   "trail_bar": 124731,
-   "stop_id": "2127781110640893952",
-   "tp_id": "2127781111827881984",
-   "reasons": [
-    "Y: yatay sahte kirilim (4s ADX 10.6)",
-    "hedef kanalin ortasi"
-   ],
-   "unit_qty": 0.53,
-   "units": [
-    [
-     18.33,
-     0.53
-    ]
-   ],
-   "sure_bas": 1796126400000
-  },
-  "cb1Y96179416BNB": {
-   "symbol": "BNB-USDT",
-   "side": "SHORT",
-   "strat": "Y",
-   "entry": 568.01,
-   "stop": 580.39029733621,
-   "stop0": 580.39029733621,
-   "target": 554.54,
-   "dist": 12.380297336209992,
-   "qty": 0.01,
-   "risk_usdt": 0.12380297336209992,
-   "risk_pct": 0.514110599070221,
-   "opened_ms": 1796179416796,
-   "be": false,
-   "best": 555.95,
-   "trail_bar": 124734,
-   "stop_id": "2127956839273947136",
-   "tp_id": "2127956840498683904",
-   "reasons": [
-    "Y: yatay sahte kirilim (4s ADX 13.7)",
-    "hedef kanalin ortasi"
-   ],
-   "unit_qty": 0.01,
-   "units": [
-    [
-     568.01,
-     0.01
-    ]
-   ],
-   "sure_bas": 1796169600000
-  },
   "cb1Y96273178LINK": {
    "symbol": "LINK-USDT",
    "side": "LONG",
@@ -132,7 +70,7 @@
  },
  "day": "2026-12-03",
  "trades_today": 2,
- "pct_today": 0.0,
+ "pct_today": 1.576,
  "last_scan": "2026-12-03T04:00:29+00:00",
  "r3": {
   "w": 0.4,
