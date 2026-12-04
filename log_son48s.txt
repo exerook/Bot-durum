@@ -108,3 +108,14 @@ Dec 04 16:09:35 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated succ
 Dec 04 16:09:35 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
 Dec 04 16:09:35 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 566ms CPU time over 8min 10.360s wall clock time, 76.2M memory peak.
 Dec 04 16:09:35 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 04 16:09:37 ubuntu-1gb-fsn1-1 python[173654]: 2026-12-04 16:09:37 Bot basladi | DEMO (VST) | bakiye 100023.44 USDT | risk/islem: R %1.0 | ROKET: ilk 150 coin, patlama mumuna butun kasa 3x, stop en cok %25, iz suren 3 ATR, en cok 48 saat | ayni anda en cok acik islem: R 1
+Dec 04 16:10:13 ubuntu-1gb-fsn1-1 python[173654]: 2026-12-04 16:10:13 R taramasi bitti: 1 sinyal (IDOL-USDT)
+Dec 04 16:10:14 ubuntu-1gb-fsn1-1 python[173654]: 2026-12-04 16:10:14 IDOL-USDT acilis hatasi: BingX 101209: The maximum position value for this leverage is 250000 USDT.
+Dec 04 16:50:49 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 04 16:50:50 ubuntu-1gb-fsn1-1 python[173654]: 2026-12-04 16:50:50 Bot durduruldu (guvenli kapanis)
+Dec 04 16:50:50 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 04 16:50:50 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 04 16:50:50 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 1.480s CPU time over 41min 14.789s wall clock time, 63.5M memory peak.
+Dec 04 16:50:50 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 04 16:50:52 ubuntu-1gb-fsn1-1 python[174811]: 2026-12-04 16:50:52 Bot basladi | DEMO (VST) | bakiye 100023.44 USDT | risk/islem: R %1.0 | ROKET: ilk 150 coin, patlama mumuna butun kasa 3x, stop en cok %25, iz suren 3 ATR, en cok 48 saat | ayni anda en cok acik islem: R 1
+Dec 04 17:01:24 ubuntu-1gb-fsn1-1 python[174811]: 2026-12-04 17:01:24 R taramasi bitti: 0 sinyal
