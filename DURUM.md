@@ -1,9 +1,9 @@
-# Bot durumu — 2026-12-04 07:07 UTC
+# Bot durumu — 2026-12-04 08:07 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 23.44 USDT · kullanılabilir 23.44 USDT
 Çalışan sistem: Y (yatay sahte kırılım) · işlem başı %1 risk · en çok 4 işlem · koşucu AÇIK (hedefte yarısı kapanır, kalan yarı takip edilir)
-Son tarama: 2026-12-04T04:00:39+00:00
+Son tarama: 2026-12-04T08:00:34+00:00
 Giriş seviyesi bekleyen sinyaller: yok
 
 ## Borsadaki açık pozisyonlar
