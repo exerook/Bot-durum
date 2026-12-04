@@ -1,7 +1,7 @@
-Fri Dec  4 10:07:01 PM UTC 2026
- 22:07:01 up 7 days, 13 min,  0 users,  load average: 0.12, 0.12, 0.09
+Fri Dec  4 11:07:03 PM UTC 2026
+ 23:07:03 up 7 days,  1:13,  0 users,  load average: 0.01, 0.05, 0.07
                total        used        free      shared  buff/cache   available
-Mem:             927         327          14           4         610         600
+Mem:             927         328          19           4         605         599
 Swap:           2047          41        2006
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.6G   14G  26% /
@@ -9,5 +9,5 @@ ActiveState=active
 ActiveEnterTimestamp=Fri 2026-12-04 18:01:25 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-04T22:06:41+00:00
+heartbeat: 2026-12-04T23:06:59+00:00
 kod: 2da48e9 guncelle.sh: yazım hatalı kod gelirse eski koda dön, yeniden başlatma
