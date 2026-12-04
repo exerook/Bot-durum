@@ -1,13 +1,13 @@
-Fri Dec  4 03:07:08 PM UTC 2026
- 15:07:08 up 6 days, 17:13,  0 users,  load average: 0.04, 0.06, 0.07
+Fri Dec  4 04:07:01 PM UTC 2026
+ 16:07:01 up 6 days, 18:13,  1 user,  load average: 0.10, 0.09, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         277          58           4         616         649
+Mem:             927         304          34           4         614         623
 Swap:           2047          41        2006
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.5G   14G  26% /
 ActiveState=active
-ActiveEnterTimestamp=Thu 2026-12-03 20:37:40 UTC
+ActiveEnterTimestamp=Fri 2026-12-04 16:01:25 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-04T15:07:03+00:00
-kod: 8803bbc Y koşucu canlı botta (Y_KOSUCU=1): hedefte yarısı kapanır, kalan yarı giriş stopu + 3 ATR takip
+heartbeat: 2026-12-04T16:06:51+00:00
+kod: 5b46688 İleriye dönük test güncelleme [skip ci]
