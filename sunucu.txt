@@ -1,13 +1,13 @@
-Fri Dec  4 05:57:16 PM UTC 2026
- 17:57:16 up 6 days, 20:03,  3 users,  load average: 0.19, 0.11, 0.10
+Fri Dec  4 06:07:13 PM UTC 2026
+ 18:07:13 up 6 days, 20:13,  3 users,  load average: 0.12, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         267          90           4         595         659
+Mem:             927         334          21           4         596         592
 Swap:           2047          41        2006
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.5G   14G  26% /
 ActiveState=active
-ActiveEnterTimestamp=Fri 2026-12-04 17:57:14 UTC
+ActiveEnterTimestamp=Fri 2026-12-04 18:01:25 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-04T17:56:57+00:00
-kod: 1ff9cf7 Roket S1: ROKET_RISK (işlem başı kasa riski) + ROKET_ALT (ilk N coin hariç); durum/panel/başlangıç metni
+heartbeat: 2026-12-04T18:07:10+00:00
+kod: 2da48e9 guncelle.sh: yazım hatalı kod gelirse eski koda dön, yeniden başlatma

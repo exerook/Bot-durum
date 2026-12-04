@@ -1,4 +1,3 @@
-Dec 02 17:57:29 ubuntu-1gb-fsn1-1 python[139659]: 2026-12-02 17:57:29 KAPANDI [Y] ORDI-USDT SHORT | yaklasik -0.73R (-0.17 USDT) | bugun %-0.71
 Dec 02 18:26:32 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 02 18:26:33 ubuntu-1gb-fsn1-1 python[139659]: 2026-12-02 18:26:33 Bot durduruldu (guvenli kapanis)
 Dec 02 18:26:33 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
@@ -118,3 +117,12 @@ Dec 04 17:57:14 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated succ
 Dec 04 17:57:14 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
 Dec 04 17:57:14 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 1.845s CPU time over 1h 6min 24.145s wall clock time, 63.8M memory peak.
 Dec 04 17:57:14 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 04 17:57:16 ubuntu-1gb-fsn1-1 python[176575]: 2026-12-04 17:57:16 Bot basladi | DEMO (VST) | bakiye 100023.44 USDT | risk/islem: R %1.0 | ROKET: hacim sirasi 31-150, patlama mumuna islem basi kasanin %3'i risk (en cok 3x), stop en cok %25, iz suren 3 ATR, en cok 48 saat | ayni anda en cok acik islem: R 1
+Dec 04 18:01:18 ubuntu-1gb-fsn1-1 python[176575]: 2026-12-04 18:01:18 R taramasi bitti: 0 sinyal
+Dec 04 18:01:25 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 04 18:01:25 ubuntu-1gb-fsn1-1 python[176575]: 2026-12-04 18:01:25 Bot durduruldu (guvenli kapanis)
+Dec 04 18:01:25 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 04 18:01:25 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 04 18:01:25 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 829ms CPU time over 4min 10.413s wall clock time, 64.1M memory peak.
+Dec 04 18:01:25 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 04 18:01:27 ubuntu-1gb-fsn1-1 python[176779]: 2026-12-04 18:01:27 Bot basladi | DEMO (VST) | bakiye 100023.44 USDT | risk/islem: R %1.0 | ROKET: hacim sirasi 31-150, patlama mumuna islem basi kasanin %3'i risk (en cok 3x), stop en cok %25, iz suren 3 ATR, en cok 48 saat | ayni anda en cok acik islem: R 1
