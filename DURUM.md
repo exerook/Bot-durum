@@ -1,10 +1,10 @@
-# Bot durumu — 2026-12-05 13:07 UTC
+# Bot durumu — 2026-12-05 14:07 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 101,164.54 USDT · kullanılabilir 101,164.54 USDT
 Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 101,164.54 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
 Çalışan sistem: R (ROKET) · hacim sırası 1-150 (30 gün ort.) · patlama mumuna bütün kasa 3x · aynı anda tek işlem · stop mum ucu (en çok %10) + 3 ATR iz süren · en çok 48 saat
-Son tarama: 2026-12-05T13:00:24+00:00
+Son tarama: 2026-12-05T14:00:25+00:00
 
 ## Borsadaki açık pozisyonlar
 
