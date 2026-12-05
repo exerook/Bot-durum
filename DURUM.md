@@ -1,8 +1,8 @@
-# Bot durumu — 2026-12-05 05:07 UTC
+# Bot durumu — 2026-12-05 05:45 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 101,164.54 USDT · kullanılabilir 101,164.54 USDT
-Çalışan sistem: R (ROKET) · hacim sırası 31-150 (24s) · patlama mumuna işlem başı kasanın %3'i risk (en çok 3x) · aynı anda tek işlem · stop mum ucu (en çok %25) + 3 ATR iz süren · en çok 48 saat
+Çalışan sistem: R (ROKET) · hacim sırası 1-150 (30 gün ort.) · patlama mumuna bütün kasa 3x · aynı anda tek işlem · stop mum ucu (en çok %25) + 3 ATR iz süren · en çok 48 saat
 Son tarama: 2026-12-05T05:00:25+00:00
 
 ## Borsadaki açık pozisyonlar
