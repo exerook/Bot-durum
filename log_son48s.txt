@@ -114,3 +114,12 @@ Dec 05 07:59:51 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piram
 Dec 05 07:59:53 ubuntu-1gb-fsn1-1 python[202546]: 2026-12-05 07:59:53 Bot basladi | DEMO (VST) | bakiye 101164.54 USDT | risk/islem: R %1.0 | ROKET: hacim sirasi 1-150, patlama mumuna butun kasa 3x, stop en cok %25, iz suren 3 ATR, en cok 48 saat | ayni anda en cok acik islem: R 1
 Dec 05 08:01:36 ubuntu-1gb-fsn1-1 python[202546]: 2026-12-05 08:01:36 R: 30 gunluk hacim sirasi yenilendi (198 coin)
 Dec 05 08:02:18 ubuntu-1gb-fsn1-1 python[202546]: 2026-12-05 08:02:18 R taramasi bitti: 0 sinyal
+Dec 05 08:10:02 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 05 08:10:02 ubuntu-1gb-fsn1-1 python[202546]: 2026-12-05 08:10:02 Bot durduruldu (guvenli kapanis)
+Dec 05 08:10:02 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 05 08:10:02 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 05 08:10:02 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 1.616s CPU time over 10min 11.117s wall clock time, 75.4M memory peak.
+Dec 05 08:10:02 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 05 08:10:04 ubuntu-1gb-fsn1-1 python[202959]: 2026-12-05 08:10:04 Bot basladi | DEMO (VST) | bakiye 101164.54 USDT | risk/islem: R %1.0 | ROKET: hacim sirasi 1-150, patlama mumuna butun kasa 3x, stop en cok %25, iz suren 3 ATR, en cok 48 saat | ayni anda en cok acik islem: R 1
+Dec 05 09:01:33 ubuntu-1gb-fsn1-1 python[202959]: 2026-12-05 09:01:33 R: 30 gunluk hacim sirasi yenilendi (198 coin)
+Dec 05 09:02:06 ubuntu-1gb-fsn1-1 python[202959]: 2026-12-05 09:02:06 R taramasi bitti: 0 sinyal
