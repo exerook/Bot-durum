@@ -1,15 +1,16 @@
-Sun Dec  6 11:07:04 AM UTC 2026
- 11:07:04 up 8 days, 13:13,  2 users,  load average: 0.18, 0.14, 0.10
+Sun Dec  6 12:07:01 PM UTC 2026
+ 12:07:01 up 8 days, 14:13,  1 user,  load average: 0.27, 0.16, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         360          29           4         562         566
+Mem:             927         361          23           4         567         565
 Swap:           2047          40        2007
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/sda1        19G  4.6G   14G  27% /
+/dev/sda1        19G  4.7G   14G  27% /
 ActiveState=active
-ActiveEnterTimestamp=Sun 2026-12-06 11:02:35 UTC
+ActiveEnterTimestamp=Sun 2026-12-06 11:12:38 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-06T11:07:04+00:00
+heartbeat: 2026-12-06T12:06:43+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: f1e2b5a Sunucu kendisi güncellenir (bpoto.timer, 10 dk) + demo ayarları depoda (ayarlar.env)
+kod: 622fcfb İleriye dönük test güncelleme [skip ci]
 oto guncelleme: active
+2026-12-06 11:12:38 guncellendi ef14282 İleriye dönük test güncelleme [skip ci] | yeniden baslatildi | degisen: ileri_test.py
