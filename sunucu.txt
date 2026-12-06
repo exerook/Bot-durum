@@ -1,18 +1,18 @@
-Sun Dec  6 07:07:04 PM UTC 2026
- 19:07:04 up 8 days, 21:13,  0 users,  load average: 0.26, 0.20, 0.13
+Sun Dec  6 08:07:01 PM UTC 2026
+ 20:07:01 up 8 days, 22:13,  0 users,  load average: 0.07, 0.07, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         344          83           4         524         582
+Mem:             927         342          78           4         531         584
 Swap:           2047          42        2005
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.7G   14G  27% /
 ActiveState=active
-ActiveEnterTimestamp=Sun 2026-12-06 19:04:08 UTC
+ActiveEnterTimestamp=Sun 2026-12-06 20:04:22 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-06T19:06:55+00:00
+heartbeat: 2026-12-06T20:06:48+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 7cedd0f yz veri [skip ci]
+kod: 82dfec8 Demo guncelleme [skip ci]
 oto guncelleme: active
-2026-12-06 15:13:28 guncellendi 2fe3c81 Demo bot: Radar + coin hedefi (kâr coinin 3 ATR'sinde); yarısını al / soğuma / makas kapalı | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/panel.py sistem.py tests/test_roket_bot.py
-2026-12-06 16:53:45 guncellendi c61035d Panel: yapay zekâ kartının açık işlemi Kart 1 satırında canlı; üstteki fazladan kutular kaldırıldı | yeniden baslatildi | degisen: deploy/panel.py
-2026-12-06 19:04:08 guncellendi 7cedd0f yz veri [skip ci] | yeniden baslatildi | degisen: tests/test_yz_hesap.py yz_hesap.py
+2026-12-06 19:24:12 guncellendi b8d8367 yz veri [skip ci] | yeniden baslatildi | degisen: deploy/panel.py ileri_test.py openbb_makro.py requirements-makro.txt tests/test_yz_hesap.py yz_hesap.py
+2026-12-06 19:34:14 guncellendi c0274b8 yz veri [skip ci] | yeniden baslatildi | degisen: openbb_makro.py requirements-makro.txt
+2026-12-06 20:04:22 guncellendi 82dfec8 Demo guncelleme [skip ci] | yeniden baslatildi | degisen: bot.py deploy/oto_guncelle.sh notify.py tests/test_roket_bot.py tests/test_yz_hesap.py yz_hesap.py
