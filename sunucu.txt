@@ -1,16 +1,18 @@
-Sun Dec  6 12:07:01 PM UTC 2026
- 12:07:01 up 8 days, 14:13,  1 user,  load average: 0.27, 0.16, 0.10
+Sun Dec  6 01:07:02 PM UTC 2026
+ 13:07:02 up 8 days, 15:13,  1 user,  load average: 0.07, 0.08, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         361          23           4         567         565
+Mem:             927         356          23           4         572         570
 Swap:           2047          40        2007
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.7G   14G  27% /
 ActiveState=active
-ActiveEnterTimestamp=Sun 2026-12-06 11:12:38 UTC
+ActiveEnterTimestamp=Sun 2026-12-06 12:52:59 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-06T12:06:43+00:00
+heartbeat: 2026-12-06T13:06:59+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 622fcfb İleriye dönük test güncelleme [skip ci]
+kod: c118b02 Demo guncelleme [skip ci]
 oto guncelleme: active
 2026-12-06 11:12:38 guncellendi ef14282 İleriye dönük test güncelleme [skip ci] | yeniden baslatildi | degisen: ileri_test.py
+2026-12-06 12:22:50 guncellendi f5c7246 Bot: radar makas süzgeci (%0,15, açık); kart: yarısını al + %10 risk | yeniden baslatildi | degisen: ayarlar.env bingx.py bot.py deploy/durum.py deploy/panel.py ileri_test.py sistem.py tests/test_roket_bot.py
+2026-12-06 12:52:59 guncellendi c6748be Bot işlem açınca anında ntfy bildirimi (NTFY_KONU) + deneme iş akışı | yeniden baslatildi | degisen: ayarlar.env bot.py ileri_test.py kart1_dakika.py notify.py tests/test_roket_bot.py
