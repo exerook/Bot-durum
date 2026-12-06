@@ -1,18 +1,18 @@
-Sun Dec  6 08:07:01 PM UTC 2026
- 20:07:01 up 8 days, 22:13,  0 users,  load average: 0.07, 0.07, 0.08
+Sun Dec  6 09:07:08 PM UTC 2026
+ 21:07:08 up 8 days, 23:13,  0 users,  load average: 0.04, 0.05, 0.07
                total        used        free      shared  buff/cache   available
-Mem:             927         342          78           4         531         584
+Mem:             927         343          72           4         536         584
 Swap:           2047          42        2005
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.7G   14G  27% /
 ActiveState=active
-ActiveEnterTimestamp=Sun 2026-12-06 20:04:22 UTC
+ActiveEnterTimestamp=Sun 2026-12-06 20:24:29 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-06T20:06:48+00:00
+heartbeat: 2026-12-06T21:06:54+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 82dfec8 Demo guncelleme [skip ci]
+kod: 1479261 İleriye dönük test güncelleme [skip ci]
 oto guncelleme: active
-2026-12-06 19:24:12 guncellendi b8d8367 yz veri [skip ci] | yeniden baslatildi | degisen: deploy/panel.py ileri_test.py openbb_makro.py requirements-makro.txt tests/test_yz_hesap.py yz_hesap.py
-2026-12-06 19:34:14 guncellendi c0274b8 yz veri [skip ci] | yeniden baslatildi | degisen: openbb_makro.py requirements-makro.txt
 2026-12-06 20:04:22 guncellendi 82dfec8 Demo guncelleme [skip ci] | yeniden baslatildi | degisen: bot.py deploy/oto_guncelle.sh notify.py tests/test_roket_bot.py tests/test_yz_hesap.py yz_hesap.py
+2026-12-06 20:24:29 guncellendi e9f7cc4 CLAUDE.md: kart ve DURUM düzeltmeleri notu | yeniden baslatildi | degisen: bot.py bot_net.py deploy/durum.py deploy/panel.py deploy/panel_ana.py ileri_test.py roket.py tests/test_bot_net.py tests/test_panel_acik.py tests/test_panel_ana.py tests/test_roket_bot.py tests/test_yz_hesap.py yz_hesap.py
+2026-12-06 20:44:34 git fetch hatasi: error: fetching ref refs/remotes/origin/main failed: incorrect old value provided
