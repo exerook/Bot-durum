@@ -1,18 +1,18 @@
-Sun Dec  6 09:07:08 PM UTC 2026
- 21:07:08 up 8 days, 23:13,  0 users,  load average: 0.04, 0.05, 0.07
+Sun Dec  6 10:07:01 PM UTC 2026
+ 22:07:01 up 9 days, 13 min,  0 users,  load average: 0.06, 0.10, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         343          72           4         536         584
+Mem:             927         341          67           4         543         585
 Swap:           2047          42        2005
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.7G   14G  27% /
 ActiveState=active
-ActiveEnterTimestamp=Sun 2026-12-06 20:24:29 UTC
+ActiveEnterTimestamp=Sun 2026-12-06 21:54:44 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-06T21:06:54+00:00
+heartbeat: 2026-12-06T22:06:42+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 1479261 İleriye dönük test güncelleme [skip ci]
+kod: 3a79531 Demo guncelleme [skip ci]
 oto guncelleme: active
-2026-12-06 20:04:22 guncellendi 82dfec8 Demo guncelleme [skip ci] | yeniden baslatildi | degisen: bot.py deploy/oto_guncelle.sh notify.py tests/test_roket_bot.py tests/test_yz_hesap.py yz_hesap.py
 2026-12-06 20:24:29 guncellendi e9f7cc4 CLAUDE.md: kart ve DURUM düzeltmeleri notu | yeniden baslatildi | degisen: bot.py bot_net.py deploy/durum.py deploy/panel.py deploy/panel_ana.py ileri_test.py roket.py tests/test_bot_net.py tests/test_panel_acik.py tests/test_panel_ana.py tests/test_roket_bot.py tests/test_yz_hesap.py yz_hesap.py
 2026-12-06 20:44:34 git fetch hatasi: error: fetching ref refs/remotes/origin/main failed: incorrect old value provided
+2026-12-06 21:54:44 guncellendi 3a79531 Demo guncelleme [skip ci] | yeniden baslatildi | degisen: bot.py bot_net.py deploy/durum.py deploy/panel.py deploy/panel_ana.py ileri_test.py tests/test_bot_net.py tests/test_panel_acik.py tests/test_panel_canli.py tests/test_roket_bot.py
