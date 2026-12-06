@@ -159,3 +159,15 @@ Dec 06 07:32:20 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piram
 Dec 06 07:32:22 ubuntu-1gb-fsn1-1 python[253409]: 2026-12-06 07:32:22 Bot basladi | DEMO (VST) | bakiye 101164.54 USDT | risk/islem: R %1.0 | ROKET: hareket radari (24s hacim >= 20M, en cok hareket eden en az %10) yonune butun kasa 3x, stop en cok %10, iz suren 3 ATR, en cok 48 saat | ayni anda en cok acik islem: R 1
 Dec 06 08:00:39 ubuntu-1gb-fsn1-1 python[253409]: 2026-12-06 08:00:39 R radar: STRK-USDT 24 saatte %+69.5 -> LONG (stop %10)
 Dec 06 08:00:42 ubuntu-1gb-fsn1-1 python[253409]: 2026-12-06 08:00:42 ACILDI [R] STRK-USDT LONG | giris 0.06523 stop 0.058707 hedef yok, stop iz surer | 4.43568e+06 adet, 3x, risk 28933.91 USDT (%28.60)
+Dec 06 09:34:54 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 06 09:34:54 ubuntu-1gb-fsn1-1 python[253409]: 2026-12-06 09:34:54 Bot durduruldu (guvenli kapanis)
+Dec 06 09:34:54 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 06 09:34:54 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 06 09:34:54 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 2.974s CPU time over 2h 2min 34.272s wall clock time, 67.1M memory peak.
+Dec 06 09:34:57 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 06 09:34:58 ubuntu-1gb-fsn1-1 python[256889]: 2026-12-06 09:34:58 Bot basladi | DEMO (VST) | bakiye 114965.10 USDT | risk/islem: R %1.0 | ROKET: hareket radari (24s hacim >= 20M, en cok hareket eden en az %10) yonune butun kasa 3x, stop en cok %10, iz suren 3 ATR, en cok 48 saat | ayni anda en cok acik islem: R 1
+Dec 06 09:34:59 ubuntu-1gb-fsn1-1 python[256889]: 2026-12-06 09:34:59 KAPANDI [R] STRK-USDT LONG | yaklasik +0.51R (+14726.44 USDT) | bugun %+14.56
+Dec 06 10:00:36 ubuntu-1gb-fsn1-1 python[256889]: 2026-12-06 10:00:36 R radar: STRK-USDT 24 saatte %+65.7 -> LONG (stop %10)
+Dec 06 10:00:38 ubuntu-1gb-fsn1-1 python[256889]: 2026-12-06 10:00:38 ACILDI [R] STRK-USDT LONG | giris 0.06646 stop 0.059814 hedef yok, stop iz surer | 4.94903e+06 adet, 3x, risk 32891.25 USDT (%28.61)
+Dec 06 10:02:41 ubuntu-1gb-fsn1-1 python[256889]: 2026-12-06 10:02:41 STRK-USDT: eksik stop yeniden konuldu (0.059814)
+Dec 06 10:03:02 ubuntu-1gb-fsn1-1 python[256889]: 2026-12-06 10:03:02 KAPANDI [R] STRK-USDT LONG | yaklasik +0.15R (+4850.05 USDT) | bugun %+18.78
