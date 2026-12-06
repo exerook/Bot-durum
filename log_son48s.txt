@@ -216,3 +216,4 @@ Dec 06 12:52:59 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piram
 Dec 06 12:53:01 ubuntu-1gb-fsn1-1 python[263774]: 2026-12-06 12:53:01 Bot basladi | DEMO (VST) | bakiye 96797.38 USDT | risk/islem: R %1.0 | ROKET: hareket radari (24s hacim >= 20M, en cok hareket eden en az %10) yonune butun kasa 3x, stop en cok %10, iz suren 3 ATR, en cok 48 saat, %4'te yarisi kapanir (kalan stop giris +%0.3), kapanan coine 12 saat girmez, makas %0.15'ten genisse atlar | ayni anda en cok acik islem: R 1
 Dec 06 13:00:27 ubuntu-1gb-fsn1-1 python[263774]: 2026-12-06 13:00:27 R radar: NEAR-USDT 24 saatte %+14.7 -> LONG (stop %10)
 Dec 06 13:00:29 ubuntu-1gb-fsn1-1 python[263774]: 2026-12-06 13:00:29 ACILDI [R] NEAR-USDT LONG | giris 2.957 stop 2.6613 hedef 3.07528 (yarisi kapanir, kalan kosucu) | 15460 adet, 3x, risk 4571.52 USDT (%5.44)
+Dec 06 14:00:18 ubuntu-1gb-fsn1-1 python[263774]: 2026-12-06 14:00:18 NEAR-USDT: roket: iz suren stop, stop -> 2.71525

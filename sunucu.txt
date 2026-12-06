@@ -1,17 +1,17 @@
-Sun Dec  6 01:07:02 PM UTC 2026
- 13:07:02 up 8 days, 15:13,  1 user,  load average: 0.07, 0.08, 0.08
+Sun Dec  6 02:07:03 PM UTC 2026
+ 14:07:03 up 8 days, 16:13,  0 users,  load average: 0.02, 0.06, 0.07
                total        used        free      shared  buff/cache   available
-Mem:             927         356          23           4         572         570
-Swap:           2047          40        2007
+Mem:             927         328         155           4         468         598
+Swap:           2047          42        2005
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.7G   14G  27% /
 ActiveState=active
 ActiveEnterTimestamp=Sun 2026-12-06 12:52:59 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-06T13:06:59+00:00
+heartbeat: 2026-12-06T14:06:48+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: c118b02 Demo guncelleme [skip ci]
+kod: 39439fe CLAUDE.md: düzeltilmiş Kart 1 sonucu
 oto guncelleme: active
 2026-12-06 11:12:38 guncellendi ef14282 İleriye dönük test güncelleme [skip ci] | yeniden baslatildi | degisen: ileri_test.py
 2026-12-06 12:22:50 guncellendi f5c7246 Bot: radar makas süzgeci (%0,15, açık); kart: yarısını al + %10 risk | yeniden baslatildi | degisen: ayarlar.env bingx.py bot.py deploy/durum.py deploy/panel.py ileri_test.py sistem.py tests/test_roket_bot.py
