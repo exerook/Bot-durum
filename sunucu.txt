@@ -1,18 +1,18 @@
-Sun Dec  6 02:07:03 PM UTC 2026
- 14:07:03 up 8 days, 16:13,  0 users,  load average: 0.02, 0.06, 0.07
+Sun Dec  6 03:07:06 PM UTC 2026
+ 15:07:06 up 8 days, 17:13,  0 users,  load average: 0.10, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         328         155           4         468         598
+Mem:             927         344         110           4         497         582
 Swap:           2047          42        2005
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.7G   14G  27% /
 ActiveState=active
-ActiveEnterTimestamp=Sun 2026-12-06 12:52:59 UTC
+ActiveEnterTimestamp=Sun 2026-12-06 14:53:23 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-06T14:06:48+00:00
+heartbeat: 2026-12-06T15:06:46+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 39439fe CLAUDE.md: düzeltilmiş Kart 1 sonucu
+kod: d49936a CLAUDE.md: yapay zekâ kartı
 oto guncelleme: active
-2026-12-06 11:12:38 guncellendi ef14282 İleriye dönük test güncelleme [skip ci] | yeniden baslatildi | degisen: ileri_test.py
-2026-12-06 12:22:50 guncellendi f5c7246 Bot: radar makas süzgeci (%0,15, açık); kart: yarısını al + %10 risk | yeniden baslatildi | degisen: ayarlar.env bingx.py bot.py deploy/durum.py deploy/panel.py ileri_test.py sistem.py tests/test_roket_bot.py
 2026-12-06 12:52:59 guncellendi c6748be Bot işlem açınca anında ntfy bildirimi (NTFY_KONU) + deneme iş akışı | yeniden baslatildi | degisen: ayarlar.env bot.py ileri_test.py kart1_dakika.py notify.py tests/test_roket_bot.py
+2026-12-06 14:43:17 guncellendi f634aeb kart1_dakika [skip ci] | yeniden baslatildi | degisen: kart1_dakika.py
+2026-12-06 14:53:24 guncellendi d212980 Yapay zekâ kartı: saatlik karar görevinin metni (deploy/yz_gorev.md) | yeniden baslatildi | degisen: ileri_test.py tests/test_yz_hesap.py yz_hesap.py

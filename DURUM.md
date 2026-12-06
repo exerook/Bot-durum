@@ -1,8 +1,8 @@
-# Bot durumu — 2026-12-06 14:07 UTC
+# Bot durumu — 2026-12-06 15:07 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 104,826.25 USDT · kullanılabilir 90,020.57 USDT
-Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 104,826.25 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
+Bakiye (özsermaye): 105,227.90 USDT · kullanılabilir 90,020.57 USDT
+Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 105,227.90 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
 Çalışan sistem: R (HAREKET RADARI) · 24s hacmi >= 20M coinlerden 24 saatte en çok hareket eden (en az %10) coine hareket yönünde · bütün kasa 3x · aynı anda tek işlem · stop girişten %10 + 3 ATR iz süren · en çok 48 saat
 Yarısını al AÇIK: fiyat %4 lehe gidince yarısı kapanır, kalan yarının stopu giriş +%0.3 · kapanan coine 12 saat girmez · makas %0.15'ten genişse atlar
 Son tarama: 2026-12-06T13:00:25+00:00
@@ -12,9 +12,9 @@ Roket işlemi: NEAR-USDT LONG giriş 2.957 · stop 2.71525 (ilk 2.6613) · en iy
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| NEAR-USDT | LONG | 15460 | 2.957 | 2.930 | -417.57 | ROKET |
+| NEAR-USDT | LONG | 15460 | 2.957 | 2.955 | -31.07 | ROKET |
 
-Toplam anlık K/Z: -417.57 USDT
+Toplam anlık K/Z: -31.07 USDT
 
 ## Açık emirler (özet)
 

@@ -217,3 +217,17 @@ Dec 06 12:53:01 ubuntu-1gb-fsn1-1 python[263774]: 2026-12-06 12:53:01 Bot baslad
 Dec 06 13:00:27 ubuntu-1gb-fsn1-1 python[263774]: 2026-12-06 13:00:27 R radar: NEAR-USDT 24 saatte %+14.7 -> LONG (stop %10)
 Dec 06 13:00:29 ubuntu-1gb-fsn1-1 python[263774]: 2026-12-06 13:00:29 ACILDI [R] NEAR-USDT LONG | giris 2.957 stop 2.6613 hedef 3.07528 (yarisi kapanir, kalan kosucu) | 15460 adet, 3x, risk 4571.52 USDT (%5.44)
 Dec 06 14:00:18 ubuntu-1gb-fsn1-1 python[263774]: 2026-12-06 14:00:18 NEAR-USDT: roket: iz suren stop, stop -> 2.71525
+Dec 06 14:43:17 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 06 14:43:17 ubuntu-1gb-fsn1-1 python[263774]: 2026-12-06 14:43:17 Bot durduruldu (guvenli kapanis)
+Dec 06 14:43:17 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 06 14:43:17 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 06 14:43:17 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 2.983s CPU time over 1h 50min 18.146s wall clock time, 63.4M memory peak.
+Dec 06 14:43:17 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 06 14:43:19 ubuntu-1gb-fsn1-1 python[267291]: 2026-12-06 14:43:19 Bot basladi | DEMO (VST) | bakiye 105320.97 USDT | risk/islem: R %1.0 | ROKET: hareket radari (24s hacim >= 20M, en cok hareket eden en az %10) yonune butun kasa 3x, stop en cok %10, iz suren 3 ATR, en cok 48 saat, %4'te yarisi kapanir (kalan stop giris +%0.3), kapanan coine 12 saat girmez, makas %0.15'ten genisse atlar | ayni anda en cok acik islem: R 1
+Dec 06 14:53:22 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 06 14:53:23 ubuntu-1gb-fsn1-1 python[267291]: 2026-12-06 14:53:23 Bot durduruldu (guvenli kapanis)
+Dec 06 14:53:23 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 06 14:53:23 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 06 14:53:23 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 691ms CPU time over 10min 6.109s wall clock time, 76.8M memory peak.
+Dec 06 14:53:23 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 06 14:53:25 ubuntu-1gb-fsn1-1 python[267589]: 2026-12-06 14:53:25 Bot basladi | DEMO (VST) | bakiye 105011.77 USDT | risk/islem: R %1.0 | ROKET: hareket radari (24s hacim >= 20M, en cok hareket eden en az %10) yonune butun kasa 3x, stop en cok %10, iz suren 3 ATR, en cok 48 saat, %4'te yarisi kapanir (kalan stop giris +%0.3), kapanan coine 12 saat girmez, makas %0.15'ten genisse atlar | ayni anda en cok acik islem: R 1
