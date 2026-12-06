@@ -1,4 +1,3 @@
-Dec 04 19:00:56 ubuntu-1gb-fsn1-1 python[176779]: 2026-12-04 19:00:56 R taramasi bitti: 0 sinyal
 Dec 04 20:01:10 ubuntu-1gb-fsn1-1 python[176779]: 2026-12-04 20:01:10 R taramasi bitti: 0 sinyal
 Dec 04 21:00:55 ubuntu-1gb-fsn1-1 python[176779]: 2026-12-04 21:00:55 R taramasi bitti: 0 sinyal
 Dec 04 22:00:58 ubuntu-1gb-fsn1-1 python[176779]: 2026-12-04 22:00:58 R taramasi bitti: 0 sinyal
@@ -206,3 +205,10 @@ Dec 06 16:53:45 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 2.727s 
 Dec 06 16:53:45 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 06 16:53:47 ubuntu-1gb-fsn1-1 python[270798]: 2026-12-06 16:53:47 Bot basladi | DEMO (VST) | bakiye 105784.46 USDT | risk/islem: R %1.0 | ROKET: hareket radari (24s hacim >= 20M, en cok hareket eden en az %10) yonune butun kasa 3x, stop en cok %10, iz suren 3 ATR, en cok 48 saat, kar al coinin 3 ATR'sinde (tamami) | ayni anda en cok acik islem: R 1
 Dec 06 17:00:18 ubuntu-1gb-fsn1-1 python[270798]: 2026-12-06 17:00:18 NEAR-USDT: roket: iz suren stop, stop -> 2.74925
+Dec 06 19:04:07 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 06 19:04:08 ubuntu-1gb-fsn1-1 python[270798]: 2026-12-06 19:04:08 Bot durduruldu (guvenli kapanis)
+Dec 06 19:04:08 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 06 19:04:08 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 06 19:04:08 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 3.498s CPU time over 2h 10min 23.301s wall clock time, 63.5M memory peak.
+Dec 06 19:04:08 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 06 19:04:10 ubuntu-1gb-fsn1-1 python[275221]: 2026-12-06 19:04:10 Bot basladi | DEMO (VST) | bakiye 115987.90 USDT | risk/islem: R %1.0 | ROKET: hareket radari (24s hacim >= 20M, en cok hareket eden en az %10) yonune butun kasa 3x, stop en cok %10, iz suren 3 ATR, en cok 48 saat, kar al coinin 3 ATR'sinde (tamami) | ayni anda en cok acik islem: R 1

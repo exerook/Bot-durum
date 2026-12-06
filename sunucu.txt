@@ -1,18 +1,18 @@
-Sun Dec  6 06:07:13 PM UTC 2026
- 18:07:13 up 8 days, 20:13,  0 users,  load average: 0.10, 0.11, 0.09
+Sun Dec  6 07:07:04 PM UTC 2026
+ 19:07:04 up 8 days, 21:13,  0 users,  load average: 0.26, 0.20, 0.13
                total        used        free      shared  buff/cache   available
-Mem:             927         344          90           4         517         582
+Mem:             927         344          83           4         524         582
 Swap:           2047          42        2005
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.7G   14G  27% /
 ActiveState=active
-ActiveEnterTimestamp=Sun 2026-12-06 16:53:45 UTC
+ActiveEnterTimestamp=Sun 2026-12-06 19:04:08 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-06T18:06:56+00:00
+heartbeat: 2026-12-06T19:06:55+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 1e96600 yz uygula [skip ci]
+kod: 7cedd0f yz veri [skip ci]
 oto guncelleme: active
-2026-12-06 14:53:24 guncellendi d212980 Yapay zekâ kartı: saatlik karar görevinin metni (deploy/yz_gorev.md) | yeniden baslatildi | degisen: ileri_test.py tests/test_yz_hesap.py yz_hesap.py
 2026-12-06 15:13:28 guncellendi 2fe3c81 Demo bot: Radar + coin hedefi (kâr coinin 3 ATR'sinde); yarısını al / soğuma / makas kapalı | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/panel.py sistem.py tests/test_roket_bot.py
 2026-12-06 16:53:45 guncellendi c61035d Panel: yapay zekâ kartının açık işlemi Kart 1 satırında canlı; üstteki fazladan kutular kaldırıldı | yeniden baslatildi | degisen: deploy/panel.py
+2026-12-06 19:04:08 guncellendi 7cedd0f yz veri [skip ci] | yeniden baslatildi | degisen: tests/test_yz_hesap.py yz_hesap.py
