@@ -1,10 +1,10 @@
-# Bot durumu — 2026-12-07 18:07 UTC
+# Bot durumu — 2026-12-07 19:07 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 83,502.49 USDT · kullanılabilir 75,531.98 USDT
-Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 83,502.49 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
-Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 61,589.65 USDT · 4 Aralık'tan beri -38,433.79 USDT
-Elle işlemlerin payı (bakiye - bot kasası): +21,912.84 USDT
+Bakiye (özsermaye): 83,595.81 USDT · kullanılabilir 75,531.98 USDT
+Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 83,595.81 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
+Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 61,683.41 USDT · 4 Aralık'tan beri -38,340.03 USDT
+Elle işlemlerin payı (bakiye - bot kasası): +21,912.40 USDT
 Botun işlemleri (net): XPL 12-04T23:00 +1,141; STRK 12-06T08:00 +13,801; STRK 12-06T10:00 +2,313; STRK 12-06T11:00 +6,140; EVAA 12-06T12:00 -26,741; NEAR 12-06T13:00 +217; STRK 12-06T20:00 -34,595; 1000PEPE 12-06T22:00 -120
 Çalışan sistem: R (HAREKET RADARI) · 24s hacmi >= 20M coinlerden 24 saatte en çok hareket eden (en az %10) coine hareket yönünde · işlem başı kasanın %3'i risk (en çok 3x) · aynı anda tek işlem · stop girişten %10 + 3 ATR iz süren · en çok 48 saat
 Kâr al AÇIK: girişten coinin 3 ATR'si (kendi saatlik hareketi) lehe, pozisyonun tamamı
@@ -15,9 +15,9 @@ Roket işlemi: 1000PEPE-USDT LONG giriş 0.0037094 · stop 0.0035229 (ilk 0.0033
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| 1000PEPE-USDT | LONG | 6912640 | 0.0037094 | 0.0036273 | -568.10 | ROKET |
+| 1000PEPE-USDT | LONG | 6912640 | 0.0037094 | 0.0036395 | -483.87 | ROKET |
 
-Toplam anlık K/Z: -568.10 USDT
+Toplam anlık K/Z: -483.87 USDT
 
 ## Açık emirler (özet)
 
