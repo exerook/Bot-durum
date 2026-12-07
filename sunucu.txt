@@ -1,18 +1,18 @@
-Mon Dec  7 01:07:02 PM UTC 2026
- 13:07:02 up 9 days, 15:13,  0 users,  load average: 0.30, 0.18, 0.12
+Mon Dec  7 02:07:14 PM UTC 2026
+ 14:07:14 up 9 days, 16:13,  0 users,  load average: 0.21, 0.12, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         344          28           4         579         582
+Mem:             927         333          43           4         575         594
 Swap:           2047          42        2005
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.7G   13G  27% /
 ActiveState=active
-ActiveEnterTimestamp=Mon 2026-12-07 04:55:26 UTC
+ActiveEnterTimestamp=Mon 2026-12-07 14:06:47 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-07T13:06:54+00:00
+heartbeat: 2026-12-07T14:07:10+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 8e59693 yz uygula [skip ci]
+kod: c6c15c8 Hafiza: risk uyarisi tekrar edilmez
 oto guncelleme: active
-2026-12-07 04:55:26 guncellendi e9e528e Roket %3 risk: radarda stop uzaklığı stop_max (dolumdan konan stop), fiyat stopu geçmişse girmez | yeniden baslatildi | degisen: ayarlar.env bot.py tests/test_roket_bot.py
 2026-12-07 07:15:47 git fetch hatasi: error: fetching ref refs/remotes/origin/main failed: incorrect old value provided
 2026-12-07 10:16:12 git fetch hatasi: error: fetching ref refs/remotes/origin/main failed: incorrect old value provided
+2026-12-07 14:06:47 guncellendi c6c15c8 Hafiza: risk uyarisi tekrar edilmez | yeniden baslatildi | degisen: tests/test_yz_hesap.py yz_hesap.py
