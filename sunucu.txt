@@ -1,7 +1,7 @@
-Sun Dec  6 11:07:14 PM UTC 2026
- 23:07:14 up 9 days,  1:13,  0 users,  load average: 0.16, 0.10, 0.09
+Mon Dec  7 12:07:02 AM UTC 2026
+ 00:07:02 up 9 days,  2:13,  0 users,  load average: 0.23, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         337          63           4         551         589
+Mem:             927         343          50           4         558         584
 Swap:           2047          42        2005
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.7G   14G  27% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Sun 2026-12-06 21:54:44 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-06T23:07:11+00:00
+heartbeat: 2026-12-07T00:06:59+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 4470fe6 yz veri [skip ci]
+kod: a7f0e87 CLAUDE.md: ntfy doğrulandı, STRK stop ve bot kasası notu
 oto guncelleme: active
 2026-12-06 20:24:29 guncellendi e9f7cc4 CLAUDE.md: kart ve DURUM düzeltmeleri notu | yeniden baslatildi | degisen: bot.py bot_net.py deploy/durum.py deploy/panel.py deploy/panel_ana.py ileri_test.py roket.py tests/test_bot_net.py tests/test_panel_acik.py tests/test_panel_ana.py tests/test_roket_bot.py tests/test_yz_hesap.py yz_hesap.py
 2026-12-06 20:44:34 git fetch hatasi: error: fetching ref refs/remotes/origin/main failed: incorrect old value provided
