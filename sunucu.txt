@@ -1,7 +1,7 @@
-Mon Dec  7 10:07:04 AM UTC 2026
- 10:07:04 up 9 days, 12:13,  0 users,  load average: 0.05, 0.07, 0.08
+Mon Dec  7 11:07:07 AM UTC 2026
+ 11:07:07 up 9 days, 13:13,  0 users,  load average: 0.06, 0.08, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         349          39           4         563         577
+Mem:             927         347          37           4         567         579
 Swap:           2047          42        2005
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.7G   13G  27% /
@@ -9,10 +9,10 @@ ActiveState=active
 ActiveEnterTimestamp=Mon 2026-12-07 04:55:26 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-07T10:06:47+00:00
+heartbeat: 2026-12-07T11:06:56+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 34dc2b7 yz uygula [skip ci]
+kod: e80f03f Demo guncelleme [skip ci]
 oto guncelleme: active
-2026-12-06 21:54:44 guncellendi 3a79531 Demo guncelleme [skip ci] | yeniden baslatildi | degisen: bot.py bot_net.py deploy/durum.py deploy/panel.py deploy/panel_ana.py ileri_test.py tests/test_bot_net.py tests/test_panel_acik.py tests/test_panel_canli.py tests/test_roket_bot.py
 2026-12-07 04:55:26 guncellendi e9e528e Roket %3 risk: radarda stop uzaklığı stop_max (dolumdan konan stop), fiyat stopu geçmişse girmez | yeniden baslatildi | degisen: ayarlar.env bot.py tests/test_roket_bot.py
 2026-12-07 07:15:47 git fetch hatasi: error: fetching ref refs/remotes/origin/main failed: incorrect old value provided
+2026-12-07 10:16:12 git fetch hatasi: error: fetching ref refs/remotes/origin/main failed: incorrect old value provided
