@@ -5,7 +5,7 @@
    "side": "SHORT",
    "strat": "Z",
    "entry": 734.04,
-   "stop": 763.0,
+   "stop": 756.0,
    "stop0": 763.0,
    "target": 700.0,
    "dist": 28.960000000000036,
@@ -16,7 +16,7 @@
    "be": false,
    "best": 725.53,
    "trail_bar": 499076,
-   "stop_id": "2130032430882054144",
+   "stop_id": "2130062483707748352",
    "tp_id": "2130032432165511168",
    "reasons": [
     "Z: yapay zeka 202612072010: ZEC 4 saatlikte d\u00fc\u015fen tepelerle 843'ten 735'e indi, saatlikte 792-761-737 al\u00e7alan tepeler, ABD hisseleri ve VIX riskten ka\u00e7\u0131\u015fta; stop 18:00 tepesinin \u00fcst\u00fc 763 ("
@@ -179,15 +179,15 @@
   "EVAA-USDT": 1796561536128
  },
  "giris_bek": {},
- "yz_okuma": 1796681191462,
- "yz_id": "202612072110",
+ "yz_okuma": 1796684776615,
+ "yz_id": "202612072210",
  "yz_son": {
-  "id": "202612072110",
-  "aksiyon": "bekle",
+  "id": "202612072210",
+  "aksiyon": "degistir",
   "coin": null,
   "yon": null,
-  "sonuc": "beklendi",
-  "gerekce": "ZEC short giri\u015fin biraz alt\u0131nda; 722 dibinden tepki zay\u0131f, 744'te kesildi ve 4 saatlikte al\u00e7alan tepeler s\u00fcr\u00fcyor. Stop 763 (18:00 tepesi \u00fcst\u00fc), hedef 700 yerinde; haber: \u00f6nemli yok (FOMC bu gece de\u011fil).",
-  "zaman": "2026-12-07T21:11:01+00:00"
+  "sonuc": "stop 763 -> 756",
+  "gerekce": "ZEC short giri\u015fin biraz \u00fcst\u00fcnde; 722 dibinden \u00fc\u00e7 saattir y\u00fckselen diplerle 745'e tepki verdi, d\u00fc\u015f\u00fc\u015f yap\u0131s\u0131 zay\u0131fl\u0131yor. Stopu 17:00 tepesi 755'in \u00fcst\u00fcne 756'ya \u00e7ekip riski azalt\u0131yorum, hedef 700 kals\u0131n; haber: \u00f6nemli yok.",
+  "zaman": "2026-12-07T22:10:42+00:00"
  }
 }
