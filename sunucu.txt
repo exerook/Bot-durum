@@ -1,18 +1,18 @@
-Tue Dec  8 09:07:40 PM UTC 2026
- 21:07:40 up 10 days, 23:14,  0 users,  load average: 0.12, 0.14, 0.10
+Tue Dec  8 09:11:31 PM UTC 2026
+ 21:11:31 up 10 days, 23:18,  0 users,  load average: 0.15, 0.16, 0.11
                total        used        free      shared  buff/cache   available
-Mem:             927         365          37           4         549         561
+Mem:             927         350          52           4         549         577
 Swap:           2047          68        1979
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Tue 2026-12-08 20:37:15 UTC
+ActiveEnterTimestamp=Tue 2026-12-08 21:07:42 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-08T21:07:36+00:00
+heartbeat: 2026-12-08T21:11:28+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: d053c42 YD+: kendiliğinden zarar sınırı (Varlık <= max(396, tepe - 4) -> hesap durur)
+kod: 2b7583f YD+: ileriye dönük ölçüm (yd_olcum.py; kural değil, hesap ve sürüm aynı)
 oto guncelleme: active
-2026-12-08 19:56:35 guncellendi 124520f YD+ sürüm 5: çok oynak coin yok, kâr sonrası yeni mum, bayat mum düzeltmesi; panelde tek hesap | yeniden baslatildi | degisen: ayarlar.env deploy/durum.py deploy/mt5.py tests/test_r4.py tests/test_yd.py yd.py
 2026-12-08 20:16:58 guncellendi 72f678a YD+ sürüm 6: makası geniş coine girilmez (kural 10) | yeniden baslatildi | degisen: ayarlar.env deploy/mt5.py tests/test_yd.py yd.py
 2026-12-08 20:37:15 guncellendi d053c42 YD+: kendiliğinden zarar sınırı (Varlık <= max(396, tepe - 4) -> hesap durur) | yeniden baslatildi | degisen: ayarlar.env deploy/durum.py tests/test_yd.py yd.py
+2026-12-08 21:07:42 guncellendi 2b7583f YD+: ileriye dönük ölçüm (yd_olcum.py; kural değil, hesap ve sürüm aynı) | yeniden baslatildi | degisen: ayarlar.env deploy/durum.sh tests/test_yd_olcum.py yd.py yd_olcum.py
