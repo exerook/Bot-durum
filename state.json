@@ -1,36 +1,5 @@
 {
- "trades": {
-  "cb1Z96692229HYPE": {
-   "symbol": "HYPE-USDT",
-   "side": "SHORT",
-   "strat": "Z",
-   "entry": 57.29,
-   "stop": 58.65,
-   "stop0": 58.65,
-   "target": 55.4,
-   "dist": 1.3599999999999994,
-   "qty": 2752.3298,
-   "risk_usdt": 3743.1685279999983,
-   "risk_pct": 4.740410206422005,
-   "opened_ms": 1796692229170,
-   "be": false,
-   "best": 57.29,
-   "trail_bar": 499081,
-   "stop_id": "2130107731959963648",
-   "tp_id": "2130107733125980160",
-   "reasons": [
-    "Z: yapay zeka 202612080110: HYPE 4 saatlikte 62,7'den 57,5'e al\u00e7alan tepelerle d\u00fc\u015f\u00fcyor, BTC 47,1 bin dibini k\u0131rd\u0131; stop 23:00 tepesi 58,45'in \u00fcst\u00fc, hedef 55,4 (\u00f6d\u00fcl/risk ~1,8). Haber: 6 Ar"
-   ],
-   "unit_qty": 2752.3298,
-   "units": [
-    [
-     57.29,
-     2752.3298
-    ]
-   ],
-   "sure_bas": 1796691600000
-  }
- },
+ "trades": {},
  "last_bar": {
   "A": 498765,
   "B": 124741,
@@ -39,7 +8,7 @@
  },
  "day": "2026-12-08",
  "trades_today": 1,
- "pct_today": 0.0,
+ "pct_today": -5.131,
  "last_scan": "2026-12-07T08:00:35+00:00",
  "r3": {
   "w": 0.4,
@@ -147,7 +116,7 @@
    "ZRO-USDT": 1.0635
   }
  },
- "streak": 2,
+ "streak": 3,
  "pause_until": 1796248648.359,
  "t_son": {
   "BNB-USDT": 1795802053726,
@@ -179,15 +148,15 @@
   "EVAA-USDT": 1796561536128
  },
  "giris_bek": {},
- "yz_okuma": 1796695562881,
- "yz_id": "202612080110",
+ "yz_okuma": 1796699177402,
+ "yz_id": "202612080210",
  "yz_son": {
-  "id": "202612080110",
-  "aksiyon": "ac",
-  "coin": "HYPE-USDT",
-  "yon": "SHORT",
-  "sonuc": "acildi HYPE-USDT SHORT marj %40 5x",
-  "gerekce": "HYPE 4 saatlikte 62,7'den 57,5'e al\u00e7alan tepelerle d\u00fc\u015f\u00fcyor, BTC 47,1 bin dibini k\u0131rd\u0131; stop 23:00 tepesi 58,45'in \u00fcst\u00fc, hedef 55,4 (\u00f6d\u00fcl/risk ~1,8). Haber: 6 Aral\u0131k ekip kilit a\u00e7\u0131l\u0131m\u0131 arz bask\u0131s\u0131 yap\u0131yor, FOMC 9 Aral\u0131k ak\u015fam\u0131, ba\u015fka \u00f6nemli yok.",
-  "zaman": "2026-12-08T01:10:29+00:00"
+  "id": "202612080210",
+  "aksiyon": "bekle",
+  "coin": null,
+  "yon": null,
+  "sonuc": "beklendi",
+  "gerekce": "HYPE short giri\u015fin %1 \u00fcst\u00fcnde ama 4 saatlik al\u00e7alan tepeler (58,45 alt\u0131) bozulmad\u0131 ve BTC 46,8 bine indi; stop 58,65 ve hedef 55,4 yerinde. Haber: yeni \u00f6nemli yok, FOMC 9 Aral\u0131k ak\u015fam\u0131.",
+  "zaman": "2026-12-08T02:10:14+00:00"
  }
 }
