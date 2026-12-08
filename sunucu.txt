@@ -1,18 +1,18 @@
-Tue Dec  8 04:34:26 PM UTC 2026
- 16:34:26 up 10 days, 18:41,  0 users,  load average: 0.44, 0.31, 0.22
+Tue Dec  8 04:38:22 PM UTC 2026
+ 16:38:22 up 10 days, 18:45,  0 users,  load average: 0.25, 0.25, 0.21
                total        used        free      shared  buff/cache   available
-Mem:             927         367          32           4         552         559
-Swap:           2047          99        1948
+Mem:             927         340          45           4         567         587
+Swap:           2047          68        1979
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Tue 2026-12-08 15:23:19 UTC
+ActiveEnterTimestamp=Tue 2026-12-08 16:34:28 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-08T16:34:21+00:00
+heartbeat: 2026-12-08T16:38:19+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 6ec403b YD durum yazısı: 'bugün N işlem kapandı (K kârlı)' (önlemli hesapta zarar kes de var)
+kod: e64e6ff YD+ (önlem sürüm 3): 24 saatte %25'ten fazla yükselmiş / düşmüş coin listeye girmez (ilk saatlerin zararlarının hepsi uçmuş coinlere LONG'du)
 oto guncelleme: active
-2026-12-08 15:02:23 guncellendi 8446312 CLAUDE.md: ticker son fiyat gecikmesi ölçüldü (2-6 sn), YD sürüm 2 sunucuda | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/durum.sh deploy/mt5.py tests/test_mt5.py tests/test_yd.py yd.py
 2026-12-08 15:13:15 guncellendi 3b022f8 YD+ düzeltme (önlem sürüm 2): likidite eşiği 20 milyon yerine hacimde ilk 60 coin (BingX'te 20 milyonu yal | yeniden baslatildi | degisen: ayarlar.env deploy/mt5.py tests/test_yd.py yd.py
 2026-12-08 15:23:19 guncellendi 6ec403b YD durum yazısı: 'bugün N işlem kapandı (K kârlı)' (önlemli hesapta zarar kes de var) | yeniden baslatildi | degisen: tests/test_yd.py yd.py
+2026-12-08 16:34:28 guncellendi e64e6ff YD+ (önlem sürüm 3): 24 saatte %25'ten fazla yükselmiş / düşmüş coin listeye girmez (ilk saatlerin zara | yeniden baslatildi | degisen: deploy/mt5.py tests/test_mt5.py tests/test_yd.py yd.py
