@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-08 22:48 UTC
+# Bot durumu — 2026-12-08 22:58 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 43,623.03 USDT · kullanılabilir 43,623.03 USDT
@@ -8,11 +8,11 @@ Elle işlemlerin payı (bakiye - bot kasası): +21,981.23 USDT
 Botun işlemleri (net): XPL 12-04T23:00 +1,141; STRK 12-06T08:00 +13,801; STRK 12-06T10:00 +2,313; STRK 12-06T11:00 +6,140; EVAA 12-06T12:00 -26,741; NEAR 12-06T13:00 +217; STRK 12-06T20:00 -34,595; 1000PEPE 12-06T22:00 -120; 1000PEPE 12-07T08:00 -797; ZEC 12-07T20:11 -4,332; HYPE 12-08T01:10 -4,211; BLESS 12-08T04:10 -3,752; ZETA 12-08T08:30 -57; NCCOGOLD2USD 12-08T11:05 -2,416; NCCOGOLD2USD 12-08T11:06 -2,339; NCCOGOLD2USD 12-08T11:10 -2,236; NCCOGOLD2USD 12-08T11:25 -17,804; INIT 12-08T13:22 -2,593
 Demo bot: işlem açmıyor (8 Aralık 22:45: yalnız YD+ [yükselen / düşen + önlem] gerçek fiyatlı sanal hesapta ölçülüyor; YD ve R4 durduruldu)
 
-YD+ (yükselen / düşen + önlem, gerçek fiyatlı sanal hesap): bakiye 398.03 USDT (başlangıç 400.00) · VARLIK 398.01 (-1.99; açık 1 işlemin anlık K/Z -0.02) · 24 işlem kapandı, 8 kârlı (kâr al 8, zarar kes 5, süre 11, tasfiye 0) · kapananların neti -1.96 · komisyon -0.54 · fonlama 0.00 · en büyük Varlık düşüşü %0.57 · kazanma %33.3 (başa baş için gereken %52.5) · kâr faktörü 0.452 · ort. zarar / ort. kâr 1.11 · yön yasağı: SHORT (30 dk'da 3 zarar kes) · kasa freni 0 kez · limit emir: 33 kuruldu, 25 doldu, 8 iptal · fiyat: ticker · dolum kanıtı: 32 defter, 1 gerçek işlem (işlem listesi 424 okuma, 0 hata) · ölçüm sürüyor (24/100 işlem, 2.5 saat)
+YD+ (yükselen / düşen + önlem, gerçek fiyatlı sanal hesap): bakiye 398.03 USDT (başlangıç 400.00) · VARLIK 398.01 (-1.99; açık 1 işlemin anlık K/Z -0.02) · 24 işlem kapandı, 8 kârlı (kâr al 8, zarar kes 5, süre 11, tasfiye 0) · kapananların neti -1.96 · komisyon -0.54 · fonlama 0.00 · en büyük Varlık düşüşü %0.57 · kazanma %33.3 (başa baş için gereken %52.5) · kâr faktörü 0.452 · ort. zarar / ort. kâr 1.11 · yön yasağı:  · kasa freni 0 kez · limit emir: 33 kuruldu, 25 doldu, 8 iptal · fiyat: ticker · dolum kanıtı: 32 defter, 1 gerçek işlem (işlem listesi 424 okuma, 0 hata) · ölçüm sürüyor (24/100 işlem, 2.7 saat)
   denetim: bakiye zinciri DOĞRU · komisyon / brüt / net DOĞRU · kâr al neti >= işlemin hedefi DOĞRU
-  liste: yükselen INIT +19.6%, ZETA +14.9%, EVAA +11.1% | düşen BTW -16.9%, BB -12.6%, ALGO -12.0%, BLESS -10.9%, STRK -8.4%
-  son durum: 01:47 listesi: 3 yükselen (LONG), 5 düşen (SHORT) · açık 1 işlem, bekleyen 0 limit emir · bugün 14 işlem kapandı (5 kârlı) · BTW SHORT: aleyhe fonlama günde %0.34; ZETA LONG: 10 dk yasak (sıçrama); BB SHORT: SHORT 2 dk duruyor (30 dk'da 3 zarar kes)
-  açık #25: INIT LONG 269.15 @ 0.14049 · şimdi 0.14041 (-0.02) · kâr al 0.14111 · zarar kes 0.139226 · fonlama +0.000 · 2 dk
+  liste: yükselen INIT +19.5%, EVAA +13.0% | düşen BTW -17.4%, BB -13.4%, BLESS -13.1%, ALGO -11.8%, STRK -7.9%, H -6.4%
+  son durum: 01:57 listesi: 2 yükselen (LONG), 6 düşen (SHORT) · açık 1 işlem, bekleyen 0 limit emir · bugün 14 işlem kapandı (5 kârlı) · BTW SHORT: aleyhe fonlama günde %0.39; BB SHORT: 151 dk yasak (üst üste 2 zarar); BLESS SHORT: 195 dk yasak (üst üste 2 zarar)
+  açık #25: INIT LONG 269.15 @ 0.14049 · şimdi 0.14041 (-0.02) · kâr al 0.14111 · zarar kes 0.139226 · fonlama +0.000 · 12 dk
   #13 ZRO SHORT 0.6489->0.65 süre (12 dk) | brüt -0.064 kom -0.027 fon +0.000 net -0.091 | emirden dolum 19.532 sn | 12 dk
   #14 BB SHORT 0.004065->0.00407 süre (12 dk) | brüt -0.047 kom -0.027 fon +0.000 net -0.073 | emirden dolum 19.809 sn | 12 dk
   #15 AAVE LONG 89.99->90.03 süre (12 dk) | brüt +0.016 kom -0.025 fon +0.000 net -0.009 | emirden dolum 3.0 sn | 12 dk
