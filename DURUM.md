@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-08 15:54 UTC
+# Bot durumu — 2026-12-08 16:04 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 43,623.03 USDT · kullanılabilir 43,623.03 USDT
@@ -8,65 +8,62 @@ Elle işlemlerin payı (bakiye - bot kasası): +21,981.23 USDT
 Botun işlemleri (net): XPL 12-04T23:00 +1,141; STRK 12-06T08:00 +13,801; STRK 12-06T10:00 +2,313; STRK 12-06T11:00 +6,140; EVAA 12-06T12:00 -26,741; NEAR 12-06T13:00 +217; STRK 12-06T20:00 -34,595; 1000PEPE 12-06T22:00 -120; 1000PEPE 12-07T08:00 -797; ZEC 12-07T20:11 -4,332; HYPE 12-08T01:10 -4,211; BLESS 12-08T04:10 -3,752; ZETA 12-08T08:30 -57; NCCOGOLD2USD 12-08T11:05 -2,416; NCCOGOLD2USD 12-08T11:06 -2,339; NCCOGOLD2USD 12-08T11:10 -2,236; NCCOGOLD2USD 12-08T11:25 -17,804; INIT 12-08T13:22 -2,593
 Demo bot: işlem açmıyor (8 Aralık: R4 [16:40, öbür yapay zekânın önerisi] ve YD [16:55, yükselen / düşen] gerçek fiyatlı sanal hesaplarda ölçülüyor)
 
-R4 (seçici trend + kâr koruma, gerçek fiyatlı sanal hesap): bakiye 399.93 USDT (başlangıç 400.00) · 0 işlem, 0 kârlı · net +0.00 · profit factor - · en büyük düşüş %0.0 · komisyon 0.00 · kayma 0.00 · makas 0.00 · fonlama 0.00 · ilk 30 işlem: yalnız gözlem · emir: 2 doldu, 0 iptal
+R4 (seçici trend + kâr koruma, gerçek fiyatlı sanal hesap): bakiye 399.95 USDT (başlangıç 400.00) · 0 işlem, 0 kârlı · net +0.00 · profit factor - · en büyük düşüş %0.0 · komisyon 0.00 · kayma 0.00 · makas 0.00 · fonlama 0.00 · ilk 30 işlem: yalnız gözlem · emir: 2 doldu, 0 iptal
   denetim: bakiye zinciri DOĞRU · komisyon / brüt / net DOĞRU
-  son tarama: 15:30 mumu: 20 coin tarandı, sinyal yok (en çok 2 işlem açık)
+  son tarama: 15:45 mumu: 20 coin tarandı, sinyal yok (en çok 2 işlem açık) · atlanan: BTC SHORT: en çok 2 işlem açık; BNB SHORT: en çok 2 işlem açık
   açık: ETH-USDT SHORT 0.15/0.15 @ 1417.34 · stop 1428.85 (ilk stop) · +2R 1394.33
   açık: ZEC-USDT SHORT 0.163/0.163 @ 734.73 · stop 746.402 (ilk stop) · +2R 711.386
 
-YD (yükselen / düşen, gerçek fiyatlı sanal hesap): bakiye 408.96 USDT (başlangıç 400.00) · VARLIK 391.35 (-8.65; açık 20 işlemin anlık K/Z -17.61) · 47 işlem kapandı, 47 kârlı (kâr al 47, zarar kes 0, süre 0, tasfiye 0) · kapananların neti +9.11 · komisyon -0.72 · fonlama 0.00 · en büyük Varlık düşüşü %3.06 · limit emir: 85 kuruldu, 67 doldu, 18 iptal · fiyat: ticker · dolum kanıtı: 97 defter, 17 gerçek işlem (işlem listesi 1298 okuma, 0 hata) · ölçüm sürüyor (0.0 / 7 gün)
+YD (yükselen / düşen, gerçek fiyatlı sanal hesap): bakiye 411.48 USDT (başlangıç 400.00) · VARLIK 397.85 (-2.15; açık 20 işlemin anlık K/Z -13.62) · 57 işlem kapandı, 57 kârlı (kâr al 57, zarar kes 0, süre 0, tasfiye 0) · kapananların neti +11.02 · komisyon -0.87 · fonlama 0.01 · en büyük Varlık düşüşü %3.06 · limit emir: 95 kuruldu, 77 doldu, 18 iptal · fiyat: ticker · dolum kanıtı: 113 defter, 21 gerçek işlem (işlem listesi 1366 okuma, 0 hata) · ölçüm sürüyor (0.1 / 7 gün)
   denetim: bakiye zinciri DOĞRU · komisyon / brüt / net DOĞRU · kâr al neti >= %0,5 DOĞRU
-  liste: yükselen OPENEDEN +90.9%, ZETA +79.6%, RIVER +41.4%, INIT +23.6%, PIEVERSE +13.1%, BTW +12.4%, BB +9.3%, H +9.1%, EVAA +7.5%, AAVE +7.4% | düşen ESP -27.4%, BLESS -10.4%, CKB -9.6%, ALGO -9.5%, ZRO -9.5%, STRK -7.3%, FARTCOIN -6.6%, INJ -5.8%, ZEC -5.7%, SOL -3.8%
-  son durum: 18:53 listesi: 10 yükselen (LONG), 10 düşen (SHORT) · açık 20 işlem, bekleyen 0 limit emir · bugün 47 işlem kapandı (47 kârlı) · en çok 20 işlem / emir dolu
-  açık #4: BLESS SHORT 2389.7 @ 0.015901 · şimdi 0.016557 (-1.57) · kâr al 0.015815 · tasfiye 0.023454 · fonlama +0.000 · 62 dk
-  açık #9: BB LONG 9073.54 @ 0.004188 · şimdi 0.004113 (-0.68) · kâr al 0.004211 · tasfiye 0.0021987 · fonlama +0.000 · 62 dk
-  açık #10: AAVE LONG 0.4 @ 92.14 · şimdi 91.59 (-0.22) · kâr al 92.64 · tasfiye 48.3735 · fonlama +0.000 · 62 dk
-  açık #11: NEAR LONG 12 @ 2.937 · şimdi 2.928 (-0.11) · kâr al 2.953 · tasfiye 1.54192 · fonlama +0.000 · 62 dk
-  açık #12: ZETA LONG 466.33 @ 0.08151 · şimdi 0.0734 (-3.78) · kâr al 0.08196 · tasfiye 0.0427928 · fonlama +0.000 · 62 dk
-  açık #13: INIT LONG 247.02 @ 0.15383 · şimdi 0.14256 (-2.78) · kâr al 0.15467 · tasfiye 0.0807608 · fonlama +0.000 · 61 dk
-  açık #14: PIEVERSE SHORT 9.38 @ 4.0511 · şimdi 4.2095 (-1.49) · kâr al 4.0292 · tasfiye 5.97537 · fonlama +0.000 · 61 dk
-  açık #28: INJ SHORT 7 @ 4.959 · şimdi 5.012 (-0.37) · kâr al 4.932 · tasfiye 7.31452 · fonlama +0.000 · 55 dk
-  açık #30: ETH SHORT 0.02 @ 1416.58 · şimdi 1418.11 (-0.03) · kâr al 1408.93 · tasfiye 2089.46 · fonlama +0.000 · 55 dk
-  açık #32: FARTCOIN SHORT 648.239 @ 0.059 · şimdi 0.0593 (-0.19) · kâr al 0.0586 · tasfiye 0.087025 · fonlama +0.000 · 54 dk
-  açık #47: ZEC SHORT 0.052 @ 730.13 · şimdi 735.5 (-0.28) · kâr al 726.18 · tasfiye 1076.94 · fonlama +0.000 · 32 dk
-  açık #48: STRK SHORT 755.05 @ 0.05099 · şimdi 0.05218 (-0.90) · kâr al 0.05071 · tasfiye 0.0752103 · fonlama +0.000 · 30 dk
-  açık #49: ALGO SHORT 380.2 @ 0.10131 · şimdi 0.10193 (-0.24) · kâr al 0.10076 · tasfiye 0.149432 · fonlama +0.000 · 29 dk
-  açık #50: SOL SHORT 0.65 @ 58.591 · şimdi 59.105 (-0.33) · kâr al 58.274 · tasfiye 86.4217 · fonlama +0.000 · 29 dk
-  açık #54: FIGHTID LONG 1610.4 @ 0.023987 · şimdi 0.023004 (-1.58) · kâr al 0.024117 · tasfiye 0.0125932 · fonlama +0.000 · 20 dk
-  açık #55: ZRO SHORT 61.482 @ 0.6286 · şimdi 0.6381 (-0.58) · kâr al 0.6252 · tasfiye 0.927185 · fonlama +0.000 · 18 dk
-  açık #57: H LONG 7709.14 @ 0.005018 · şimdi 0.004881 (-1.06) · kâr al 0.005046 · tasfiye 0.00263445 · fonlama +0.000 · 14 dk
-  açık #60: SKYAI SHORT 1030.9 @ 0.03754 · şimdi 0.03755 (-0.01) · kâr al 0.03733 · tasfiye 0.0553715 · fonlama +0.000 · 9 dk
-  açık #66: RIVER LONG 52.877 @ 0.7344 · şimdi 0.7263 (-0.43) · kâr al 0.7384 · tasfiye 0.38556 · fonlama +0.000 · 5 dk
-  açık #67: OPENEDEN LONG 496.7 @ 0.07822 · şimdi 0.07625 (-0.98) · kâr al 0.07865 · tasfiye 0.0410655 · fonlama +0.000 · 1 dk
-  #52 ZRO SHORT 0.6321->0.6286 kâr al | brüt +0.214 kom -0.015 fon +0.000 net +0.198 | emirden dolum 48.164 sn | 6 dk
-  #51 RIVER LONG 0.7209->0.7248 kâr al | brüt +0.209 kom -0.015 fon +0.000 net +0.193 | emirden dolum 1.317 sn | 8 dk
-  #44 H LONG 0.004983->0.00501 kâr al | brüt +0.208 kom -0.015 fon +0.000 net +0.193 | emirden dolum 34.635 sn | 18 dk
-  #58 SKYAI SHORT 0.03799->0.03778 kâr al | brüt +0.214 kom -0.015 fon +0.000 net +0.198 | emirden dolum 48.509 sn | 2 dk
-  #56 RIVER LONG 0.7254->0.7294 kâr al | brüt +0.213 kom -0.016 fon +0.000 net +0.198 | emirden dolum 1.037 sn | 8 dk
-  #53 OPENEDEN LONG 0.07463->0.07504 kâr al | brüt +0.212 kom -0.015 fon +0.000 net +0.197 | emirden dolum 1.061 sn | 15 dk
-  #61 OPENEDEN LONG 0.0752->0.07561 kâr al | brüt +0.211 kom -0.016 fon +0.000 net +0.196 | emirden dolum 1.0 sn | 0 dk
-  #62 OPENEDEN LONG 0.07573->0.07614 kâr al | brüt +0.210 kom -0.016 fon +0.000 net +0.194 | emirden dolum 1.0 sn | 0 dk
-  #63 OPENEDEN LONG 0.07643->0.07685 kâr al | brüt +0.213 kom -0.016 fon +0.000 net +0.198 | emirden dolum 1.001 sn | 0 dk
-  #64 OPENEDEN LONG 0.07725->0.07767 kâr al | brüt +0.211 kom -0.016 fon +0.000 net +0.195 | emirden dolum 1.002 sn | 0 dk
+  liste: yükselen OPENEDEN +102.7%, ZETA +83.6%, RIVER +41.0%, INIT +25.9%, BTW +13.8%, PIEVERSE +11.3%, BB +8.5%, H +7.5%, AAVE +6.1%, FIGHTID +5.3% | düşen ESP -26.8%, STRK -11.7%, BLESS -11.0%, ALGO -10.2%, ZRO -9.7%, CKB -9.6%, FARTCOIN -6.6%, INJ -6.3%, ZEC -5.5%, ETH -4.4%
+  son durum: 19:03 listesi: 10 yükselen (LONG), 10 düşen (SHORT) · açık 20 işlem, bekleyen 0 limit emir · bugün 57 işlem kapandı (57 kârlı) · en çok 20 işlem / emir dolu
+  açık #4: BLESS SHORT 2389.7 @ 0.015901 · şimdi 0.016415 (-1.23) · kâr al 0.015815 · tasfiye 0.023454 · fonlama +0.007 · 72 dk
+  açık #9: BB LONG 9073.54 @ 0.004188 · şimdi 0.004078 (-1.00) · kâr al 0.004211 · tasfiye 0.0021987 · fonlama -0.002 · 72 dk
+  açık #10: AAVE LONG 0.4 @ 92.14 · şimdi 90.4 (-0.70) · kâr al 92.64 · tasfiye 48.3735 · fonlama +0.000 · 72 dk
+  açık #11: NEAR LONG 12 @ 2.937 · şimdi 2.919 (-0.22) · kâr al 2.954 · tasfiye 1.54192 · fonlama -0.004 · 72 dk
+  açık #12: ZETA LONG 466.33 @ 0.08151 · şimdi 0.07675 (-2.22) · kâr al 0.08196 · tasfiye 0.0427928 · fonlama +0.621 · 72 dk
+  açık #13: INIT LONG 247.02 @ 0.15383 · şimdi 0.14538 (-2.09) · kâr al 0.15467 · tasfiye 0.0807608 · fonlama -0.002 · 71 dk
+  açık #14: PIEVERSE SHORT 9.38 @ 4.0511 · şimdi 4.2105 (-1.50) · kâr al 4.0292 · tasfiye 5.97537 · fonlama +0.002 · 71 dk
+  açık #28: INJ SHORT 7 @ 4.959 · şimdi 4.972 (-0.09) · kâr al 4.929 · tasfiye 7.31452 · fonlama -0.016 · 65 dk
+  açık #32: FARTCOIN SHORT 648.239 @ 0.059 · şimdi 0.0591 (-0.06) · kâr al 0.0586 · tasfiye 0.087025 · fonlama +0.002 · 64 dk
+  açık #47: ZEC SHORT 0.052 @ 730.13 · şimdi 737.2 (-0.37) · kâr al 726.18 · tasfiye 1076.94 · fonlama +0.003 · 42 dk
+  açık #48: STRK SHORT 755.05 @ 0.05099 · şimdi 0.05163 (-0.48) · kâr al 0.05071 · tasfiye 0.0752103 · fonlama -0.002 · 40 dk
+  açık #50: SOL SHORT 0.65 @ 58.591 · şimdi 58.677 (-0.06) · kâr al 58.274 · tasfiye 86.4217 · fonlama +0.002 · 39 dk
+  açık #54: FIGHTID LONG 1610.4 @ 0.023987 · şimdi 0.023182 (-1.30) · kâr al 0.024118 · tasfiye 0.0125932 · fonlama -0.001 · 30 dk
+  açık #55: ZRO SHORT 61.482 @ 0.6286 · şimdi 0.6354 (-0.42) · kâr al 0.6252 · tasfiye 0.927185 · fonlama -0.000 · 28 dk
+  açık #57: H LONG 7709.14 @ 0.005018 · şimdi 0.004869 (-1.15) · kâr al 0.005046 · tasfiye 0.00263445 · fonlama -0.002 · 24 dk
+  açık #60: SKYAI SHORT 1030.9 @ 0.03754 · şimdi 0.03765 (-0.11) · kâr al 0.03733 · tasfiye 0.0553715 · fonlama +0.002 · 19 dk
+  açık #66: RIVER LONG 52.877 @ 0.7344 · şimdi 0.7321 (-0.12) · kâr al 0.7384 · tasfiye 0.38556 · fonlama +0.000 · 15 dk
+  açık #70: ESP SHORT 436.8 @ 0.08919 · şimdi 0.08908 (+0.05) · kâr al 0.0887 · tasfiye 0.131555 · fonlama +0.000 · 4 dk
+  açık #75: OPENEDEN LONG 480.08 @ 0.08135 · şimdi 0.08116 (-0.09) · kâr al 0.08179 · tasfiye 0.0427088 · fonlama +0.000 · 1 dk
+  açık #77: BTW LONG 18 @ 2.1399 · şimdi 2.1134 (-0.48) · kâr al 2.1515 · tasfiye 1.12345 · fonlama +0.000 · 1 dk
   #59 RIVER LONG 0.7299->0.7339 kâr al | brüt +0.212 kom -0.016 fon +0.000 net +0.197 | emirden dolum 1.0 sn | 3 dk
   #65 OPENEDEN LONG 0.07778->0.07821 kâr al | brüt +0.215 kom -0.016 fon +0.000 net +0.199 | emirden dolum 1.0 sn | 4 dk
+  #67 OPENEDEN LONG 0.07822->0.07865 kâr al | brüt +0.214 kom -0.016 fon +0.000 net +0.198 | emirden dolum 3.157 sn | 6 dk
+  #68 OPENEDEN LONG 0.07893->0.07936 kâr al | brüt +0.212 kom -0.016 fon +0.000 net +0.196 | emirden dolum 1.047 sn | 1 dk
+  #30 ETH SHORT 1416.58->1408.93 kâr al | brüt +0.153 kom -0.011 fon +0.001 net +0.143 | emirden dolum 1.495 sn | 61 dk
+  #69 OPENEDEN LONG 0.07938->0.07981 kâr al | brüt +0.211 kom -0.016 fon +0.000 net +0.195 | emirden dolum 39.1 sn | 0 dk
+  #71 OPENEDEN LONG 0.07986->0.0803 kâr al | brüt +0.215 kom -0.016 fon +0.000 net +0.199 | emirden dolum 1.001 sn | 0 dk
+  #72 OPENEDEN LONG 0.08043->0.08087 kâr al | brüt +0.213 kom -0.016 fon +0.000 net +0.198 | emirden dolum 5.161 sn | 1 dk
+  #49 ALGO SHORT 0.10131->0.10076 kâr al | brüt +0.209 kom -0.015 fon +0.004 net +0.198 | emirden dolum 3.0 sn | 38 dk
+  #73 OPENEDEN LONG 0.0809->0.08134 kâr al | brüt +0.212 kom -0.016 fon +0.000 net +0.197 | emirden dolum 1.0 sn | 1 dk
+  #74 BTW LONG 2.1161->2.1276 kâr al | brüt +0.207 kom -0.015 fon +0.000 net +0.192 | emirden dolum 3.0 sn | 1 dk
+  #76 BTW LONG 2.1284->2.1399 kâr al | brüt +0.207 kom -0.015 fon +0.000 net +0.192 | emirden dolum 4.003 sn | 0 dk
 
-YD+ (yükselen / düşen + önlem, gerçek fiyatlı sanal hesap): bakiye 398.16 USDT (başlangıç 400.00) · VARLIK 394.12 (-5.88; açık 10 işlemin anlık K/Z -4.04) · 14 işlem kapandı, 12 kârlı (kâr al 12, zarar kes 2, süre 0, tasfiye 0) · kapananların neti -1.76 · komisyon -0.23 · fonlama 0.00 · en büyük Varlık düşüşü %1.51 · kazanma %85.7 (başa baş için gereken %91.3) · kasa freni 0 kez · limit emir: 325 kuruldu, 24 doldu, 297 iptal · fiyat: ticker · dolum kanıtı: 29 defter, 7 gerçek işlem (işlem listesi 5492 okuma, 0 hata) · ilk 30 işlem: yalnız gözlem (14/30)
+YD+ (yükselen / düşen + önlem, gerçek fiyatlı sanal hesap): bakiye 398.55 USDT (başlangıç 400.00) · VARLIK 396.42 (-3.58; açık 9 işlemin anlık K/Z -2.13) · 16 işlem kapandı, 14 kârlı (kâr al 14, zarar kes 2, süre 0, tasfiye 0) · kapananların neti -1.38 · komisyon -0.26 · fonlama 0.00 · en büyük Varlık düşüşü %1.52 · kazanma %87.5 (başa baş için gereken %91.3) · kasa freni 0 kez · limit emir: 377 kuruldu, 25 doldu, 346 iptal · fiyat: ticker · dolum kanıtı: 32 defter, 7 gerçek işlem (işlem listesi 6832 okuma, 0 hata) · ilk 30 işlem: yalnız gözlem (16/30)
   denetim: bakiye zinciri DOĞRU · komisyon / brüt / net DOĞRU · kâr al neti >= %0,5 DOĞRU
-  liste: yükselen OPENEDEN +90.5%, ZETA +80.3%, RIVER +41.6%, INIT +23.3%, PIEVERSE +13.1%, BTW +12.9%, BB +9.3%, H +8.8%, AAVE +7.3%, EVAA +7.2% | düşen ESP -27.4%, BLESS -10.4%, CKB -9.7%, ZRO -9.5%, ALGO -9.5%, STRK -7.4%, FARTCOIN -6.8%, INJ -5.9%, ZEC -5.8%, SOL -3.9%
-  son durum: 18:54 listesi: 10 yükselen (LONG), 10 düşen (SHORT) · açık 10 işlem, bekleyen 4 limit emir · bugün 14 işlem kapandı (12 kârlı) · ZETA LONG: 15 dk trendi bitmiş; PIEVERSE LONG: 15 dk trendi bitmiş; BTW LONG: 15 dk trendi bitmiş
-  açık #3: BLESS SHORT 2342.4 @ 0.016222 · şimdi 0.016557 (-0.78) · kâr al 0.016134 · zarar kes 0.0169141 · fonlama +0.000 · 41 dk
-  açık #9: AAVE LONG 0.4 @ 91.82 · şimdi 91.59 (-0.09) · kâr al 92.32 · zarar kes 89.7286 · fonlama +0.000 · 39 dk
-  açık #17: STRK SHORT 733.444 @ 0.05158 · şimdi 0.05218 (-0.44) · kâr al 0.0513 · zarar kes 0.0536 · fonlama +0.000 · 23 dk
-  açık #18: SOL SHORT 0.64 @ 58.94 · şimdi 59.105 (-0.11) · kâr al 58.621 · zarar kes 59.8241 · fonlama +0.000 · 23 dk
-  açık #19: INJ SHORT 7 @ 4.98 · şimdi 5.012 (-0.22) · kâr al 4.953 · zarar kes 5.06629 · fonlama +0.000 · 11 dk
-  açık #20: FIGHTID LONG 1623.2 @ 0.023304 · şimdi 0.023004 (-0.49) · kâr al 0.02343 · zarar kes 0.0221388 · fonlama +0.000 · 10 dk
-  açık #21: INIT LONG 253.48 @ 0.14923 · şimdi 0.14256 (-1.69) · kâr al 0.15004 · zarar kes 0.141768 · fonlama +0.000 · 9 dk
-  açık #22: ZEC SHORT 0.051 @ 735.82 · şimdi 735.5 (+0.02) · kâr al 731.84 · zarar kes 751.614 · fonlama +0.000 · 7 dk
-  açık #23: ZRO SHORT 59.551 @ 0.6352 · şimdi 0.6381 (-0.17) · kâr al 0.6317 · zarar kes 0.6484 · fonlama +0.000 · 6 dk
-  açık #24: FARTCOIN SHORT 638.954 @ 0.0592 · şimdi 0.0593 (-0.06) · kâr al 0.0588 · zarar kes 0.0602143 · fonlama +0.000 · 1 dk
-  #7 INIT LONG 0.13406->0.13479 kâr al | brüt +0.207 kom -0.015 fon +0.000 net +0.192 | emirden dolum 50.819 sn | 0 dk
-  #2 OPENEDEN LONG 0.07356->0.06944 zarar kes | brüt -2.128 kom -0.026 fon +0.000 net -2.154 | emirden dolum 4.786 sn | 2 dk
+  liste: yükselen OPENEDEN +103.4%, ZETA +83.8%, RIVER +40.7%, INIT +25.5%, BTW +13.1%, PIEVERSE +11.4%, BB +8.4%, H +7.5%, AAVE +5.9%, NEAR +4.6% | düşen ESP -26.9%, STRK -11.8%, BLESS -11.0%, ALGO -10.2%, CKB -9.8%, ZRO -9.7%, FARTCOIN -6.6%, INJ -6.4%, ZEC -5.6%, ETH -4.4%
+  son durum: 19:04 listesi: 10 yükselen (LONG), 10 düşen (SHORT) · açık 9 işlem, bekleyen 6 limit emir · bugün 16 işlem kapandı (14 kârlı) · ZETA LONG: 15 dk trendi bitmiş; BTW LONG: 15 dk trendi bitmiş; CKB SHORT: aleyhe fonlama günde %0.43
+  açık #3: BLESS SHORT 2342.4 @ 0.016222 · şimdi 0.016415 (-0.45) · kâr al 0.016134 · zarar kes 0.0169141 · fonlama +0.007 · 51 dk
+  açık #9: AAVE LONG 0.4 @ 91.82 · şimdi 90.4 (-0.57) · kâr al 92.32 · zarar kes 89.7286 · fonlama +0.000 · 49 dk
+  açık #19: INJ SHORT 7 @ 4.98 · şimdi 4.972 (+0.06) · kâr al 4.95 · zarar kes 5.06629 · fonlama -0.016 · 21 dk
+  açık #20: FIGHTID LONG 1623.2 @ 0.023304 · şimdi 0.023188 (-0.19) · kâr al 0.023431 · zarar kes 0.0221388 · fonlama -0.001 · 20 dk
+  açık #21: INIT LONG 253.48 @ 0.14923 · şimdi 0.14546 (-0.96) · kâr al 0.15005 · zarar kes 0.141768 · fonlama -0.002 · 19 dk
+  açık #22: ZEC SHORT 0.051 @ 735.82 · şimdi 737.2 (-0.07) · kâr al 731.84 · zarar kes 751.614 · fonlama +0.003 · 17 dk
+  açık #23: ZRO SHORT 59.551 @ 0.6352 · şimdi 0.6354 (-0.01) · kâr al 0.6317 · zarar kes 0.6484 · fonlama -0.000 · 16 dk
+  açık #24: FARTCOIN SHORT 638.954 @ 0.0592 · şimdi 0.0591 (+0.06) · kâr al 0.0588 · zarar kes 0.0602143 · fonlama +0.002 · 11 dk
+  açık #25: STRK SHORT 733.349 @ 0.05163 · şimdi 0.05163 (-0.00) · kâr al 0.05135 · zarar kes 0.0537329 · fonlama +0.000 · 2 dk
   #10 OPENEDEN LONG 0.06944->0.06982 kâr al | brüt +0.207 kom -0.015 fon +0.000 net +0.192 | emirden dolum 1.97 sn | 0 dk
   #8 INIT LONG 0.13479->0.13552 kâr al | brüt +0.206 kom -0.015 fon +0.000 net +0.191 | emirden dolum 3.788 sn | 2 dk
   #6 ZETA LONG 0.07547->0.07165 zarar kes | brüt -1.925 kom -0.026 fon +0.000 net -1.951 | emirden dolum 1.2 sn | 5 dk
@@ -77,6 +74,8 @@ YD+ (yükselen / düşen + önlem, gerçek fiyatlı sanal hesap): bakiye 398.16 
   #13 FARTCOIN SHORT 0.0593->0.0589 kâr al | brüt +0.254 kom -0.015 fon +0.000 net +0.239 | emirden dolum 2.504 sn | 6 dk
   #15 RIVER LONG 0.6989->0.7027 kâr al | brüt +0.205 kom -0.015 fon +0.000 net +0.190 | emirden dolum 1.596 sn | 3 dk
   #16 STRK SHORT 0.0515->0.05122 kâr al | brüt +0.205 kom -0.015 fon +0.000 net +0.190 | emirden dolum 34.865 sn | 1 dk
+  #18 SOL SHORT 58.94->58.621 kâr al | brüt +0.204 kom -0.015 fon +0.002 net +0.191 | emirden dolum 31.364 sn | 29 dk
+  #17 STRK SHORT 0.05158->0.05129 kâr al | brüt +0.213 kom -0.015 fon -0.002 net +0.196 | emirden dolum 40.26 sn | 31 dk
 
 ## Borsadaki açık pozisyonlar
 
