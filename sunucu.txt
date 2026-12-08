@@ -1,7 +1,7 @@
-Tue Dec  8 05:14:50 PM UTC 2026
- 17:14:50 up 10 days, 19:21,  0 users,  load average: 0.34, 0.23, 0.19
+Tue Dec  8 05:24:51 PM UTC 2026
+ 17:24:51 up 10 days, 19:31,  0 users,  load average: 0.17, 0.15, 0.17
                total        used        free      shared  buff/cache   available
-Mem:             927         359          35           4         557         567
+Mem:             927         377          29           4         545         549
 Swap:           2047          68        1979
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  28% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Tue 2026-12-08 16:44:32 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-08T17:14:50+00:00
+heartbeat: 2026-12-08T17:24:48+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 9856366 CLAUDE.md: yeni sohbete devir notu
+kod: d0619e7 durum: YD+ denetim etiketi işlemin kendi hedefini yazar
 oto guncelleme: active
 2026-12-08 15:23:19 guncellendi 6ec403b YD durum yazısı: 'bugün N işlem kapandı (K kârlı)' (önlemli hesapta zarar kes de var) | yeniden baslatildi | degisen: tests/test_yd.py yd.py
 2026-12-08 16:34:28 guncellendi e64e6ff YD+ (önlem sürüm 3): 24 saatte %25'ten fazla yükselmiş / düşmüş coin listeye girmez (ilk saatlerin zara | yeniden baslatildi | degisen: deploy/mt5.py tests/test_mt5.py tests/test_yd.py yd.py
