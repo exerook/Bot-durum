@@ -1,18 +1,18 @@
-Tue Dec  8 02:52:16 PM UTC 2026
- 14:52:16 up 10 days, 16:58,  0 users,  load average: 0.18, 0.14, 0.14
+Tue Dec  8 02:56:10 PM UTC 2026
+ 14:56:10 up 10 days, 17:02,  0 users,  load average: 0.24, 0.15, 0.13
                total        used        free      shared  buff/cache   available
-Mem:             927         372          34           4         545         554
+Mem:             927         366          40           4         546         561
 Swap:           2047          43        2004
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  27% /
 ActiveState=active
-ActiveEnterTimestamp=Tue 2026-12-08 14:22:14 UTC
+ActiveEnterTimestamp=Tue 2026-12-08 14:52:17 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-08T14:52:15+00:00
+heartbeat: 2026-12-08T14:56:09+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: fcb44e1 CLAUDE.md: YD sunucuda doğrulandı (ticker alış / satış, ilk kâr al işlemleri, denetim)
+kod: b3ea702 YD hata düzeltmesi (sürüm 2): dolum ticker'ın gecikmeli son fiyatıyla değil, anlık defter ya da emirden sonraki zaman damgalı gerçek işlemle; hesap 400'den yeniden
 oto guncelleme: active
-2026-12-08 13:22:01 guncellendi 5952e2d Demo bot saatlik piyasa analizine göre (P): en güçlü uygun öneri, %5 risk, stop 2 x 1s ATR, yön değişinc | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_analiz_bot.py
 2026-12-08 13:52:09 guncellendi 7441cfe R4 seçici trend ve kâr koruma (öbür yapay zekânın önerisi): gerçek fiyatlı sanal hesap; eski sanal hesa | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/durum.sh deploy/mt5.py r4.py tests/test_r4.py
 2026-12-08 14:22:14 guncellendi 830c5ce YD yükselen / düşen: BingX'te 24 saatte en çok yükselen 10 coine LONG, düşen 10 coine SHORT, maker limit  | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/durum.sh deploy/mt5.py tests/test_mt5.py tests/test_yd.py yd.py yokla.py
+2026-12-08 14:52:17 guncellendi b3ea702 YD hata düzeltmesi (sürüm 2): dolum ticker'ın gecikmeli son fiyatıyla değil, anlık defter ya da emirden s | yeniden baslatildi | degisen: deploy/durum.py tests/test_mt5.py tests/test_yd.py yd.py yokla.py
