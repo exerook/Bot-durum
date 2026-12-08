@@ -1,18 +1,18 @@
-Tue Dec  8 03:02:18 PM UTC 2026
- 15:02:18 up 10 days, 17:08,  0 users,  load average: 0.34, 0.21, 0.15
+Tue Dec  8 03:06:14 PM UTC 2026
+ 15:06:14 up 10 days, 17:12,  0 users,  load average: 0.33, 0.26, 0.19
                total        used        free      shared  buff/cache   available
-Mem:             927         380          29           4         546         546
+Mem:             927         377          34           4         540         549
 Swap:           2047          43        2004
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  27% /
 ActiveState=active
-ActiveEnterTimestamp=Tue 2026-12-08 14:52:17 UTC
+ActiveEnterTimestamp=Tue 2026-12-08 15:02:23 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-08T15:02:13+00:00
+heartbeat: 2026-12-08T15:06:14+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: b3ea702 YD hata düzeltmesi (sürüm 2): dolum ticker'ın gecikmeli son fiyatıyla değil, anlık defter ya da emirden sonraki zaman damgalı gerçek işlemle; hesap 400'den yeniden
+kod: 8446312 CLAUDE.md: ticker son fiyat gecikmesi ölçüldü (2-6 sn), YD sürüm 2 sunucuda
 oto guncelleme: active
-2026-12-08 13:52:09 guncellendi 7441cfe R4 seçici trend ve kâr koruma (öbür yapay zekânın önerisi): gerçek fiyatlı sanal hesap; eski sanal hesa | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/durum.sh deploy/mt5.py r4.py tests/test_r4.py
 2026-12-08 14:22:14 guncellendi 830c5ce YD yükselen / düşen: BingX'te 24 saatte en çok yükselen 10 coine LONG, düşen 10 coine SHORT, maker limit  | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/durum.sh deploy/mt5.py tests/test_mt5.py tests/test_yd.py yd.py yokla.py
 2026-12-08 14:52:17 guncellendi b3ea702 YD hata düzeltmesi (sürüm 2): dolum ticker'ın gecikmeli son fiyatıyla değil, anlık defter ya da emirden s | yeniden baslatildi | degisen: deploy/durum.py tests/test_mt5.py tests/test_yd.py yd.py yokla.py
+2026-12-08 15:02:23 guncellendi 8446312 CLAUDE.md: ticker son fiyat gecikmesi ölçüldü (2-6 sn), YD sürüm 2 sunucuda | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/durum.sh deploy/mt5.py tests/test_mt5.py tests/test_yd.py yd.py
