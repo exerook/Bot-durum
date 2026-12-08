@@ -1,17 +1,17 @@
-Tue Dec  8 03:07:09 PM UTC 2026
- 15:07:09 up 10 days, 17:13,  0 users,  load average: 0.29, 0.26, 0.19
+Tue Dec  8 03:13:14 PM UTC 2026
+ 15:13:14 up 10 days, 17:19,  0 users,  load average: 0.34, 0.27, 0.21
                total        used        free      shared  buff/cache   available
-Mem:             927         379          32           4         540         547
-Swap:           2047          43        2004
+Mem:             927         403          25           4         535         523
+Swap:           2047          44        2003
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  27% /
 ActiveState=active
 ActiveEnterTimestamp=Tue 2026-12-08 15:02:23 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-08T15:07:06+00:00
+heartbeat: 2026-12-08T15:13:10+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 8446312 CLAUDE.md: ticker son fiyat gecikmesi ölçüldü (2-6 sn), YD sürüm 2 sunucuda
+kod: 3b022f8 YD+ düzeltme (önlem sürüm 2): likidite eşiği 20 milyon yerine hacimde ilk 60 coin (BingX'te 20 milyonu yalnız 9 büyük coin geçiyordu)
 oto guncelleme: active
 2026-12-08 14:22:14 guncellendi 830c5ce YD yükselen / düşen: BingX'te 24 saatte en çok yükselen 10 coine LONG, düşen 10 coine SHORT, maker limit  | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/durum.sh deploy/mt5.py tests/test_mt5.py tests/test_yd.py yd.py yokla.py
 2026-12-08 14:52:17 guncellendi b3ea702 YD hata düzeltmesi (sürüm 2): dolum ticker'ın gecikmeli son fiyatıyla değil, anlık defter ya da emirden s | yeniden baslatildi | degisen: deploy/durum.py tests/test_mt5.py tests/test_yd.py yd.py yokla.py
