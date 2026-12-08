@@ -1,7 +1,7 @@
-Tue Dec  8 04:07:01 AM UTC 2026
- 04:07:01 up 10 days,  6:13,  0 users,  load average: 0.23, 0.12, 0.10
+Tue Dec  8 05:07:02 AM UTC 2026
+ 05:07:02 up 10 days,  7:13,  0 users,  load average: 0.21, 0.11, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         338          23           4         590         588
+Mem:             927         350          13           4         587         576
 Swap:           2047          42        2005
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  27% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Mon 2026-12-07 19:37:37 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-08T04:06:53+00:00
+heartbeat: 2026-12-08T05:06:59+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 6ec584b yz uygula [skip ci]
+kod: df4c2a1 yz uygula [skip ci]
 oto guncelleme: active
 2026-12-07 14:06:47 guncellendi c6c15c8 Hafiza: risk uyarisi tekrar edilmez | yeniden baslatildi | degisen: tests/test_yz_hesap.py yz_hesap.py
 2026-12-07 18:57:28 git fetch hatasi: error: fetching ref refs/remotes/origin/main failed: incorrect old value provided
