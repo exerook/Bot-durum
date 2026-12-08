@@ -1,18 +1,18 @@
-Tue Dec  8 10:07:06 AM UTC 2026
- 10:07:06 up 10 days, 12:13,  0 users,  load average: 0.18, 0.13, 0.10
+Tue Dec  8 11:07:02 AM UTC 2026
+ 11:07:02 up 10 days, 13:13,  0 users,  load average: 0.14, 0.10, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         344          15           4         592         583
+Mem:             927         367          56           4         532         559
 Swap:           2047          42        2005
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  27% /
 ActiveState=active
-ActiveEnterTimestamp=Tue 2026-12-08 09:49:48 UTC
+ActiveEnterTimestamp=Tue 2026-12-08 11:00:16 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-08T10:06:46+00:00
+heartbeat: 2026-12-08T11:06:54+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 71a4a09 Panel boşaltıldı (kullanıcı isteği)
+kod: c8f71ae BingX yoklama aracı (altın kontratı, komisyon, saatler)
 oto guncelleme: active
-2026-12-08 08:09:30 guncellendi debfaf6 yz ders: kari geri verme [skip ci] | yeniden baslatildi | degisen: deploy/panel.py
-2026-12-08 09:09:40 git fetch hatasi: error: fetching ref refs/remotes/origin/main failed: incorrect old value provided
-2026-12-08 09:49:48 guncellendi 71a4a09 Panel boşaltıldı (kullanıcı isteği) | yeniden baslatildi | degisen: deploy/panel.py
+2026-12-08 10:19:59 guncellendi 8953ac6 Analiz: Binance long/short oranı + korku-açgözlülük endeksi | yeniden baslatildi | degisen: deploy/analiz.py deploy/panel.py tests/test_analiz.py
+2026-12-08 10:50:13 guncellendi cd5c6dd Demo bot: altın scalp (G) — trend + akış, bütün bakiye, komisyonu karşılayan kâr al | yeniden baslatildi | degisen: altin.py ayarlar.env bot.py deploy/durum.py sistem.py tests/test_altin.py
+2026-12-08 11:00:16 guncellendi c8f71ae BingX yoklama aracı (altın kontratı, komisyon, saatler) | yeniden baslatildi | degisen: yokla.py

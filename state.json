@@ -4,12 +4,13 @@
   "A": 498765,
   "B": 124741,
   "Y": 124750,
-  "R": 499075
+  "R": 499075,
+  "G": 29945466
  },
  "day": "2026-12-08",
  "trades_today": 3,
  "pct_today": -9.091,
- "last_scan": "2026-12-07T08:00:35+00:00",
+ "last_scan": "2026-12-08T11:06:09+00:00",
  "r3": {
   "w": 0.4,
   "w_day": "2026-11-25"
@@ -148,7 +149,7 @@
   "EVAA-USDT": 1796561536128
  },
  "giris_bek": {},
- "yz_okuma": 1796724364919,
+ "yz_okuma": 1796726976482,
  "yz_id": "202612080930",
  "yz_son": {
   "id": "202612080930",
@@ -158,5 +159,9 @@
   "sonuc": "stop 0.0795 -> 0.0862",
   "gerekce": "ZETA k\u00e2rda (0,0915, giri\u015f 0,0901); k\u00e2r\u0131 geri vermemek i\u00e7in stop 0,0795'ten bu saatin dibi 0,0866'n\u0131n alt\u0131na 0,0862'ye \u00e7ekildi, risk ~%12'den ~%4'e indi. Fiyat 0,0965'i (1R) ge\u00e7erse stop giri\u015fe; haber: Solana g\u00f6\u00e7\u00fc 9 Ara, \u00f6ncesinde \u00e7\u0131k\u0131lacak.",
   "zaman": "2026-12-08T09:30:38+00:00"
+ },
+ "g_sembol": {
+  "gun": 20795,
+  "s": "NCCOGOLD2USD-USDT"
  }
 }
