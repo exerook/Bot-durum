@@ -339,3 +339,7 @@ Dec 08 13:22:06 ubuntu-1gb-fsn1-1 python[361316]: 2026-12-08 13:22:06 ntfy bildi
 Dec 08 13:22:06 ubuntu-1gb-fsn1-1 python[361316]: 2026-12-08 13:22:06 ACILDI [P] INIT-USDT LONG | giris 0.16277 stop 0.151876 hedef yok, stop iz surer | 208874 adet, 7x, risk 2275.54 USDT (%4.92)
 Dec 08 13:22:06 ubuntu-1gb-fsn1-1 python[361316]: 2026-12-08 13:22:06 [P] piyasa analizi 2026-12-08T13:00:00+00:00: ac INIT-USDT LONG: stop %6.4, pozisyon kasanin 0.73 kati, 7x | acildi INIT-USDT LONG marj %10.4734 7x
 Dec 08 13:22:08 ubuntu-1gb-fsn1-1 python[361316]: 2026-12-08 13:22:08 SANAL COIN ACILDI #8 SHORT 5.398 ZECUSDT @ 745.03 | stop 749.16 hedef 740.00 | 14x teminat 287.26 | komisyon 2.01 | bakiye 300.42
+Dec 08 13:30:22 ubuntu-1gb-fsn1-1 python[361316]: 2026-12-08 13:30:22 SANAL COIN KAPANDI #8 ZECUSDT SHORT stop @ 749.31 | net -27.15 USDT | bakiye 275.28
+Dec 08 13:31:35 ubuntu-1gb-fsn1-1 python[361316]: 2026-12-08 13:31:35 SANAL COIN ACILDI #9 SHORT 7318.61 ZROUSDT @ 0.6431 | stop 0.6457 hedef 0.6397 | 18x teminat 261.49 | komisyon 2.35 | bakiye 272.93
+Dec 08 13:32:01 ubuntu-1gb-fsn1-1 python[361316]: 2026-12-08 13:32:01 icra INIT-USDT v1 stop: hedef 0.151876 -> dolum 0.15052 | kayma +89.3 bp
+Dec 08 13:32:01 ubuntu-1gb-fsn1-1 python[361316]: 2026-12-08 13:32:01 KAPANDI [P] INIT-USDT LONG | yaklasik -1.12R (-2558.71 USDT) | bugun %-31.22

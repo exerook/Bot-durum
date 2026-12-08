@@ -1,7 +1,7 @@
-Tue Dec  8 01:25:51 PM UTC 2026
- 13:25:51 up 10 days, 15:32,  0 users,  load average: 0.32, 0.18, 0.11
+Tue Dec  8 01:32:04 PM UTC 2026
+ 13:32:04 up 10 days, 15:38,  0 users,  load average: 0.08, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         361          51           4         540         566
+Mem:             927         365          49           4         541         561
 Swap:           2047          42        2005
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  27% /
@@ -9,7 +9,7 @@ ActiveState=active
 ActiveEnterTimestamp=Tue 2026-12-08 13:22:01 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-08T13:25:47+00:00
+heartbeat: 2026-12-08T13:32:01+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: 5952e2d Demo bot saatlik piyasa analizine göre (P): en güçlü uygun öneri, %5 risk, stop 2 x 1s ATR, yön değişince geçiş; panel ve durum raporu
 oto guncelleme: active
