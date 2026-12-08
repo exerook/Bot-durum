@@ -214,3 +214,14 @@ Dec 08 07:49:24 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piram
 Dec 08 07:49:24 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 1.148s CPU time over 10min 2.119s wall clock time, 67.6M memory peak.
 Dec 08 07:49:24 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 08 07:49:26 ubuntu-1gb-fsn1-1 python[342619]: 2026-12-08 07:49:26 Bot basladi | DEMO (VST) | bakiye 71000.10 USDT | risk/islem: Z %1.0 | YAPAY ZEKA: demo bot yapay zeka karti A'nin kararlarini uygular (coin, yon, marj, kaldirac, stop, hedef) | ayni anda en cok acik islem: Z 1
+Dec 08 08:09:29 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 08 08:09:30 ubuntu-1gb-fsn1-1 python[342619]: 2026-12-08 08:09:30 Bot durduruldu (guvenli kapanis)
+Dec 08 08:09:30 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 08 08:09:30 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 08 08:09:30 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 1.688s CPU time over 20min 5.733s wall clock time, 67.7M memory peak.
+Dec 08 08:09:30 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 08 08:09:32 ubuntu-1gb-fsn1-1 python[344075]: 2026-12-08 08:09:32 Bot basladi | DEMO (VST) | bakiye 71000.10 USDT | risk/islem: Z %1.0 | YAPAY ZEKA: demo bot yapay zeka karti A'nin kararlarini uygular (coin, yon, marj, kaldirac, stop, hedef) | ayni anda en cok acik islem: Z 1
+Dec 08 08:11:58 ubuntu-1gb-fsn1-1 python[344075]: 2026-12-08 08:11:58 [Z] yapay zeka karari 202612080811 bekle : bekleyen emir: ZETA-USDT LONG <= 0.079; NEAR-USDT LONG >= 2.998 (60 dk)
+Dec 08 08:30:56 ubuntu-1gb-fsn1-1 python[344075]: 2026-12-08 08:30:56 ntfy bildirimi gitti: Bot işlem açtı: ZETA LONG
+Dec 08 08:30:56 ubuntu-1gb-fsn1-1 python[344075]: 2026-12-08 08:30:56 ACILDI [Z] ZETA-USDT LONG | giris 0.08979 stop 0.0795 hedef 0.105 | 1.27162e+06 adet, 4x, risk 13084.97 USDT (%18.43)
+Dec 08 08:30:56 ubuntu-1gb-fsn1-1 python[344075]: 2026-12-08 08:30:56 [Z] yapay zeka karari 202612080830 ac ZETA-USDT: acildi ZETA-USDT LONG marj %40 4x
