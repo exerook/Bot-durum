@@ -1,18 +1,18 @@
-# Bot durumu — 2026-12-08 13:21 UTC
+# Bot durumu — 2026-12-08 13:25 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 46,215.71 USDT · kullanılabilir 46,215.71 USDT
-Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 46,215.71 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
-Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 24,234.48 USDT · 4 Aralık'tan beri -75,788.96 USDT
-Elle işlemlerin payı (bakiye - bot kasası): +21,981.23 USDT
+Bakiye (özsermaye): 46,138.25 USDT · kullanılabilir 41,341.51 USDT
+Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 46,138.25 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
+Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 24,157.01 USDT · 4 Aralık'tan beri -75,866.43 USDT
+Elle işlemlerin payı (bakiye - bot kasası): +21,981.24 USDT
 Botun işlemleri (net): XPL 12-04T23:00 +1,141; STRK 12-06T08:00 +13,801; STRK 12-06T10:00 +2,313; STRK 12-06T11:00 +6,140; EVAA 12-06T12:00 -26,741; NEAR 12-06T13:00 +217; STRK 12-06T20:00 -34,595; 1000PEPE 12-06T22:00 -120; 1000PEPE 12-07T08:00 -797; ZEC 12-07T20:11 -4,332; HYPE 12-08T01:10 -4,211; BLESS 12-08T04:10 -3,752; ZETA 12-08T08:30 -57; NCCOGOLD2USD 12-08T11:05 -2,416; NCCOGOLD2USD 12-08T11:06 -2,339; NCCOGOLD2USD 12-08T11:10 -2,236; NCCOGOLD2USD 12-08T11:25 -17,804
-Çalışan sistem: G (ALTIN SCALP) · NCCOGOLD2USD-USDT (komisyon taker %0.0500, en çok 500x) · işlem yokken her 5 sn: trend (15 dk + 1 saat) ve akış (son işlemler + 1 dk baskı) aynı yöndeyse · teminat kullanılabilir bakiyenin %95'i, kaldıraç stopta %10 gidecek kadar · stop 2 ATR (1 dk) · kâr al komisyon + 2 ATR · en çok 15 dk · tek işlem
-Son karar (13:21:56 UTC): BEKLE · BingX demo defterinde makas %0.21 (gerçek piyasada ~%0,001): bu makasla her scalp zararla başlar, demo hesapta işlem açılmaz (gerçek fiyatlı sanal hesap çalışıyor)
+Çalışan sistem: P (PİYASA ANALİZİ) · her saat panelin piyasa analizi (data/analiz.json): açık işlem yoksa puanı en yüksek (en az 2) coin, analizin yönünde, demo defterinde makas <= %0.5 · işlem başı kasanın %5'i risk · stop 2 x 1 saatlik ATR (%1-8) · pozisyon kasanın en çok 3 katı (BTC 5, ETH 4) · en çok 10x · analiz o coinde yön değiştirince kapanır · en çok 24 saat · tek işlem
+Son analiz kararı (2026-12-08T13:22:03+00:00): analiz 2026-12-08T13:00:00+00:00 · ac INIT-USDT LONG (puan +4.40) · stop %6.4, pozisyon kasanin 0.73 kati, 7x | acildi INIT-USDT LONG marj %10.4734 7x
 Sanal altın hesabı (gerçek fiyat): bakiye 365.71 USDT (başlangıç 400.00) · 1 işlem, 0 kârlı · açık: yok · son karar: BEKLE trend yok (15 dk ve 1 saat aynı yönde değil)
   denetim: bakiye zinciri DOĞRU · komisyon / net / brüt hesabı DOĞRU · toplam komisyon -18.61 · toplam brüt -16.61 · toplam fonlama 0.93
   son işlemler (no coin yön giriş->çıkış sebep | brüt komisyon net | işlemde en iyi / en kötü | süre):
   #1 NCCOGOLD2USD LONG 3788.17->3784.79 stop | -16.61 -18.61 -34.29 | +0.00 / +0.00 | 8.5 dk · 49x · bakiye 365.71
-Sanal 50 coin hesabı (gerçek fiyat): bakiye 302.43 USDT (başlangıç 400.00) · 7 işlem, 3 kârlı · açık: yok · liste 50 coin, trendde - · son karar: BEKLE zararlı işlemden sonra yeni 1 dakikalık mum bekleniyor
+Sanal 50 coin hesabı (gerçek fiyat): bakiye 300.42 USDT (başlangıç 400.00) · 7 işlem, 3 kârlı · açık: ZEC SHORT 5.398 @ 745.03 (stop 749.16, hedef 740.00, 14x) · liste 50 coin, trendde 1 · son karar: SHORT ZECUSDT: trend aşağı (15 dk + 1 saat), akış %-24, 1 dk baskı %-50
   denetim: bakiye zinciri DOĞRU · komisyon / net / brüt hesabı DOĞRU · toplam komisyon -44.75 · toplam brüt -52.82 · toplam fonlama 0.00
   son işlemler (no coin yön giriş->çıkış sebep | brüt komisyon net | işlemde en iyi / en kötü | süre):
   #1 AVAX LONG 5.810->5.792 stop | -28.24 -9.10 -37.34 | +3.14 / -26.67 | 5.2 dk · 24x · bakiye 362.66
@@ -31,14 +31,16 @@ Sanal 50 coin LİMİT emirli hesap (gerçek fiyat): bakiye 384.42 USDT (başlang
   #2 ALGO SHORT 0.10473->0.10419 hedef | +31.53 -2.43 +29.10 | +36.69 / -17.47 | 8.8 dk · 18x · bakiye 385.73
 Piyasa analizi (2026-12-08T13:00:00+00:00): isabet 1 saat sonra 90 öneri, yönü tutan %64, ortalama %+0.29 · en güçlü: INIT LONG +4.40, INJ SHORT -3.49, ZRO SHORT -3.18
 Son altın işlemi: NCCOGOLD2USD-USDT LONG 3794.72 -> 3780.62 · -14029.57 USDT (fiyat farkı)
+Bot işlemi (P): INIT-USDT LONG giriş 0.16277 · stop 0.151876 · hedef yok
 
 ## Borsadaki açık pozisyonlar
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
+| INIT-USDT | LONG | 208873.94 | 0.16277 | 0.16249 | -60.47 | P |
 
-Toplam anlık K/Z: +0.00 USDT
+Toplam anlık K/Z: -60.47 USDT
 
 ## Açık emirler (özet)
 
-Açık emir yok
+- INIT-USDT LONG: stop 0.15188

@@ -1,18 +1,18 @@
-Tue Dec  8 01:21:59 PM UTC 2026
- 13:21:59 up 10 days, 15:28,  0 users,  load average: 0.38, 0.15, 0.11
+Tue Dec  8 01:25:51 PM UTC 2026
+ 13:25:51 up 10 days, 15:32,  0 users,  load average: 0.32, 0.18, 0.11
                total        used        free      shared  buff/cache   available
-Mem:             927         393          23           4         539         533
+Mem:             927         361          51           4         540         566
 Swap:           2047          42        2005
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  27% /
 ActiveState=active
-ActiveEnterTimestamp=Tue 2026-12-08 13:11:55 UTC
+ActiveEnterTimestamp=Tue 2026-12-08 13:22:01 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-08T13:21:56+00:00
+heartbeat: 2026-12-08T13:25:47+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 59513df Durum raporuna saatlik piyasa analizinin isabeti (1 / 4 / 24 saat) ve en güçlü üç öneri
+kod: 5952e2d Demo bot saatlik piyasa analizine göre (P): en güçlü uygun öneri, %5 risk, stop 2 x 1s ATR, yön değişince geçiş; panel ve durum raporu
 oto guncelleme: active
-2026-12-08 12:41:48 guncellendi 80659eb Yoklama: 50 coinde gerçek ve demo (VST) defter karşılaştırması (makas, orta fiyat farkı, derinlik) | yeniden baslatildi | degisen: notify.py yokla.py
 2026-12-08 13:01:55 guncellendi 81304be Limit emirli sanal hesaplar (altın + 50 coin): giriş ve kâr al maker %0,02, stop piyasa; panelde bekleyen emi | yeniden baslatildi | degisen: altin_sanal.py ayarlar.env bot.py deploy/durum.py deploy/durum.sh deploy/mt5.py tests/test_coin_sanal.py
 2026-12-08 13:11:56 guncellendi 59513df Durum raporuna saatlik piyasa analizinin isabeti (1 / 4 / 24 saat) ve en güçlü üç öneri | yeniden baslatildi | degisen: deploy/durum.py
+2026-12-08 13:22:01 guncellendi 5952e2d Demo bot saatlik piyasa analizine göre (P): en güçlü uygun öneri, %5 risk, stop 2 x 1s ATR, yön değişinc | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_analiz_bot.py
