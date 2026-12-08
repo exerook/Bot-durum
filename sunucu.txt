@@ -1,7 +1,7 @@
-Tue Dec  8 08:41:09 PM UTC 2026
- 20:41:09 up 10 days, 22:47,  0 users,  load average: 0.20, 0.15, 0.14
+Tue Dec  8 08:47:30 PM UTC 2026
+ 20:47:30 up 10 days, 22:54,  0 users,  load average: 0.12, 0.13, 0.13
                total        used        free      shared  buff/cache   available
-Mem:             927         331          74           4         546         596
+Mem:             927         336          69           4         547         591
 Swap:           2047          68        1979
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  28% /
@@ -9,7 +9,7 @@ ActiveState=active
 ActiveEnterTimestamp=Tue 2026-12-08 20:37:15 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-08T20:41:05+00:00
+heartbeat: 2026-12-08T20:47:25+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: d053c42 YD+: kendiliğinden zarar sınırı (Varlık <= max(396, tepe - 4) -> hesap durur)
 oto guncelleme: active

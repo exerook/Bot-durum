@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-08 20:41 UTC
+# Bot durumu — 2026-12-08 20:47 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 43,623.03 USDT · kullanılabilir 43,623.03 USDT
@@ -8,11 +8,11 @@ Elle işlemlerin payı (bakiye - bot kasası): +21,981.23 USDT
 Botun işlemleri (net): XPL 12-04T23:00 +1,141; STRK 12-06T08:00 +13,801; STRK 12-06T10:00 +2,313; STRK 12-06T11:00 +6,140; EVAA 12-06T12:00 -26,741; NEAR 12-06T13:00 +217; STRK 12-06T20:00 -34,595; 1000PEPE 12-06T22:00 -120; 1000PEPE 12-07T08:00 -797; ZEC 12-07T20:11 -4,332; HYPE 12-08T01:10 -4,211; BLESS 12-08T04:10 -3,752; ZETA 12-08T08:30 -57; NCCOGOLD2USD 12-08T11:05 -2,416; NCCOGOLD2USD 12-08T11:06 -2,339; NCCOGOLD2USD 12-08T11:10 -2,236; NCCOGOLD2USD 12-08T11:25 -17,804; INIT 12-08T13:22 -2,593
 Demo bot: işlem açmıyor (8 Aralık 22:45: yalnız YD+ [yükselen / düşen + önlem] gerçek fiyatlı sanal hesapta ölçülüyor; YD ve R4 durduruldu)
 
-YD+ (yükselen / düşen + önlem, gerçek fiyatlı sanal hesap): bakiye 399.10 USDT (başlangıç 400.00) · VARLIK 398.92 (-1.08; açık 1 işlemin anlık K/Z -0.18) · 8 işlem kapandı, 2 kârlı (kâr al 2, zarar kes 1, süre 5, tasfiye 0) · kapananların neti -0.90 · komisyon -0.19 · fonlama 0.00 · en büyük Varlık düşüşü %0.31 · kazanma %25.0 (başa baş için gereken %50.7) · kâr faktörü 0.324 · ort. zarar / ort. kâr 1.03 · yön yasağı:  · kasa freni 0 kez · limit emir: 11 kuruldu, 9 doldu, 2 iptal · fiyat: ticker · dolum kanıtı: 11 defter, 0 gerçek işlem (işlem listesi 135 okuma, 0 hata) · ölçüm sürüyor (8/100 işlem, 0.4 saat)
+YD+ (yükselen / düşen + önlem, gerçek fiyatlı sanal hesap): bakiye 398.98 USDT (başlangıç 400.00) · VARLIK 398.94 (-1.06; açık 1 işlemin anlık K/Z -0.04) · 9 işlem kapandı, 2 kârlı (kâr al 2, zarar kes 1, süre 6, tasfiye 0) · kapananların neti -1.01 · komisyon -0.21 · fonlama 0.00 · en büyük Varlık düşüşü %0.31 · kazanma %22.2 (başa baş için gereken %48.9) · kâr faktörü 0.298 · ort. zarar / ort. kâr 0.96 · yön yasağı: LONG (BTC 5 dk'da %-0.37) · kasa freni 0 kez · limit emir: 12 kuruldu, 10 doldu, 2 iptal · fiyat: ticker · dolum kanıtı: 12 defter, 0 gerçek işlem (işlem listesi 139 okuma, 0 hata) · ölçüm sürüyor (9/100 işlem, 0.5 saat)
   denetim: bakiye zinciri DOĞRU · komisyon / brüt / net DOĞRU · kâr al neti >= işlemin hedefi DOĞRU
-  liste: yükselen AKE +11.3%, EVAA +10.2%, AAVE +6.6%, ZEC +5.2% | düşen BB -15.8%, BTW -14.2%, ALGO -12.2%, BLESS -10.8%, ZETA -5.5%, STRK -5.0%
-  son durum: 23:40 listesi: 4 yükselen (LONG), 6 düşen (SHORT) · açık 1 işlem, bekleyen 0 limit emir · bugün 8 işlem kapandı (2 kârlı) · BB SHORT: 36 dk yasak (zarar sonrası); BTW SHORT: aleyhe fonlama günde %0.44; AKE LONG: makas geniş (%0.165 > %0.05)
-  açık #9: ALGO SHORT 386.2 @ 0.09831 · şimdi 0.09877 (-0.18) · kâr al 0.09787 · zarar kes 0.0991948 · fonlama +0.000 · 6 dk
+  liste: yükselen EVAA +11.1%, AKE +10.3%, AAVE +5.9% | düşen BB -15.1%, ALGO -12.0%, BTW -11.3%, BLESS -8.1%
+  son durum: 23:47 listesi: 3 yükselen (LONG), 4 düşen (SHORT) · açık 1 işlem, bekleyen 0 limit emir · bugün 9 işlem kapandı (2 kârlı) · BB SHORT: 29 dk yasak (zarar sonrası); ALGO SHORT: 45 dk yasak (zarar sonrası); BTW SHORT: aleyhe fonlama günde %0.44
+  açık #10: BLESS SHORT 2280.1 @ 0.016628 · şimdi 0.016647 (-0.04) · kâr al 0.016526 · zarar kes 0.0168167 · fonlama +0.000 · 1 dk
   #1 PIEVERSE LONG 4.2587->4.2181 zarar kes | brüt -0.362 kom -0.026 fon +0.000 net -0.389 | emirden dolum 8.459 sn | 3 dk
   #2 STRK SHORT 0.04941->0.04912 kâr al | brüt +0.223 kom -0.015 fon +0.000 net +0.208 | emirden dolum 9.217 sn | 7 dk
   #5 BLESS SHORT 0.016822->0.016717 kâr al | brüt +0.237 kom -0.015 fon +0.000 net +0.222 | emirden dolum 2.234 sn | 6 dk
@@ -21,6 +21,7 @@ YD+ (yükselen / düşen + önlem, gerçek fiyatlı sanal hesap): bakiye 399.10 
   #6 STRK SHORT 0.04926->0.04949 süre (12 dk) | brüt -0.177 kom -0.027 fon +0.000 net -0.204 | emirden dolum 10.166 sn | 12 dk
   #7 ZEC LONG 768.58->764.79 süre (12 dk) | brüt -0.186 kom -0.026 fon +0.000 net -0.212 | emirden dolum 19.93 sn | 12 dk
   #8 H LONG 0.004839->0.00481 süre (12 dk) | brüt -0.228 kom -0.026 fon +0.000 net -0.254 | emirden dolum 5.291 sn | 12 dk
+  #9 ALGO SHORT 0.09831->0.09854 süre (12 dk) | brüt -0.089 kom -0.027 fon +0.000 net -0.115 | emirden dolum 13.027 sn | 12 dk
 
 ## Borsadaki açık pozisyonlar
 
