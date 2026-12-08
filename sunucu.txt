@@ -1,7 +1,7 @@
-Tue Dec  8 02:56:10 PM UTC 2026
- 14:56:10 up 10 days, 17:02,  0 users,  load average: 0.24, 0.15, 0.13
+Tue Dec  8 03:02:18 PM UTC 2026
+ 15:02:18 up 10 days, 17:08,  0 users,  load average: 0.34, 0.21, 0.15
                total        used        free      shared  buff/cache   available
-Mem:             927         366          40           4         546         561
+Mem:             927         380          29           4         546         546
 Swap:           2047          43        2004
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  27% /
@@ -9,7 +9,7 @@ ActiveState=active
 ActiveEnterTimestamp=Tue 2026-12-08 14:52:17 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-08T14:56:09+00:00
+heartbeat: 2026-12-08T15:02:13+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: b3ea702 YD hata düzeltmesi (sürüm 2): dolum ticker'ın gecikmeli son fiyatıyla değil, anlık defter ya da emirden sonraki zaman damgalı gerçek işlemle; hesap 400'den yeniden
 oto guncelleme: active
