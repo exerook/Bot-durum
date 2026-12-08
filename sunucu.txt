@@ -1,7 +1,7 @@
-Tue Dec  8 04:38:22 PM UTC 2026
- 16:38:22 up 10 days, 18:45,  0 users,  load average: 0.25, 0.25, 0.21
+Tue Dec  8 04:44:30 PM UTC 2026
+ 16:44:30 up 10 days, 18:51,  0 users,  load average: 0.16, 0.19, 0.18
                total        used        free      shared  buff/cache   available
-Mem:             927         340          45           4         567         587
+Mem:             927         368          15           4         568         559
 Swap:           2047          68        1979
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  28% /
@@ -9,7 +9,7 @@ ActiveState=active
 ActiveEnterTimestamp=Tue 2026-12-08 16:34:28 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-08T16:38:19+00:00
+heartbeat: 2026-12-08T16:44:29+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: e64e6ff YD+ (önlem sürüm 3): 24 saatte %25'ten fazla yükselmiş / düşmüş coin listeye girmez (ilk saatlerin zararlarının hepsi uçmuş coinlere LONG'du)
 oto guncelleme: active
