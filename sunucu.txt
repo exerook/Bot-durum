@@ -1,7 +1,7 @@
-Tue Dec  8 02:25:54 PM UTC 2026
- 14:25:54 up 10 days, 16:32,  0 users,  load average: 0.22, 0.22, 0.15
+Tue Dec  8 02:32:14 PM UTC 2026
+ 14:32:14 up 10 days, 16:38,  0 users,  load average: 0.12, 0.18, 0.17
                total        used        free      shared  buff/cache   available
-Mem:             927         361          48           4         542         565
+Mem:             927         377          35           4         543         549
 Swap:           2047          43        2004
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  27% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Tue 2026-12-08 14:22:14 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-08T14:25:54+00:00
+heartbeat: 2026-12-08T14:32:14+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 830c5ce YD yükselen / düşen: BingX'te 24 saatte en çok yükselen 10 coine LONG, düşen 10 coine SHORT, maker limit emir, yalnız kârla kapanış (net %0,5); R4'ün yanında gerçek fiyatlı sanal hesap, panel ve durum raporu
+kod: fcb44e1 CLAUDE.md: YD sunucuda doğrulandı (ticker alış / satış, ilk kâr al işlemleri, denetim)
 oto guncelleme: active
 2026-12-08 13:22:01 guncellendi 5952e2d Demo bot saatlik piyasa analizine göre (P): en güçlü uygun öneri, %5 risk, stop 2 x 1s ATR, yön değişinc | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_analiz_bot.py
 2026-12-08 13:52:09 guncellendi 7441cfe R4 seçici trend ve kâr koruma (öbür yapay zekânın önerisi): gerçek fiyatlı sanal hesap; eski sanal hesa | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/durum.sh deploy/mt5.py r4.py tests/test_r4.py
