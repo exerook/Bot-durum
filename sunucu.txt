@@ -1,18 +1,18 @@
-Tue Dec  8 01:01:53 PM UTC 2026
- 13:01:53 up 10 days, 15:08,  0 users,  load average: 0.13, 0.16, 0.11
+Tue Dec  8 01:05:51 PM UTC 2026
+ 13:05:51 up 10 days, 15:12,  0 users,  load average: 0.20, 0.18, 0.12
                total        used        free      shared  buff/cache   available
-Mem:             927         352          35           4         569         575
+Mem:             927         366          29           4         556         560
 Swap:           2047          42        2005
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  27% /
 ActiveState=active
-ActiveEnterTimestamp=Tue 2026-12-08 12:41:48 UTC
+ActiveEnterTimestamp=Tue 2026-12-08 13:01:55 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-08T13:01:52+00:00
+heartbeat: 2026-12-08T13:05:49+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: 81304be Limit emirli sanal hesaplar (altın + 50 coin): giriş ve kâr al maker %0,02, stop piyasa; panelde bekleyen emir; denetimde işlem başı komisyon oranı
 oto guncelleme: active
-2026-12-08 12:11:29 guncellendi 17c48e0 Sürekli denetim: 10 dk'da bir durum, sanal hesapta otomatik komisyon / net / bakiye zinciri kontrolü, işlem i | yeniden baslatildi | degisen: altin_sanal.py ayarlar.env deploy/durum.py deploy/mt5.py deploy/oto_guncelle.sh tests/test_altin_sanal.py
 2026-12-08 12:21:32 guncellendi a986abc 50 coin sanal hesap: G kuralları 24s hacmi en büyük 50 coinde, gerçek defter / fiyatla, ayrı 400 USDT; pane | yeniden baslatildi | degisen: altin_sanal.py ayarlar.env bot.py deploy/durum.py deploy/durum.sh deploy/mt5.py tests/test_coin_sanal.py
 2026-12-08 12:41:48 guncellendi 80659eb Yoklama: 50 coinde gerçek ve demo (VST) defter karşılaştırması (makas, orta fiyat farkı, derinlik) | yeniden baslatildi | degisen: notify.py yokla.py
+2026-12-08 13:01:55 guncellendi 81304be Limit emirli sanal hesaplar (altın + 50 coin): giriş ve kâr al maker %0,02, stop piyasa; panelde bekleyen emi | yeniden baslatildi | degisen: altin_sanal.py ayarlar.env bot.py deploy/durum.py deploy/durum.sh deploy/mt5.py tests/test_coin_sanal.py

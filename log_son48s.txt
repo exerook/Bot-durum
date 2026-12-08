@@ -290,3 +290,17 @@ Dec 08 12:41:50 ubuntu-1gb-fsn1-1 python[358565]: 2026-12-08 12:41:50 Sanal coin
 Dec 08 12:41:50 ubuntu-1gb-fsn1-1 python[358565]: 2026-12-08 12:41:50 Sanal altin hesabi basladi: bakiye 365.71 USDT (baslangic 400.00), komisyon %0.05, gercek defter
 Dec 08 12:56:24 ubuntu-1gb-fsn1-1 python[358565]: 2026-12-08 12:56:24 SANAL COIN KAPANDI #3 ALGOUSDT SHORT hedef @ 0.10535 | net +2.28 USDT | bakiye 329.83
 Dec 08 12:57:14 ubuntu-1gb-fsn1-1 python[358565]: 2026-12-08 12:57:14 SANAL COIN ACILDI #4 SHORT 23048.6 ALGOUSDT @ 0.10537 | stop 0.10570 hedef 0.10491 | 23x teminat 105.59 | komisyon 1.21 | bakiye 328.62
+Dec 08 13:01:54 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 08 13:01:55 ubuntu-1gb-fsn1-1 python[358565]: 2026-12-08 13:01:55 Bot durduruldu (guvenli kapanis)
+Dec 08 13:01:55 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 08 13:01:55 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 08 13:01:55 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 14.019s CPU time over 20min 6.953s wall clock time, 77.4M memory peak.
+Dec 08 13:01:55 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 08 13:01:57 ubuntu-1gb-fsn1-1 python[359808]: 2026-12-08 13:01:57 Bot basladi | DEMO (VST) | bakiye 46215.71 USDT | risk/islem: G %1.0 | ALTIN SCALP: her 5.0 sn trend (15dk+1s) + akis ayni yondeyse teminat kullanilabilir bakiyenin %95'i, kaldirac stopta %10 gidecek kadar; stop 2 ATR(1dk), kar al komisyon + 2 ATR, en cok 15 dk | ayni anda en cok acik islem: G 1
+Dec 08 13:01:57 ubuntu-1gb-fsn1-1 python[359808]: 2026-12-08 13:01:57 Sanal coin limit hesabi basladi: bakiye 400.00 USDT (baslangic 400.00), komisyon %0.05, gercek defter
+Dec 08 13:01:57 ubuntu-1gb-fsn1-1 python[359808]: 2026-12-08 13:01:57 Sanal coin hesabi basladi: bakiye 328.62 USDT (baslangic 400.00), komisyon %0.05, gercek defter
+Dec 08 13:01:57 ubuntu-1gb-fsn1-1 python[359808]: 2026-12-08 13:01:57 Sanal altin hesabi basladi: bakiye 365.71 USDT (baslangic 400.00), komisyon %0.05, gercek defter
+Dec 08 13:01:57 ubuntu-1gb-fsn1-1 python[359808]: 2026-12-08 13:01:57 Sanal altin limit hesabi basladi: bakiye 400.00 USDT (baslangic 400.00), komisyon %0.05, gercek defter
+Dec 08 13:02:22 ubuntu-1gb-fsn1-1 python[359808]: 2026-12-08 13:02:22 SANAL COIN LIMIT ACILDI #1 LONG 64.6 AAVEUSDT @ 94.08 | stop 93.58 hedef 94.64 | 16x teminat 379.85 | komisyon 1.22 | bakiye 398.78
+Dec 08 13:03:49 ubuntu-1gb-fsn1-1 python[359808]: 2026-12-08 13:03:49 SANAL COIN KAPANDI #4 ALGOUSDT SHORT hedef @ 0.10491 | net +8.29 USDT | bakiye 338.12
+Dec 08 13:04:06 ubuntu-1gb-fsn1-1 python[359808]: 2026-12-08 13:04:06 SANAL COIN ACILDI #5 LONG 1338 AVAXUSDT @ 5.759 | stop 5.743 hedef 5.782 | 24x teminat 321.06 | komisyon 3.85 | bakiye 334.27
