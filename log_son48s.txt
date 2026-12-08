@@ -1,6 +1,3 @@
-Dec 06 22:00:30 ubuntu-1gb-fsn1-1 python[280236]: 2026-12-06 22:00:30 R radar: 1000PEPE-USDT 24 saatte %+16.6 -> LONG (stop %10)
-Dec 06 22:00:33 ubuntu-1gb-fsn1-1 python[280236]: 2026-12-06 22:00:33 ntfy bildirimi gitti: Bot işlem açtı: 1000PEPE LONG
-Dec 06 22:00:33 ubuntu-1gb-fsn1-1 python[280236]: 2026-12-06 22:00:33 ACILDI [R] 1000PEPE-USDT LONG | giris 0.0035392 stop 0.00318528 hedef 0.00378586 | 6.63921e+07 adet, 3x, risk 23497.50 USDT (%28.87)
 Dec 06 23:00:21 ubuntu-1gb-fsn1-1 python[280236]: 2026-12-06 23:00:21 1000PEPE-USDT: roket: iz suren stop, stop -> 0.00324874
 Dec 07 00:00:09 ubuntu-1gb-fsn1-1 python[280236]: 2026-12-07 00:00:09 1000PEPE-USDT: roket: iz suren stop, stop -> 0.00326414
 Dec 07 01:00:18 ubuntu-1gb-fsn1-1 python[280236]: 2026-12-07 01:00:18 1000PEPE-USDT: roket: iz suren stop, stop -> 0.00328274
@@ -423,3 +420,4 @@ Dec 08 21:27:51 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 23.345s
 Dec 08 21:27:51 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 08 21:27:53 ubuntu-1gb-fsn1-1 python[391817]: 2026-12-08 21:27:53 Bot basladi | DEMO (VST) | bakiye 43623.03 USDT | risk/islem:  | ayni anda en cok acik islem:
 Dec 08 21:27:53 ubuntu-1gb-fsn1-1 python[391817]: 2026-12-08 21:27:53 YD+ (yukselen / dusen + onlem) sanal hesabi basladi: bakiye 399.30 USDT (baslangic 400.00), gercek fiyat
+Dec 08 22:00:01 ubuntu-1gb-fsn1-1 python[391817]: 2026-12-08 22:00:01 YD+ saat 00:00: 6 işlem kapandı (net -0.357 USDT, tasfiye 0) · açık 0 (anlık +0.00) · bakiye 398.85 · varlık 398.85
