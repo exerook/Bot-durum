@@ -1,18 +1,18 @@
-Tue Dec  8 12:21:32 PM UTC 2026
- 12:21:32 up 10 days, 14:28,  0 users,  load average: 0.07, 0.12, 0.09
+Tue Dec  8 12:24:48 PM UTC 2026
+ 12:24:48 up 10 days, 14:31,  0 users,  load average: 0.08, 0.12, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         372          28           4         563         554
+Mem:             927         368          31           4         564         558
 Swap:           2047          42        2005
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  27% /
 ActiveState=active
-ActiveEnterTimestamp=Tue 2026-12-08 12:11:29 UTC
+ActiveEnterTimestamp=Tue 2026-12-08 12:21:32 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-08T12:21:29+00:00
+heartbeat: 2026-12-08T12:24:43+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 17c48e0 Sürekli denetim: 10 dk'da bir durum, sanal hesapta otomatik komisyon / net / bakiye zinciri kontrolü, işlem içi en iyi / en kötü
+kod: a986abc 50 coin sanal hesap: G kuralları 24s hacmi en büyük 50 coinde, gerçek defter / fiyatla, ayrı 400 USDT; panelde Altın | 50 coin | BingX demo
 oto guncelleme: active
-2026-12-08 11:41:13 guncellendi 097839f Altın: gerçek fiyatlı sanal hesap (demo defterinde makas %0,29), demo'da makas süzgeci, panelde hesap seçim | yeniden baslatildi | degisen: altin_sanal.py ayarlar.env bot.py deploy/durum.py deploy/durum.sh deploy/mt5.py sistem.py tests/test_altin.py tests/test_altin_sanal.py tests/test_mt5.py
 2026-12-08 11:51:14 guncellendi 5128afe Notlar: demo altın kaybı ve düzeltmeler | yeniden baslatildi | degisen: altin.py altin_sanal.py bot.py tests/test_altin.py tests/test_altin_sanal.py
 2026-12-08 12:11:29 guncellendi 17c48e0 Sürekli denetim: 10 dk'da bir durum, sanal hesapta otomatik komisyon / net / bakiye zinciri kontrolü, işlem i | yeniden baslatildi | degisen: altin_sanal.py ayarlar.env deploy/durum.py deploy/mt5.py deploy/oto_guncelle.sh tests/test_altin_sanal.py
+2026-12-08 12:21:32 guncellendi a986abc 50 coin sanal hesap: G kuralları 24s hacmi en büyük 50 coinde, gerçek defter / fiyatla, ayrı 400 USDT; pane | yeniden baslatildi | degisen: altin_sanal.py ayarlar.env bot.py deploy/durum.py deploy/durum.sh deploy/mt5.py tests/test_coin_sanal.py
