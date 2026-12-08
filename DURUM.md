@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-08 12:24 UTC
+# Bot durumu — 2026-12-08 12:31 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 46,215.71 USDT · kullanılabilir 46,215.71 USDT
@@ -7,13 +7,15 @@ Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 24,234.48
 Elle işlemlerin payı (bakiye - bot kasası): +21,981.23 USDT
 Botun işlemleri (net): XPL 12-04T23:00 +1,141; STRK 12-06T08:00 +13,801; STRK 12-06T10:00 +2,313; STRK 12-06T11:00 +6,140; EVAA 12-06T12:00 -26,741; NEAR 12-06T13:00 +217; STRK 12-06T20:00 -34,595; 1000PEPE 12-06T22:00 -120; 1000PEPE 12-07T08:00 -797; ZEC 12-07T20:11 -4,332; HYPE 12-08T01:10 -4,211; BLESS 12-08T04:10 -3,752; ZETA 12-08T08:30 -57; NCCOGOLD2USD 12-08T11:05 -2,416; NCCOGOLD2USD 12-08T11:06 -2,339; NCCOGOLD2USD 12-08T11:10 -2,236; NCCOGOLD2USD 12-08T11:25 -17,804
 Çalışan sistem: G (ALTIN SCALP) · NCCOGOLD2USD-USDT (komisyon taker %0.0500, en çok 500x) · işlem yokken her 5 sn: trend (15 dk + 1 saat) ve akış (son işlemler + 1 dk baskı) aynı yöndeyse · teminat kullanılabilir bakiyenin %95'i, kaldıraç stopta %10 gidecek kadar · stop 2 ATR (1 dk) · kâr al komisyon + 2 ATR · en çok 15 dk · tek işlem
-Son karar (12:24:43 UTC): BEKLE · BingX demo defterinde makas %0.27 (gerçek piyasada ~%0,001): bu makasla her scalp zararla başlar, demo hesapta işlem açılmaz (gerçek fiyatlı sanal hesap çalışıyor)
+Son karar (12:31:38 UTC): BEKLE · BingX demo defterinde makas %0.28 (gerçek piyasada ~%0,001): bu makasla her scalp zararla başlar, demo hesapta işlem açılmaz (gerçek fiyatlı sanal hesap çalışıyor)
 Sanal altın hesabı (gerçek fiyat): bakiye 365.71 USDT (başlangıç 400.00) · 1 işlem, 0 kârlı · açık: yok · son karar: BEKLE trend yok (15 dk ve 1 saat aynı yönde değil)
   denetim: bakiye zinciri DOĞRU · komisyon / net / brüt hesabı DOĞRU · toplam komisyon -18.61 · toplam brüt -16.61 · toplam fonlama 0.93
   son işlemler (no coin yön giriş->çıkış sebep | brüt komisyon net | işlemde en iyi / en kötü | süre):
   #1 NCCOGOLD2USD LONG 3788.17->3784.79 stop | -16.61 -18.61 -34.29 | +0.00 / +0.00 | 8.5 dk · 49x · bakiye 365.71
-Sanal 50 coin hesabı (gerçek fiyat): bakiye 395.44 USDT (başlangıç 400.00) · 0 işlem, 0 kârlı · açık: AVAX LONG 1569 @ 5.810 (stop 5.793, hedef 5.834, 24x) · liste 50 coin, trendde 12 · son karar: LONG AVAXUSDT: trend yukarı (15 dk + 1 saat), akış %+34, 1 dk baskı %+26
-  denetim: bakiye zinciri DOĞRU · komisyon / net / brüt hesabı DOĞRU · toplam komisyon 0.00 · toplam brüt 0.00 · toplam fonlama 0.00
+Sanal 50 coin hesabı (gerçek fiyat): bakiye 358.52 USDT (başlangıç 400.00) · 1 işlem, 0 kârlı · açık: DOGE LONG 167787 @ 0.04928 (stop 0.04914, hedef 0.04948, 24x) · liste 50 coin, trendde 26 · son karar: LONG DOGEUSDT: trend yukarı (15 dk + 1 saat), akış %+31, 1 dk baskı %+60
+  denetim: bakiye zinciri DOĞRU · komisyon / net / brüt hesabı DOĞRU · toplam komisyon -9.10 · toplam brüt -28.24 · toplam fonlama 0.00
+  son işlemler (no coin yön giriş->çıkış sebep | brüt komisyon net | işlemde en iyi / en kötü | süre):
+  #1 AVAX LONG 5.810->5.792 stop | -28.24 -9.10 -37.34 | +3.14 / -26.67 | 5.2 dk · 24x · bakiye 362.66
 Son altın işlemi: NCCOGOLD2USD-USDT LONG 3794.72 -> 3780.62 · -14029.57 USDT (fiyat farkı)
 
 ## Borsadaki açık pozisyonlar
