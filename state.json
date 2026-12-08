@@ -5,12 +5,12 @@
   "B": 124741,
   "Y": 124750,
   "R": 499075,
-  "G": 29945466
+  "G": 29945470
  },
  "day": "2026-12-08",
  "trades_today": 3,
  "pct_today": -9.091,
- "last_scan": "2026-12-08T11:06:09+00:00",
+ "last_scan": "2026-12-08T11:23:39+00:00",
  "r3": {
   "w": 0.4,
   "w_day": "2026-11-25"
@@ -163,5 +163,43 @@
  "g_sembol": {
   "gun": 20795,
   "s": "NCCOGOLD2USD-USDT"
- }
+ },
+ "g_tarama": 1796729019489,
+ "g_seans": {
+  "s": "NCCOGOLD2USD-USDT",
+  "t": 1796728826969,
+  "veri": [
+   {
+    "symbol": "NCCOGOLD2USD-USDT",
+    "contractType": "nonCryptoCommodity",
+    "marketStatus": "open",
+    "timeZone": "UTC+08:00",
+    "updateTime": 1792124138000,
+    "sessions": [
+     {
+      "startTime": 1796659200000,
+      "endTime": 1797264000000,
+      "type": "REGULAR"
+     }
+    ]
+   }
+  ]
+ },
+ "g_durum": {
+  "t": 1796729019489,
+  "karar": "BEKLE",
+  "sebep": "son 5 dakikan\u0131n bask\u0131s\u0131 ters (%-26)",
+  "sembol": "NCCOGOLD2USD-USDT",
+  "seans": "piyasa a\u00e7\u0131k, kapan\u0131\u015fa 8916 dk",
+  "trend": 1,
+  "akis": 0.358,
+  "baski": -0.258,
+  "atr": 1.453571428571422,
+  "fiyat": 3789.26,
+  "stop": 3.0314080000000003,
+  "hedef": 7.454254857142844,
+  "masraf": 0.0012000000000000001
+ },
+ "g_hata_ms": 1796728481023,
+ "g_hata": "BingX 101487: Exceeds the maximum open amount for market orders. Please lower the leverage or use a limit order."
 }

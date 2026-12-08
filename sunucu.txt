@@ -1,18 +1,18 @@
-Tue Dec  8 11:07:02 AM UTC 2026
- 11:07:02 up 10 days, 13:13,  0 users,  load average: 0.14, 0.10, 0.09
+Tue Dec  8 11:23:45 AM UTC 2026
+ 11:23:45 up 10 days, 13:30,  0 users,  load average: 0.08, 0.12, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         367          56           4         532         559
+Mem:             927         337          61           4         557         590
 Swap:           2047          42        2005
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  27% /
 ActiveState=active
-ActiveEnterTimestamp=Tue 2026-12-08 11:00:16 UTC
+ActiveEnterTimestamp=Tue 2026-12-08 11:20:29 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-08T11:06:54+00:00
+heartbeat: 2026-12-08T11:23:40+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: c8f71ae BingX yoklama aracı (altın kontratı, komisyon, saatler)
+kod: ed31b15 Altın: IOC limit giriş (en çok %0,03 kayma, defter derinliği kadar), stop reddinde işaret fiyatından; yoklamaya defter derinliği
 oto guncelleme: active
-2026-12-08 10:19:59 guncellendi 8953ac6 Analiz: Binance long/short oranı + korku-açgözlülük endeksi | yeniden baslatildi | degisen: deploy/analiz.py deploy/panel.py tests/test_analiz.py
-2026-12-08 10:50:13 guncellendi cd5c6dd Demo bot: altın scalp (G) — trend + akış, bütün bakiye, komisyonu karşılayan kâr al | yeniden baslatildi | degisen: altin.py ayarlar.env bot.py deploy/durum.py sistem.py tests/test_altin.py
 2026-12-08 11:00:16 guncellendi c8f71ae BingX yoklama aracı (altın kontratı, komisyon, saatler) | yeniden baslatildi | degisen: yokla.py
+2026-12-08 11:10:24 guncellendi 8ec6401 Altın scalp: en düşük komisyonlu kontrat, işlem takvimi, 5 sn tarama, risk kaldıracı, borsa reddinde kald | yeniden baslatildi | degisen: altin.py ayarlar.env bingx.py bot.py deploy/durum.py deploy/durum.sh deploy/oto_guncelle.sh sistem.py tests/test_altin.py yokla.py
+2026-12-08 11:20:29 guncellendi ed31b15 Altın: IOC limit giriş (en çok %0,03 kayma, defter derinliği kadar), stop reddinde işaret fiyatından; yokl | yeniden baslatildi | degisen: altin.py bingx.py bot.py deploy/analiz.py deploy/mt5.py deploy/panel.py tests/test_altin.py tests/test_analiz.py tests/test_mt5.py yokla.py
