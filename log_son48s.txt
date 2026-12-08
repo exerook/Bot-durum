@@ -1,7 +1,3 @@
-Dec 06 11:31:08 ubuntu-1gb-fsn1-1 python[260427]: 2026-12-06 11:31:08 [R] STRK-USDT: hedefte yarisi kapandi (+0.11R cepte); kalan yari kosucu, stop girise -> 0.0637005
-Dec 06 11:31:50 ubuntu-1gb-fsn1-1 python[260427]: 2026-12-06 11:31:50 STRK-USDT: eksik stop yeniden konuldu (0.0637005)
-Dec 06 11:32:31 ubuntu-1gb-fsn1-1 python[260427]: 2026-12-06 11:32:31 STRK-USDT: eksik stop yeniden konuldu (0.0637005)
-Dec 06 11:33:54 ubuntu-1gb-fsn1-1 python[260427]: 2026-12-06 11:33:54 KAPANDI [R] STRK-USDT LONG | yaklasik +0.21R (+7180.04 USDT) | bugun %+24.90
 Dec 06 12:00:30 ubuntu-1gb-fsn1-1 python[260427]: 2026-12-06 12:00:30 R radar: EVAA-USDT 24 saatte %-17.6 -> SHORT (stop %10)
 Dec 06 12:00:33 ubuntu-1gb-fsn1-1 python[260427]: 2026-12-06 12:00:33 EVAA-USDT: borsa tavani 250000 USDT -> adet 742224 yerine 511711
 Dec 06 12:00:34 ubuntu-1gb-fsn1-1 python[260427]: 2026-12-06 12:00:34 ACILDI [R] EVAA-USDT SHORT | giris 0.4703 stop 0.51733 hedef 0.451488 (yarisi kapanir, kalan kosucu) | 511711 adet, 3x, risk 24065.78 USDT (%19.50)
@@ -254,3 +250,20 @@ Dec 08 11:20:29 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piram
 Dec 08 11:20:29 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 2.134s CPU time over 10min 5.190s wall clock time, 71.9M memory peak.
 Dec 08 11:20:29 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 08 11:20:31 ubuntu-1gb-fsn1-1 python[353840]: 2026-12-08 11:20:31 Bot basladi | DEMO (VST) | bakiye 64019.53 USDT | risk/islem: G %1.0 | ALTIN SCALP: her 5.0 sn trend (15dk+1s) + akis ayni yondeyse teminat kullanilabilir bakiyenin %95'i, kaldirac stopta %10 gidecek kadar; stop 2 ATR(1dk), kar al komisyon + 2 ATR, en cok 15 dk | ayni anda en cok acik islem: G 1
+Dec 08 11:25:10 ubuntu-1gb-fsn1-1 python[353840]: 2026-12-08 11:25:10 NCCOGOLD2USD-USDT: G adet demo defter derinligine gore 2006.06 -> 1596.23 (en iyi 3794.37, sinir 3795.51)
+Dec 08 11:25:10 ubuntu-1gb-fsn1-1 python[353840]: 2026-12-08 11:25:10 NCCOGOLD2USD-USDT: borsa 101209 (BingX 101209: The maximum position value for this leverage is 6000000 USDT.) -> kaldirac 125x yerine 62x
+Dec 08 11:25:14 ubuntu-1gb-fsn1-1 python[353840]: 2026-12-08 11:25:14 NCCOGOLD2USD-USDT: stop reddedildi (BingX 110411: Stop Loss price should be lower than the current price) -> isaret fiyati 3789.68'den ayni uzakliga konuldu: 3786.65
+Dec 08 11:25:14 ubuntu-1gb-fsn1-1 python[353840]: 2026-12-08 11:25:14 NCCOGOLD2USD-USDT: stop emrine cevap alinamadi (BingXError) ama emir borsada var -> devam
+Dec 08 11:25:16 ubuntu-1gb-fsn1-1 python[353840]: 2026-12-08 11:25:16 ntfy bildirimi gitti: Bot işlem açtı: NCCOGOLD2USD LONG
+Dec 08 11:25:16 ubuntu-1gb-fsn1-1 python[353840]: 2026-12-08 11:25:16 ACILDI [G] NCCOGOLD2USD-USDT LONG | giris 3794.72 stop 3791.69 hedef 3802.07 | 995.005 adet, 62x, risk 3016.58 USDT (%9.50)
+Dec 08 11:31:31 ubuntu-1gb-fsn1-1 python[353840]: 2026-12-08 11:31:31 icra NCCOGOLD2USD-USDT v1 stop: hedef 3786.65 -> dolum 3780.62 | kayma +15.9 bp
+Dec 08 11:31:31 ubuntu-1gb-fsn1-1 python[353840]: 2026-12-08 11:31:31 KAPANDI [G] NCCOGOLD2USD-USDT LONG | yaklasik -1.75R (-14029.57 USDT) | bugun %-25.69
+Dec 08 11:41:13 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 08 11:41:13 ubuntu-1gb-fsn1-1 python[353840]: 2026-12-08 11:41:13 Bot durduruldu (guvenli kapanis)
+Dec 08 11:41:13 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 08 11:41:13 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 08 11:41:13 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 3.523s CPU time over 20min 43.986s wall clock time, 67.5M memory peak.
+Dec 08 11:41:13 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 08 11:41:15 ubuntu-1gb-fsn1-1 python[355080]: 2026-12-08 11:41:15 Bot basladi | DEMO (VST) | bakiye 46215.71 USDT | risk/islem: G %1.0 | ALTIN SCALP: her 5.0 sn trend (15dk+1s) + akis ayni yondeyse teminat kullanilabilir bakiyenin %95'i, kaldirac stopta %10 gidecek kadar; stop 2 ATR(1dk), kar al komisyon + 2 ATR, en cok 15 dk | ayni anda en cok acik islem: G 1
+Dec 08 11:41:15 ubuntu-1gb-fsn1-1 python[355080]: 2026-12-08 11:41:15 Sanal altin hesabi basladi: bakiye 400.00 USDT (baslangic 400.00), komisyon %0.05, gercek defter
+Dec 08 11:44:01 ubuntu-1gb-fsn1-1 python[355080]: 2026-12-08 11:44:01 SANAL ALTIN ACILDI #1 LONG 12.4459 oz @ 3786.00 | stop 3782.97 hedef 3793.24 | 124x teminat 380.00 | komisyon 23.56 | bakiye 376.44
