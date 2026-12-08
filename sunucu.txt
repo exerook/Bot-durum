@@ -1,18 +1,18 @@
-Tue Dec  8 08:16:57 PM UTC 2026
- 20:16:57 up 10 days, 22:23,  0 users,  load average: 0.04, 0.10, 0.14
+Tue Dec  8 08:20:51 PM UTC 2026
+ 20:20:51 up 10 days, 22:27,  0 users,  load average: 0.17, 0.18, 0.17
                total        used        free      shared  buff/cache   available
-Mem:             927         362          47           4         542         564
+Mem:             927         335          73           4         543         591
 Swap:           2047          68        1979
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Tue 2026-12-08 19:56:35 UTC
+ActiveEnterTimestamp=Tue 2026-12-08 20:16:58 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-08T20:16:54+00:00
+heartbeat: 2026-12-08T20:20:49+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: 72f678a YD+ sürüm 6: makası geniş coine girilmez (kural 10)
 oto guncelleme: active
-2026-12-08 16:44:32 guncellendi 789bd3f YD+ (önlem sürüm 4): öbür yapay zekânın 7 kuralı (değişim bandı %5-20, sıçrama yasağı, RSI + 1 dk | yeniden baslatildi | degisen: deploy/durum.py deploy/mt5.py tests/test_mt5.py tests/test_yd.py yd.py
 2026-12-08 17:24:52 guncellendi d0619e7 durum: YD+ denetim etiketi işlemin kendi hedefini yazar | yeniden baslatildi | degisen: deploy/durum.py
 2026-12-08 19:56:35 guncellendi 124520f YD+ sürüm 5: çok oynak coin yok, kâr sonrası yeni mum, bayat mum düzeltmesi; panelde tek hesap | yeniden baslatildi | degisen: ayarlar.env deploy/durum.py deploy/mt5.py tests/test_r4.py tests/test_yd.py yd.py
+2026-12-08 20:16:58 guncellendi 72f678a YD+ sürüm 6: makası geniş coine girilmez (kural 10) | yeniden baslatildi | degisen: ayarlar.env deploy/mt5.py tests/test_yd.py yd.py
