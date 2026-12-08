@@ -1,7 +1,7 @@
-Tue Dec  8 03:27:14 PM UTC 2026
- 15:27:14 up 10 days, 17:33,  0 users,  load average: 0.26, 0.20, 0.18
+Tue Dec  8 03:33:27 PM UTC 2026
+ 15:33:27 up 10 days, 17:40,  0 users,  load average: 0.32, 0.23, 0.19
                total        used        free      shared  buff/cache   available
-Mem:             927         390          20           4         541         536
+Mem:             927         372          37           4         541         554
 Swap:           2047          44        2003
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  27% /
@@ -9,7 +9,7 @@ ActiveState=active
 ActiveEnterTimestamp=Tue 2026-12-08 15:23:19 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-08T15:27:11+00:00
+heartbeat: 2026-12-08T15:33:25+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: 6ec403b YD durum yazısı: 'bugün N işlem kapandı (K kârlı)' (önlemli hesapta zarar kes de var)
 oto guncelleme: active
