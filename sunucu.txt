@@ -1,7 +1,7 @@
-Tue Dec  8 12:31:42 PM UTC 2026
- 12:31:42 up 10 days, 14:38,  0 users,  load average: 0.21, 0.19, 0.14
+Tue Dec  8 12:41:47 PM UTC 2026
+ 12:41:47 up 10 days, 14:48,  0 users,  load average: 0.15, 0.14, 0.11
                total        used        free      shared  buff/cache   available
-Mem:             927         362          23           4         567         564
+Mem:             927         364          19           4         567         562
 Swap:           2047          42        2005
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  27% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Tue 2026-12-08 12:21:32 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-08T12:31:38+00:00
+heartbeat: 2026-12-08T12:41:47+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: a986abc 50 coin sanal hesap: G kuralları 24s hacmi en büyük 50 coinde, gerçek defter / fiyatla, ayrı 400 USDT; panelde Altın | 50 coin | BingX demo
+kod: 80659eb Yoklama: 50 coinde gerçek ve demo (VST) defter karşılaştırması (makas, orta fiyat farkı, derinlik)
 oto guncelleme: active
 2026-12-08 11:51:14 guncellendi 5128afe Notlar: demo altın kaybı ve düzeltmeler | yeniden baslatildi | degisen: altin.py altin_sanal.py bot.py tests/test_altin.py tests/test_altin_sanal.py
 2026-12-08 12:11:29 guncellendi 17c48e0 Sürekli denetim: 10 dk'da bir durum, sanal hesapta otomatik komisyon / net / bakiye zinciri kontrolü, işlem i | yeniden baslatildi | degisen: altin_sanal.py ayarlar.env deploy/durum.py deploy/mt5.py deploy/oto_guncelle.sh tests/test_altin_sanal.py

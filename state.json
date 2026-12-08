@@ -10,7 +10,7 @@
  "day": "2026-12-08",
  "trades_today": 4,
  "pct_today": -25.686,
- "last_scan": "2026-12-08T12:31:38+00:00",
+ "last_scan": "2026-12-08T12:41:46+00:00",
  "r3": {
   "w": 0.4,
   "w_day": "2026-11-25"
@@ -167,7 +167,7 @@
   "maker": 0.0002,
   "maxlev": 500
  },
- "g_tarama": 1796733098332,
+ "g_tarama": 1796733706911,
  "g_seans": {
   "s": "NCCOGOLD2USD-USDT",
   "t": 1796729527527,
@@ -189,11 +189,11 @@
   ]
  },
  "g_durum": {
-  "t": 1796733098332,
+  "t": 1796733706911,
   "karar": "BEKLE",
-  "sebep": "BingX demo defterinde makas %0.28 (ger\u00e7ek piyasada ~%0,001): bu makasla her scalp zararla ba\u015flar, demo hesapta i\u015flem a\u00e7\u0131lmaz (ger\u00e7ek fiyatl\u0131 sanal hesap \u00e7al\u0131\u015f\u0131yor)",
+  "sebep": "BingX demo defterinde makas %0.30 (ger\u00e7ek piyasada ~%0,001): bu makasla her scalp zararla ba\u015flar, demo hesapta i\u015flem a\u00e7\u0131lmaz (ger\u00e7ek fiyatl\u0131 sanal hesap \u00e7al\u0131\u015f\u0131yor)",
   "sembol": "NCCOGOLD2USD-USDT",
-  "makas": 0.0028446111305342205
+  "makas": 0.002986051404066801
  },
  "g_hata_ms": 1796728481023,
  "g_hata": "BingX 101487: Exceeds the maximum open amount for market orders. Please lower the leverage or use a limit order.",
