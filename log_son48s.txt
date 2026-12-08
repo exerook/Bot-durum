@@ -1,13 +1,3 @@
-Dec 06 12:52:17 ubuntu-1gb-fsn1-1 python[262831]: 2026-12-06 12:52:17 KAPANDI [R] EVAA-USDT SHORT | yaklasik -0.95R (-22975.84 USDT) | bugun %+6.28
-Dec 06 12:52:58 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 06 12:52:59 ubuntu-1gb-fsn1-1 python[262831]: 2026-12-06 12:52:59 Bot durduruldu (guvenli kapanis)
-Dec 06 12:52:59 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 06 12:52:59 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 06 12:52:59 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 1.184s CPU time over 30min 8.897s wall clock time, 63.5M memory peak.
-Dec 06 12:52:59 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 06 12:53:01 ubuntu-1gb-fsn1-1 python[263774]: 2026-12-06 12:53:01 Bot basladi | DEMO (VST) | bakiye 96797.38 USDT | risk/islem: R %1.0 | ROKET: hareket radari (24s hacim >= 20M, en cok hareket eden en az %10) yonune butun kasa 3x, stop en cok %10, iz suren 3 ATR, en cok 48 saat, %4'te yarisi kapanir (kalan stop giris +%0.3), kapanan coine 12 saat girmez, makas %0.15'ten genisse atlar | ayni anda en cok acik islem: R 1
-Dec 06 13:00:27 ubuntu-1gb-fsn1-1 python[263774]: 2026-12-06 13:00:27 R radar: NEAR-USDT 24 saatte %+14.7 -> LONG (stop %10)
-Dec 06 13:00:29 ubuntu-1gb-fsn1-1 python[263774]: 2026-12-06 13:00:29 ACILDI [R] NEAR-USDT LONG | giris 2.957 stop 2.6613 hedef 3.07528 (yarisi kapanir, kalan kosucu) | 15460 adet, 3x, risk 4571.52 USDT (%5.44)
 Dec 06 14:00:18 ubuntu-1gb-fsn1-1 python[263774]: 2026-12-06 14:00:18 NEAR-USDT: roket: iz suren stop, stop -> 2.71525
 Dec 06 14:43:17 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 06 14:43:17 ubuntu-1gb-fsn1-1 python[263774]: 2026-12-06 14:43:17 Bot durduruldu (guvenli kapanis)
@@ -298,3 +288,5 @@ Dec 08 12:41:48 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piram
 Dec 08 12:41:50 ubuntu-1gb-fsn1-1 python[358565]: 2026-12-08 12:41:50 Bot basladi | DEMO (VST) | bakiye 46215.71 USDT | risk/islem: G %1.0 | ALTIN SCALP: her 5.0 sn trend (15dk+1s) + akis ayni yondeyse teminat kullanilabilir bakiyenin %95'i, kaldirac stopta %10 gidecek kadar; stop 2 ATR(1dk), kar al komisyon + 2 ATR, en cok 15 dk | ayni anda en cok acik islem: G 1
 Dec 08 12:41:50 ubuntu-1gb-fsn1-1 python[358565]: 2026-12-08 12:41:50 Sanal coin hesabi basladi: bakiye 327.23 USDT (baslangic 400.00), komisyon %0.05, gercek defter
 Dec 08 12:41:50 ubuntu-1gb-fsn1-1 python[358565]: 2026-12-08 12:41:50 Sanal altin hesabi basladi: bakiye 365.71 USDT (baslangic 400.00), komisyon %0.05, gercek defter
+Dec 08 12:56:24 ubuntu-1gb-fsn1-1 python[358565]: 2026-12-08 12:56:24 SANAL COIN KAPANDI #3 ALGOUSDT SHORT hedef @ 0.10535 | net +2.28 USDT | bakiye 329.83
+Dec 08 12:57:14 ubuntu-1gb-fsn1-1 python[358565]: 2026-12-08 12:57:14 SANAL COIN ACILDI #4 SHORT 23048.6 ALGOUSDT @ 0.10537 | stop 0.10570 hedef 0.10491 | 23x teminat 105.59 | komisyon 1.21 | bakiye 328.62
