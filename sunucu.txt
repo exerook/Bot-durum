@@ -1,18 +1,18 @@
-Tue Dec  8 01:11:54 PM UTC 2026
- 13:11:54 up 10 days, 15:18,  0 users,  load average: 0.12, 0.15, 0.12
+Tue Dec  8 01:15:44 PM UTC 2026
+ 13:15:44 up 10 days, 15:22,  0 users,  load average: 0.06, 0.13, 0.11
                total        used        free      shared  buff/cache   available
-Mem:             927         389          43           4         524         537
+Mem:             927         355          57           4         539         571
 Swap:           2047          42        2005
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  27% /
 ActiveState=active
-ActiveEnterTimestamp=Tue 2026-12-08 13:01:55 UTC
+ActiveEnterTimestamp=Tue 2026-12-08 13:11:55 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-08T13:11:50+00:00
+heartbeat: 2026-12-08T13:15:39+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 81304be Limit emirli sanal hesaplar (altın + 50 coin): giriş ve kâr al maker %0,02, stop piyasa; panelde bekleyen emir; denetimde işlem başı komisyon oranı
+kod: 59513df Durum raporuna saatlik piyasa analizinin isabeti (1 / 4 / 24 saat) ve en güçlü üç öneri
 oto guncelleme: active
-2026-12-08 12:21:32 guncellendi a986abc 50 coin sanal hesap: G kuralları 24s hacmi en büyük 50 coinde, gerçek defter / fiyatla, ayrı 400 USDT; pane | yeniden baslatildi | degisen: altin_sanal.py ayarlar.env bot.py deploy/durum.py deploy/durum.sh deploy/mt5.py tests/test_coin_sanal.py
 2026-12-08 12:41:48 guncellendi 80659eb Yoklama: 50 coinde gerçek ve demo (VST) defter karşılaştırması (makas, orta fiyat farkı, derinlik) | yeniden baslatildi | degisen: notify.py yokla.py
 2026-12-08 13:01:55 guncellendi 81304be Limit emirli sanal hesaplar (altın + 50 coin): giriş ve kâr al maker %0,02, stop piyasa; panelde bekleyen emi | yeniden baslatildi | degisen: altin_sanal.py ayarlar.env bot.py deploy/durum.py deploy/durum.sh deploy/mt5.py tests/test_coin_sanal.py
+2026-12-08 13:11:56 guncellendi 59513df Durum raporuna saatlik piyasa analizinin isabeti (1 / 4 / 24 saat) ve en güçlü üç öneri | yeniden baslatildi | degisen: deploy/durum.py
