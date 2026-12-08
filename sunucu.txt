@@ -1,18 +1,18 @@
-Tue Dec  8 09:27:50 PM UTC 2026
- 21:27:50 up 10 days, 23:34,  0 users,  load average: 0.14, 0.15, 0.12
+Tue Dec  8 09:31:44 PM UTC 2026
+ 21:31:44 up 10 days, 23:38,  0 users,  load average: 0.25, 0.21, 0.14
                total        used        free      shared  buff/cache   available
-Mem:             927         361          39           4         552         565
+Mem:             927         333          66           4         552         593
 Swap:           2047          68        1979
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Tue 2026-12-08 21:07:42 UTC
+ActiveEnterTimestamp=Tue 2026-12-08 21:27:51 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-08T21:27:50+00:00
+heartbeat: 2026-12-08T21:31:41+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: a15c172 YD+ ölçüm: bant dışındaki en çok yükselen / düşenler de ölçülür (hesabın listesi aynı)
 oto guncelleme: active
-2026-12-08 20:16:58 guncellendi 72f678a YD+ sürüm 6: makası geniş coine girilmez (kural 10) | yeniden baslatildi | degisen: ayarlar.env deploy/mt5.py tests/test_yd.py yd.py
 2026-12-08 20:37:15 guncellendi d053c42 YD+: kendiliğinden zarar sınırı (Varlık <= max(396, tepe - 4) -> hesap durur) | yeniden baslatildi | degisen: ayarlar.env deploy/durum.py tests/test_yd.py yd.py
 2026-12-08 21:07:42 guncellendi 2b7583f YD+: ileriye dönük ölçüm (yd_olcum.py; kural değil, hesap ve sürüm aynı) | yeniden baslatildi | degisen: ayarlar.env deploy/durum.sh tests/test_yd_olcum.py yd.py yd_olcum.py
+2026-12-08 21:27:51 guncellendi a15c172 YD+ ölçüm: bant dışındaki en çok yükselen / düşenler de ölçülür (hesabın listesi aynı) | yeniden baslatildi | degisen: tests/test_yd_olcum.py yd.py yd_olcum.py
