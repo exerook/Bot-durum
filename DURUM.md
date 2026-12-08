@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-08 07:07 UTC
+# Bot durumu — 2026-12-08 08:07 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 71,000.10 USDT · kullanılabilir 71,000.10 USDT
@@ -7,7 +7,7 @@ Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 49,085.63
 Elle işlemlerin payı (bakiye - bot kasası): +21,914.47 USDT
 Botun işlemleri (net): XPL 12-04T23:00 +1,141; STRK 12-06T08:00 +13,801; STRK 12-06T10:00 +2,313; STRK 12-06T11:00 +6,140; EVAA 12-06T12:00 -26,741; NEAR 12-06T13:00 +217; STRK 12-06T20:00 -34,595; 1000PEPE 12-06T22:00 -120; 1000PEPE 12-07T08:00 -797; ZEC 12-07T20:11 -4,332; HYPE 12-08T01:10 -4,211; BLESS 12-08T04:10 -3,752
 Çalışan sistem: Z (YAPAY ZEKÂ) · demo bot her saat yapay zekâ kartı A'nın kararını uygular (coin, yön, teminat %, kaldıraç, stop, hedef; değiştir / kapat / bekle) · aynı anda tek işlem · elle işlemlere dokunmaz
-Son yapay zekâ kararı: 202612080610 bekle   · beklendi · NEAR yükselen diplerle 2,987 tepesine dayandı ama stop 04:00 dibi 2,88 altına konunca ödül/risk ~1,3 ve tepeye girmek son iki stopun sebebi; BTC 46,5 dibinden dönüyor ama 47,7 üstü saatlik kapanış yok
+Son yapay zekâ kararı: 202612080710 bekle   · beklendi · BTC 46,5 dibinden yükselen diplerle 47,6'ya geldi ama 47,7 üstünde saatlik kapanış yok, NEAR hâlâ 2,99 tepesinin altında ve ETH'de OI 4 saatte -%18 düşüyor; tepeye girme kalıbı (son iki stop) nedeniyl
 
 ## Borsadaki açık pozisyonlar
 
