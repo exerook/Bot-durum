@@ -409,3 +409,13 @@ Dec 08 16:44:34 ubuntu-1gb-fsn1-1 python[375929]: 2026-12-08 16:44:34 R4 sanal h
 Dec 08 16:44:34 ubuntu-1gb-fsn1-1 python[375929]: 2026-12-08 16:44:34 YD (yukselen / dusen) sanal hesabi basladi: bakiye 413.26 USDT (baslangic 400.00), gercek fiyat
 Dec 08 17:00:01 ubuntu-1gb-fsn1-1 python[375929]: 2026-12-08 17:00:01 YD+ saat 19:00: 8 işlem kapandı (net -0.266 USDT, tasfiye 0) · açık 4 (anlık -0.33) · bakiye 399.70 · varlık 399.37
 Dec 08 17:00:01 ubuntu-1gb-fsn1-1 python[375929]: 2026-12-08 17:00:01 YD saat 19:00: 19 işlem kapandı (net +3.691 USDT, tasfiye 0) · açık 20 (anlık -24.55) · bakiye 413.65 · varlık 389.11
+Dec 08 17:24:51 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 08 17:24:52 ubuntu-1gb-fsn1-1 python[375929]: 2026-12-08 17:24:52 Bot durduruldu (guvenli kapanis)
+Dec 08 17:24:52 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 08 17:24:52 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 08 17:24:52 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 2min 8.323s CPU time over 40min 20.117s wall clock time, 93.8M memory peak.
+Dec 08 17:24:52 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 08 17:24:54 ubuntu-1gb-fsn1-1 python[378287]: 2026-12-08 17:24:54 Bot basladi | DEMO (VST) | bakiye 43623.03 USDT | risk/islem:  | ayni anda en cok acik islem:
+Dec 08 17:24:54 ubuntu-1gb-fsn1-1 python[378287]: 2026-12-08 17:24:54 YD+ (yukselen / dusen + onlem) sanal hesabi basladi: bakiye 399.36 USDT (baslangic 400.00), gercek fiyat
+Dec 08 17:24:54 ubuntu-1gb-fsn1-1 python[378287]: 2026-12-08 17:24:54 R4 sanal hesabi basladi: bakiye 399.95 USDT (baslangic 400.00), gercek defter
+Dec 08 17:24:54 ubuntu-1gb-fsn1-1 python[378287]: 2026-12-08 17:24:54 YD (yukselen / dusen) sanal hesabi basladi: bakiye 414.86 USDT (baslangic 400.00), gercek fiyat
