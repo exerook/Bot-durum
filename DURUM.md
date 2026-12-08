@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-08 21:31 UTC
+# Bot durumu — 2026-12-08 21:37 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 43,623.03 USDT · kullanılabilir 43,623.03 USDT
@@ -8,11 +8,10 @@ Elle işlemlerin payı (bakiye - bot kasası): +21,981.23 USDT
 Botun işlemleri (net): XPL 12-04T23:00 +1,141; STRK 12-06T08:00 +13,801; STRK 12-06T10:00 +2,313; STRK 12-06T11:00 +6,140; EVAA 12-06T12:00 -26,741; NEAR 12-06T13:00 +217; STRK 12-06T20:00 -34,595; 1000PEPE 12-06T22:00 -120; 1000PEPE 12-07T08:00 -797; ZEC 12-07T20:11 -4,332; HYPE 12-08T01:10 -4,211; BLESS 12-08T04:10 -3,752; ZETA 12-08T08:30 -57; NCCOGOLD2USD 12-08T11:05 -2,416; NCCOGOLD2USD 12-08T11:06 -2,339; NCCOGOLD2USD 12-08T11:10 -2,236; NCCOGOLD2USD 12-08T11:25 -17,804; INIT 12-08T13:22 -2,593
 Demo bot: işlem açmıyor (8 Aralık 22:45: yalnız YD+ [yükselen / düşen + önlem] gerçek fiyatlı sanal hesapta ölçülüyor; YD ve R4 durduruldu)
 
-YD+ (yükselen / düşen + önlem, gerçek fiyatlı sanal hesap): bakiye 399.23 USDT (başlangıç 400.00) · VARLIK 399.23 (-0.77; açık 0 işlemin anlık K/Z +0.00) · 15 işlem kapandı, 4 kârlı (kâr al 4, zarar kes 1, süre 10, tasfiye 0) · kapananların neti -0.77 · komisyon -0.35 · fonlama 0.00 · en büyük Varlık düşüşü %0.31 · kazanma %26.7 (başa baş için gereken %40.9) · kâr faktörü 0.525 · ort. zarar / ort. kâr 0.69 · yön yasağı:  · kasa freni 0 kez · limit emir: 18 kuruldu, 15 doldu, 3 iptal · fiyat: ticker · dolum kanıtı: 18 defter, 1 gerçek işlem (işlem listesi 209 okuma, 0 hata) · ölçüm sürüyor (15/100 işlem, 1.2 saat)
+YD+ (yükselen / düşen + önlem, gerçek fiyatlı sanal hesap): bakiye 398.85 USDT (başlangıç 400.00) · VARLIK 398.85 (-1.15; açık 0 işlemin anlık K/Z +0.00) · 16 işlem kapandı, 4 kârlı (kâr al 4, zarar kes 2, süre 10, tasfiye 0) · kapananların neti -1.15 · komisyon -0.38 · fonlama 0.00 · en büyük Varlık düşüşü %0.31 · kazanma %25.0 (başa baş için gereken %44.0) · kâr faktörü 0.425 · ort. zarar / ort. kâr 0.78 · yön yasağı:  · kasa freni 0 kez · limit emir: 19 kuruldu, 16 doldu, 3 iptal · fiyat: ticker · dolum kanıtı: 19 defter, 1 gerçek işlem (işlem listesi 213 okuma, 0 hata) · ölçüm sürüyor (16/100 işlem, 1.3 saat)
   denetim: bakiye zinciri DOĞRU · komisyon / brüt / net DOĞRU · kâr al neti >= işlemin hedefi DOĞRU
-  liste: yükselen EVAA +11.1%, AAVE +5.4% | düşen BB -15.1%, BTW -13.9%, ALGO -13.5%, BLESS -11.9%, ZETA -7.3%, ZRO -5.6%
-  son durum: 00:31 listesi: 2 yükselen (LONG), 6 düşen (SHORT) · açık 0 işlem, bekleyen 0 limit emir · bugün 5 işlem kapandı (1 kârlı) · BB SHORT: 238 dk yasak (üst üste 2 zarar); BTW SHORT: aleyhe fonlama günde %0.45; ALGO SHORT: 1 dk yasak (zarar sonrası)
-  #3 AAVE LONG 90.74->90.39 süre (12 dk) | brüt -0.140 kom -0.025 fon +0.000 net -0.165 | emirden dolum 16.801 sn | 12 dk
+  liste: yükselen EVAA +9.3%, AAVE +5.6% | düşen BTW -15.6%, BB -13.9%, ALGO -12.6%, BLESS -12.4%, ZETA -7.4%, ZRO -6.0%
+  son durum: 00:37 listesi: 2 yükselen (LONG), 6 düşen (SHORT) · açık 0 işlem, bekleyen 0 limit emir · bugün 6 işlem kapandı (1 kârlı) · BTW SHORT: aleyhe fonlama günde %0.46; BB SHORT: 231 dk yasak (üst üste 2 zarar); ALGO SHORT: 240 dk yasak (üst üste 2 zarar)
   #4 BB SHORT 0.004063->0.004071 süre (12 dk) | brüt -0.075 kom -0.027 fon +0.000 net -0.101 | emirden dolum 18.933 sn | 12 dk
   #6 STRK SHORT 0.04926->0.04949 süre (12 dk) | brüt -0.177 kom -0.027 fon +0.000 net -0.204 | emirden dolum 10.166 sn | 12 dk
   #7 ZEC LONG 768.58->764.79 süre (12 dk) | brüt -0.186 kom -0.026 fon +0.000 net -0.212 | emirden dolum 19.93 sn | 12 dk
@@ -24,6 +23,7 @@ YD+ (yükselen / düşen + önlem, gerçek fiyatlı sanal hesap): bakiye 399.23 
   #13 ZRO SHORT 0.6489->0.65 süre (12 dk) | brüt -0.064 kom -0.027 fon +0.000 net -0.091 | emirden dolum 19.532 sn | 12 dk
   #14 BB SHORT 0.004065->0.00407 süre (12 dk) | brüt -0.047 kom -0.027 fon +0.000 net -0.073 | emirden dolum 19.809 sn | 12 dk
   #15 AAVE LONG 89.99->90.03 süre (12 dk) | brüt +0.016 kom -0.025 fon +0.000 net -0.009 | emirden dolum 3.0 sn | 12 dk
+  #16 ALGO SHORT 0.09746->0.09837 zarar kes | brüt -0.354 kom -0.027 fon +0.000 net -0.381 | emirden dolum 4.954 sn | 5 dk
 
 ## Borsadaki açık pozisyonlar
 
