@@ -1,45 +1,14 @@
 {
- "trades": {
-  "cb1Z96674272ZEC": {
-   "symbol": "ZEC-USDT",
-   "side": "SHORT",
-   "strat": "Z",
-   "entry": 734.04,
-   "stop": 756.0,
-   "stop0": 763.0,
-   "target": 700.0,
-   "dist": 28.960000000000036,
-   "qty": 169.814,
-   "risk_usdt": 4917.813440000006,
-   "risk_pct": 5.904079322525985,
-   "opened_ms": 1796674272370,
-   "be": false,
-   "best": 725.53,
-   "trail_bar": 499076,
-   "stop_id": "2130062483707748352",
-   "tp_id": "2130032432165511168",
-   "reasons": [
-    "Z: yapay zeka 202612072010: ZEC 4 saatlikte d\u00fc\u015fen tepelerle 843'ten 735'e indi, saatlikte 792-761-737 al\u00e7alan tepeler, ABD hisseleri ve VIX riskten ka\u00e7\u0131\u015fta; stop 18:00 tepesinin \u00fcst\u00fc 763 ("
-   ],
-   "unit_qty": 169.814,
-   "units": [
-    [
-     734.04,
-     169.814
-    ]
-   ],
-   "sure_bas": 1796673600000
-  }
- },
+ "trades": {},
  "last_bar": {
   "A": 498765,
   "B": 124741,
   "Y": 124750,
   "R": 499075
  },
- "day": "2026-12-07",
- "trades_today": 2,
- "pct_today": 8.413,
+ "day": "2026-12-08",
+ "trades_today": 0,
+ "pct_today": 0.0,
  "last_scan": "2026-12-07T08:00:35+00:00",
  "r3": {
   "w": 0.4,
@@ -147,7 +116,7 @@
    "ZRO-USDT": 1.0635
   }
  },
- "streak": 1,
+ "streak": 2,
  "pause_until": 1796248648.359,
  "t_son": {
   "BNB-USDT": 1795802053726,
@@ -179,15 +148,15 @@
   "EVAA-USDT": 1796561536128
  },
  "giris_bek": {},
- "yz_okuma": 1796684776615,
- "yz_id": "202612072210",
+ "yz_okuma": 1796688388824,
+ "yz_id": "202612072310",
  "yz_son": {
-  "id": "202612072210",
-  "aksiyon": "degistir",
+  "id": "202612072310",
+  "aksiyon": "bekle",
   "coin": null,
   "yon": null,
-  "sonuc": "stop 763 -> 756",
-  "gerekce": "ZEC short giri\u015fin biraz \u00fcst\u00fcnde; 722 dibinden \u00fc\u00e7 saattir y\u00fckselen diplerle 745'e tepki verdi, d\u00fc\u015f\u00fc\u015f yap\u0131s\u0131 zay\u0131fl\u0131yor. Stopu 17:00 tepesi 755'in \u00fcst\u00fcne 756'ya \u00e7ekip riski azalt\u0131yorum, hedef 700 kals\u0131n; haber: \u00f6nemli yok.",
-  "zaman": "2026-12-07T22:10:42+00:00"
+  "sonuc": "beklendi",
+  "gerekce": "ZEC short giri\u015fin \u00fcst\u00fcnde ama 722'den y\u00fckseli\u015f azalan hacimle 750'de, 755-761 direncinin alt\u0131nda; bu ay\u0131 bayra\u011f\u0131 olabilir. Stop 756 ve hedef 700 yerinde, kapatmak i\u00e7in k\u0131r\u0131l\u0131m yok; haber: \u00f6nemli yok.",
+  "zaman": "2026-12-07T23:11:30+00:00"
  }
 }
