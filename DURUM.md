@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-08 13:42 UTC
+# Bot durumu — 2026-12-08 13:52 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 43,623.03 USDT · kullanılabilir 43,623.03 USDT
@@ -27,13 +27,14 @@ Sanal 50 coin hesabı (gerçek fiyat): bakiye 236.65 USDT (başlangıç 400.00) 
   #10 VVV SHORT 22.400->22.480 stop | -7.89 -2.20 -10.10 | +2.03 / -7.74 | 4.3 dk · 21x · bakiye 239.15
 Sanal altın LİMİT emirli hesap (gerçek fiyat): bakiye 400.00 USDT (başlangıç 400.00) · 0 işlem, 0 kârlı · açık: yok · limit emir: 0 doldu, 0 iptal · son karar: BEKLE trend yok (15 dk ve 1 saat aynı yönde değil)
   denetim: bakiye zinciri DOĞRU · komisyon / net / brüt hesabı DOĞRU · toplam komisyon 0.00 · toplam brüt 0.00 · toplam fonlama 0.00
-Sanal 50 coin LİMİT emirli hesap (gerçek fiyat): bakiye 373.05 USDT (başlangıç 400.00) · 4 işlem, 2 kârlı · açık: RIVER LONG 1959.49 @ 0.7240 (stop 0.7082, hedef 0.7403, 4x) · liste 50 coin, trendde 23 · limit emir: 5 doldu, 2 iptal · son karar: LONG RIVERUSDT: limit emir 0.7240 doldu (1 sn)
-  denetim: bakiye zinciri DOĞRU · komisyon / net / brüt hesabı DOĞRU · toplam komisyon -11.83 · toplam brüt -14.83 · toplam fonlama 0.00
+Sanal 50 coin LİMİT emirli hesap (gerçek fiyat): bakiye 338.54 USDT (başlangıç 400.00) · 5 işlem, 2 kârlı · açık: ZRO SHORT 8467.26 @ 0.6478 (stop 0.6509, hedef 0.6443, 17x) · liste 50 coin, trendde 26 · limit emir: 6 doldu, 3 iptal · son karar: SHORT ZROUSDT: limit emir 0.6478 doldu (19 sn)
+  denetim: bakiye zinciri DOĞRU · komisyon / net / brüt hesabı DOĞRU · toplam komisyon -12.81 · toplam brüt -47.55 · toplam fonlama 0.00
   son işlemler (no coin yön giriş->çıkış sebep | brüt komisyon net | işlemde en iyi / en kötü | süre):
   #1 AAVE LONG 94.08->93.47 stop | -39.13 -4.23 -43.36 | +21.32 / -38.11 | 7.2 dk · 16x · bakiye 356.64
   #2 ALGO SHORT 0.10473->0.10419 hedef | +31.53 -2.43 +29.10 | +36.69 / -17.47 | 8.8 dk · 18x · bakiye 385.73
   #3 ALGO SHORT 0.10422->0.10476 stop | -34.35 -4.63 -38.99 | +18.35 / -32.28 | 13.6 dk · 18x · bakiye 346.75
   #4 OPENEDEN LONG 0.06978->0.07122 hedef | +27.12 -0.53 +26.59 | +28.14 / -3.21 | 3.3 dk · 4x · bakiye 373.33
+  #5 RIVER LONG 0.7240->0.7073 stop | -32.72 -0.98 -33.70 | +6.56 / -32.43 | 5.3 dk · 4x · bakiye 339.63
 Piyasa analizi (2026-12-08T13:00:00+00:00): isabet 1 saat sonra 90 öneri, yönü tutan %64, ortalama %+0.29 · en güçlü: INIT LONG +4.40, INJ SHORT -3.49, ZRO SHORT -3.18
 Son altın işlemi: NCCOGOLD2USD-USDT LONG 3794.72 -> 3780.62 · -14029.57 USDT (fiyat farkı)
 
