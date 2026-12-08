@@ -1,18 +1,18 @@
-Tue Dec  8 04:44:30 PM UTC 2026
- 16:44:30 up 10 days, 18:51,  0 users,  load average: 0.16, 0.19, 0.18
+Tue Dec  8 04:49:14 PM UTC 2026
+ 16:49:14 up 10 days, 18:55,  0 users,  load average: 0.07, 0.17, 0.17
                total        used        free      shared  buff/cache   available
-Mem:             927         368          15           4         568         559
+Mem:             927         344          40           4         566         582
 Swap:           2047          68        1979
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Tue 2026-12-08 16:34:28 UTC
+ActiveEnterTimestamp=Tue 2026-12-08 16:44:32 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-08T16:44:29+00:00
+heartbeat: 2026-12-08T16:49:10+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: e64e6ff YD+ (önlem sürüm 3): 24 saatte %25'ten fazla yükselmiş / düşmüş coin listeye girmez (ilk saatlerin zararlarının hepsi uçmuş coinlere LONG'du)
+kod: 789bd3f YD+ (önlem sürüm 4): öbür yapay zekânın 7 kuralı (değişim bandı %5-20, sıçrama yasağı, RSI + 1 dk mum girişi, küçük zarar kes ve 12 dk, soğuma, BTC şoku, yön freni) ve ölçütü
 oto guncelleme: active
-2026-12-08 15:13:15 guncellendi 3b022f8 YD+ düzeltme (önlem sürüm 2): likidite eşiği 20 milyon yerine hacimde ilk 60 coin (BingX'te 20 milyonu yal | yeniden baslatildi | degisen: ayarlar.env deploy/mt5.py tests/test_yd.py yd.py
 2026-12-08 15:23:19 guncellendi 6ec403b YD durum yazısı: 'bugün N işlem kapandı (K kârlı)' (önlemli hesapta zarar kes de var) | yeniden baslatildi | degisen: tests/test_yd.py yd.py
 2026-12-08 16:34:28 guncellendi e64e6ff YD+ (önlem sürüm 3): 24 saatte %25'ten fazla yükselmiş / düşmüş coin listeye girmez (ilk saatlerin zara | yeniden baslatildi | degisen: deploy/mt5.py tests/test_mt5.py tests/test_yd.py yd.py
+2026-12-08 16:44:32 guncellendi 789bd3f YD+ (önlem sürüm 4): öbür yapay zekânın 7 kuralı (değişim bandı %5-20, sıçrama yasağı, RSI + 1 dk | yeniden baslatildi | degisen: deploy/durum.py deploy/mt5.py tests/test_mt5.py tests/test_yd.py yd.py
