@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-08 13:55 UTC
+# Bot durumu — 2026-12-08 14:02 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 43,623.03 USDT · kullanılabilir 43,623.03 USDT
@@ -10,7 +10,7 @@ Demo bot: işlem açmıyor (8 Aralık 16:40: öbür yapay zekânın önerisi R4 
 
 R4 (seçici trend + kâr koruma, gerçek fiyatlı sanal hesap): bakiye 400.00 USDT (başlangıç 400.00) · 0 işlem, 0 kârlı · net +0.00 · profit factor - · en büyük düşüş %0.0 · komisyon 0.00 · kayma 0.00 · makas 0.00 · fonlama 0.00 · ilk 30 işlem: yalnız gözlem · emir: 0 doldu, 0 iptal
   denetim: bakiye zinciri DOĞRU · komisyon / brüt / net DOĞRU
-  son tarama: 13:30 mumu: 20 coin tarandı, sinyal yok
+  son tarama: 13:45 mumu: 20 coin tarandı, sinyal yok
 
 ## Borsadaki açık pozisyonlar
 
