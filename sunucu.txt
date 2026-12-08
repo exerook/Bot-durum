@@ -1,7 +1,7 @@
-Tue Dec  8 07:06:02 PM UTC 2026
- 19:06:02 up 10 days, 21:12,  0 users,  load average: 0.15, 0.14, 0.16
+Tue Dec  8 07:07:03 PM UTC 2026
+ 19:07:03 up 10 days, 21:13,  0 users,  load average: 0.14, 0.14, 0.16
                total        used        free      shared  buff/cache   available
-Mem:             927         396          37           4         530         530
+Mem:             927         366          49           4         535         560
 Swap:           2047          68        1979
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  28% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Tue 2026-12-08 17:24:52 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-08T19:05:58+00:00
+heartbeat: 2026-12-08T19:07:00+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: d0619e7 durum: YD+ denetim etiketi işlemin kendi hedefini yazar
+kod: e11693a CLAUDE.md: 22:00 özeti devir notuna
 oto guncelleme: active
 2026-12-08 16:34:28 guncellendi e64e6ff YD+ (önlem sürüm 3): 24 saatte %25'ten fazla yükselmiş / düşmüş coin listeye girmez (ilk saatlerin zara | yeniden baslatildi | degisen: deploy/mt5.py tests/test_mt5.py tests/test_yd.py yd.py
 2026-12-08 16:44:32 guncellendi 789bd3f YD+ (önlem sürüm 4): öbür yapay zekânın 7 kuralı (değişim bandı %5-20, sıçrama yasağı, RSI + 1 dk | yeniden baslatildi | degisen: deploy/durum.py deploy/mt5.py tests/test_mt5.py tests/test_yd.py yd.py
