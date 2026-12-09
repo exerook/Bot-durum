@@ -1,7 +1,7 @@
-Wed Dec  9 07:52:08 PM UTC 2026
- 19:52:08 up 11 days, 21:58,  0 users,  load average: 0.12, 0.12, 0.15
+Wed Dec  9 08:02:15 PM UTC 2026
+ 20:02:15 up 11 days, 22:08,  0 users,  load average: 0.26, 0.15, 0.12
                total        used        free      shared  buff/cache   available
-Mem:             927         383          32           4         537         543
+Mem:             927         391          23           4         538         535
 Swap:           2047          66        1981
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
@@ -9,7 +9,7 @@ ActiveState=active
 ActiveEnterTimestamp=Wed 2026-12-09 14:57:35 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-09T19:52:06+00:00
+heartbeat: 2026-12-09T20:02:12+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: 72b9088 CLAUDE.md: sıfırlama + küçük boy sunucuda doğrulandı (18:00 OPENEDEN LONG ~2.843 USDT, stopta 284); sürüm 8 notu
 oto guncelleme: active
