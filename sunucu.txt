@@ -1,7 +1,7 @@
-Wed Dec  9 09:07:03 PM UTC 2026
- 21:07:03 up 11 days, 23:13,  0 users,  load average: 0.25, 0.21, 0.18
+Wed Dec  9 09:13:45 PM UTC 2026
+ 21:13:45 up 11 days, 23:20,  0 users,  load average: 0.07, 0.17, 0.17
                total        used        free      shared  buff/cache   available
-Mem:             927         383          24           4         544         543
+Mem:             927         390          33           4         528         536
 Swap:           2047          66        1981
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Wed 2026-12-09 14:57:35 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-09T21:07:03+00:00
+heartbeat: 2026-12-09T21:13:44+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 72b9088 CLAUDE.md: sıfırlama + küçük boy sunucuda doğrulandı (18:00 OPENEDEN LONG ~2.843 USDT, stopta 284); sürüm 8 notu
+kod: 12950a6 Demo bot = Roket Kart 14 + kâr al + iz süren stop (kullanıcı 10 Aralık 00:05)
 oto guncelleme: active
 2026-12-09 10:04:51 guncellendi 1761b99 YD+ sürüm 8: kârla büyütme (kural 7b, YD2_KADEME=1): Varlık başlangıcın üstünde 2 kat, %3 üstünde 3 | yeniden baslatildi | degisen: araclar/kontrol8.py ayarlar.env deploy/durum.py deploy/mt5.py tests/test_yd8.py yd.py yd8.py
 2026-12-09 11:56:16 guncellendi df9c746 Demo bot = yeni ayarlı hareket radarı: en çok koşan tek coin, zarar kes %5-10 (1s ATR), kâr al 2 katı, zar | yeniden baslatildi | degisen: ayarlar.env bingx.py bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_mt5.py tests/test_roket_bot.py
