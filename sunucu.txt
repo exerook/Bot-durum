@@ -1,7 +1,7 @@
-Wed Dec  9 04:51:24 AM UTC 2026
- 04:51:24 up 11 days,  6:58,  0 users,  load average: 0.11, 0.16, 0.13
+Wed Dec  9 05:01:26 AM UTC 2026
+ 05:01:26 up 11 days,  7:08,  0 users,  load average: 0.16, 0.19, 0.15
                total        used        free      shared  buff/cache   available
-Mem:             927         375          20           4         560         551
+Mem:             927         372          21           4         561         554
 Swap:           2047          68        1979
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  28% /
@@ -9,7 +9,7 @@ ActiveState=active
 ActiveEnterTimestamp=Tue 2026-12-08 21:27:51 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-09T04:51:20+00:00
+heartbeat: 2026-12-09T05:01:22+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: d5e65b3 CLAUDE.md: ölçüm genişletmesi (bant dışı coinler, dakikada ~20 ölçüm) ve doğrulama
 oto guncelleme: active
