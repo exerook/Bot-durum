@@ -1,7 +1,7 @@
-Wed Dec  9 07:12:28 AM UTC 2026
- 07:12:29 up 11 days,  9:19,  0 users,  load average: 0.16, 0.19, 0.18
+Wed Dec  9 07:22:29 AM UTC 2026
+ 07:22:29 up 11 days,  9:29,  0 users,  load average: 0.20, 0.18, 0.18
                total        used        free      shared  buff/cache   available
-Mem:             927         372          21           4         559         555
+Mem:             927         375          14           4         562         552
 Swap:           2047          62        1985
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  28% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Wed 2026-12-09 07:02:19 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-09T07:12:24+00:00
+heartbeat: 2026-12-09T07:22:27+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: f276a9c Yön üretme: gece ölçümünde 20 yön kuralı (araclar/yon_uret*.py), ölçüm 48 saate uzatıldı, analiz isabeti rapora eklendi
+kod: 5ea4a47 CLAUDE.md: akşam sınaması hatırlatmasının kimliği
 oto guncelleme: active
 2026-12-08 21:27:51 guncellendi a15c172 YD+ ölçüm: bant dışındaki en çok yükselen / düşenler de ölçülür (hesabın listesi aynı) | yeniden baslatildi | degisen: tests/test_yd_olcum.py yd.py yd_olcum.py
 2026-12-09 05:41:52 guncellendi 7953748 YD+ sürüm 7: kârı görünce kapatmak yerine kârı kilitle, hareketin içinde kal | yeniden baslatildi | degisen: araclar/cikis_dene.py araclar/gece_kontrol.py araclar/olcum_analiz.py araclar/rastgele_fiyat_dene.py araclar/yol_dene.py deploy/durum.py deploy/mt5.py tests/test_yd.py tests/test_yd_olcum.py yd.py
