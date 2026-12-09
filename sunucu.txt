@@ -1,7 +1,7 @@
-Wed Dec  9 09:54:49 AM UTC 2026
- 09:54:49 up 11 days, 12:01,  0 users,  load average: 0.21, 0.14, 0.10
+Wed Dec  9 10:04:50 AM UTC 2026
+ 10:04:50 up 11 days, 12:11,  0 users,  load average: 0.16, 0.16, 0.11
                total        used        free      shared  buff/cache   available
-Mem:             927         380          12           4         559         546
+Mem:             927         378          20           4         553         548
 Swap:           2047          65        1982
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  28% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Wed 2026-12-09 07:53:09 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-09T09:54:49+00:00
+heartbeat: 2026-12-09T10:04:47+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: cb2d05f CLAUDE.md: yeni sohbet (9 Aralık 11:27), kullanıcının hedefi, ileri test kayıtlarının dökümü, Fibonacci önerisi (cevap bekleniyor)
+kod: 1761b99 YD+ sürüm 8: kârla büyütme (kural 7b, YD2_KADEME=1): Varlık başlangıcın üstünde 2 kat, %3 üstünde 3 kat, altında 1 kat
 oto guncelleme: active
 2026-12-09 05:41:52 guncellendi 7953748 YD+ sürüm 7: kârı görünce kapatmak yerine kârı kilitle, hareketin içinde kal | yeniden baslatildi | degisen: araclar/cikis_dene.py araclar/gece_kontrol.py araclar/olcum_analiz.py araclar/rastgele_fiyat_dene.py araclar/yol_dene.py deploy/durum.py deploy/mt5.py tests/test_yd.py tests/test_yd_olcum.py yd.py
 2026-12-09 07:02:19 guncellendi f276a9c Yön üretme: gece ölçümünde 20 yön kuralı (araclar/yon_uret*.py), ölçüm 48 saate uzatıldı, analiz is | yeniden baslatildi | degisen: araclar/yon_uret.py araclar/yon_uret2.py araclar/yon_uret3.py araclar/yon_uret4.py ayarlar.env deploy/durum.sh yd_olcum.py
