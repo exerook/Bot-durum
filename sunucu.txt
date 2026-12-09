@@ -1,7 +1,7 @@
-Wed Dec  9 02:17:21 PM UTC 2026
- 14:17:21 up 11 days, 16:24,  0 users,  load average: 0.15, 0.21, 0.18
+Wed Dec  9 02:27:24 PM UTC 2026
+ 14:27:24 up 11 days, 16:34,  0 users,  load average: 0.05, 0.11, 0.14
                total        used        free      shared  buff/cache   available
-Mem:             927         390          20           4         541         536
+Mem:             927         377          32           4         542         549
 Swap:           2047          66        1981
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
@@ -9,7 +9,7 @@ ActiveState=active
 ActiveEnterTimestamp=Wed 2026-12-09 11:56:15 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-09T14:17:20+00:00
+heartbeat: 2026-12-09T14:27:23+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: 847c922 CLAUDE.md: demo botun ilk işlemi zarar keste (-8.550), günlük koruma çalıştı; bugünkü ileri veride geri çekilme girişi tutmadı
 oto guncelleme: active
