@@ -1,10 +1,10 @@
-# Bot durumu — 2026-12-09 17:50 UTC
+# Bot durumu — 2026-12-09 18:00 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 52,836.20 USDT · kullanılabilir 8,784.24 USDT
-Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 52,836.20 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
-Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 56,539.57 USDT · sıfırlamadan (09.12 14:57 UTC, 56,730.36 USDT) beri -190.79 USDT
-Elle işlemlerin payı (bakiye - bot kasası): -3,703.37 USDT
+Bakiye (özsermaye): 54,228.75 USDT · kullanılabilir 8,784.24 USDT
+Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 54,228.75 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
+Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 56,523.05 USDT · sıfırlamadan (09.12 14:57 UTC, 56,730.36 USDT) beri -207.31 USDT
+Elle işlemlerin payı (bakiye - bot kasası): -2,294.30 USDT
 Botun işlemleri (net): 
 Çalışan sistem: R (HAREKET RADARI) · 24s hacmi >= 1M ve hacimde ilk 60 coinlerden 24 saatte en çok hareket eden (en az %10) coine hareket yönünde · işlem başı kasanın %0.5'i risk (en çok 3x) · aynı anda tek işlem · stop girişten 1 x 1s ATR (%5 ile %10 arası) + 3 ATR iz süren · en çok 48 saat · alış-satış farkı %0.5'ten geniş coin atlanır
 Kâr al AÇIK: girişten stop uzaklığının 2 katı lehe, pozisyonun tamamı (kazanç = zararın 2 katı)
@@ -13,40 +13,40 @@ Son radar kararı (09.12 15:00 UTC): LONG · OPENEDEN 24 saatte %+59.5 → LONG 
 Son tarama: 2026-12-09T15:00:24+00:00
 Roket işlemi: OPENEDEN-USDT LONG giriş 0.11285 · stop 0.101565 (ilk 0.101565) · kâr al 0.13542 · 25191.1 adet (~2,843 USDT) · stopta gider ~284 USDT · en iyi kapanış 0.11528
 
-YD+ sürüm 8 (analiz yönü, 4 saat tut, gerçek fiyatlı sanal hesap): bakiye 370.98 USDT (başlangıç 400.00) · VARLIK 388.01 (-11.99; açık 30 işlemin anlık K/Z +17.03) · 28 işlem kapandı, 4 kârlı (zarar kes 16, süre 12, tasfiye 0) · kapananların neti -29.73 · komisyon -0.79 · fonlama 0.10 · en büyük Varlık düşüşü %7.79 · kazanma %14.3 (başa baş için gereken %54.3) · kâr faktörü 0.14 · ort. zarar / ort. kâr 1.19 · yön yasağı: LONG (BTC 5 dk'da %-0.36), SHORT (BTC 5 dk'da %+0.36) · kasa freni 1 kez · kârla büyütme AÇIK: yeni işlem boyu 1 kat · limit emir: 158 kuruldu, 58 doldu, 100 iptal · fiyat: ticker · dolum kanıtı: 50 defter, 8 gerçek işlem (işlem listesi 1780 okuma, 0 hata) · ölçüm sürüyor (28/100 işlem, 9.9 saat)
+YD+ sürüm 8 (analiz yönü, 4 saat tut, gerçek fiyatlı sanal hesap): bakiye 370.98 USDT (başlangıç 400.00) · VARLIK 387.38 (-12.62; açık 30 işlemin anlık K/Z +16.40) · 28 işlem kapandı, 4 kârlı (zarar kes 16, süre 12, tasfiye 0) · kapananların neti -29.73 · komisyon -0.79 · fonlama 0.10 · en büyük Varlık düşüşü %7.79 · kazanma %14.3 (başa baş için gereken %54.3) · kâr faktörü 0.14 · ort. zarar / ort. kâr 1.19 · yön yasağı:  · kasa freni 1 kez · kârla büyütme AÇIK: yeni işlem boyu 1 kat · limit emir: 158 kuruldu, 58 doldu, 100 iptal · fiyat: ticker · dolum kanıtı: 50 defter, 8 gerçek işlem (işlem listesi 1780 okuma, 0 hata) · ölçüm sürüyor (28/100 işlem, 10.1 saat)
   denetim: bakiye zinciri DOĞRU · komisyon / brüt / net DOĞRU · kâr al neti >= işlemin hedefi DOĞRU
   analiz 17:00 UTC · giriş penceresi kapalı · öneriler: LONG PIEVERSE +3.8, ALLO +2.5, FIGHTID +2.5, SKYAI +2.4, IOTX +2.2, INIT +2.2, OPENEDEN +2.2, TRX +2.1, XAUT +1.6, ACT +1.5, YB +1.5, DACITYCOIN +1.4, HANA +1.4, WOO +1.3, REZ +1.2 | SHORT BLUR -4.3, JTO -4.0, ZEC -3.9, TIA -3.8, SEI -3.4, EVAA -2.9, ICP -2.8, OP -2.8, DYDX -2.6, ETHFI -2.5, ARB -2.4, FF -2.2, JUP -2.2, STRK -2.0, BOME -2.0
   son durum: 20:00 analizi: 15 LONG / 15 SHORT öneri · açık 30 işlem (15 LONG, 15 SHORT), bekleyen 0 limit emir · giriş penceresi kapalı · bugün 28 işlem kapandı (4 kârlı) · yeni işlem boyu 1 kat · giriş penceresi kapalı: yeni işlemler sıradaki saatin analizinde
-  açık #1: EVAA SHORT 52.708 @ 0.4475 · şimdi 0.4307 (+0.89) · süre sonu 21:07 UTC (puan -2.7, 5x, uzadı 7) · zarar kes 0.493033 · fonlama +0.120 · 581 dk
-  açık #2: BLESS LONG 1372 @ 0.016234 · şimdi 0.015929 (-0.42) · süre sonu 20:08 UTC (puan +1.8, 5x, uzadı 8) · zarar kes 0.0144848 · fonlama -0.007 · 581 dk
-  açık #3: ELSA LONG 327.39 @ 0.10624 · şimdi 0.10807 (+0.60) · süre sonu 20:08 UTC (puan +1.8, 5x, uzadı 3) · zarar kes 0.0989094 · fonlama -0.002 · 581 dk
-  açık #4: XRP LONG 50 @ 0.797 · şimdi 0.8072 (+0.51) · süre sonu 19:09 UTC (puan +1.5, 5x, uzadı 3) · zarar kes 0.777673 · fonlama -0.003 · 581 dk
-  açık #9: PIEVERSE LONG 7.23 @ 4.1475 · şimdi 4.4639 (+2.29) · süre sonu 21:07 UTC (puan +1.9, 5x, uzadı 8) · zarar kes 3.8157 · fonlama -0.005 · 580 dk
-  açık #15: XAUT LONG 0.010678 @ 3745.46 · şimdi 3767.33 (+0.23) · süre sonu 21:07 UTC (puan +2.3, 5x, uzadı 7) · zarar kes 3670.55 · fonlama -0.004 · 579 dk
-  açık #21: OP SHORT 643.9 @ 0.0621 · şimdi 0.06039 (+1.10) · süre sonu 21:07 UTC (puan -2.1, 5x, uzadı 8) · zarar kes 0.0642425 · fonlama +0.004 · 578 dk
-  açık #26: ENA LONG 307.88 @ 0.1032 · şimdi 0.10101 (-0.67) · süre sonu 19:09 UTC (puan +1.7, 5x, uzadı 4) · zarar kes 0.0954084 · fonlama -0.002 · 523 dk
-  açık #29: ACT LONG 3415.93 @ 0.011704 · şimdi 0.011646 (-0.20) · süre sonu 21:07 UTC (puan +1.5, 5x, uzadı 5) · zarar kes 0.0111598 · fonlama +0.017 · 521 dk
-  açık #31: INIT LONG 125.86 @ 0.14861 · şimdi 0.15769 (+1.14) · süre sonu 21:07 UTC (puan +2.4, 5x, uzadı 4) · zarar kes 0.129699 · fonlama -0.000 · 340 dk
-  açık #33: IOTX LONG 9398 @ 0.003715 · şimdi 0.004082 (+3.45) · süre sonu 21:07 UTC (puan +1.7, 5x, uzadı 3) · zarar kes 0.00346145 · fonlama +0.775 · 340 dk
-  açık #36: BOME SHORT 193801 @ 0.0004121 · şimdi 0.0004131 (-0.19) · süre sonu 21:07 UTC (puan -4.0, 10x, uzadı 2) · zarar kes 0.000427245 · fonlama -0.003 · 336 dk
-  açık #38: BLUR SHORT 11593 @ 0.00331 · şimdi 0.00331 (-0.00) · süre sonu 21:07 UTC (puan -2.8, 5x, uzadı 2) · zarar kes 0.00341261 · fonlama +0.002 · 223 dk
-  açık #40: APT SHORT 108.5 @ 0.3536 · şimdi 0.3538 (-0.02) · süre sonu 18:07 UTC (puan -3.2, 5x, uzadı 0) · zarar kes 0.363412 · fonlama +0.000 · 223 dk
-  açık #41: INJ SHORT 7 @ 5.102 · şimdi 5.147 (-0.31) · süre sonu 18:07 UTC (puan -2.6, 5x, uzadı 0) · zarar kes 5.27674 · fonlama -0.012 · 223 dk
-  açık #42: RIVER LONG 28.246 @ 0.6982 · şimdi 0.6594 (-1.10) · süre sonu 18:07 UTC (puan +2.9, 5x, uzadı 0) · zarar kes 0.616685 · fonlama -0.001 · 223 dk
-  açık #43: CFX SHORT 1371 @ 0.02797 · şimdi 0.02806 (-0.12) · süre sonu 18:08 UTC (puan -2.7, 5x, uzadı 0) · zarar kes 0.028942 · fonlama +0.004 · 222 dk
-  açık #44: SEI SHORT 1238 @ 0.03099 · şimdi 0.0308 (+0.24) · süre sonu 21:07 UTC (puan -3.8, 5x, uzadı 2) · zarar kes 0.0318422 · fonlama +0.004 · 221 dk
-  açık #46: BTW LONG 7 @ 1.982 · şimdi 1.9853 (+0.02) · süre sonu 18:12 UTC (puan +2.0, 5x, uzadı 0) · zarar kes 1.69164 · fonlama +0.004 · 217 dk
-  açık #48: STRK SHORT 540.551 @ 0.0434 · şimdi 0.04264 (+0.41) · süre sonu 21:07 UTC (puan -1.8, 5x, uzadı 1) · zarar kes 0.0475556 · fonlama -0.001 · 161 dk
-  açık #49: MOVR SHORT 36.5217 @ 0.4409 · şimdi 0.4267 (+0.52) · süre sonu 20:08 UTC (puan -1.3, 5x, uzadı 1) · zarar kes 0.502406 · fonlama +0.001 · 160 dk
-  açık #50: BULLA SHORT 6111.1 @ 0.006126 · şimdi 0.005937 (+1.15) · süre sonu 19:10 UTC (puan -1.1, 5x, uzadı 0) · zarar kes 0.00649203 · fonlama +0.013 · 160 dk
-  açık #51: SIREN SHORT 1781.8 @ 0.02101 · şimdi 0.02102 (-0.02) · süre sonu 20:08 UTC (puan -1.1, 5x, uzadı 1) · zarar kes 0.0216193 · fonlama +0.002 · 159 dk
-  açık #52: PLAYSOUT SHORT 6675.4 @ 0.005608 · şimdi 0.00555 (+0.39) · süre sonu 19:11 UTC (puan -1.2, 5x, uzadı 0) · zarar kes 0.00579026 · fonlama +0.012 · 159 dk
-  açık #53: ZEC SHORT 0.048 @ 776.63 · şimdi 759.5 (+0.82) · süre sonu 21:07 UTC (puan -2.1, 5x, uzadı 1) · zarar kes 813.326 · fonlama +0.000 · 101 dk
-  açık #54: ALLO LONG 244.052 @ 0.15279 · şimdi 0.18036 (+6.73) · süre sonu 21:07 UTC (puan +2.4, 5x, uzadı 1) · zarar kes 0.143775 · fonlama +0.000 · 100 dk
-  açık #55: FIGHTID LONG 582.3 @ 0.027749 · şimdi 0.027733 (-0.01) · süre sonu 21:07 UTC (puan +2.5, 5x, uzadı 0) · zarar kes 0.0239266 · fonlama +0.000 · 42 dk
-  açık #56: TRX LONG 136 @ 0.2721 · şimdi 0.27108 (-0.14) · süre sonu 21:08 UTC (puan +2.1, 5x, uzadı 0) · zarar kes 0.266658 · fonlama +0.000 · 42 dk
-  açık #57: YB LONG 575.72 @ 0.06444 · şimdi 0.06307 (-0.79) · süre sonu 21:08 UTC (puan +1.5, 5x, uzadı 0) · zarar kes 0.0620718 · fonlama +0.000 · 41 dk
-  açık #58: JTO SHORT 244.391 @ 0.1518 · şimdi 0.1496 (+0.54) · süre sonu 21:10 UTC (puan -4.0, 5x, uzadı 0) · zarar kes 0.15772 · fonlama +0.000 · 40 dk
+  açık #1: EVAA SHORT 52.708 @ 0.4475 · şimdi 0.4311 (+0.86) · süre sonu 21:07 UTC (puan -2.7, 5x, uzadı 7) · zarar kes 0.493033 · fonlama +0.120 · 591 dk
+  açık #2: BLESS LONG 1372 @ 0.016234 · şimdi 0.016029 (-0.28) · süre sonu 20:08 UTC (puan +1.8, 5x, uzadı 8) · zarar kes 0.0144848 · fonlama -0.007 · 591 dk
+  açık #3: ELSA LONG 327.39 @ 0.10624 · şimdi 0.10594 (-0.10) · süre sonu 20:08 UTC (puan +1.8, 5x, uzadı 3) · zarar kes 0.0989094 · fonlama -0.002 · 591 dk
+  açık #4: XRP LONG 50 @ 0.797 · şimdi 0.809 (+0.60) · süre sonu 19:09 UTC (puan +1.5, 5x, uzadı 3) · zarar kes 0.777673 · fonlama -0.003 · 591 dk
+  açık #9: PIEVERSE LONG 7.23 @ 4.1475 · şimdi 4.4191 (+1.96) · süre sonu 21:07 UTC (puan +1.9, 5x, uzadı 8) · zarar kes 3.8157 · fonlama -0.005 · 590 dk
+  açık #15: XAUT LONG 0.010678 @ 3745.46 · şimdi 3762.46 (+0.18) · süre sonu 21:07 UTC (puan +2.3, 5x, uzadı 7) · zarar kes 3670.55 · fonlama -0.004 · 589 dk
+  açık #21: OP SHORT 643.9 @ 0.0621 · şimdi 0.06027 (+1.18) · süre sonu 21:07 UTC (puan -2.1, 5x, uzadı 8) · zarar kes 0.0642425 · fonlama +0.004 · 589 dk
+  açık #26: ENA LONG 307.88 @ 0.1032 · şimdi 0.10075 (-0.75) · süre sonu 19:09 UTC (puan +1.7, 5x, uzadı 4) · zarar kes 0.0954084 · fonlama -0.002 · 533 dk
+  açık #29: ACT LONG 3415.93 @ 0.011704 · şimdi 0.011626 (-0.27) · süre sonu 21:07 UTC (puan +1.5, 5x, uzadı 5) · zarar kes 0.0111598 · fonlama +0.017 · 531 dk
+  açık #31: INIT LONG 125.86 @ 0.14861 · şimdi 0.15844 (+1.24) · süre sonu 21:07 UTC (puan +2.4, 5x, uzadı 4) · zarar kes 0.129699 · fonlama -0.000 · 350 dk
+  açık #33: IOTX LONG 9398 @ 0.003715 · şimdi 0.00405 (+3.15) · süre sonu 21:07 UTC (puan +1.7, 5x, uzadı 3) · zarar kes 0.00346145 · fonlama +0.775 · 350 dk
+  açık #36: BOME SHORT 193801 @ 0.0004121 · şimdi 0.0004121 (-0.00) · süre sonu 21:07 UTC (puan -4.0, 10x, uzadı 2) · zarar kes 0.000427245 · fonlama -0.003 · 346 dk
+  açık #38: BLUR SHORT 11593 @ 0.00331 · şimdi 0.003316 (-0.07) · süre sonu 21:07 UTC (puan -2.8, 5x, uzadı 2) · zarar kes 0.00341261 · fonlama +0.002 · 233 dk
+  açık #40: APT SHORT 108.5 @ 0.3536 · şimdi 0.3538 (-0.02) · süre sonu 18:07 UTC (puan -3.2, 5x, uzadı 0) · zarar kes 0.363412 · fonlama +0.000 · 233 dk
+  açık #41: INJ SHORT 7 @ 5.102 · şimdi 5.149 (-0.33) · süre sonu 18:07 UTC (puan -2.6, 5x, uzadı 0) · zarar kes 5.27674 · fonlama -0.012 · 233 dk
+  açık #42: RIVER LONG 28.246 @ 0.6982 · şimdi 0.6594 (-1.10) · süre sonu 18:07 UTC (puan +2.9, 5x, uzadı 0) · zarar kes 0.616685 · fonlama -0.001 · 233 dk
+  açık #43: CFX SHORT 1371 @ 0.02797 · şimdi 0.02801 (-0.05) · süre sonu 18:08 UTC (puan -2.7, 5x, uzadı 0) · zarar kes 0.028942 · fonlama +0.004 · 232 dk
+  açık #44: SEI SHORT 1238 @ 0.03099 · şimdi 0.03084 (+0.19) · süre sonu 21:07 UTC (puan -3.8, 5x, uzadı 2) · zarar kes 0.0318422 · fonlama +0.004 · 231 dk
+  açık #46: BTW LONG 7 @ 1.982 · şimdi 2.0124 (+0.21) · süre sonu 18:12 UTC (puan +2.0, 5x, uzadı 0) · zarar kes 1.69164 · fonlama +0.004 · 227 dk
+  açık #48: STRK SHORT 540.551 @ 0.0434 · şimdi 0.0425 (+0.49) · süre sonu 21:07 UTC (puan -1.8, 5x, uzadı 1) · zarar kes 0.0475556 · fonlama -0.001 · 171 dk
+  açık #49: MOVR SHORT 36.5217 @ 0.4409 · şimdi 0.4275 (+0.49) · süre sonu 20:08 UTC (puan -1.3, 5x, uzadı 1) · zarar kes 0.502406 · fonlama +0.001 · 170 dk
+  açık #50: BULLA SHORT 6111.1 @ 0.006126 · şimdi 0.005927 (+1.22) · süre sonu 19:10 UTC (puan -1.1, 5x, uzadı 0) · zarar kes 0.00649203 · fonlama +0.013 · 170 dk
+  açık #51: SIREN SHORT 1781.8 @ 0.02101 · şimdi 0.02107 (-0.11) · süre sonu 20:08 UTC (puan -1.1, 5x, uzadı 1) · zarar kes 0.0216193 · fonlama +0.002 · 169 dk
+  açık #52: PLAYSOUT SHORT 6675.4 @ 0.005608 · şimdi 0.005571 (+0.25) · süre sonu 19:11 UTC (puan -1.2, 5x, uzadı 0) · zarar kes 0.00579026 · fonlama +0.012 · 169 dk
+  açık #53: ZEC SHORT 0.048 @ 776.63 · şimdi 755.57 (+1.01) · süre sonu 21:07 UTC (puan -2.1, 5x, uzadı 1) · zarar kes 813.326 · fonlama +0.000 · 111 dk
+  açık #54: ALLO LONG 244.052 @ 0.15279 · şimdi 0.18152 (+7.01) · süre sonu 21:07 UTC (puan +2.4, 5x, uzadı 1) · zarar kes 0.143775 · fonlama +0.000 · 110 dk
+  açık #55: FIGHTID LONG 582.3 @ 0.027749 · şimdi 0.02757 (-0.10) · süre sonu 21:07 UTC (puan +2.5, 5x, uzadı 0) · zarar kes 0.0239266 · fonlama +0.000 · 53 dk
+  açık #56: TRX LONG 136 @ 0.2721 · şimdi 0.27118 (-0.13) · süre sonu 21:08 UTC (puan +2.1, 5x, uzadı 0) · zarar kes 0.266658 · fonlama +0.000 · 52 dk
+  açık #57: YB LONG 575.72 @ 0.06444 · şimdi 0.06298 (-0.84) · süre sonu 21:08 UTC (puan +1.5, 5x, uzadı 0) · zarar kes 0.0620718 · fonlama +0.000 · 51 dk
+  açık #58: JTO SHORT 244.391 @ 0.1518 · şimdi 0.1497 (+0.51) · süre sonu 21:10 UTC (puan -4.0, 5x, uzadı 0) · zarar kes 0.15772 · fonlama +0.000 · 50 dk
   #18 ICP SHORT 1.551->1.589 zarar kes | brüt -0.980 kom -0.028 fon +0.000 net -1.008 | emirden dolum 14.496 sn | 383 dk
   #34 TIA SHORT 0.2401->0.2485 zarar kes | brüt -2.793 kom -0.057 fon +0.000 net -2.851 | emirden dolum 14.073 sn | 153 dk
   #39 ARB SHORT 0.1009->0.10409 zarar kes | brüt -1.213 kom -0.027 fon +0.000 net -1.241 | emirden dolum 2.552 sn | 42 dk
@@ -64,10 +64,10 @@ YD+ sürüm 8 (analiz yönü, 4 saat tut, gerçek fiyatlı sanal hesap): bakiye 
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| OPENEDEN-USDT | LONG | 25191.10 | 0.11285 | 0.10997 | -72.56 | ROKET |
-| OPENEDEN-USDT | SHORT | 2166912.56 | 0.10817 | 0.10997 | -3,895.91 | ROKET |
+| OPENEDEN-USDT | LONG | 25191.10 | 0.11285 | 0.10931 | -89.06 | ROKET |
+| OPENEDEN-USDT | SHORT | 2166912.56 | 0.10817 | 0.10931 | -2,476.53 | ROKET |
 
-Toplam anlık K/Z: -3,968.47 USDT
+Toplam anlık K/Z: -2,565.59 USDT
 
 ## Açık emirler (özet)
 
