@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-09 01:19 UTC
+# Bot durumu — 2026-12-09 01:29 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 43,623.03 USDT · kullanılabilir 43,623.03 USDT
@@ -8,11 +8,10 @@ Elle işlemlerin payı (bakiye - bot kasası): +21,981.23 USDT
 Botun işlemleri (net): XPL 12-04T23:00 +1,141; STRK 12-06T08:00 +13,801; STRK 12-06T10:00 +2,313; STRK 12-06T11:00 +6,140; EVAA 12-06T12:00 -26,741; NEAR 12-06T13:00 +217; STRK 12-06T20:00 -34,595; 1000PEPE 12-06T22:00 -120; 1000PEPE 12-07T08:00 -797; ZEC 12-07T20:11 -4,332; HYPE 12-08T01:10 -4,211; BLESS 12-08T04:10 -3,752; ZETA 12-08T08:30 -57; NCCOGOLD2USD 12-08T11:05 -2,416; NCCOGOLD2USD 12-08T11:06 -2,339; NCCOGOLD2USD 12-08T11:10 -2,236; NCCOGOLD2USD 12-08T11:25 -17,804; INIT 12-08T13:22 -2,593
 Demo bot: işlem açmıyor (8 Aralık 22:45: yalnız YD+ [yükselen / düşen + önlem] gerçek fiyatlı sanal hesapta ölçülüyor; YD ve R4 durduruldu)
 
-YD+ (yükselen / düşen + önlem, gerçek fiyatlı sanal hesap): bakiye 397.47 USDT (başlangıç 400.00) · VARLIK 397.47 (-2.53; açık 0 işlemin anlık K/Z +0.00) · 30 işlem kapandı, 10 kârlı (kâr al 10, zarar kes 6, süre 14, tasfiye 0) · kapananların neti -2.53 · komisyon -0.68 · fonlama 0.00 · en büyük Varlık düşüşü %0.65 · kazanma %33.3 (başa baş için gereken %53.6) · kâr faktörü 0.434 · ort. zarar / ort. kâr 1.15 · yön yasağı:  · kasa freni 0 kez · limit emir: 41 kuruldu, 30 doldu, 11 iptal · fiyat: ticker · dolum kanıtı: 38 defter, 2 gerçek işlem (işlem listesi 535 okuma, 0 hata) · ölçüm sürüyor (30/100 işlem, 5.0 saat)
+YD+ (yükselen / düşen + önlem, gerçek fiyatlı sanal hesap): bakiye 397.62 USDT (başlangıç 400.00) · VARLIK 397.62 (-2.38; açık 0 işlemin anlık K/Z +0.00) · 31 işlem kapandı, 11 kârlı (kâr al 11, zarar kes 6, süre 14, tasfiye 0) · kapananların neti -2.38 · komisyon -0.70 · fonlama 0.00 · en büyük Varlık düşüşü %0.66 · kazanma %35.5 (başa baş için gereken %54.0) · kâr faktörü 0.468 · ort. zarar / ort. kâr 1.18 · yön yasağı:  · kasa freni 0 kez · limit emir: 42 kuruldu, 31 doldu, 11 iptal · fiyat: ticker · dolum kanıtı: 39 defter, 3 gerçek işlem (işlem listesi 538 okuma, 0 hata) · ölçüm sürüyor (31/100 işlem, 5.2 saat)
   denetim: bakiye zinciri DOĞRU · komisyon / brüt / net DOĞRU · kâr al neti >= işlemin hedefi DOĞRU
-  liste: yükselen RIVER +18.6%, EVAA +11.1%, FIGHTID +5.6% | düşen BLESS -14.6%, STRK -14.0%, ALGO -11.6%
-  son durum: 04:18 listesi: 3 yükselen (LONG), 3 düşen (SHORT) · açık 0 işlem, bekleyen 0 limit emir · bugün 20 işlem kapandı (7 kârlı) · RIVER LONG: 31 dk yasak (zarar sonrası); BLESS SHORT: 54 dk yasak (üst üste 2 zarar); STRK SHORT: 53 dk yasak (üst üste 2 zarar)
-  #18 STRK SHORT 0.04832->0.04881 zarar kes | brüt -0.384 kom -0.027 fon +0.000 net -0.411 | emirden dolum 10.002 sn | 11 dk
+  liste: yükselen RIVER +19.2%, EVAA +8.8%, FIGHTID +6.1% | düşen BTW -19.2%, STRK -15.1%, BLESS -14.0%, ALGO -11.6%, H -6.0%
+  son durum: 04:28 listesi: 3 yükselen (LONG), 5 düşen (SHORT) · açık 0 işlem, bekleyen 0 limit emir · bugün 21 işlem kapandı (8 kârlı) · BTW SHORT: aleyhe fonlama günde %0.45; RIVER LONG: 21 dk yasak (zarar sonrası); STRK SHORT: 43 dk yasak (üst üste 2 zarar)
   #19 BLESS SHORT 0.016296->0.016453 zarar kes | brüt -0.365 kom -0.027 fon +0.000 net -0.392 | emirden dolum 1.126 sn | 7 dk
   #21 RIVER LONG 0.6373->0.6412 kâr al | brüt +0.232 kom -0.015 fon +0.000 net +0.217 | emirden dolum 1.044 sn | 3 dk
   #23 H SHORT 0.004642->0.00473 zarar kes | brüt -0.718 kom -0.027 fon +0.000 net -0.745 | emirden dolum 4.352 sn | 4 dk
@@ -24,6 +23,7 @@ YD+ (yükselen / düşen + önlem, gerçek fiyatlı sanal hesap): bakiye 397.47 
   #28 RIVER LONG 0.6342->0.6371 kâr al | brüt +0.173 kom -0.015 fon +0.000 net +0.158 | emirden dolum 3.0 sn | 3 dk
   #29 RIVER LONG 0.6322->0.6352 kâr al | brüt +0.179 kom -0.015 fon +0.000 net +0.164 | emirden dolum 4.892 sn | 4 dk
   #30 RIVER LONG 0.6341->0.6263 zarar kes | brüt -0.465 kom -0.026 fon +0.000 net -0.491 | emirden dolum 2.001 sn | 3 dk
+  #31 FIGHTID LONG 0.024325->0.024433 kâr al | brüt +0.168 kom -0.015 fon +0.000 net +0.153 | emirden dolum 2.697 sn | 1 dk
 
 ## Borsadaki açık pozisyonlar
 
