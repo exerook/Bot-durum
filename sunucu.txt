@@ -1,7 +1,7 @@
-Wed Dec  9 08:54:22 AM UTC 2026
- 08:54:22 up 11 days, 11:01,  0 users,  load average: 0.12, 0.15, 0.14
+Wed Dec  9 09:04:27 AM UTC 2026
+ 09:04:27 up 11 days, 11:11,  0 users,  load average: 0.22, 0.16, 0.12
                total        used        free      shared  buff/cache   available
-Mem:             927         377          20           4         554         550
+Mem:             927         383          13           4         556         543
 Swap:           2047          64        1983
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  28% /
@@ -9,7 +9,7 @@ ActiveState=active
 ActiveEnterTimestamp=Wed 2026-12-09 07:53:09 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-09T08:54:21+00:00
+heartbeat: 2026-12-09T09:04:24+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: 9d30dc1 CLAUDE.md: zamanlanmış kontroller kaldırıldı (kullanıcı 11:23), sorulunca tek kontrol
 oto guncelleme: active
