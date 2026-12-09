@@ -416,3 +416,11 @@ Dec 09 02:00:00 ubuntu-1gb-fsn1-1 python[391817]: 2026-12-09 02:00:00 YD+ saat 0
 Dec 09 03:00:00 ubuntu-1gb-fsn1-1 python[391817]: 2026-12-09 03:00:00 YD+ saat 05:00: 11 işlem kapandı (net +0.367 USDT, tasfiye 0) · açık 0 (anlık +0.00) · bakiye 397.88 · varlık 397.88
 Dec 09 04:00:00 ubuntu-1gb-fsn1-1 python[391817]: 2026-12-09 04:00:00 YD+ saat 06:00: 3 işlem kapandı (net +0.190 USDT, tasfiye 0) · açık 0 (anlık +0.00) · bakiye 398.07 · varlık 398.07
 Dec 09 05:00:01 ubuntu-1gb-fsn1-1 python[391817]: 2026-12-09 05:00:01 YD+ saat 07:00: 7 işlem kapandı (net +0.646 USDT, tasfiye 0) · açık 1 (anlık -0.05) · bakiye 398.71 · varlık 398.67
+Dec 09 05:41:51 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 09 05:41:51 ubuntu-1gb-fsn1-1 python[391817]: 2026-12-09 05:41:51 Bot durduruldu (guvenli kapanis)
+Dec 09 05:41:51 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 09 05:41:51 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 09 05:41:51 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 11min 43.944s CPU time over 8h 14min 795ms wall clock time, 80.3M memory peak.
+Dec 09 05:41:51 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 09 05:41:53 ubuntu-1gb-fsn1-1 python[414271]: 2026-12-09 05:41:53 Bot basladi | DEMO (VST) | bakiye 43623.03 USDT | risk/islem:  | ayni anda en cok acik islem:
+Dec 09 05:41:53 ubuntu-1gb-fsn1-1 python[414271]: 2026-12-09 05:41:53 YD+ (yukselen / dusen + onlem) sanal hesabi basladi: bakiye 400.00 USDT (baslangic 400.00), gercek fiyat
