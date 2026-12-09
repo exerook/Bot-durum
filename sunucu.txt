@@ -1,18 +1,18 @@
-Wed Dec  9 11:56:14 AM UTC 2026
- 11:56:14 up 11 days, 14:02,  0 users,  load average: 0.14, 0.12, 0.09
+Wed Dec  9 12:00:09 PM UTC 2026
+ 12:00:09 up 11 days, 14:06,  0 users,  load average: 0.12, 0.13, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         376          24           4         552         551
+Mem:             927         331          55           4         565         595
 Swap:           2047          66        1981
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Wed 2026-12-09 10:04:51 UTC
+ActiveEnterTimestamp=Wed 2026-12-09 11:56:15 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-09T11:56:11+00:00
+heartbeat: 2026-12-09T12:00:08+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 6b45e0f CLAUDE.md: kârla büyütme sunucuda doğrulandı (13:08, 13:16), gönderim saati notu düzeltildi
+kod: df9c746 Demo bot = yeni ayarlı hareket radarı: en çok koşan tek coin, zarar kes %5-10 (1s ATR), kâr al 2 katı, zarar keste hesabın %13'ü
 oto guncelleme: active
-2026-12-09 07:02:19 guncellendi f276a9c Yön üretme: gece ölçümünde 20 yön kuralı (araclar/yon_uret*.py), ölçüm 48 saate uzatıldı, analiz is | yeniden baslatildi | degisen: araclar/yon_uret.py araclar/yon_uret2.py araclar/yon_uret3.py araclar/yon_uret4.py ayarlar.env deploy/durum.sh yd_olcum.py
 2026-12-09 07:53:09 guncellendi 50c0014 YD+ sürüm 8: analiz yönü, 4 saat tut (yd8.py); bakiyenin 3 katına kadar pozisyon, zarar kes ve hesap koruma | yeniden baslatildi | degisen: araclar/gece_kontrol.py araclar/kontrol8.py ayarlar.env bot.py deploy/durum.py deploy/mt5.py tests/test_yd8.py yd.py yd8.py
 2026-12-09 10:04:51 guncellendi 1761b99 YD+ sürüm 8: kârla büyütme (kural 7b, YD2_KADEME=1): Varlık başlangıcın üstünde 2 kat, %3 üstünde 3 | yeniden baslatildi | degisen: araclar/kontrol8.py ayarlar.env deploy/durum.py deploy/mt5.py tests/test_yd8.py yd.py yd8.py
+2026-12-09 11:56:16 guncellendi df9c746 Demo bot = yeni ayarlı hareket radarı: en çok koşan tek coin, zarar kes %5-10 (1s ATR), kâr al 2 katı, zar | yeniden baslatildi | degisen: ayarlar.env bingx.py bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_mt5.py tests/test_roket_bot.py

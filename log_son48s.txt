@@ -511,3 +511,15 @@ Dec 09 11:36:46 ubuntu-1gb-fsn1-1 python[432700]: 2026-12-09 11:36:46 YD+ buyukl
 Dec 09 11:36:50 ubuntu-1gb-fsn1-1 python[432700]: 2026-12-09 11:36:50 YD+ buyukluk: 2 kat -> 1 kat (Varlik 399.99, baslangic 400.00)
 Dec 09 11:37:21 ubuntu-1gb-fsn1-1 python[432700]: 2026-12-09 11:37:21 YD+ buyukluk: 1 kat -> 2 kat (Varlik 400.06, baslangic 400.00)
 Dec 09 11:37:23 ubuntu-1gb-fsn1-1 python[432700]: 2026-12-09 11:37:23 YD+ buyukluk: 2 kat -> 1 kat (Varlik 399.55, baslangic 400.00)
+Dec 09 11:56:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 09 11:56:15 ubuntu-1gb-fsn1-1 python[432700]: 2026-12-09 11:56:15 Bot durduruldu (guvenli kapanis)
+Dec 09 11:56:15 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 09 11:56:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 09 11:56:15 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 2min 33.855s CPU time over 1h 51min 24.734s wall clock time, 90.2M memory peak.
+Dec 09 11:56:15 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 09 11:56:18 ubuntu-1gb-fsn1-1 python[437929]: 2026-12-09 11:56:18 Bot basladi | DEMO (VST) | bakiye 65380.15 USDT | risk/islem: R %1.0 | ROKET: hareket radari (24s hacim >= 1M, hacimde ilk 60, en cok hareket eden en az %10) yonune islem basi kasanin %13'i risk (en cok 3x), stop en cok %10, iz suren 3 ATR, en cok 48 saat, makas %0.5'ten genisse atlar, stop 1 x 1s ATR (%5-%10), kar al stop uzakliginin 2 katinda (tamami) | ayni anda en cok acik islem: R 1
+Dec 09 11:56:18 ubuntu-1gb-fsn1-1 python[437929]: 2026-12-09 11:56:18 YD+ (analiz yonu, 4 saat tut) sanal hesabi basladi: surum 2+o8, bakiye 397.45 USDT (baslangic 400.00), gercek fiyat
+Dec 09 11:56:19 ubuntu-1gb-fsn1-1 python[437929]: 2026-12-09 11:56:19 R radar: OPENEDEN-USDT 24 saatte %+95.4 -> LONG (stop %8.51)
+Dec 09 11:56:22 ubuntu-1gb-fsn1-1 python[437929]: 2026-12-09 11:56:22 ntfy bildirimi gitti: Bot işlem açtı: OPENEDEN LONG
+Dec 09 11:56:22 ubuntu-1gb-fsn1-1 python[437929]: 2026-12-09 11:56:22 ACILDI [R] OPENEDEN-USDT LONG | giris 0.13621 stop 0.124616 hedef 0.159398 | 736426 adet, 3x, risk 8537.97 USDT (%13.06)
+Dec 09 12:00:01 ubuntu-1gb-fsn1-1 python[437929]: 2026-12-09 12:00:01 YD+ saat 14:00: 1 işlem kapandı (net -2.340 USDT, tasfiye 0) · açık 29 (anlık +1.77) · bakiye 397.59 · varlık 399.36
