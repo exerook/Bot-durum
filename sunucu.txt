@@ -1,18 +1,18 @@
-Wed Dec  9 07:53:08 AM UTC 2026
- 07:53:08 up 11 days,  9:59,  0 users,  load average: 0.23, 0.15, 0.14
+Wed Dec  9 07:57:14 AM UTC 2026
+ 07:57:14 up 11 days, 10:03,  0 users,  load average: 0.14, 0.13, 0.13
                total        used        free      shared  buff/cache   available
-Mem:             927         352          34           4         565         574
+Mem:             927         340          36           4         575         586
 Swap:           2047          62        1985
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Wed 2026-12-09 07:02:19 UTC
+ActiveEnterTimestamp=Wed 2026-12-09 07:53:09 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-09T07:53:06+00:00
+heartbeat: 2026-12-09T07:57:10+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 5ea4a47 CLAUDE.md: akşam sınaması hatırlatmasının kimliği
+kod: 50c0014 YD+ sürüm 8: analiz yönü, 4 saat tut (yd8.py); bakiyenin 3 katına kadar pozisyon, zarar kes ve hesap koruması
 oto guncelleme: active
-2026-12-08 21:27:51 guncellendi a15c172 YD+ ölçüm: bant dışındaki en çok yükselen / düşenler de ölçülür (hesabın listesi aynı) | yeniden baslatildi | degisen: tests/test_yd_olcum.py yd.py yd_olcum.py
 2026-12-09 05:41:52 guncellendi 7953748 YD+ sürüm 7: kârı görünce kapatmak yerine kârı kilitle, hareketin içinde kal | yeniden baslatildi | degisen: araclar/cikis_dene.py araclar/gece_kontrol.py araclar/olcum_analiz.py araclar/rastgele_fiyat_dene.py araclar/yol_dene.py deploy/durum.py deploy/mt5.py tests/test_yd.py tests/test_yd_olcum.py yd.py
 2026-12-09 07:02:19 guncellendi f276a9c Yön üretme: gece ölçümünde 20 yön kuralı (araclar/yon_uret*.py), ölçüm 48 saate uzatıldı, analiz is | yeniden baslatildi | degisen: araclar/yon_uret.py araclar/yon_uret2.py araclar/yon_uret3.py araclar/yon_uret4.py ayarlar.env deploy/durum.sh yd_olcum.py
+2026-12-09 07:53:09 guncellendi 50c0014 YD+ sürüm 8: analiz yönü, 4 saat tut (yd8.py); bakiyenin 3 katına kadar pozisyon, zarar kes ve hesap koruma | yeniden baslatildi | degisen: araclar/gece_kontrol.py araclar/kontrol8.py ayarlar.env bot.py deploy/durum.py deploy/mt5.py tests/test_yd8.py yd.py yd8.py
