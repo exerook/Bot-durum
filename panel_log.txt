@@ -63,3 +63,26 @@ Dec 09 05:41:51 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot pane
 Dec 09 05:41:51 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 5min 41.596s CPU time over 8h 14min 799ms wall clock time, 102.3M memory peak.
 Dec 09 05:41:51 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
 Dec 09 06:09:34 ubuntu-1gb-fsn1-1 python[414275]: analiz: 309 coin, 0 hata, 0 haber
+Dec 09 06:20:01 ubuntu-1gb-fsn1-1 python[414275]: ----------------------------------------
+Dec 09 06:20:01 ubuntu-1gb-fsn1-1 python[414275]: Exception occurred during processing of request from ('167.94.146.58', 45048)
+Dec 09 06:20:01 ubuntu-1gb-fsn1-1 python[414275]: Traceback (most recent call last):
+Dec 09 06:20:01 ubuntu-1gb-fsn1-1 python[414275]:   File "/usr/lib/python3.14/socketserver.py", line 697, in process_request_thread
+Dec 09 06:20:01 ubuntu-1gb-fsn1-1 python[414275]:     self.finish_request(request, client_address)
+Dec 09 06:20:01 ubuntu-1gb-fsn1-1 python[414275]:     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+Dec 09 06:20:01 ubuntu-1gb-fsn1-1 python[414275]:   File "/usr/lib/python3.14/socketserver.py", line 362, in finish_request
+Dec 09 06:20:01 ubuntu-1gb-fsn1-1 python[414275]:     self.RequestHandlerClass(request, client_address, self)
+Dec 09 06:20:01 ubuntu-1gb-fsn1-1 python[414275]:     ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Dec 09 06:20:01 ubuntu-1gb-fsn1-1 python[414275]:   File "/usr/lib/python3.14/socketserver.py", line 766, in __init__
+Dec 09 06:20:01 ubuntu-1gb-fsn1-1 python[414275]:     self.handle()
+Dec 09 06:20:01 ubuntu-1gb-fsn1-1 python[414275]:     ~~~~~~~~~~~^^
+Dec 09 06:20:01 ubuntu-1gb-fsn1-1 python[414275]:   File "/usr/lib/python3.14/http/server.py", line 496, in handle
+Dec 09 06:20:01 ubuntu-1gb-fsn1-1 python[414275]:     self.handle_one_request()
+Dec 09 06:20:01 ubuntu-1gb-fsn1-1 python[414275]:     ~~~~~~~~~~~~~~~~~~~~~~~^^
+Dec 09 06:20:01 ubuntu-1gb-fsn1-1 python[414275]:   File "/usr/lib/python3.14/http/server.py", line 464, in handle_one_request
+Dec 09 06:20:01 ubuntu-1gb-fsn1-1 python[414275]:     self.raw_requestline = self.rfile.readline(65537)
+Dec 09 06:20:01 ubuntu-1gb-fsn1-1 python[414275]:                            ~~~~~~~~~~~~~~~~~~~^^^^^^^
+Dec 09 06:20:01 ubuntu-1gb-fsn1-1 python[414275]:   File "/usr/lib/python3.14/socket.py", line 725, in readinto
+Dec 09 06:20:01 ubuntu-1gb-fsn1-1 python[414275]:     return self._sock.recv_into(b)
+Dec 09 06:20:01 ubuntu-1gb-fsn1-1 python[414275]:            ~~~~~~~~~~~~~~~~~~~~^^^
+Dec 09 06:20:01 ubuntu-1gb-fsn1-1 python[414275]: ConnectionResetError: [Errno 104] Connection reset by peer
+Dec 09 06:20:01 ubuntu-1gb-fsn1-1 python[414275]: ----------------------------------------
