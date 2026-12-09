@@ -1,7 +1,7 @@
-Wed Dec  9 05:51:54 AM UTC 2026
- 05:51:54 up 11 days,  7:58,  0 users,  load average: 0.28, 0.20, 0.15
+Wed Dec  9 06:01:59 AM UTC 2026
+ 06:01:59 up 11 days,  8:08,  0 users,  load average: 0.11, 0.13, 0.12
                total        used        free      shared  buff/cache   available
-Mem:             927         346          26           4         580         581
+Mem:             927         350          21           4         581         577
 Swap:           2047          68        1979
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  28% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Wed 2026-12-09 05:41:51 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-09T05:51:51+00:00
+heartbeat: 2026-12-09T06:01:59+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 7953748 YD+ sürüm 7: kârı görünce kapatmak yerine kârı kilitle, hareketin içinde kal
+kod: f846bf3 CLAUDE.md: sürüm 7 sunucuda doğrulandı, gündüz kontrolleri
 oto guncelleme: active
 2026-12-08 21:07:42 guncellendi 2b7583f YD+: ileriye dönük ölçüm (yd_olcum.py; kural değil, hesap ve sürüm aynı) | yeniden baslatildi | degisen: ayarlar.env deploy/durum.sh tests/test_yd_olcum.py yd.py yd_olcum.py
 2026-12-08 21:27:51 guncellendi a15c172 YD+ ölçüm: bant dışındaki en çok yükselen / düşenler de ölçülür (hesabın listesi aynı) | yeniden baslatildi | degisen: tests/test_yd_olcum.py yd.py yd_olcum.py
