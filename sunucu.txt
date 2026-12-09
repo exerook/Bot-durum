@@ -1,18 +1,18 @@
-Wed Dec  9 07:02:17 AM UTC 2026
- 07:02:17 up 11 days,  9:08,  0 users,  load average: 0.20, 0.21, 0.18
+Wed Dec  9 07:06:09 AM UTC 2026
+ 07:06:09 up 11 days,  9:12,  0 users,  load average: 0.09, 0.18, 0.17
                total        used        free      shared  buff/cache   available
-Mem:             927         333          30           4         588         593
+Mem:             927         359          36           4         556         568
 Swap:           2047          62        1985
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Wed 2026-12-09 06:31:39 UTC
+ActiveEnterTimestamp=Wed 2026-12-09 07:02:19 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-09T07:02:15+00:00
+heartbeat: 2026-12-09T07:06:04+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 7e5968b CLAUDE.md: 'yönü nasıl biliyor' araştırmasının özeti ve bekleyen öneri
+kod: f276a9c Yön üretme: gece ölçümünde 20 yön kuralı (araclar/yon_uret*.py), ölçüm 48 saate uzatıldı, analiz isabeti rapora eklendi
 oto guncelleme: active
-2026-12-08 21:07:42 guncellendi 2b7583f YD+: ileriye dönük ölçüm (yd_olcum.py; kural değil, hesap ve sürüm aynı) | yeniden baslatildi | degisen: ayarlar.env deploy/durum.sh tests/test_yd_olcum.py yd.py yd_olcum.py
 2026-12-08 21:27:51 guncellendi a15c172 YD+ ölçüm: bant dışındaki en çok yükselen / düşenler de ölçülür (hesabın listesi aynı) | yeniden baslatildi | degisen: tests/test_yd_olcum.py yd.py yd_olcum.py
 2026-12-09 05:41:52 guncellendi 7953748 YD+ sürüm 7: kârı görünce kapatmak yerine kârı kilitle, hareketin içinde kal | yeniden baslatildi | degisen: araclar/cikis_dene.py araclar/gece_kontrol.py araclar/olcum_analiz.py araclar/rastgele_fiyat_dene.py araclar/yol_dene.py deploy/durum.py deploy/mt5.py tests/test_yd.py tests/test_yd_olcum.py yd.py
+2026-12-09 07:02:19 guncellendi f276a9c Yön üretme: gece ölçümünde 20 yön kuralı (araclar/yon_uret*.py), ölçüm 48 saate uzatıldı, analiz is | yeniden baslatildi | degisen: araclar/yon_uret.py araclar/yon_uret2.py araclar/yon_uret3.py araclar/yon_uret4.py ayarlar.env deploy/durum.sh yd_olcum.py
