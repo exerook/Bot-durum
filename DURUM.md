@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-09 07:32 UTC
+# Bot durumu — 2026-12-09 07:43 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 43,623.03 USDT · kullanılabilir 43,623.03 USDT
@@ -8,10 +8,10 @@ Elle işlemlerin payı (bakiye - bot kasası): +21,981.23 USDT
 Botun işlemleri (net): XPL 12-04T23:00 +1,141; STRK 12-06T08:00 +13,801; STRK 12-06T10:00 +2,313; STRK 12-06T11:00 +6,140; EVAA 12-06T12:00 -26,741; NEAR 12-06T13:00 +217; STRK 12-06T20:00 -34,595; 1000PEPE 12-06T22:00 -120; 1000PEPE 12-07T08:00 -797; ZEC 12-07T20:11 -4,332; HYPE 12-08T01:10 -4,211; BLESS 12-08T04:10 -3,752; ZETA 12-08T08:30 -57; NCCOGOLD2USD 12-08T11:05 -2,416; NCCOGOLD2USD 12-08T11:06 -2,339; NCCOGOLD2USD 12-08T11:10 -2,236; NCCOGOLD2USD 12-08T11:25 -17,804; INIT 12-08T13:22 -2,593
 Demo bot: işlem açmıyor (8 Aralık 22:45: yalnız YD+ [yükselen / düşen + önlem] gerçek fiyatlı sanal hesapta ölçülüyor; YD ve R4 durduruldu)
 
-YD+ (yükselen / düşen + önlem, gerçek fiyatlı sanal hesap): bakiye 397.45 USDT (başlangıç 400.00) · VARLIK 397.45 (-2.55; açık 0 işlemin anlık K/Z +0.00) · 20 işlem kapandı, 6 kârlı (kâr kilidi 4, zarar kes 5, süre 11, tasfiye 0) · kapananların neti -2.55 · komisyon -0.53 · fonlama 0.00 · en büyük Varlık düşüşü %0.64 · kazanma %30.0 (başa baş için gereken %66.0) · kâr faktörü 0.221 · ort. zarar / ort. kâr 1.94 · yön yasağı: SHORT (BTC 5 dk'da %+0.57), LONG (BTC 5 dk'da %-0.38) · kasa freni 0 kez · limit emir: 39 kuruldu, 20 doldu, 19 iptal · fiyat: ticker · dolum kanıtı: 18 defter, 2 gerçek işlem (işlem listesi 702 okuma, 0 hata) · ölçüm sürüyor (20/100 işlem, 1.8 saat)
+YD+ (yükselen / düşen + önlem, gerçek fiyatlı sanal hesap): bakiye 397.45 USDT (başlangıç 400.00) · VARLIK 397.45 (-2.55; açık 0 işlemin anlık K/Z +0.00) · 20 işlem kapandı, 6 kârlı (kâr kilidi 4, zarar kes 5, süre 11, tasfiye 0) · kapananların neti -2.55 · komisyon -0.53 · fonlama 0.00 · en büyük Varlık düşüşü %0.64 · kazanma %30.0 (başa baş için gereken %66.0) · kâr faktörü 0.221 · ort. zarar / ort. kâr 1.94 · yön yasağı: LONG (BTC 5 dk'da %-0.38) · kasa freni 0 kez · limit emir: 39 kuruldu, 20 doldu, 19 iptal · fiyat: ticker · dolum kanıtı: 18 defter, 2 gerçek işlem (işlem listesi 702 okuma, 0 hata) · ölçüm sürüyor (20/100 işlem, 2.0 saat)
   denetim: bakiye zinciri DOĞRU · komisyon / brüt / net DOĞRU · kâr al neti >= işlemin hedefi DOĞRU
-  liste: yükselen FIGHTID +17.8%, ENA +17.6%, AUCTION +8.9%, INIT +7.6%, RIVER +7.5% | düşen ALGO -14.4%, FET -10.2%, BTW -8.3%
-  son durum: 10:31 listesi: 5 yükselen (LONG), 3 düşen (SHORT) · açık 0 işlem, bekleyen 0 limit emir · bugün 20 işlem kapandı (6 kârlı) · FIGHTID LONG: LONG 11 dk duruyor (BTC 5 dk'da %-0.38); ENA LONG: LONG 11 dk duruyor (BTC 5 dk'da %-0.38); ALGO SHORT: SHORT 6 dk duruyor (BTC 5 dk'da %+0.57)
+  liste: yükselen ENA +16.7%, AUCTION +9.7%, INIT +9.6%, RIVER +6.8% | düşen ALGO -14.2%, BTW -8.7%, APE -7.5%
+  son durum: 10:42 listesi: 4 yükselen (LONG), 3 düşen (SHORT) · açık 0 işlem, bekleyen 0 limit emir · bugün 20 işlem kapandı (6 kârlı) · ENA LONG: LONG 0 dk duruyor (BTC 5 dk'da %-0.38); ALGO SHORT: 11 dk yasak (zarar sonrası); AUCTION LONG: LONG 0 dk duruyor (BTC 5 dk'da %-0.38)
   #10 PIEVERSE SHORT 4.1173->4.1226 süre (12 dk) | brüt -0.049 kom -0.027 fon +0.000 net -0.075 | emirden dolum 6.869 sn | 12 dk
   #11 EVAA SHORT 0.4491->0.4511 süre (12 dk) | brüt -0.169 kom -0.027 fon +0.000 net -0.195 | emirden dolum 7.869 sn | 12 dk
   #8 RIVER LONG 0.6091->0.6146 kâr kilidi | brüt +0.342 kom -0.027 fon +0.000 net +0.315 | emirden dolum 6.893 sn | 33 dk
