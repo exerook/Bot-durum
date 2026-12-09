@@ -186,3 +186,8 @@ Dec 09 20:00:35 ubuntu-1gb-fsn1-1 python[445958]: ConnectionResetError: [Errno 1
 Dec 09 20:00:35 ubuntu-1gb-fsn1-1 python[445958]: ----------------------------------------
 Dec 09 20:08:52 ubuntu-1gb-fsn1-1 python[445958]: analiz: 312 coin, 0 hata, 0 haber
 Dec 09 21:07:21 ubuntu-1gb-fsn1-1 python[445958]: analiz: 314 coin, 0 hata, 0 haber
+Dec 09 21:13:45 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
+Dec 09 21:13:45 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
+Dec 09 21:13:45 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 09 21:13:45 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 4min 52.202s CPU time over 6h 16min 10.113s wall clock time, 105.1M memory peak.
+Dec 09 21:13:45 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
