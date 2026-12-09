@@ -1,7 +1,7 @@
-Wed Dec  9 07:07:02 AM UTC 2026
- 07:07:02 up 11 days,  9:13,  0 users,  load average: 0.36, 0.23, 0.19
+Wed Dec  9 07:12:28 AM UTC 2026
+ 07:12:29 up 11 days,  9:19,  0 users,  load average: 0.16, 0.19, 0.18
                total        used        free      shared  buff/cache   available
-Mem:             927         354          40           4         557         572
+Mem:             927         372          21           4         559         555
 Swap:           2047          62        1985
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.8G   13G  28% /
@@ -9,7 +9,7 @@ ActiveState=active
 ActiveEnterTimestamp=Wed 2026-12-09 07:02:19 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-09T07:07:02+00:00
+heartbeat: 2026-12-09T07:12:24+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: f276a9c Yön üretme: gece ölçümünde 20 yön kuralı (araclar/yon_uret*.py), ölçüm 48 saate uzatıldı, analiz isabeti rapora eklendi
 oto guncelleme: active
