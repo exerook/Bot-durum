@@ -1,7 +1,7 @@
-Thu Dec 10 04:40:58 PM UTC 2026
- 16:40:58 up 12 days, 18:47,  0 users,  load average: 0.12, 0.17, 0.17
+Thu Dec 10 04:47:07 PM UTC 2026
+ 16:47:07 up 12 days, 18:53,  0 users,  load average: 0.24, 0.15, 0.16
                total        used        free      shared  buff/cache   available
-Mem:             927         382          23           4         546         544
+Mem:             927         367          37           4         547         560
 Swap:           2047          46        2001
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
@@ -9,7 +9,7 @@ ActiveState=active
 ActiveEnterTimestamp=Thu 2026-12-10 16:37:05 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-10T16:40:52+00:00
+heartbeat: 2026-12-10T16:47:02+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: 784114d Panel grafik: varsayilan sade (yalniz botun baktiklari: EMA50, destek/direnc, Fibonacci, ADX), bot isareti, hazir dugmeler
 oto guncelleme: active
