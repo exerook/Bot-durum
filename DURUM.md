@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-10 07:39 UTC
+# Bot durumu — 2026-12-10 07:50 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 61,182.37 USDT · kullanılabilir 61,182.37 USDT
@@ -12,7 +12,7 @@ Günlük koruma: bugünkü sonuç %+0.10 (kasaya göre) · sınır -%0.9: aşıl
 Son tarama kararı (10.12 07:00 UTC): BEKLE · IOTX SHORT seçildi ama borsa emri reddetti (BingX 109429: over 20 error code:109500 requests within 480000 ms for this api, please verify and fix it ,can retry afte); sıradaki saatte başka coine bakılır
 Son tarama: 2026-12-10T07:00:24+00:00
 
-YD+ sürüm 8 (analiz yönü, 4 saat tut, gerçek fiyatlı sanal hesap): bakiye 364.84 USDT (başlangıç 400.00) · VARLIK 364.84 (-35.16; açık 0 işlemin anlık K/Z +0.00) · 80 işlem kapandı, 26 kârlı (zarar kes 20, süre 60, tasfiye 0) · kapananların neti -35.16 · komisyon -2.00 · fonlama 1.81 · en büyük Varlık düşüşü %10.0 · kazanma %32.5 (başa baş için gereken %58.0) · kâr faktörü 0.349 · ort. zarar / ort. kâr 1.38 · yön yasağı: LONG (BTC 5 dk'da %-0.36) · kasa freni 2 kez · kârla büyütme AÇIK: yeni işlem boyu 1 kat · limit emir: 192 kuruldu, 80 doldu, 112 iptal · fiyat: ticker · dolum kanıtı: 68 defter, 12 gerçek işlem (işlem listesi 2243 okuma, 0 hata) · ölçüm sürüyor (80/100 işlem, 23.8 saat)
+YD+ sürüm 8 (analiz yönü, 4 saat tut, gerçek fiyatlı sanal hesap): bakiye 364.84 USDT (başlangıç 400.00) · VARLIK 364.84 (-35.16; açık 0 işlemin anlık K/Z +0.00) · 80 işlem kapandı, 26 kârlı (zarar kes 20, süre 60, tasfiye 0) · kapananların neti -35.16 · komisyon -2.00 · fonlama 1.81 · en büyük Varlık düşüşü %10.0 · kazanma %32.5 (başa baş için gereken %58.0) · kâr faktörü 0.349 · ort. zarar / ort. kâr 1.38 · yön yasağı:  · kasa freni 2 kez · kârla büyütme AÇIK: yeni işlem boyu 1 kat · limit emir: 192 kuruldu, 80 doldu, 112 iptal · fiyat: ticker · dolum kanıtı: 68 defter, 12 gerçek işlem (işlem listesi 2243 okuma, 0 hata) · ölçüm sürüyor (80/100 işlem, 23.9 saat)
   denetim: bakiye zinciri DOĞRU · komisyon / brüt / net DOĞRU · kâr al neti >= işlemin hedefi DOĞRU
   analiz 07:00 UTC · giriş penceresi kapalı · öneriler: LONG PIEVERSE +3.9, BTW +3.3, FIGHTID +3.3, OPENEDEN +3.3, PONS +3.0, VVV +2.8, PORTAL +2.2, IOTX +2.0, BLESS +1.9, ZRO +1.9, AVAX +1.8, XLM +1.8, AAVE +1.7, ACT +1.7, HYPE +1.6 | SHORT STX -2.6, ALGO -2.2, BNB -1.9, BLUR -1.7, EVAA -1.7, HEI -1.6, MOVR -1.6, SOL -1.5, INX -1.4, PLAYSOUT -1.4, TRUTH -1.4, AIO -1.3, NAORIS -1.2, TAKE -1.2, H -1.2
   son durum: 10:00 analizi: 15 LONG / 15 SHORT öneri · açık 0 işlem (0 LONG, 0 SHORT), bekleyen 0 limit emir · giriş penceresi kapalı · bugün 38 işlem kapandı (16 kârlı) · yeni işlem boyu 1 kat · zarar sınırı: Varlık 365.34 oldu (sınır 365.38), hesap durdu: açık işlemler kapatıldı, yeni emir yok
