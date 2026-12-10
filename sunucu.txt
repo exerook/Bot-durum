@@ -1,7 +1,7 @@
-Thu Dec 10 10:51:42 AM UTC 2026
- 10:51:42 up 12 days, 12:58,  0 users,  load average: 0.30, 0.19, 0.11
+Thu Dec 10 11:01:49 AM UTC 2026
+ 11:01:49 up 12 days, 13:08,  0 users,  load average: 0.12, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         384          62           4         504         542
+Mem:             927         362          79           4         510         564
 Swap:           2047          46        2001
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Thu 2026-12-10 10:41:42 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-10T10:51:42+00:00
+heartbeat: 2026-12-10T11:01:45+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 42bb480 Bot icin 100 soru listesi (su anki cevaplarla)
+kod: 2c848b7 Trend takibi: giris suzgecleri, haftalik / tepe korumasi, bot durunca bildirim
 oto guncelleme: active
 2026-12-09 21:13:45 guncellendi 12950a6 Demo bot = Roket Kart 14 + kâr al + iz süren stop (kullanıcı 10 Aralık 00:05) | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py tests/test_mt5.py tests/test_roket_bot.py
 2026-12-10 05:08:46 guncellendi c3ae348 Demo bot = ters radar: en çok yükselmiş coine SHORT, kâr al %2, zarar kes %10 (kullanıcı 10 Aralık 08:02  | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_mt5.py tests/test_roket_bot.py
