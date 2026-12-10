@@ -1,8 +1,3 @@
-Dec 10 10:43:15 ubuntu-1gb-fsn1-1 python[509390]:   File "/usr/lib/python3.14/socketserver.py", line 362, in finish_request
-Dec 10 10:43:15 ubuntu-1gb-fsn1-1 python[509390]:     self.RequestHandlerClass(request, client_address, self)
-Dec 10 10:43:15 ubuntu-1gb-fsn1-1 python[509390]:     ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Dec 10 10:43:15 ubuntu-1gb-fsn1-1 python[509390]:   File "/usr/lib/python3.14/socketserver.py", line 766, in __init__
-Dec 10 10:43:15 ubuntu-1gb-fsn1-1 python[509390]:     self.handle()
 Dec 10 10:43:15 ubuntu-1gb-fsn1-1 python[509390]:     ~~~~~~~~~~~^^
 Dec 10 10:43:15 ubuntu-1gb-fsn1-1 python[509390]:   File "/usr/lib/python3.14/http/server.py", line 496, in handle
 Dec 10 10:43:15 ubuntu-1gb-fsn1-1 python[509390]:     self.handle_one_request()
@@ -298,3 +293,8 @@ Dec 10 20:13:04 ubuntu-1gb-fsn1-1 python[532991]: panel emri: ac XAUT-USDT sell 
 Dec 10 20:13:06 ubuntu-1gb-fsn1-1 python[532991]: panel emri: ac XAUT-USDT sell 0.27 -> tamam
 Dec 10 20:13:08 ubuntu-1gb-fsn1-1 python[532991]: panel emri: ac XAUT-USDT sell 0.27 -> tamam
 Dec 10 20:25:32 ubuntu-1gb-fsn1-1 python[532991]: panel emri: kapat NCCOGOLD2USD-USDT sell  -> tamam
+Dec 10 20:33:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
+Dec 10 20:33:15 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
+Dec 10 20:33:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 10 20:33:15 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 16.777s CPU time over 20min 33.273s wall clock time, 86.7M memory peak.
+Dec 10 20:33:15 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
