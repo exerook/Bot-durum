@@ -460,3 +460,10 @@ Dec 10 17:47:26 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 2.257s 
 Dec 10 17:47:26 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 10 17:47:27 ubuntu-1gb-fsn1-1 python[528673]: 2026-12-10 17:47:27 Bot basladi | DEMO (VST) | bakiye 52424.44 USDT | risk/islem: B %1.5, F %1.5 | piramit acik (B, en fazla 4 birim) | ayni anda en cok acik islem: B 5, F 3
 Dec 10 19:42:14 ubuntu-1gb-fsn1-1 python[528673]: 2026-12-10 19:42:14 Hata (1): BingXError: BingX 100410: 请稍后重试
+Dec 10 19:42:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 10 19:42:19 ubuntu-1gb-fsn1-1 python[528673]: 2026-12-10 19:42:19 Bot durduruldu (guvenli kapanis)
+Dec 10 19:42:19 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 10 19:42:19 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 10 19:42:19 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 21.043s CPU time over 1h 54min 53.097s wall clock time, 72.3M memory peak.
+Dec 10 19:42:19 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 10 19:42:21 ubuntu-1gb-fsn1-1 python[531414]: 2026-12-10 19:42:21 Bot basladi | DEMO (VST) | bakiye 53061.63 USDT | risk/islem: B %1.5, F %1.5 | piramit acik (B, en fazla 4 birim) | ayni anda en cok acik islem: B 5, F 3

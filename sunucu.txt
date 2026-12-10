@@ -1,18 +1,18 @@
-Thu Dec 10 07:42:14 PM UTC 2026
- 19:42:14 up 12 days, 21:48,  0 users,  load average: 0.08, 0.07, 0.08
+Thu Dec 10 07:46:14 PM UTC 2026
+ 19:46:14 up 12 days, 21:52,  0 users,  load average: 0.05, 0.08, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         397          14           4         540         529
+Mem:             927         363          41           4         547         563
 Swap:           2047          46        2001
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
 ActiveState=active
-ActiveEnterTimestamp=Thu 2026-12-10 17:47:26 UTC
+ActiveEnterTimestamp=Thu 2026-12-10 19:42:19 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-10T19:42:08+00:00
+heartbeat: 2026-12-10T19:46:12+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 8f9f406 Panel: MT5 gibi alış / satış ve pozisyon kapatma (yalnız demo hesap)
+kod: 6fd26c8 Panel: grafiğe yatay / trend çizgisi; elle pozisyona S/L - T/P koyma ve değiştirme (yalnız demo)
 oto guncelleme: active
-2026-12-10 17:27:24 guncellendi 445e796 Panel: MT5 sadeliği — arama Fiyatlar'da (ekle/düzenle), grafik doğrudan H1 ve göstergesiz, fazlalıklar gi | yeniden baslatildi | degisen: deploy/mt5.py
 2026-12-10 17:37:25 guncellendi 4c2e740 Panel: MT5 iOS birebir — tema telefona göre, iOS başlık, kota satırı, tam ekran grafik ve dokunma | yeniden baslatildi | degisen: deploy/mt5.py
 2026-12-10 17:47:26 guncellendi 8f9f406 Panel: MT5 gibi alış / satış ve pozisyon kapatma (yalnız demo hesap) | yeniden baslatildi | degisen: deploy/emir_arac.py deploy/mt5.py deploy/panel.py tests/test_emir_arac.py
+2026-12-10 19:42:19 guncellendi 6fd26c8 Panel: grafiğe yatay / trend çizgisi; elle pozisyona S/L - T/P koyma ve değiştirme (yalnız demo) | yeniden baslatildi | degisen: deploy/emir_arac.py deploy/mt5.py deploy/panel.py tests/test_borsa_gecmisi.py tests/test_emir_arac.py

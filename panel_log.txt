@@ -222,3 +222,10 @@ Dec 10 18:04:40 ubuntu-1gb-fsn1-1 python[528677]: panel emri: ac OPENEDEN-USDT s
 Dec 10 18:10:07 ubuntu-1gb-fsn1-1 python[528677]: analiz: 316 coin, 0 hata, 0 haber
 Dec 10 19:02:53 ubuntu-1gb-fsn1-1 python[528677]: panel emri: kapat OPENEDEN-USDT sell  -> tamam
 Dec 10 19:07:31 ubuntu-1gb-fsn1-1 python[528677]: analiz: 317 coin, 0 hata, 0 haber
+Dec 10 19:42:19 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
+Dec 10 19:42:19 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
+Dec 10 19:42:19 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 10 19:42:19 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 1min 17.849s CPU time over 1h 54min 53.110s wall clock time, 116.8M memory peak.
+Dec 10 19:42:19 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 10 19:43:50 ubuntu-1gb-fsn1-1 python[531418]: panel emri: ac SYN-USDT sell 13000 -> Borsa reddetti: BingX 101209: The maximum position value for this leverage is 25000 USDT.
+Dec 10 19:43:59 ubuntu-1gb-fsn1-1 python[531418]: panel emri: ac SYN-USDT sell 1300 -> Borsa reddetti: BingX 101209: The maximum position value for this leverage is 25000 USDT.
