@@ -1,34 +1,5 @@
 {
  "trades": {
-  "cb1E96933009WOO": {
-   "symbol": "WOO-USDT",
-   "side": "SHORT",
-   "strat": "E",
-   "entry": 0.01244,
-   "stop": 0.01355,
-   "stop0": 0.01355,
-   "target": null,
-   "dist": 0.0011105976613058812,
-   "qty": 1561237.0,
-   "risk_usdt": 1733.9061609442101,
-   "risk_pct": 0.0,
-   "opened_ms": 1796933009723,
-   "be": false,
-   "best": 0.01264,
-   "trail_bar": 499148,
-   "stop_id": "2131117627492884480",
-   "tp_id": "",
-   "reasons": [
-    "elle acildi, bot takipte"
-   ],
-   "unit_qty": 1561237.0,
-   "units": [
-    [
-     0.01244,
-     1561237.0
-    ]
-   ]
-  },
   "cb1E96933558XAUT": {
    "symbol": "XAUT-USDT",
    "side": "SHORT",
@@ -43,7 +14,7 @@
    "risk_pct": 0.0,
    "opened_ms": 1796933558800,
    "be": false,
-   "best": 3688.0,
+   "best": 3687.09,
    "trail_bar": 499148,
    "stop_id": "2131119931222745088",
    "tp_id": "",
@@ -55,6 +26,35 @@
     [
      3682.23,
      3.51
+    ]
+   ]
+  },
+  "cb1E96933657NCCOGO": {
+   "symbol": "NCCOGOLD2USD-USDT",
+   "side": "SHORT",
+   "strat": "E",
+   "entry": 3701.13,
+   "stop": 3767.25,
+   "stop0": 3767.25,
+   "target": null,
+   "dist": 66.11549010172575,
+   "qty": 279.6143,
+   "risk_usdt": 18486.836483950978,
+   "risk_pct": 0.0,
+   "opened_ms": 1796933657414,
+   "be": false,
+   "best": 3705.73,
+   "trail_bar": 499148,
+   "stop_id": "2131120819224010752",
+   "tp_id": "",
+   "reasons": [
+    "elle acildi, bot takipte"
+   ],
+   "unit_qty": 279.6143,
+   "units": [
+    [
+     3701.13,
+     279.6143
     ]
    ]
   }
