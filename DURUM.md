@@ -1,10 +1,10 @@
-# Bot durumu — 2026-12-10 14:07 UTC
+# Bot durumu — 2026-12-10 14:15 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 52,271.66 USDT · kullanılabilir 0.00 USDT
-Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 52,271.66 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
+Bakiye (özsermaye): 52,431.02 USDT · kullanılabilir 0.00 USDT
+Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 52,431.02 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
 Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 56,279.45 USDT · sıfırlamadan (09.12 14:57 UTC, 56,730.36 USDT) beri -450.91 USDT
-Elle işlemlerin payı (bakiye - bot kasası): -4,007.79 USDT
+Elle işlemlerin payı (bakiye - bot kasası): -3,848.43 USDT
 Botun işlemleri (net): OPENEDEN 12-09T15:00 -253; IOTX 12-10T06:00 +58; OPENEDEN 12-10T08:00 -382; OPENEDEN 12-10T09:00 +70; OPENEDEN 12-10T10:00 +56
 Çalışan sistem: B (long+short) · en çok 5 işlem · tek işlem en çok kasanın %18'i
 TREND TAKİBİ: 4 saatlik 20 mum kırılımı, günlük trend yönünde · işlem başı kasanın %1.5'i risk · zarar kes 2.5 ATR · kâr al yok, 3 ATR iz süren · en çok 20 gün · hafta sonu yeni işlem yok · mum kapanışından 20 dk sonrasına kadar girer
@@ -13,23 +13,23 @@ Hesap koruması: son 7 gün %+0.00 (sınır -%9) · tepeden düşüş sınırı 
 Trend takibi sonucu: henüz kapanan işlem yok
 Günlük koruma: bugünkü sonuç %-0.30 (kasaya göre) · sınır -%4.5: aşılınca o gün (UTC) yeni işlem yok
 Son tarama kararı (10.12 12:00 UTC): BEKLE · trend kırılımı yapan coin yok (30 coine bakıldı); 4 saatte bir bakılır
-Botun kendine sorduğu sorular (10.12 13:52 UTC):
+Botun kendine sorduğu sorular (10.12 14:07 UTC):
   ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (0 bot işlemi)
-  ℹ️ Elle açılmış pozisyon var mı? 1: UMA SHORT (bot bu coinlere girmez, dokunmaz)
-  ✅ Bot yeni işleme girebilecek kadar boş teminat var mı? evet: kullanılabilir 52,242 / hesap 52,423 USDT
+  ℹ️ Elle açılmış pozisyon var mı? 1: GTA6 LONG (bot bu coinlere girmez, dokunmaz)
+  ⚠️ Bot yeni işleme girebilecek kadar boş teminat var mı? HAYIR: kullanılabilir 0 / hesap 52,272 USDT
   ✅ Bugünkü zarar sınırına ne kadar var? bugün %-0.30, sınır -%4.5
   ✅ Haftalık ve toplam zarar sınırına ne kadar var? son 7 gün %+0.00 (sınır -%9) · tepeden düşüş %0.0 (sınır %18)
   ℹ️ Trend takibi şimdiye kadar ne yaptı? henüz kapanan işlem yok
-  ✅ Son tarama zamanında yapıldı mı? evet: 112 dk önce
+  ✅ Son tarama zamanında yapıldı mı? evet: 127 dk önce
   ✅ Son girişlerde fiyat ne kadar kaydı? son 5 girişte ortalama %0.13
   ✅ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? hayır
   ✅ Piyasa trend takibine uygun mu? evet: BTC günlük trend aşağı, 4 saatlik trend gücü 24 (orta)
 Son tarama: 2026-12-10T12:00:23+00:00
 
-YD+ sürüm 8 (analiz yönü, 4 saat tut, gerçek fiyatlı sanal hesap): bakiye 364.84 USDT (başlangıç 400.00) · VARLIK 364.84 (-35.16; açık 0 işlemin anlık K/Z +0.00) · 80 işlem kapandı, 26 kârlı (zarar kes 20, süre 60, tasfiye 0) · kapananların neti -35.16 · komisyon -2.00 · fonlama 1.81 · en büyük Varlık düşüşü %10.0 · kazanma %32.5 (başa baş için gereken %58.0) · kâr faktörü 0.349 · ort. zarar / ort. kâr 1.38 · yön yasağı: SHORT (BTC 5 dk'da %+0.35) · kasa freni 2 kez · kârla büyütme AÇIK: yeni işlem boyu 1 kat · limit emir: 192 kuruldu, 80 doldu, 112 iptal · fiyat: ticker · dolum kanıtı: 68 defter, 12 gerçek işlem (işlem listesi 2243 okuma, 0 hata) · ölçüm sürüyor (80/100 işlem, 30.2 saat)
+YD+ sürüm 8 (analiz yönü, 4 saat tut, gerçek fiyatlı sanal hesap): bakiye 364.84 USDT (başlangıç 400.00) · VARLIK 364.84 (-35.16; açık 0 işlemin anlık K/Z +0.00) · 80 işlem kapandı, 26 kârlı (zarar kes 20, süre 60, tasfiye 0) · kapananların neti -35.16 · komisyon -2.00 · fonlama 1.81 · en büyük Varlık düşüşü %10.0 · kazanma %32.5 (başa baş için gereken %58.0) · kâr faktörü 0.349 · ort. zarar / ort. kâr 1.38 · yön yasağı: SHORT (BTC 5 dk'da %+0.35) · kasa freni 2 kez · kârla büyütme AÇIK: yeni işlem boyu 1 kat · limit emir: 192 kuruldu, 80 doldu, 112 iptal · fiyat: ticker · dolum kanıtı: 68 defter, 12 gerçek işlem (işlem listesi 2243 okuma, 0 hata) · ölçüm sürüyor (80/100 işlem, 30.4 saat)
   denetim: bakiye zinciri DOĞRU · komisyon / brüt / net DOĞRU · kâr al neti >= işlemin hedefi DOĞRU
-  analiz 13:00 UTC · giriş penceresi kapalı · öneriler: LONG SKYAI +3.8, FIGHTID +3.8, BTW +3.7, VVV +3.6, OPENEDEN +3.1, PIEVERSE +2.9, AAVE +2.3, RIVER +2.2, IOTX +2.2, BLESS +1.9, UMA +1.9, PORTAL +1.8, TRUST +1.7, WOO +1.6, ACT +1.4 | SHORT MEW -4.0, NOT -3.6, ATH -3.4, KAS -3.4, BCH -3.4, FLOKI -3.3, ENS -3.2, TAO -3.2, BLUR -3.2, RUNE -2.9, SOL -2.7, JUP -2.7, XLM -2.7, ARB -2.7, OP -2.5
-  son durum: 16:00 analizi: 15 LONG / 15 SHORT öneri · açık 0 işlem (0 LONG, 0 SHORT), bekleyen 0 limit emir · giriş penceresi kapalı · bugün 38 işlem kapandı (16 kârlı) · yeni işlem boyu 1 kat · zarar sınırı: Varlık 365.34 oldu (sınır 365.38), hesap durdu: açık işlemler kapatıldı, yeni emir yok
+  analiz 14:00 UTC · giriş penceresi açık · öneriler: LONG BTW +4.3, PIEVERSE +3.2, SKYAI +3.1, PONS +3.0, PORTAL +2.5, OPENEDEN +2.5, IOTX +2.4, BLESS +2.0, ENA +1.9, CAP +1.9, ELSA +1.8, 1000PEPE +1.8, VVV +1.6, WOO +1.6, FIGHTID +1.5 | SHORT SEI -4.0, BCH -3.8, BLUR -3.6, ENS -3.1, RUNE -2.8, ATH -2.8, ALGO -2.7, STX -2.7, EVAA -2.7, OP -2.5, HEI -2.3, NEAR -2.2, BOME -2.1, AKT -2.0, MEW -2.0
+  son durum: 17:00 analizi: 15 LONG / 15 SHORT öneri · açık 0 işlem (0 LONG, 0 SHORT), bekleyen 0 limit emir · giriş penceresi açık (10 dk kaldı) · bugün 38 işlem kapandı (16 kârlı) · yeni işlem boyu 1 kat · zarar sınırı: Varlık 365.34 oldu (sınır 365.38), hesap durdu: açık işlemler kapatıldı, yeni emir yok
   #68 UNI SHORT 3.903->3.887 hesap durdu | brüt +0.144 kom -0.025 fon +0.002 net +0.121 | emirden dolum 2.802 sn | 278 dk
   #69 SKYAI LONG 0.04675->0.04677 hesap durdu | brüt +0.007 kom -0.011 fon -0.003 net -0.008 | emirden dolum 14.892 sn | 278 dk
   #70 PORTAL LONG 0.01756->0.01771 hesap durdu | brüt +0.188 kom -0.016 fon -0.001 net +0.172 | emirden dolum 25.057 sn | 278 dk
@@ -47,9 +47,9 @@ YD+ sürüm 8 (analiz yönü, 4 saat tut, gerçek fiyatlı sanal hesap): bakiye 
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| GTA6-USDT | LONG | 2829002.6 | 0.001355 | 0.001301 | -153.45 | elle/diğer |
+| GTA6-USDT | LONG | 2829002.6 | 0.001355 | 0.001357 | +4.58 | elle/diğer |
 
-Toplam anlık K/Z: -153.45 USDT
+Toplam anlık K/Z: +4.58 USDT
 
 ## Açık emirler (özet)
 
