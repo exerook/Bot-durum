@@ -584,3 +584,8 @@ Dec 10 08:00:25 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 08:00:25 ACILDI [R]
 Dec 10 08:08:32 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 08:08:32 YD+ analiz 11:00: 15 LONG / 15 SHORT oneri (315 coin) · giris penceresi 16 dk · suresi uzayan acik islem 0
 Dec 10 08:33:09 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 08:33:09 icra OPENEDEN-USDT v1 stop: hedef 0.153725 -> dolum 0.15712 | kayma +220.8 bp
 Dec 10 08:33:09 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 08:33:09 KAPANDI [R] OPENEDEN-USDT SHORT | yaklasik -1.24R (-379.36 USDT) | bugun %-0.52
+Dec 10 09:00:01 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 09:00:01 YD+ saat 11:00: 0 işlem kapandı (net +0.000 USDT, tasfiye 0) · açık 0 (anlık +0.00) · bakiye 364.84 · varlık 364.84
+Dec 10 09:00:22 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 09:00:22 R radar: IOTX-USDT (%+101.6) borsa son 6 saatte emri reddetti, siradakine bakiliyor
+Dec 10 09:00:22 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 09:00:22 R radar: OPENEDEN-USDT 24 saatte %+40.9 -> SHORT (stop %10.00)
+Dec 10 09:00:25 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 09:00:25 ntfy bildirimi gitti: Bot işlem açtı: OPENEDEN SHORT
+Dec 10 09:00:25 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 09:00:25 ACILDI [R] OPENEDEN-USDT SHORT | giris 0.14045 stop 0.154495 hedef 0.137641 | 21662.4 adet, 3x, risk 304.25 USDT (%0.50)
