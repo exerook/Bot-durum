@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-10 09:41 UTC
+# Bot durumu — 2026-12-10 09:51 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 60,870.28 USDT · kullanılabilir 60,870.28 USDT
@@ -12,7 +12,7 @@ Günlük koruma: bugünkü sonuç %-0.40 (kasaya göre) · sınır -%0.9: aşıl
 Son tarama kararı (10.12 09:00 UTC): SHORT · OPENEDEN 24 saatte %+40.9 → SHORT · zarar kes %10.0 · kâr al %2.0 · atlanan: IOTX emrini borsa reddetmişti
 Son tarama: 2026-12-10T09:00:21+00:00
 
-YD+ sürüm 8 (analiz yönü, 4 saat tut, gerçek fiyatlı sanal hesap): bakiye 364.84 USDT (başlangıç 400.00) · VARLIK 364.84 (-35.16; açık 0 işlemin anlık K/Z +0.00) · 80 işlem kapandı, 26 kârlı (zarar kes 20, süre 60, tasfiye 0) · kapananların neti -35.16 · komisyon -2.00 · fonlama 1.81 · en büyük Varlık düşüşü %10.0 · kazanma %32.5 (başa baş için gereken %58.0) · kâr faktörü 0.349 · ort. zarar / ort. kâr 1.38 · yön yasağı: SHORT (BTC 5 dk'da %+0.36) · kasa freni 2 kez · kârla büyütme AÇIK: yeni işlem boyu 1 kat · limit emir: 192 kuruldu, 80 doldu, 112 iptal · fiyat: ticker · dolum kanıtı: 68 defter, 12 gerçek işlem (işlem listesi 2243 okuma, 0 hata) · ölçüm sürüyor (80/100 işlem, 25.8 saat)
+YD+ sürüm 8 (analiz yönü, 4 saat tut, gerçek fiyatlı sanal hesap): bakiye 364.84 USDT (başlangıç 400.00) · VARLIK 364.84 (-35.16; açık 0 işlemin anlık K/Z +0.00) · 80 işlem kapandı, 26 kârlı (zarar kes 20, süre 60, tasfiye 0) · kapananların neti -35.16 · komisyon -2.00 · fonlama 1.81 · en büyük Varlık düşüşü %10.0 · kazanma %32.5 (başa baş için gereken %58.0) · kâr faktörü 0.349 · ort. zarar / ort. kâr 1.38 · yön yasağı: SHORT (BTC 5 dk'da %+0.36) · kasa freni 2 kez · kârla büyütme AÇIK: yeni işlem boyu 1 kat · limit emir: 192 kuruldu, 80 doldu, 112 iptal · fiyat: ticker · dolum kanıtı: 68 defter, 12 gerçek işlem (işlem listesi 2243 okuma, 0 hata) · ölçüm sürüyor (80/100 işlem, 26.0 saat)
   denetim: bakiye zinciri DOĞRU · komisyon / brüt / net DOĞRU · kâr al neti >= işlemin hedefi DOĞRU
   analiz 09:00 UTC · giriş penceresi kapalı · öneriler: LONG FIGHTID +3.6, SKYAI +3.4, TRUST +3.1, OPENEDEN +2.9, IOTX +2.7, NMR +1.8, PIEVERSE +1.8, PORTAL +1.5, VVV +1.4, WOO +1.2, REZ +1.0, AAVE +1.0, GRVT +1.0, BTW +1.0, ESP +0.9 | SHORT BOME -3.9, EVAA -3.8, SOL -3.7, DOGE -3.6, RUNE -3.5, STX -3.5, LDO -3.4, TRX -3.1, ETC -3.1, ETHFI -2.9, UNI -2.8, ATH -2.8, NEAR -2.6, JUP -2.4, FARTCOIN -2.4
   son durum: 12:00 analizi: 15 LONG / 15 SHORT öneri · açık 0 işlem (0 LONG, 0 SHORT), bekleyen 0 limit emir · giriş penceresi kapalı · bugün 38 işlem kapandı (16 kârlı) · yeni işlem boyu 1 kat · zarar sınırı: Varlık 365.34 oldu (sınır 365.38), hesap durdu: açık işlemler kapatıldı, yeni emir yok
