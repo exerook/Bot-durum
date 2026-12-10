@@ -2,16 +2,16 @@
  "trades": {},
  "last_bar": {
   "A": 498765,
-  "B": 124785,
+  "B": 124786,
   "Y": 124750,
   "R": 499138,
   "G": 29945470,
-  "F": 124785
+  "F": 124786
  },
  "day": "2026-12-10",
  "trades_today": 4,
  "pct_today": -0.303,
- "last_scan": "2026-12-10T15:15:52+00:00",
+ "last_scan": "2026-12-10T16:00:21+00:00",
  "r3": {
   "w": 0.4,
   "w_day": "2026-11-25"
@@ -140,7 +140,80 @@
   "dur": true
  },
  "m2_sabit_bas": "2026-12-01",
- "bekleyen": [],
+ "bekleyen": [
+  {
+   "symbol": "SUI-USDT",
+   "side": "SHORT",
+   "strat": "F",
+   "L": 0.620986,
+   "stop": 0.6383567851645575,
+   "hedef": 0.5524560000000001,
+   "son_ms": 1797091200000,
+   "reasons": [
+    "F: Fibonacci 0,618 geri cekilme (hedef 1,272)"
+   ]
+  },
+  {
+   "symbol": "INJ-USDT",
+   "side": "SHORT",
+   "strat": "F",
+   "L": 5.34079,
+   "stop": 5.496973890124234,
+   "hedef": 4.75784,
+   "son_ms": 1797177600000,
+   "reasons": [
+    "F: Fibonacci 0,618 geri cekilme (hedef 1,272)"
+   ]
+  },
+  {
+   "symbol": "TAO-USDT",
+   "side": "SHORT",
+   "strat": "F",
+   "L": 155.28730000000002,
+   "stop": 158.99670181225775,
+   "hedef": 142.07080000000002,
+   "son_ms": 1797278400000,
+   "reasons": [
+    "F: Fibonacci 0,618 geri cekilme (hedef 1,272)"
+   ]
+  },
+  {
+   "symbol": "ARB-USDT",
+   "side": "SHORT",
+   "strat": "F",
+   "L": 0.11007855999999999,
+   "stop": 0.11459169716693181,
+   "hedef": 0.09145976,
+   "son_ms": 1797278400000,
+   "reasons": [
+    "F: Fibonacci 0,618 geri cekilme (hedef 1,272)"
+   ]
+  },
+  {
+   "symbol": "DYM-USDT",
+   "side": "SHORT",
+   "strat": "F",
+   "L": 0.009557679999999999,
+   "stop": 0.009926497670652632,
+   "hedef": 0.00799128,
+   "son_ms": 1797091200000,
+   "reasons": [
+    "F: Fibonacci 0,618 geri cekilme (hedef 1,272)"
+   ]
+  },
+  {
+   "symbol": "COMP-USDT",
+   "side": "SHORT",
+   "strat": "F",
+   "L": 11.61666,
+   "stop": 11.948104997427878,
+   "hedef": 10.397359999999999,
+   "son_ms": 1797249600000,
+   "reasons": [
+    "F: Fibonacci 0,618 geri cekilme (hedef 1,272)"
+   ]
+  }
+ ],
  "kilit": {
   "taban": 100023.44,
   "kilitli": 0.0
@@ -222,7 +295,7 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1796904023654,
+  "t": 1796918421708,
   "karar": "BEKLE",
   "sebep": "trend k\u0131r\u0131l\u0131m\u0131 yapan coin yok (30 coine bak\u0131ld\u0131); 4 saatte bir bak\u0131l\u0131r",
   "sembol": "OPENEDEN-USDT"
@@ -303,5 +376,12 @@
  "oz_bildirim": {
   "teminat": 1796911657869
  },
- "fib_kul": {}
+ "fib_kul": {
+  "SUI-USDT|1796644800000": 1796918421708,
+  "INJ-USDT|1796731200000": 1796918421708,
+  "TAO-USDT|1796832000000": 1796918421708,
+  "ARB-USDT|1796832000000": 1796918421708,
+  "DYM-USDT|1796644800000": 1796918421708,
+  "COMP-USDT|1796803200000": 1796918421708
+ }
 }
