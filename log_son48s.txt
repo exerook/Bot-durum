@@ -1,5 +1,3 @@
-Dec 08 17:00:01 ubuntu-1gb-fsn1-1 python[375929]: 2026-12-08 17:00:01 YD+ saat 19:00: 8 işlem kapandı (net -0.266 USDT, tasfiye 0) · açık 4 (anlık -0.33) · bakiye 399.70 · varlık 399.37
-Dec 08 17:00:01 ubuntu-1gb-fsn1-1 python[375929]: 2026-12-08 17:00:01 YD saat 19:00: 19 işlem kapandı (net +3.691 USDT, tasfiye 0) · açık 20 (anlık -24.55) · bakiye 413.65 · varlık 389.11
 Dec 08 17:24:51 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 08 17:24:52 ubuntu-1gb-fsn1-1 python[375929]: 2026-12-08 17:24:52 Bot durduruldu (guvenli kapanis)
 Dec 08 17:24:52 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
@@ -431,3 +429,12 @@ Dec 10 16:37:05 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 32.733s
 Dec 10 16:37:05 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 10 16:37:07 ubuntu-1gb-fsn1-1 python[524324]: 2026-12-10 16:37:07 Bot basladi | DEMO (VST) | bakiye 52424.44 USDT | risk/islem: B %1.5, F %1.5 | piramit acik (B, en fazla 4 birim) | ayni anda en cok acik islem: B 5, F 3
 Dec 10 16:37:07 ubuntu-1gb-fsn1-1 python[524324]: 2026-12-10 16:37:07 YD+ (analiz yonu, 4 saat tut) sanal hesabi basladi: surum 2+o8, bakiye 364.84 USDT (baslangic 400.00), gercek fiyat
+Dec 10 16:57:14 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 10 16:57:15 ubuntu-1gb-fsn1-1 python[524324]: 2026-12-10 16:57:15 Bot durduruldu (guvenli kapanis)
+Dec 10 16:57:15 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 10 16:57:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 10 16:57:15 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 32.868s CPU time over 20min 9.816s wall clock time, 78.5M memory peak.
+Dec 10 16:57:15 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 10 16:57:17 ubuntu-1gb-fsn1-1 python[525620]: 2026-12-10 16:57:17 Bot basladi | DEMO (VST) | bakiye 52424.44 USDT | risk/islem: B %1.5, F %1.5 | piramit acik (B, en fazla 4 birim) | ayni anda en cok acik islem: B 5, F 3
+Dec 10 16:57:17 ubuntu-1gb-fsn1-1 python[525620]: 2026-12-10 16:57:17 YD+ (analiz yonu, 4 saat tut) sanal hesabi basladi: surum 2+o8, bakiye 364.84 USDT (baslangic 400.00), gercek fiyat
+Dec 10 17:00:01 ubuntu-1gb-fsn1-1 python[525620]: 2026-12-10 17:00:01 YD+ saat 19:00: 0 işlem kapandı (net +0.000 USDT, tasfiye 0) · açık 0 (anlık +0.00) · bakiye 364.84 · varlık 364.84

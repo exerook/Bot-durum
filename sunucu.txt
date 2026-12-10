@@ -1,18 +1,18 @@
-Thu Dec 10 04:57:14 PM UTC 2026
- 16:57:14 up 12 days, 19:03,  0 users,  load average: 0.24, 0.17, 0.14
+Thu Dec 10 05:01:08 PM UTC 2026
+ 17:01:08 up 12 days, 19:07,  0 users,  load average: 0.13, 0.15, 0.14
                total        used        free      shared  buff/cache   available
-Mem:             927         365          38           4         548         561
+Mem:             927         357          43           4         551         569
 Swap:           2047          46        2001
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
 ActiveState=active
-ActiveEnterTimestamp=Thu 2026-12-10 16:37:05 UTC
+ActiveEnterTimestamp=Thu 2026-12-10 16:57:15 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-10T16:57:09+00:00
+heartbeat: 2026-12-10T17:01:08+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: 4203a82 Panel: uygulama gorunumu (renkli baslik, kutular, kartlar, yuzen menu); grafik dugmeleri hatasi ve Listem kimlik cakismasi duzeltildi
 oto guncelleme: active
-2026-12-10 15:46:31 guncellendi 1897f8a CLAUDE.md: panel grafik sekmesi | yeniden baslatildi | degisen: deploy/grafik_arac.py deploy/mt5.py deploy/panel.py tests/test_grafik_arac.py
 2026-12-10 16:16:59 guncellendi ed8d568 CLAUDE.md: grafik gostergeleri | yeniden baslatildi | degisen: deploy/grafik_arac.py deploy/mt5.py
 2026-12-10 16:37:05 guncellendi 784114d Panel grafik: varsayilan sade (yalniz botun baktiklari: EMA50, destek/direnc, Fibonacci, ADX), bot isareti, hazi | yeniden baslatildi | degisen: deploy/mt5.py
+2026-12-10 16:57:15 guncellendi 4203a82 Panel: uygulama gorunumu (renkli baslik, kutular, kartlar, yuzen menu); grafik dugmeleri hatasi ve Listem kimlik | yeniden baslatildi | degisen: deploy/mt5.py
