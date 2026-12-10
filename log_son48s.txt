@@ -588,3 +588,7 @@ Dec 10 07:00:24 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 07:00:24 R radar: I
 Dec 10 07:00:25 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 07:00:25 IOTX-USDT acilis hatasi: BingX 109429: over 20 error code:109500 requests within 480000 ms for this api, please verify and fix it ,can retry after time: 1796886054435
 Dec 10 07:09:16 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 07:09:16 YD+ analiz 10:00: 15 LONG / 15 SHORT oneri (317 coin) · giris penceresi 16 dk · suresi uzayan acik islem 0
 Dec 10 08:00:01 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 08:00:01 YD+ saat 10:00: 0 işlem kapandı (net +0.000 USDT, tasfiye 0) · açık 0 (anlık +0.00) · bakiye 364.84 · varlık 364.84
+Dec 10 08:00:22 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 08:00:22 R radar: IOTX-USDT (%+99.4) borsa son 6 saatte emri reddetti, siradakine bakiliyor
+Dec 10 08:00:22 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 08:00:22 R radar: OPENEDEN-USDT 24 saatte %+45.3 -> SHORT (stop %10.00)
+Dec 10 08:00:25 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 08:00:25 ntfy bildirimi gitti: Bot işlem açtı: OPENEDEN SHORT
+Dec 10 08:00:25 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 08:00:25 ACILDI [R] OPENEDEN-USDT SHORT | giris 0.13975 stop 0.153725 hedef 0.136955 | 21839.9 adet, 3x, risk 305.21 USDT (%0.50)
