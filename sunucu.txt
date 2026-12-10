@@ -1,7 +1,7 @@
-Thu Dec 10 10:07:01 AM UTC 2026
- 10:07:01 up 12 days, 12:13,  0 users,  load average: 0.17, 0.12, 0.12
+Thu Dec 10 10:11:32 AM UTC 2026
+ 10:11:32 up 12 days, 12:18,  0 users,  load average: 0.17, 0.11, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         393          35           4         523         533
+Mem:             927         406          19           4         526         520
 Swap:           2047          46        2001
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Thu 2026-12-10 06:30:51 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-10T10:07:00+00:00
+heartbeat: 2026-12-10T10:11:30+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 6899bc7 CLAUDE.md: ters radar ilk işlem doğrulaması (IOTX short +60,79)
+kod: 1253eec CLAUDE.md: ters radar 10 Aralık öğlen durumu, kullanıcının bütün bakiye önerisi ve karar
 oto guncelleme: active
 2026-12-09 14:57:35 guncellendi 8da473c Demo bot sıfırlandı ve küçük boyla yeniden başlıyor (BOT_SIFIRLA, ROKET_RISK=0.5, günlük sınır %0,9) | yeniden baslatildi | degisen: ayarlar.env bot.py bot_net.py deploy/durum.py deploy/mt5.py tests/test_bot_net.py tests/test_mt5.py tests/test_roket_bot.py
 2026-12-09 21:13:45 guncellendi 12950a6 Demo bot = Roket Kart 14 + kâr al + iz süren stop (kullanıcı 10 Aralık 00:05) | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py tests/test_mt5.py tests/test_roket_bot.py
