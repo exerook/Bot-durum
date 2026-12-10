@@ -1,19 +1,18 @@
-# Bot durumu — 2026-12-10 09:01 UTC
+# Bot durumu — 2026-12-10 09:07 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 60,857.73 USDT · kullanılabilir 59,784.16 USDT
-Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 60,857.73 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
-Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 56,211.67 USDT · sıfırlamadan (09.12 14:57 UTC, 56,730.36 USDT) beri -518.69 USDT
-Elle işlemlerin payı (bakiye - bot kasası): +4,646.06 USDT
-Botun işlemleri (net): OPENEDEN 12-09T15:00 -253; IOTX 12-10T06:00 +58; OPENEDEN 12-10T08:00 -382
+Bakiye (özsermaye): 60,870.28 USDT · kullanılabilir 60,870.28 USDT
+Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 60,870.28 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
+Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 56,225.85 USDT · sıfırlamadan (09.12 14:57 UTC, 56,730.36 USDT) beri -504.51 USDT · 1 işlemin borsa kaydı okunamadı (yaklaşık)
+Elle işlemlerin payı (bakiye - bot kasası): +4,644.43 USDT
+Botun işlemleri (net): OPENEDEN 12-09T15:00 -253; IOTX 12-10T06:00 +58; OPENEDEN 12-10T08:00 -382; OPENEDEN 12-10T09:00 +73
 Çalışan sistem: R (HAREKET RADARI · TERS) · 24s hacmi >= 1M ve hacimde ilk 60 coinlerden 24 saatte en çok YÜKSELMİŞ (en az %25) coine SHORT (geri çekilme) · işlem başı kasanın %0.5'i risk (en çok 3x) · aynı anda tek işlem · stop girişten %10 + 3 ATR iz süren · en çok 48 saat · alış-satış farkı %0.5'ten geniş coin atlanır
 Kâr al AÇIK: girişten stop uzaklığının 0.2 katı lehe, pozisyonun tamamı (kazanç = zararın 0.2 katı) = girişten %2
-Günlük koruma: bugünkü sonuç %-0.52 (kasaya göre) · sınır -%0.9: aşılınca o gün (UTC) yeni işlem yok
+Günlük koruma: bugünkü sonuç %-0.40 (kasaya göre) · sınır -%0.9: aşılınca o gün (UTC) yeni işlem yok
 Son tarama kararı (10.12 09:00 UTC): SHORT · OPENEDEN 24 saatte %+40.9 → SHORT · zarar kes %10.0 · kâr al %2.0 · atlanan: IOTX emrini borsa reddetmişti
 Son tarama: 2026-12-10T09:00:21+00:00
-Roket işlemi: OPENEDEN-USDT SHORT giriş 0.14045 · stop 0.154495 (ilk 0.154495) · kâr al 0.137641 · 21662.4 adet (~3,042 USDT) · stopta gider ~304 USDT · en iyi kapanış 0.1372
 
-YD+ sürüm 8 (analiz yönü, 4 saat tut, gerçek fiyatlı sanal hesap): bakiye 364.84 USDT (başlangıç 400.00) · VARLIK 364.84 (-35.16; açık 0 işlemin anlık K/Z +0.00) · 80 işlem kapandı, 26 kârlı (zarar kes 20, süre 60, tasfiye 0) · kapananların neti -35.16 · komisyon -2.00 · fonlama 1.81 · en büyük Varlık düşüşü %10.0 · kazanma %32.5 (başa baş için gereken %58.0) · kâr faktörü 0.349 · ort. zarar / ort. kâr 1.38 · yön yasağı: LONG (BTC 5 dk'da %-0.35) · kasa freni 2 kez · kârla büyütme AÇIK: yeni işlem boyu 1 kat · limit emir: 192 kuruldu, 80 doldu, 112 iptal · fiyat: ticker · dolum kanıtı: 68 defter, 12 gerçek işlem (işlem listesi 2243 okuma, 0 hata) · ölçüm sürüyor (80/100 işlem, 25.1 saat)
+YD+ sürüm 8 (analiz yönü, 4 saat tut, gerçek fiyatlı sanal hesap): bakiye 364.84 USDT (başlangıç 400.00) · VARLIK 364.84 (-35.16; açık 0 işlemin anlık K/Z +0.00) · 80 işlem kapandı, 26 kârlı (zarar kes 20, süre 60, tasfiye 0) · kapananların neti -35.16 · komisyon -2.00 · fonlama 1.81 · en büyük Varlık düşüşü %10.0 · kazanma %32.5 (başa baş için gereken %58.0) · kâr faktörü 0.349 · ort. zarar / ort. kâr 1.38 · yön yasağı: LONG (BTC 5 dk'da %-0.35) · kasa freni 2 kez · kârla büyütme AÇIK: yeni işlem boyu 1 kat · limit emir: 192 kuruldu, 80 doldu, 112 iptal · fiyat: ticker · dolum kanıtı: 68 defter, 12 gerçek işlem (işlem listesi 2243 okuma, 0 hata) · ölçüm sürüyor (80/100 işlem, 25.2 saat)
   denetim: bakiye zinciri DOĞRU · komisyon / brüt / net DOĞRU · kâr al neti >= işlemin hedefi DOĞRU
   analiz 08:00 UTC · giriş penceresi kapalı · öneriler: LONG OPENEDEN +3.4, TRUST +3.2, PONS +3.1, FIGHTID +2.7, PIEVERSE +2.5, BTW +2.1, IOTX +2.0, PORTAL +1.9, GWEI +1.4, WOO +1.4, ACT +1.4, MARSCOIN +1.3, NMR +1.3, AAVE +1.3, SKYAI +1.2 | SHORT BOME -4.0, STX -3.2, ALGO -2.9, BNB -2.8, RUNE -2.5, FARTCOIN -2.3, XMR -1.9, EVAA -1.8, STRK -1.7, SOL -1.7, AIO -1.6, ORDI -1.6, KOMA -1.6, 1000CHEEMS -1.6, INX -1.5
   son durum: 11:00 analizi: 15 LONG / 15 SHORT öneri · açık 0 işlem (0 LONG, 0 SHORT), bekleyen 0 limit emir · giriş penceresi kapalı · bugün 38 işlem kapandı (16 kârlı) · yeni işlem boyu 1 kat · zarar sınırı: Varlık 365.34 oldu (sınır 365.38), hesap durdu: açık işlemler kapatıldı, yeni emir yok
@@ -34,10 +33,9 @@ YD+ sürüm 8 (analiz yönü, 4 saat tut, gerçek fiyatlı sanal hesap): bakiye 
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| OPENEDEN-USDT | SHORT | 21662.41 | 0.14045 | 0.13772 | +59.34 | ROKET |
 
-Toplam anlık K/Z: +59.34 USDT
+Toplam anlık K/Z: +0.00 USDT
 
 ## Açık emirler (özet)
 
-- OPENEDEN-USDT SHORT: hedef 0.13764 · stop 0.15449
+Açık emir yok

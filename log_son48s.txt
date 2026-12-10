@@ -589,3 +589,5 @@ Dec 10 09:00:22 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 09:00:22 R radar: I
 Dec 10 09:00:22 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 09:00:22 R radar: OPENEDEN-USDT 24 saatte %+40.9 -> SHORT (stop %10.00)
 Dec 10 09:00:25 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 09:00:25 ntfy bildirimi gitti: Bot işlem açtı: OPENEDEN SHORT
 Dec 10 09:00:25 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 09:00:25 ACILDI [R] OPENEDEN-USDT SHORT | giris 0.14045 stop 0.154495 hedef 0.137641 | 21662.4 adet, 3x, risk 304.25 USDT (%0.50)
+Dec 10 09:02:16 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 09:02:16 icra OPENEDEN-USDT v1 hedef: hedef 0.137641 -> dolum 0.13707 | kayma -41.5 bp
+Dec 10 09:02:16 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 09:02:16 KAPANDI [R] OPENEDEN-USDT SHORT | yaklasik +0.24R (+73.22 USDT) | bugun %-0.40
