@@ -1,12 +1,3 @@
-Dec 08 14:52:17 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 08 14:52:17 ubuntu-1gb-fsn1-1 python[365479]: 2026-12-08 14:52:17 Bot durduruldu (guvenli kapanis)
-Dec 08 14:52:17 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 08 14:52:17 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 08 14:52:17 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 41.078s CPU time over 30min 3.455s wall clock time, 88.7M memory peak.
-Dec 08 14:52:17 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 08 14:52:20 ubuntu-1gb-fsn1-1 python[368631]: 2026-12-08 14:52:20 Bot basladi | DEMO (VST) | bakiye 43623.03 USDT | risk/islem:  | ayni anda en cok acik islem:
-Dec 08 14:52:20 ubuntu-1gb-fsn1-1 python[368631]: 2026-12-08 14:52:20 R4 sanal hesabi basladi: bakiye 400.00 USDT (baslangic 400.00), gercek defter
-Dec 08 14:52:20 ubuntu-1gb-fsn1-1 python[368631]: 2026-12-08 14:52:20 YD (yukselen / dusen) sanal hesabi basladi: bakiye 400.00 USDT (baslangic 400.00), gercek fiyat
 Dec 08 15:00:01 ubuntu-1gb-fsn1-1 python[368631]: 2026-12-08 15:00:01 YD saat 17:00: 14 işlem kapandı (net +2.717 USDT, tasfiye 0) · açık 17 (anlık -4.05) · bakiye 402.59 · varlık 398.55
 Dec 08 15:00:02 ubuntu-1gb-fsn1-1 python[368631]: 2026-12-08 15:00:02 R4 EMIR ETH-USDT SHORT limit 1417.34 x 0.15 (212.6 USDT) | stop %0.81 | maliyet %0.071 | SHORT: 1s EMA50<EMA200, 15dk EMA20<EMA50, 20 mum dibi kırıldı, hacim 7.0 kat
 Dec 08 15:00:05 ubuntu-1gb-fsn1-1 python[368631]: 2026-12-08 15:00:05 R4 EMIR ZEC-USDT SHORT limit 734.73 x 0.163 (119.8 USDT) | stop %1.59 | maliyet %0.074 | SHORT: 1s EMA50<EMA200, 15dk EMA20<EMA50, 20 mum dibi kırıldı, hacim 3.1 kat

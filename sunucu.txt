@@ -1,7 +1,7 @@
-Thu Dec 10 02:45:31 PM UTC 2026
- 14:45:31 up 12 days, 16:52,  0 users,  load average: 0.19, 0.15, 0.10
+Thu Dec 10 02:55:33 PM UTC 2026
+ 14:55:33 up 12 days, 17:02,  0 users,  load average: 0.24, 0.20, 0.13
                total        used        free      shared  buff/cache   available
-Mem:             927         389          42           4         520         537
+Mem:             927         403          24           4         523         523
 Swap:           2047          46        2001
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
@@ -9,7 +9,7 @@ ActiveState=active
 ActiveEnterTimestamp=Thu 2026-12-10 12:54:45 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-10T14:45:28+00:00
+heartbeat: 2026-12-10T14:55:33+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: f3436d5 Trend takibi buyutuldu: islem basi risk %1,5 + kazanan isleme ekleme (piramit)
 oto guncelleme: active
