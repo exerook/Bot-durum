@@ -1,7 +1,7 @@
-Thu Dec 10 06:40:14 PM UTC 2026
- 18:40:14 up 12 days, 20:46,  0 users,  load average: 0.08, 0.10, 0.09
+Thu Dec 10 06:50:14 PM UTC 2026
+ 18:50:14 up 12 days, 20:56,  0 users,  load average: 0.07, 0.10, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         389          15           4         547         537
+Mem:             927         381          31           4         539         545
 Swap:           2047          46        2001
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
@@ -9,7 +9,7 @@ ActiveState=active
 ActiveEnterTimestamp=Thu 2026-12-10 17:47:26 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-10T18:40:09+00:00
+heartbeat: 2026-12-10T18:50:09+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: 8f9f406 Panel: MT5 gibi alış / satış ve pozisyon kapatma (yalnız demo hesap)
 oto guncelleme: active
