@@ -1,18 +1,18 @@
-Thu Dec 10 03:46:30 PM UTC 2026
- 15:46:30 up 12 days, 17:53,  0 users,  load average: 0.24, 0.18, 0.17
+Thu Dec 10 03:50:22 PM UTC 2026
+ 15:50:22 up 12 days, 17:57,  0 users,  load average: 0.11, 0.14, 0.15
                total        used        free      shared  buff/cache   available
-Mem:             927         363          36           4         552         563
+Mem:             927         351          48           4         552         575
 Swap:           2047          46        2001
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
 ActiveState=active
-ActiveEnterTimestamp=Thu 2026-12-10 15:15:50 UTC
+ActiveEnterTimestamp=Thu 2026-12-10 15:46:31 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-10T15:46:28+00:00
+heartbeat: 2026-12-10T15:50:17+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: 1897f8a CLAUDE.md: panel grafik sekmesi
 oto guncelleme: active
-2026-12-10 11:22:16 guncellendi 2f61ec6 Oz denetim: bot 15 dk'da bir kendine 14 soru sorar, cevabi rapora / panele, sorunu telefona | yeniden baslatildi | degisen: bot.py deploy/durum.py deploy/mt5.py oz_denetim.py tests/test_bot.py
 2026-12-10 12:54:45 guncellendi f3436d5 Trend takibi buyutuldu: islem basi risk %1,5 + kazanan isleme ekleme (piramit) | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/mt5.py tests/test_roket_bot.py
 2026-12-10 15:15:50 guncellendi 91d30a1 F: Fibonacci geri cekilme canli (trend yonunde 0,618 girisi, 1,272 hedef) | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py fib_canli.py sistem.py tests/test_bot.py tests/test_roket_bot.py
+2026-12-10 15:46:31 guncellendi 1897f8a CLAUDE.md: panel grafik sekmesi | yeniden baslatildi | degisen: deploy/grafik_arac.py deploy/mt5.py deploy/panel.py tests/test_grafik_arac.py
