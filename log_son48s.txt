@@ -418,3 +418,13 @@ Dec 10 14:07:19 ubuntu-1gb-fsn1-1 python[515116]: 2026-12-10 14:07:19 YD+ analiz
 Dec 10 14:07:39 ubuntu-1gb-fsn1-1 python[515116]: 2026-12-10 14:07:39 ntfy bildirimi gitti: Bot kendini kontrol etti: dikkat
 Dec 10 15:00:01 ubuntu-1gb-fsn1-1 python[515116]: 2026-12-10 15:00:01 YD+ saat 17:00: 0 işlem kapandı (net +0.000 USDT, tasfiye 0) · açık 0 (anlık +0.00) · bakiye 364.84 · varlık 364.84
 Dec 10 15:07:26 ubuntu-1gb-fsn1-1 python[515116]: 2026-12-10 15:07:26 YD+ analiz 18:00: 15 LONG / 15 SHORT oneri (315 coin) · giris penceresi 18 dk · suresi uzayan acik islem 0
+Dec 10 15:15:49 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 10 15:15:50 ubuntu-1gb-fsn1-1 python[515116]: 2026-12-10 15:15:50 Bot durduruldu (guvenli kapanis)
+Dec 10 15:15:50 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 10 15:15:50 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 10 15:15:50 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 3min 24.727s CPU time over 2h 21min 4.943s wall clock time, 81.1M memory peak.
+Dec 10 15:15:50 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 10 15:15:52 ubuntu-1gb-fsn1-1 python[520575]: 2026-12-10 15:15:52 Bot basladi | DEMO (VST) | bakiye 52424.44 USDT | risk/islem: B %1.5, F %1.5 | piramit acik (B, en fazla 4 birim) | ayni anda en cok acik islem: B 5, F 3
+Dec 10 15:15:52 ubuntu-1gb-fsn1-1 python[520575]: 2026-12-10 15:15:52 YD+ (analiz yonu, 4 saat tut) sanal hesabi basladi: surum 2+o8, bakiye 364.84 USDT (baslangic 400.00), gercek fiyat
+Dec 10 15:16:16 ubuntu-1gb-fsn1-1 python[520575]: 2026-12-10 15:16:16 Evren (30 gun ort. hacim, 80 aday): BTC-USDT, ETH-USDT, SOL-USDT, ZEC-USDT, XRP-USDT, EVAA-USDT, NEAR-USDT, HYPE-USDT, 1000PEPE-USDT, AAVE-USDT, AVAX-USDT, SUI-USDT, BNB-USDT, DOGE-USDT, UNI-USDT, LINK-USDT, INJ-USDT, ADA-USDT, BCH-USDT, TRB-USDT, STRK-USDT, WLD-USDT, ORDI-USDT, TAO-USDT, CFX-USDT, JTO-USDT, ONDO-USDT, ARB-USDT, DYM-USDT, COMP-USDT
+Dec 10 15:16:31 ubuntu-1gb-fsn1-1 python[520575]: 2026-12-10 15:16:31 F taramasi bitti: 0 sinyal (30 coinde mum kapanali cok oldu, gec girilmedi)

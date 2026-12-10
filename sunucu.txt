@@ -1,18 +1,18 @@
-Thu Dec 10 03:15:48 PM UTC 2026
- 15:15:48 up 12 days, 17:22,  0 users,  load average: 0.23, 0.23, 0.18
+Thu Dec 10 03:19:46 PM UTC 2026
+ 15:19:46 up 12 days, 17:26,  0 users,  load average: 0.29, 0.26, 0.20
                total        used        free      shared  buff/cache   available
-Mem:             927         396          26           4         529         531
+Mem:             927         360          50           4         542         567
 Swap:           2047          46        2001
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Thu 2026-12-10 12:54:45 UTC
+ActiveEnterTimestamp=Thu 2026-12-10 15:15:50 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-10T15:15:47+00:00
+heartbeat: 2026-12-10T15:19:44+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: 91d30a1 F: Fibonacci geri cekilme canli (trend yonunde 0,618 girisi, 1,272 hedef)
 oto guncelleme: active
-2026-12-10 11:01:50 guncellendi 2c848b7 Trend takibi: giris suzgecleri, haftalik / tepe korumasi, bot durunca bildirim | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_bot.py tests/test_mt5.py tests/test_roket_bot.py
 2026-12-10 11:22:16 guncellendi 2f61ec6 Oz denetim: bot 15 dk'da bir kendine 14 soru sorar, cevabi rapora / panele, sorunu telefona | yeniden baslatildi | degisen: bot.py deploy/durum.py deploy/mt5.py oz_denetim.py tests/test_bot.py
 2026-12-10 12:54:45 guncellendi f3436d5 Trend takibi buyutuldu: islem basi risk %1,5 + kazanan isleme ekleme (piramit) | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/mt5.py tests/test_roket_bot.py
+2026-12-10 15:15:50 guncellendi 91d30a1 F: Fibonacci geri cekilme canli (trend yonunde 0,618 girisi, 1,272 hedef) | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py fib_canli.py sistem.py tests/test_bot.py tests/test_roket_bot.py
