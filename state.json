@@ -4,13 +4,13 @@
   "A": 498765,
   "B": 124741,
   "Y": 124750,
-  "R": 499134,
+  "R": 499135,
   "G": 29945470
  },
  "day": "2026-12-10",
  "trades_today": 1,
  "pct_today": 0.099,
- "last_scan": "2026-12-10T06:00:24+00:00",
+ "last_scan": "2026-12-10T07:00:24+00:00",
  "r3": {
   "w": 0.4,
   "w_day": "2026-11-25"
@@ -221,12 +221,14 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1796882424900,
-  "karar": "SHORT",
-  "sebep": "IOTX 24 saatte %+119.1 \u2192 SHORT \u00b7 zarar kes %10.0 \u00b7 k\u00e2r al %2.0",
+  "t": 1796886024094,
+  "karar": "BEKLE",
+  "sebep": "IOTX SHORT se\u00e7ildi ama borsa emri reddetti (BingX 109429: over 20 error code:109500 requests within 480000 ms for this api, please verify and fix it ,can retry afte); s\u0131radaki saatte ba\u015fka coine bak\u0131l\u0131r",
   "sembol": "IOTX-USDT"
  },
- "r_red": {},
+ "r_red": {
+  "IOTX-USDT": 1796886024094
+ },
  "sifir": {
   "id": "2026-12-09-1732",
   "t": 1796828258028,
