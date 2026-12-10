@@ -1,4 +1,3 @@
-Dec 08 05:10:47 ubuntu-1gb-fsn1-1 python[317362]: 2026-12-08 05:10:47 [Z] yapay zeka karari 202612080510 bekle : beklendi
 Dec 08 06:10:38 ubuntu-1gb-fsn1-1 python[317362]: 2026-12-08 06:10:38 [Z] yapay zeka karari 202612080610 bekle : beklendi
 Dec 08 07:10:31 ubuntu-1gb-fsn1-1 python[317362]: 2026-12-08 07:10:31 [Z] yapay zeka karari 202612080710 bekle : beklendi
 Dec 08 07:29:18 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
@@ -580,3 +579,11 @@ Dec 10 04:08:42 ubuntu-1gb-fsn1-1 python[462968]: 2026-12-10 04:08:42 YD+ analiz
 Dec 10 05:00:00 ubuntu-1gb-fsn1-1 python[462968]: 2026-12-10 05:00:00 YD+ saat 07:00: 0 işlem kapandı (net +0.000 USDT, tasfiye 0) · açık 0 (anlık +0.00) · bakiye 364.84 · varlık 364.84
 Dec 10 05:01:04 ubuntu-1gb-fsn1-1 python[462968]: 2026-12-10 05:01:04 R taramasi bitti: 0 sinyal
 Dec 10 05:06:53 ubuntu-1gb-fsn1-1 python[462968]: 2026-12-10 05:06:53 YD+ analiz 08:00: 15 LONG / 15 SHORT oneri (314 coin) · giris penceresi 18 dk · suresi uzayan acik islem 0
+Dec 10 05:08:46 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 10 05:08:46 ubuntu-1gb-fsn1-1 python[462968]: 2026-12-10 05:08:46 Bot durduruldu (guvenli kapanis)
+Dec 10 05:08:46 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 10 05:08:46 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 10 05:08:46 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 11min 52.945s CPU time over 7h 55min 714ms wall clock time, 86.2M memory peak.
+Dec 10 05:08:46 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 10 05:08:48 ubuntu-1gb-fsn1-1 python[487870]: 2026-12-10 05:08:48 Bot basladi | DEMO (VST) | bakiye 61124.42 USDT | risk/islem: R %1.0 | ROKET: hareket radari (24s hacim >= 1M, hacimde ilk 60, en cok YUKSELEN en az %25) coine SHORT (geri cekilme), islem basi kasanin %0.5'i risk (en cok 3x), stop en cok %10, iz suren 3 ATR, en cok 48 saat, makas %0.5'ten genisse atlar, kar al stop uzakliginin 0.2 katinda (tamami) | ayni anda en cok acik islem: R 1
+Dec 10 05:08:48 ubuntu-1gb-fsn1-1 python[487870]: 2026-12-10 05:08:48 YD+ (analiz yonu, 4 saat tut) sanal hesabi basladi: surum 2+o8, bakiye 364.84 USDT (baslangic 400.00), gercek fiyat
