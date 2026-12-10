@@ -1,10 +1,10 @@
-# Bot durumu — 2026-12-10 14:05 UTC
+# Bot durumu — 2026-12-10 14:07 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 52,267.39 USDT · kullanılabilir 0.00 USDT
-Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 52,267.39 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
+Bakiye (özsermaye): 52,271.66 USDT · kullanılabilir 0.00 USDT
+Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 52,271.66 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
 Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 56,279.45 USDT · sıfırlamadan (09.12 14:57 UTC, 56,730.36 USDT) beri -450.91 USDT
-Elle işlemlerin payı (bakiye - bot kasası): -4,012.06 USDT
+Elle işlemlerin payı (bakiye - bot kasası): -4,007.79 USDT
 Botun işlemleri (net): OPENEDEN 12-09T15:00 -253; IOTX 12-10T06:00 +58; OPENEDEN 12-10T08:00 -382; OPENEDEN 12-10T09:00 +70; OPENEDEN 12-10T10:00 +56
 Çalışan sistem: B (long+short) · en çok 5 işlem · tek işlem en çok kasanın %18'i
 TREND TAKİBİ: 4 saatlik 20 mum kırılımı, günlük trend yönünde · işlem başı kasanın %1.5'i risk · zarar kes 2.5 ATR · kâr al yok, 3 ATR iz süren · en çok 20 gün · hafta sonu yeni işlem yok · mum kapanışından 20 dk sonrasına kadar girer
@@ -47,9 +47,9 @@ YD+ sürüm 8 (analiz yönü, 4 saat tut, gerçek fiyatlı sanal hesap): bakiye 
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| GTA6-USDT | LONG | 2829002.6 | 0.001355 | 0.001300 | -157.72 | elle/diğer |
+| GTA6-USDT | LONG | 2829002.6 | 0.001355 | 0.001301 | -153.45 | elle/diğer |
 
-Toplam anlık K/Z: -157.72 USDT
+Toplam anlık K/Z: -153.45 USDT
 
 ## Açık emirler (özet)
 
