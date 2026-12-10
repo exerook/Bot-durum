@@ -1,11 +1,3 @@
-Dec 08 11:13:43 ubuntu-1gb-fsn1-1 python[353418]: 2026-12-08 11:13:43 NCCOGOLD2USD-USDT acilis hatasi: BingX 101487: Exceeds the maximum open amount for market orders. Please lower the leverage or use a limit order.
-Dec 08 11:20:28 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 08 11:20:29 ubuntu-1gb-fsn1-1 python[353418]: 2026-12-08 11:20:29 Bot durduruldu (guvenli kapanis)
-Dec 08 11:20:29 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 08 11:20:29 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 08 11:20:29 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 2.134s CPU time over 10min 5.190s wall clock time, 71.9M memory peak.
-Dec 08 11:20:29 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 08 11:20:31 ubuntu-1gb-fsn1-1 python[353840]: 2026-12-08 11:20:31 Bot basladi | DEMO (VST) | bakiye 64019.53 USDT | risk/islem: G %1.0 | ALTIN SCALP: her 5.0 sn trend (15dk+1s) + akis ayni yondeyse teminat kullanilabilir bakiyenin %95'i, kaldirac stopta %10 gidecek kadar; stop 2 ATR(1dk), kar al komisyon + 2 ATR, en cok 15 dk | ayni anda en cok acik islem: G 1
 Dec 08 11:25:10 ubuntu-1gb-fsn1-1 python[353840]: 2026-12-08 11:25:10 NCCOGOLD2USD-USDT: G adet demo defter derinligine gore 2006.06 -> 1596.23 (en iyi 3794.37, sinir 3795.51)
 Dec 08 11:25:10 ubuntu-1gb-fsn1-1 python[353840]: 2026-12-08 11:25:10 NCCOGOLD2USD-USDT: borsa 101209 (BingX 101209: The maximum position value for this leverage is 6000000 USDT.) -> kaldirac 125x yerine 62x
 Dec 08 11:25:14 ubuntu-1gb-fsn1-1 python[353840]: 2026-12-08 11:25:14 NCCOGOLD2USD-USDT: stop reddedildi (BingX 110411: Stop Loss price should be lower than the current price) -> isaret fiyati 3789.68'den ayni uzakliga konuldu: 3786.65
