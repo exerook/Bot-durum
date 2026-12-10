@@ -1,7 +1,7 @@
-Thu Dec 10 08:07:14 PM UTC 2026
- 20:07:14 up 12 days, 22:13,  0 users,  load average: 0.20, 0.12, 0.10
+Thu Dec 10 08:12:41 PM UTC 2026
+ 20:12:41 up 12 days, 22:19,  0 users,  load average: 0.12, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         378          23           4         551         548
+Mem:             927         399          58           4         495         528
 Swap:           2047          46        2001
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Thu 2026-12-10 20:02:29 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-10T20:07:14+00:00
+heartbeat: 2026-12-10T20:12:33+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 5610c3f Bot: elle açılan pozisyonu devralıp yönetir (E); beklenen destek / direnç seviyesi stratejisi (S)
+kod: 7793f25 Panel: Pozisyonlar ••• menüsü — bütün / kârdaki / zarardaki pozisyonları kapat (yalnız demo)
 oto guncelleme: active
 2026-12-10 17:47:26 guncellendi 8f9f406 Panel: MT5 gibi alış / satış ve pozisyon kapatma (yalnız demo hesap) | yeniden baslatildi | degisen: deploy/emir_arac.py deploy/mt5.py deploy/panel.py tests/test_emir_arac.py
 2026-12-10 19:42:19 guncellendi 6fd26c8 Panel: grafiğe yatay / trend çizgisi; elle pozisyona S/L - T/P koyma ve değiştirme (yalnız demo) | yeniden baslatildi | degisen: deploy/emir_arac.py deploy/mt5.py deploy/panel.py tests/test_borsa_gecmisi.py tests/test_emir_arac.py

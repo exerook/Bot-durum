@@ -14,7 +14,7 @@
    "risk_pct": 0.0,
    "opened_ms": 1796933009723,
    "be": false,
-   "best": 0.01271,
+   "best": 0.01264,
    "trail_bar": 499148,
    "stop_id": "2131117627492884480",
    "tp_id": "",
@@ -26,6 +26,35 @@
     [
      0.01244,
      1561237.0
+    ]
+   ]
+  },
+  "cb1E96933558XAUT": {
+   "symbol": "XAUT-USDT",
+   "side": "SHORT",
+   "strat": "E",
+   "entry": 3682.23,
+   "stop": 3742.44,
+   "stop0": 3742.44,
+   "target": null,
+   "dist": 60.21137510383551,
+   "qty": 3.51,
+   "risk_usdt": 211.3419266144626,
+   "risk_pct": 0.0,
+   "opened_ms": 1796933558800,
+   "be": false,
+   "best": 3688.0,
+   "trail_bar": 499148,
+   "stop_id": "2131119931222745088",
+   "tp_id": "",
+   "reasons": [
+    "elle acildi, bot takipte"
+   ],
+   "unit_qty": 3.51,
+   "units": [
+    [
+     3682.23,
+     3.51
     ]
    ]
   }
@@ -352,24 +381,42 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1796932420280,
+  "t": 1796933323496,
   "satirlar": [
    [
     "poz",
     "Borsadaki pozisyonlar botun kayd\u0131yla ayn\u0131 m\u0131?",
-    "evet (0 bot i\u015flemi)",
-    "ok"
+    "HAYIR: adet farkl\u0131: WOO (bot 1.56124e+06, borsa 2.03224e+06)",
+    "uyari"
    ],
    [
     "elle",
     "Elle a\u00e7\u0131lm\u0131\u015f pozisyon var m\u0131?",
-    "1: WOO SHORT (bot bu coinlere girmez, dokunmaz)",
+    "yok",
+    "ok"
+   ],
+   [
+    "kz",
+    "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
+    "1 i\u015flem, anl\u0131k toplam -530 USDT",
     "bilgi"
+   ],
+   [
+    "stop",
+    "Botun her a\u00e7\u0131k i\u015fleminin borsada zarar kesi var m\u0131?",
+    "evet, hepsinde",
+    "ok"
    ],
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 48,188 / hesap 52,186 USDT",
+    "evet: kullan\u0131labilir 48,964 / hesap 49,901 USDT",
+    "ok"
+   ],
+   [
+    "risk",
+    "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
+    "~1,734 USDT (hesab\u0131n %3.5'i)",
     "ok"
    ],
    [
@@ -393,7 +440,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 233 dk \u00f6nce",
+    "evet: 6 dk \u00f6nce",
     "ok"
    ],
    [
@@ -409,15 +456,23 @@
     "ok"
    ],
    [
+    "fon",
+    "A\u00e7\u0131k i\u015flemlerde fonlama aleyhe mi?",
+    "evet: WOO g\u00fcnde %0.32",
+    "uyari"
+   ],
+   [
     "hava",
     "Piyasa trend takibine uygun mu?",
-    "evet: BTC g\u00fcnl\u00fck trend a\u015fa\u011f\u0131, 4 saatlik trend g\u00fcc\u00fc 22 (orta)",
+    "evet: BTC g\u00fcnl\u00fck trend a\u015fa\u011f\u0131, 4 saatlik trend g\u00fcc\u00fc 21 (orta)",
     "ok"
    ]
   ]
  },
  "oz_bildirim": {
-  "teminat": 1796911657869
+  "teminat": 1796911657869,
+  "poz": 1796933323496,
+  "fon": 1796933323496
  },
  "fib_kul": {
   "SUI-USDT|1796644800000": 1796918421708,
