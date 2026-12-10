@@ -1,18 +1,18 @@
-Thu Dec 10 12:54:43 PM UTC 2026
- 12:54:43 up 12 days, 15:01,  0 users,  load average: 0.19, 0.15, 0.10
+Thu Dec 10 12:58:39 PM UTC 2026
+ 12:58:39 up 12 days, 15:05,  0 users,  load average: 0.13, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         398          26           4         528         529
+Mem:             927         353          67           4         531         573
 Swap:           2047          46        2001
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Thu 2026-12-10 11:22:16 UTC
+ActiveEnterTimestamp=Thu 2026-12-10 12:54:45 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-10T12:54:39+00:00
+heartbeat: 2026-12-10T12:58:36+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: f3436d5 Trend takibi buyutuldu: islem basi risk %1,5 + kazanan isleme ekleme (piramit)
 oto guncelleme: active
-2026-12-10 10:41:42 guncellendi 2b1028e Demo bot: trend takibi (B) + borsa mesgul/yasak beklemesi | yeniden baslatildi | degisen: ayarlar.env bingx.py bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_bingx.py tests/test_bot.py tests/test_mt5.py tests/test_roket_bot.py
 2026-12-10 11:01:50 guncellendi 2c848b7 Trend takibi: giris suzgecleri, haftalik / tepe korumasi, bot durunca bildirim | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_bot.py tests/test_mt5.py tests/test_roket_bot.py
 2026-12-10 11:22:16 guncellendi 2f61ec6 Oz denetim: bot 15 dk'da bir kendine 14 soru sorar, cevabi rapora / panele, sorunu telefona | yeniden baslatildi | degisen: bot.py deploy/durum.py deploy/mt5.py oz_denetim.py tests/test_bot.py
+2026-12-10 12:54:45 guncellendi f3436d5 Trend takibi buyutuldu: islem basi risk %1,5 + kazanan isleme ekleme (piramit) | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/mt5.py tests/test_roket_bot.py
