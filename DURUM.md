@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-10 20:37 UTC
+# Bot durumu — 2026-12-10 20:44 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 39,021.69 USDT · kullanılabilir 39,021.69 USDT
@@ -18,20 +18,16 @@ Bekleyen Fibonacci kurulumları: SUI SHORT giriş 0.620986 · zarar kes 0.638357
 BEKLENEN SEVİYE: günlükte >= 3 dokunuşlu, >= 10 günlük destek / direncin önünde girer · zarar kes seviyenin ötesi · kâr al karşı seviye · işlem başı kasanın %1.5'i risk · en çok 3 işlem · 7 gün
 Bekleyen seviye kurulumları: yok
 ELLE AÇILANI TAKİP AÇIK: şu an devralınmış işlem yok
-Botun kendine sorduğu sorular (10.12 20:23 UTC):
-  ⚠️ Borsadaki pozisyonlar botun kaydıyla aynı mı? HAYIR: adet farklı: NCCOGOLD2USD (bot 279.614, borsa 1180.82)
+Botun kendine sorduğu sorular (10.12 20:38 UTC):
+  ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (0 bot işlemi)
   ✅ Elle açılmış pozisyon var mı? yok
-  ℹ️ Botun açık işlemleri şu an ne durumda? 1 işlem, anlık toplam +2,461 USDT
-  ✅ Botun her açık işleminin borsada zarar kesi var mı? evet, hepsinde
-  ✅ Bot yeni işleme girebilecek kadar boş teminat var mı? evet: kullanılabilir 4,274 / hesap 46,309 USDT
-  ⚠️ Açık işlemlerin hepsi zarar keste kapanırsa ne gider? ~18,487 USDT (hesabın %39.9'i)
+  ✅ Bot yeni işleme girebilecek kadar boş teminat var mı? evet: kullanılabilir 39,022 / hesap 39,022 USDT
   ✅ Bugünkü zarar sınırına ne kadar var? bugün %-0.30, sınır -%4.5
   ✅ Haftalık ve toplam zarar sınırına ne kadar var? son 7 gün %+0.00 (sınır -%9) · tepeden düşüş %0.0 (sınır %18)
   ℹ️ Trend takibi şimdiye kadar ne yaptı? henüz kapanan işlem yok
-  ✅ Son tarama zamanında yapıldı mı? evet: 21 dk önce
+  ✅ Son tarama zamanında yapıldı mı? evet: 36 dk önce
   ✅ Son girişlerde fiyat ne kadar kaydı? son 5 girişte ortalama %0.13
   ✅ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? hayır
-  ✅ Açık işlemlerde fonlama aleyhe mi? hayır
   ✅ Piyasa trend takibine uygun mu? evet: BTC günlük trend aşağı, 4 saatlik trend gücü 21 (orta)
 Son tarama: 2026-12-10T20:02:31+00:00
 
