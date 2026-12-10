@@ -1,13 +1,3 @@
-Dec 08 15:13:14 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 08 15:13:15 ubuntu-1gb-fsn1-1 python[369459]: 2026-12-08 15:13:15 Bot durduruldu (guvenli kapanis)
-Dec 08 15:13:15 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 08 15:13:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 08 15:13:15 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 33.763s CPU time over 10min 52.059s wall clock time, 87.8M memory peak.
-Dec 08 15:13:15 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 08 15:13:17 ubuntu-1gb-fsn1-1 python[370300]: 2026-12-08 15:13:17 Bot basladi | DEMO (VST) | bakiye 43623.03 USDT | risk/islem:  | ayni anda en cok acik islem:
-Dec 08 15:13:17 ubuntu-1gb-fsn1-1 python[370300]: 2026-12-08 15:13:17 YD (yukselen / dusen) sanal hesabi basladi: bakiye 404.10 USDT (baslangic 400.00), gercek fiyat
-Dec 08 15:13:17 ubuntu-1gb-fsn1-1 python[370300]: 2026-12-08 15:13:17 YD+ (yukselen / dusen + onlem) sanal hesabi basladi: bakiye 400.00 USDT (baslangic 400.00), gercek fiyat
-Dec 08 15:13:17 ubuntu-1gb-fsn1-1 python[370300]: 2026-12-08 15:13:17 R4 sanal hesabi basladi: bakiye 399.93 USDT (baslangic 400.00), gercek defter
 Dec 08 15:23:19 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 08 15:23:19 ubuntu-1gb-fsn1-1 python[370300]: 2026-12-08 15:23:19 Bot durduruldu (guvenli kapanis)
 Dec 08 15:23:19 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
@@ -427,3 +417,4 @@ Dec 10 14:00:00 ubuntu-1gb-fsn1-1 python[515116]: 2026-12-10 14:00:00 YD+ saat 1
 Dec 10 14:07:19 ubuntu-1gb-fsn1-1 python[515116]: 2026-12-10 14:07:19 YD+ analiz 17:00: 15 LONG / 15 SHORT oneri (318 coin) · giris penceresi 18 dk · suresi uzayan acik islem 0
 Dec 10 14:07:39 ubuntu-1gb-fsn1-1 python[515116]: 2026-12-10 14:07:39 ntfy bildirimi gitti: Bot kendini kontrol etti: dikkat
 Dec 10 15:00:01 ubuntu-1gb-fsn1-1 python[515116]: 2026-12-10 15:00:01 YD+ saat 17:00: 0 işlem kapandı (net +0.000 USDT, tasfiye 0) · açık 0 (anlık +0.00) · bakiye 364.84 · varlık 364.84
+Dec 10 15:07:26 ubuntu-1gb-fsn1-1 python[515116]: 2026-12-10 15:07:26 YD+ analiz 18:00: 15 LONG / 15 SHORT oneri (315 coin) · giris penceresi 18 dk · suresi uzayan acik islem 0
