@@ -486,3 +486,15 @@ Dec 10 20:33:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piram
 Dec 10 20:33:15 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 4.815s CPU time over 20min 33.282s wall clock time, 79.2M memory peak.
 Dec 10 20:33:15 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 10 20:33:17 ubuntu-1gb-fsn1-1 python[533708]: 2026-12-10 20:33:17 Bot basladi | DEMO (VST) | bakiye 39021.69 USDT | risk/islem: B %1.5, F %1.5, S %1.5 | piramit acik (B, en fazla 4 birim) | ayni anda en cok acik islem: B 5, F 3, S 3
+Dec 10 21:04:43 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 10 21:04:44 ubuntu-1gb-fsn1-1 python[533708]: 2026-12-10 21:04:44 Bot durduruldu (guvenli kapanis)
+Dec 10 21:04:44 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 10 21:04:44 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 10 21:04:44 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 6.607s CPU time over 31min 29.474s wall clock time, 70.3M memory peak.
+Dec 10 21:04:44 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 10 21:04:47 ubuntu-1gb-fsn1-1 python[534322]: 2026-12-10 21:04:47 Bot basladi | DEMO (VST) | bakiye 39021.69 USDT | risk/islem: U %1.5 | piramit acik (B, en fazla 4 birim) | ayni anda en cok acik islem: U 4
+Dec 10 21:04:47 ubuntu-1gb-fsn1-1 python[534322]: 2026-12-10 21:04:47 [U] haber takvimi: 8 ABD yuksek etkili veri bu hafta
+Dec 10 21:04:59 ubuntu-1gb-fsn1-1 python[534322]: 2026-12-10 21:04:59 [U] evren (9 coin, demo makasi <= %0.15): BTC, OPENEDEN, IOTX, 1INCH, BTW, FIGHTID, TRB, BLESS, POWER | makasi genis / demoda yok: ETH, SOL, ZEC, HYPE, XRP, NEAR, 1000PEPE, TAO, APT, STRK, AAVE, XAUT, ENA, DOGE, BNB, INJ, STX, WLD, ARB, IMX
+Dec 10 21:05:11 ubuntu-1gb-fsn1-1 python[534322]: 2026-12-10 21:05:11 [U] tarama: 9 coine bakildi, 11 kurulum (7 coin)
+Dec 10 21:05:11 ubuntu-1gb-fsn1-1 python[534322]: 2026-12-10 21:05:11 [U] BLESS-USDT LONG: fiyat 0.015889 seviyeye (0.0153831) geldi, 1 dk mum bekleniyor
+Dec 10 21:06:11 ubuntu-1gb-fsn1-1 python[534322]: 2026-12-10 21:06:11 [U] BLESS-USDT LONG: tetik geldi ama girilmedi: ölü saat (00:00-03:00)

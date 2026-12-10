@@ -1,18 +1,18 @@
-Thu Dec 10 09:04:43 PM UTC 2026
- 21:04:43 up 12 days, 23:11,  0 users,  load average: 0.12, 0.10, 0.09
+Thu Dec 10 09:07:14 PM UTC 2026
+ 21:07:14 up 12 days, 23:13,  0 users,  load average: 0.09, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         386          43           4         522         540
+Mem:             927         361          68           4         522         565
 Swap:           2047          46        2001
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
 ActiveState=active
-ActiveEnterTimestamp=Thu 2026-12-10 20:33:15 UTC
+ActiveEnterTimestamp=Thu 2026-12-10 21:04:44 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-10T21:04:41+00:00
+heartbeat: 2026-12-10T21:07:11+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: ff66ad9 USTA (U): 30 coin, seviye + 1 dk donus girisi, kari zirveden geri verince cikis, elle acilani ayni sekilde takip
 oto guncelleme: active
-2026-12-10 20:02:29 guncellendi 5610c3f Bot: elle açılan pozisyonu devralıp yönetir (E); beklenen destek / direnç seviyesi stratejisi (S) | yeniden baslatildi | degisen: ayarlar.env bot.py bot_net.py deploy/durum.py deploy/mt5.py seviye_canli.py sistem.py tests/test_bot.py tests/test_roket_bot.py
 2026-12-10 20:12:42 guncellendi 7793f25 Panel: Pozisyonlar ••• menüsü — bütün / kârdaki / zarardaki pozisyonları kapat (yalnız demo) | yeniden baslatildi | degisen: deploy/emir_arac.py deploy/mt5.py deploy/panel.py tests/test_emir_arac.py
 2026-12-10 20:33:15 guncellendi 9e69686 Test: pozisyon satırı kapanış fiyatıyla | yeniden baslatildi | degisen: deploy/grafik_arac.py deploy/mt5.py tests/test_grafik_arac.py tests/test_mt5.py
+2026-12-10 21:04:44 guncellendi ff66ad9 USTA (U): 30 coin, seviye + 1 dk donus girisi, kari zirveden geri verince cikis, elle acilani ayni sekilde takip | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_bot.py tests/test_mt5.py tests/test_roket_bot.py tests/test_usta.py usta.py

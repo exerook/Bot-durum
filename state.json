@@ -7,12 +7,13 @@
   "R": 499138,
   "G": 29945470,
   "F": 124787,
-  "S": 124787
+  "S": 124787,
+  "U": 499149
  },
  "day": "2026-12-10",
  "trades_today": 4,
  "pct_today": -0.303,
- "last_scan": "2026-12-10T20:02:31+00:00",
+ "last_scan": "2026-12-10T21:04:47+00:00",
  "r3": {
   "w": 0.4,
   "w_day": "2026-11-25"
@@ -141,92 +142,7 @@
   "dur": true
  },
  "m2_sabit_bas": "2026-12-01",
- "bekleyen": [
-  {
-   "symbol": "SUI-USDT",
-   "side": "SHORT",
-   "strat": "F",
-   "L": 0.620986,
-   "stop": 0.6383567851645575,
-   "hedef": 0.5524560000000001,
-   "son_ms": 1797091200000,
-   "reasons": [
-    "F: Fibonacci 0,618 geri cekilme (hedef 1,272)"
-   ]
-  },
-  {
-   "symbol": "INJ-USDT",
-   "side": "SHORT",
-   "strat": "F",
-   "L": 5.34079,
-   "stop": 5.496973890124234,
-   "hedef": 4.75784,
-   "son_ms": 1797177600000,
-   "reasons": [
-    "F: Fibonacci 0,618 geri cekilme (hedef 1,272)"
-   ]
-  },
-  {
-   "symbol": "TAO-USDT",
-   "side": "SHORT",
-   "strat": "F",
-   "L": 155.28730000000002,
-   "stop": 158.99670181225775,
-   "hedef": 142.07080000000002,
-   "son_ms": 1797278400000,
-   "reasons": [
-    "F: Fibonacci 0,618 geri cekilme (hedef 1,272)"
-   ]
-  },
-  {
-   "symbol": "ARB-USDT",
-   "side": "SHORT",
-   "strat": "F",
-   "L": 0.11007855999999999,
-   "stop": 0.11459169716693181,
-   "hedef": 0.09145976,
-   "son_ms": 1797278400000,
-   "reasons": [
-    "F: Fibonacci 0,618 geri cekilme (hedef 1,272)"
-   ]
-  },
-  {
-   "symbol": "DYM-USDT",
-   "side": "SHORT",
-   "strat": "F",
-   "L": 0.009557679999999999,
-   "stop": 0.009926497670652632,
-   "hedef": 0.00799128,
-   "son_ms": 1797091200000,
-   "reasons": [
-    "F: Fibonacci 0,618 geri cekilme (hedef 1,272)"
-   ]
-  },
-  {
-   "symbol": "NEAR-USDT",
-   "side": "SHORT",
-   "strat": "F",
-   "L": 2.900188,
-   "stop": 2.990894636671389,
-   "hedef": 2.574448,
-   "son_ms": 1797364800000,
-   "reasons": [
-    "F: Fibonacci 0,618 geri cekilme (hedef 1,272)"
-   ]
-  },
-  {
-   "symbol": "COMP-USDT",
-   "side": "SHORT",
-   "strat": "F",
-   "L": 11.53486,
-   "stop": 11.84494892618303,
-   "hedef": 10.40456,
-   "son_ms": 1797364800000,
-   "reasons": [
-    "F: Fibonacci 0,618 geri cekilme (hedef 1,272)"
-   ]
-  }
- ],
+ "bekleyen": [],
  "kilit": {
   "taban": 100023.44,
   "kilitli": 0.0
@@ -308,10 +224,10 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1796932820041,
+  "t": 1796936770711,
   "karar": "BEKLE",
-  "sebep": "trend k\u0131r\u0131l\u0131m\u0131 yapan coin yok (30 coine bak\u0131ld\u0131); 4 saatte bir bak\u0131l\u0131r",
-  "sembol": "OPENEDEN-USDT"
+  "sebep": "BLESS seviyede d\u00f6nd\u00fc ama girilmedi: \u00f6l\u00fc saat (00:00-03:00)",
+  "sembol": "BLESS-USDT"
  },
  "r_red": {
   "IOTX-USDT": 1796886024094
@@ -403,5 +319,210 @@
   "COMP-USDT|1796918400000": 1796932820041
  },
  "elle_gor": {},
- "sev_kul": {}
+ "sev_kul": {},
+ "u_haber_ms": 1796936687113,
+ "u_haber": [
+  [
+   1796909400000,
+   "CPI m/m"
+  ],
+  [
+   1796909400000,
+   "CPI y/y"
+  ],
+  [
+   1796909400000,
+   "Core CPI m/m"
+  ],
+  [
+   1796909400000,
+   "Core CPI y/y"
+  ]
+ ],
+ "u_kul": {},
+ "u_evren": [
+  "BTC-USDT",
+  "OPENEDEN-USDT",
+  "IOTX-USDT",
+  "1INCH-USDT",
+  "BTW-USDT",
+  "FIGHTID-USDT",
+  "TRB-USDT",
+  "BLESS-USDT",
+  "POWER-USDT"
+ ],
+ "u_kur": {
+  "BTC-USDT": [
+   {
+    "s": -1,
+    "L": 50943.15,
+    "tur": "seviye",
+    "guc": 2,
+    "kaynak": 1,
+    "a4": 1424.137896271134,
+    "karsi": 42527.2,
+    "uz": 2.56,
+    "anah": "BTC-USDT|-1|50943.2",
+    "son_ms": 1796943887113,
+    "ls": 2.0432,
+    "oi": 0.00927854762368141
+   }
+  ],
+  "OPENEDEN-USDT": [
+   {
+    "s": 1,
+    "L": 0.08595483,
+    "tur": "fib",
+    "guc": 2,
+    "kaynak": 1,
+    "a4": 0.01706807270084821,
+    "karsi": 0.1573,
+    "uz": 2.16,
+    "anah": "OPENEDEN-USDT|1|0.0859548",
+    "son_ms": 1796943887113,
+    "ls": null,
+    "oi": null
+   }
+  ],
+  "1INCH-USDT": [
+   {
+    "s": -1,
+    "L": 0.048695,
+    "tur": "seviye",
+    "guc": 2,
+    "kaynak": 1,
+    "a4": 0.001150746811619685,
+    "karsi": 0.04368,
+    "uz": 0.52,
+    "anah": "1INCH-USDT|-1|0.048695",
+    "son_ms": 1796943887113,
+    "ls": 1.4073,
+    "oi": -0.012323634223591506
+   }
+  ],
+  "BTW-USDT": [
+   {
+    "s": 1,
+    "L": 2.32195,
+    "tur": "seviye",
+    "guc": 2,
+    "kaynak": 1,
+    "a4": 0.2443303084590814,
+    "karsi": 2.8840599,
+    "uz": 0.69,
+    "anah": "BTW-USDT|1|2.32195",
+    "son_ms": 1796943887113,
+    "ls": 0.6598,
+    "oi": -0.009536097199350557
+   },
+   {
+    "s": 1,
+    "L": 1.7473666666666665,
+    "tur": "seviye",
+    "guc": 4,
+    "kaynak": 1,
+    "a4": 0.2443303084590814,
+    "karsi": 2.8840599,
+    "uz": 3.04,
+    "anah": "BTW-USDT|1|1.74737",
+    "son_ms": 1796943887113,
+    "ls": 0.6598,
+    "oi": -0.009536097199350557
+   }
+  ],
+  "FIGHTID-USDT": [
+   {
+    "s": 1,
+    "L": 0.029274500000000002,
+    "tur": "seviye",
+    "guc": 2,
+    "kaynak": 1,
+    "a4": 0.0028571993394039645,
+    "karsi": 0.032424,
+    "uz": 0.71,
+    "anah": "FIGHTID-USDT|1|0.0292745",
+    "son_ms": 1796943887113,
+    "ls": null,
+    "oi": null
+   },
+   {
+    "s": 1,
+    "L": 0.025523333333333332,
+    "tur": "seviye",
+    "guc": 3,
+    "kaynak": 1,
+    "a4": 0.0028571993394039645,
+    "karsi": 0.032424,
+    "uz": 2.02,
+    "anah": "FIGHTID-USDT|1|0.0255233",
+    "son_ms": 1796943887113,
+    "ls": null,
+    "oi": null
+   }
+  ],
+  "BLESS-USDT": [
+   {
+    "s": 1,
+    "L": 0.015383111111111113,
+    "tur": "seviye",
+    "guc": 9,
+    "kaynak": 1,
+    "a4": 0.002005266349694129,
+    "karsi": 0.018499599999999998,
+    "uz": 0.24,
+    "anah": "BLESS-USDT|1|0.0153831",
+    "son_ms": 1796943887113,
+    "ls": 1.8161,
+    "oi": -0.01782214879209776,
+    "kur_ms": 1796936687113,
+    "uc": 0.01583,
+    "bak_dk": 29948947,
+    "neden": "\u00f6l\u00fc saat (00:00-03:00)"
+   },
+   {
+    "s": 1,
+    "L": 0.01281525,
+    "tur": "seviye",
+    "guc": 8,
+    "kaynak": 1,
+    "a4": 0.002005266349694129,
+    "karsi": 0.018499599999999998,
+    "uz": 1.52,
+    "anah": "BLESS-USDT|1|0.0128153",
+    "son_ms": 1796943887113,
+    "ls": 1.8161,
+    "oi": -0.01782214879209776
+   }
+  ],
+  "POWER-USDT": [
+   {
+    "s": 1,
+    "L": 0.11540467,
+    "tur": "fib",
+    "guc": 2,
+    "kaynak": 1,
+    "a4": 0.025338121593027195,
+    "karsi": 0.21707,
+    "uz": 0.32,
+    "anah": "POWER-USDT|1|0.115405",
+    "son_ms": 1796943887113,
+    "ls": 1.1815,
+    "oi": -0.09209223553383894
+   },
+   {
+    "s": 1,
+    "L": 0.072414,
+    "tur": "seviye",
+    "guc": 21,
+    "kaynak": 1,
+    "a4": 0.025338121593027195,
+    "karsi": 0.21707,
+    "uz": 2.01,
+    "anah": "POWER-USDT|1|0.072414",
+    "son_ms": 1796943887113,
+    "ls": 1.1815,
+    "oi": -0.09209223553383894
+   }
+  ]
+ }
 }
