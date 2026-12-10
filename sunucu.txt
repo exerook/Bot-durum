@@ -1,7 +1,7 @@
-Thu Dec 10 04:07:04 PM UTC 2026
- 16:07:04 up 12 days, 18:13,  0 users,  load average: 0.32, 0.25, 0.18
+Thu Dec 10 04:16:58 PM UTC 2026
+ 16:16:58 up 12 days, 18:23,  0 users,  load average: 0.27, 0.19, 0.17
                total        used        free      shared  buff/cache   available
-Mem:             927         380          18           4         553         546
+Mem:             927         400          16           4         535         526
 Swap:           2047          46        2001
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Thu 2026-12-10 15:46:31 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-10T16:06:59+00:00
+heartbeat: 2026-12-10T16:16:53+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 1897f8a CLAUDE.md: panel grafik sekmesi
+kod: ed8d568 CLAUDE.md: grafik gostergeleri
 oto guncelleme: active
 2026-12-10 12:54:45 guncellendi f3436d5 Trend takibi buyutuldu: islem basi risk %1,5 + kazanan isleme ekleme (piramit) | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/mt5.py tests/test_roket_bot.py
 2026-12-10 15:15:50 guncellendi 91d30a1 F: Fibonacci geri cekilme canli (trend yonunde 0,618 girisi, 1,272 hedef) | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py fib_canli.py sistem.py tests/test_bot.py tests/test_roket_bot.py
