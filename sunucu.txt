@@ -1,7 +1,7 @@
-Thu Dec 10 10:21:35 AM UTC 2026
- 10:21:35 up 12 days, 12:28,  0 users,  load average: 0.16, 0.14, 0.10
+Thu Dec 10 10:31:36 AM UTC 2026
+ 10:31:36 up 12 days, 12:38,  0 users,  load average: 0.14, 0.12, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         421          41           4         489         505
+Mem:             927         426          38           4         487         500
 Swap:           2047          46        2001
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Thu 2026-12-10 06:30:51 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-10T10:21:30+00:00
+heartbeat: 2026-12-10T10:31:31+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: a955c75 CLAUDE.md: kullanıcı tercihi (onaylama, doğruyu söyle)
+kod: 6ac7525 CLAUDE.md: araştırma 2 (yön tahmini için yayınlanmış kanıt)
 oto guncelleme: active
 2026-12-09 14:57:35 guncellendi 8da473c Demo bot sıfırlandı ve küçük boyla yeniden başlıyor (BOT_SIFIRLA, ROKET_RISK=0.5, günlük sınır %0,9) | yeniden baslatildi | degisen: ayarlar.env bot.py bot_net.py deploy/durum.py deploy/mt5.py tests/test_bot_net.py tests/test_mt5.py tests/test_roket_bot.py
 2026-12-09 21:13:45 guncellendi 12950a6 Demo bot = Roket Kart 14 + kâr al + iz süren stop (kullanıcı 10 Aralık 00:05) | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py tests/test_mt5.py tests/test_roket_bot.py
