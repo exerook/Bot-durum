@@ -1,11 +1,3 @@
-Dec 08 12:11:28 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 08 12:11:28 ubuntu-1gb-fsn1-1 python[355664]: 2026-12-08 12:11:28 Bot durduruldu (guvenli kapanis)
-Dec 08 12:11:29 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 08 12:11:29 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 08 12:11:29 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 7.842s CPU time over 20min 14.403s wall clock time, 70M memory peak.
-Dec 08 12:11:29 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 08 12:11:31 ubuntu-1gb-fsn1-1 python[356794]: 2026-12-08 12:11:31 Bot basladi | DEMO (VST) | bakiye 46215.71 USDT | risk/islem: G %1.0 | ALTIN SCALP: her 5.0 sn trend (15dk+1s) + akis ayni yondeyse teminat kullanilabilir bakiyenin %95'i, kaldirac stopta %10 gidecek kadar; stop 2 ATR(1dk), kar al komisyon + 2 ATR, en cok 15 dk | ayni anda en cok acik islem: G 1
-Dec 08 12:11:31 ubuntu-1gb-fsn1-1 python[356794]: 2026-12-08 12:11:31 Sanal altin hesabi basladi: bakiye 365.71 USDT (baslangic 400.00), komisyon %0.05, gercek defter
 Dec 08 12:21:32 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 08 12:21:32 ubuntu-1gb-fsn1-1 python[356794]: 2026-12-08 12:21:32 Bot durduruldu (guvenli kapanis)
 Dec 08 12:21:32 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
@@ -550,3 +542,4 @@ Dec 10 11:22:18 ubuntu-1gb-fsn1-1 python[511870]: 2026-12-10 11:22:18 YD+ (anali
 Dec 10 12:00:00 ubuntu-1gb-fsn1-1 python[511870]: 2026-12-10 12:00:00 YD+ saat 14:00: 0 işlem kapandı (net +0.000 USDT, tasfiye 0) · açık 0 (anlık +0.00) · bakiye 364.84 · varlık 364.84
 Dec 10 12:00:54 ubuntu-1gb-fsn1-1 python[511870]: 2026-12-10 12:00:54 Evren (30 gun ort. hacim, 80 aday): BTC-USDT, ETH-USDT, SOL-USDT, ZEC-USDT, XRP-USDT, NEAR-USDT, HYPE-USDT, 1000PEPE-USDT, AAVE-USDT, AVAX-USDT, SUI-USDT, BNB-USDT, DOGE-USDT, UNI-USDT, LINK-USDT, INJ-USDT, ADA-USDT, BCH-USDT, TRB-USDT, STRK-USDT, WLD-USDT, ORDI-USDT, TAO-USDT, CFX-USDT, JTO-USDT, ONDO-USDT, ARB-USDT, DYM-USDT, COMP-USDT, LTC-USDT
 Dec 10 12:01:33 ubuntu-1gb-fsn1-1 python[511870]: 2026-12-10 12:01:33 B taramasi bitti: 0 sinyal
+Dec 10 12:09:52 ubuntu-1gb-fsn1-1 python[511870]: 2026-12-10 12:09:52 YD+ analiz 15:00: 15 LONG / 15 SHORT oneri (318 coin) · giris penceresi 15 dk · suresi uzayan acik islem 0
