@@ -1,12 +1,3 @@
-Dec 08 19:56:34 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 08 19:56:35 ubuntu-1gb-fsn1-1 python[378287]: 2026-12-08 19:56:35 Bot durduruldu (guvenli kapanis)
-Dec 08 19:56:35 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 08 19:56:35 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 08 19:56:35 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 7min 35.696s CPU time over 2h 31min 43.283s wall clock time, 103.7M memory peak.
-Dec 08 19:56:35 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 08 19:56:37 ubuntu-1gb-fsn1-1 python[386354]: 2026-12-08 19:56:37 Bot basladi | DEMO (VST) | bakiye 43623.03 USDT | risk/islem:  | ayni anda en cok acik islem:
-Dec 08 19:56:37 ubuntu-1gb-fsn1-1 python[386354]: 2026-12-08 19:56:37 YD+ (yukselen / dusen + onlem) sanal hesabi basladi: bakiye 400.00 USDT (baslangic 400.00), gercek fiyat
-Dec 08 20:00:01 ubuntu-1gb-fsn1-1 python[386354]: 2026-12-08 20:00:01 YD+ saat 22:00: 1 işlem kapandı (net +0.188 USDT, tasfiye 0) · açık 3 (anlık -0.24) · bakiye 400.16 · varlık 399.92
 Dec 08 20:16:57 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 08 20:16:58 ubuntu-1gb-fsn1-1 python[386354]: 2026-12-08 20:16:58 Bot durduruldu (guvenli kapanis)
 Dec 08 20:16:58 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
@@ -467,3 +458,8 @@ Dec 10 19:42:19 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piram
 Dec 10 19:42:19 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 21.043s CPU time over 1h 54min 53.097s wall clock time, 72.3M memory peak.
 Dec 10 19:42:19 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 10 19:42:21 ubuntu-1gb-fsn1-1 python[531414]: 2026-12-10 19:42:21 Bot basladi | DEMO (VST) | bakiye 53061.63 USDT | risk/islem: B %1.5, F %1.5 | piramit acik (B, en fazla 4 birim) | ayni anda en cok acik islem: B 5, F 3
+Dec 10 20:00:50 ubuntu-1gb-fsn1-1 python[531414]: 2026-12-10 20:00:50 Evren (30 gun ort. hacim, 80 aday): BTC-USDT, ETH-USDT, SOL-USDT, ZEC-USDT, XRP-USDT, EVAA-USDT, NEAR-USDT, HYPE-USDT, 1000PEPE-USDT, AAVE-USDT, AVAX-USDT, SUI-USDT, BNB-USDT, DOGE-USDT, UNI-USDT, LINK-USDT, INJ-USDT, ADA-USDT, BCH-USDT, TRB-USDT, STRK-USDT, WLD-USDT, ORDI-USDT, TAO-USDT, CFX-USDT, JTO-USDT, ONDO-USDT, ARB-USDT, DYM-USDT, COMP-USDT
+Dec 10 20:01:25 ubuntu-1gb-fsn1-1 python[531414]: 2026-12-10 20:01:24 B taramasi bitti: 0 sinyal
+Dec 10 20:01:58 ubuntu-1gb-fsn1-1 python[531414]: 2026-12-10 20:01:58 F taramasi bitti: 2 sinyal
+Dec 10 20:01:58 ubuntu-1gb-fsn1-1 python[531414]: 2026-12-10 20:01:58 [F] NEAR-USDT SHORT sinyal: giris seviyesi 2.90019, stop 2.99089, hedef 2.57445 (120.0 saat gecerli)
+Dec 10 20:01:58 ubuntu-1gb-fsn1-1 python[531414]: 2026-12-10 20:01:58 [F] COMP-USDT SHORT sinyal: giris seviyesi 11.5349, stop 11.8449, hedef 10.4046 (120.0 saat gecerli)

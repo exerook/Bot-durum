@@ -1,10 +1,10 @@
-# Bot durumu — 2026-12-10 19:52 UTC
+# Bot durumu — 2026-12-10 20:02 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 52,106.68 USDT · kullanılabilir 48,188.23 USDT
-Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 52,106.68 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
+Bakiye (özsermaye): 49,658.43 USDT · kullanılabilir 49,265.82 USDT
+Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 49,658.43 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
 Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 56,279.45 USDT · sıfırlamadan (09.12 14:57 UTC, 56,730.36 USDT) beri -450.91 USDT
-Elle işlemlerin payı (bakiye - bot kasası): -4,172.77 USDT
+Elle işlemlerin payı (bakiye - bot kasası): -6,621.02 USDT
 Botun işlemleri (net): OPENEDEN 12-09T15:00 -253; IOTX 12-10T06:00 +58; OPENEDEN 12-10T08:00 -382; OPENEDEN 12-10T09:00 +70; OPENEDEN 12-10T10:00 +56
 Çalışan sistem: B+F (long+short) · en çok 5 işlem · tek işlem en çok kasanın %18'i
 TREND TAKİBİ: 4 saatlik 20 mum kırılımı, günlük trend yönünde · işlem başı kasanın %1.5'i risk · zarar kes 2.5 ATR · kâr al yok, 3 ATR iz süren · en çok 20 gün · hafta sonu yeni işlem yok · mum kapanışından 20 dk sonrasına kadar girer
@@ -12,29 +12,29 @@ Giriş süzgeçleri: zarar edilen coine 24 saat girmez · aynı yönde en çok 3
 Hesap koruması: son 7 gün %+0.00 (sınır -%9) · tepeden düşüş sınırı %18
 Trend takibi sonucu: henüz kapanan işlem yok
 Günlük koruma: bugünkü sonuç %-0.30 (kasaya göre) · sınır -%4.5: aşılınca o gün (UTC) yeni işlem yok
-Son tarama kararı (10.12 16:00 UTC): BEKLE · trend kırılımı yapan coin yok (30 coine bakıldı); 4 saatte bir bakılır
+Son tarama kararı (10.12 20:00 UTC): BEKLE · trend kırılımı yapan coin yok (30 coine bakıldı); 4 saatte bir bakılır
 FİBONACCİ GERİ ÇEKİLME: trend yönünde 0,618'e gelince girer · zarar kes 0,786 altı · kâr al 1,272 uzantısı · işlem başı kasanın %1.5'i risk · en çok 3 işlem · en çok 5 gün
-Bekleyen Fibonacci kurulumları: SUI SHORT giriş 0.620986 · zarar kes 0.638357 · kâr al 0.552456; INJ SHORT giriş 5.34079 · zarar kes 5.49697 · kâr al 4.75784; TAO SHORT giriş 155.287 · zarar kes 158.997 · kâr al 142.071; ARB SHORT giriş 0.110079 · zarar kes 0.114592 · kâr al 0.0914598; DYM SHORT giriş 0.00955768 · zarar kes 0.0099265 · kâr al 0.00799128; COMP SHORT giriş 11.6167 · zarar kes 11.9481 · kâr al 10.3974
-Botun kendine sorduğu sorular (10.12 19:38 UTC):
+Bekleyen Fibonacci kurulumları: SUI SHORT giriş 0.620986 · zarar kes 0.638357 · kâr al 0.552456; INJ SHORT giriş 5.34079 · zarar kes 5.49697 · kâr al 4.75784; TAO SHORT giriş 155.287 · zarar kes 158.997 · kâr al 142.071; ARB SHORT giriş 0.110079 · zarar kes 0.114592 · kâr al 0.0914598; DYM SHORT giriş 0.00955768 · zarar kes 0.0099265 · kâr al 0.00799128; NEAR SHORT giriş 2.90019 · zarar kes 2.99089 · kâr al 2.57445; COMP SHORT giriş 11.5349 · zarar kes 11.8449 · kâr al 10.4046
+Botun kendine sorduğu sorular (10.12 19:53 UTC):
   ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (0 bot işlemi)
-  ✅ Elle açılmış pozisyon var mı? yok
-  ✅ Bot yeni işleme girebilecek kadar boş teminat var mı? evet: kullanılabilir 53,151 / hesap 53,151 USDT
+  ℹ️ Elle açılmış pozisyon var mı? 1: WOO SHORT (bot bu coinlere girmez, dokunmaz)
+  ✅ Bot yeni işleme girebilecek kadar boş teminat var mı? evet: kullanılabilir 48,188 / hesap 52,186 USDT
   ✅ Bugünkü zarar sınırına ne kadar var? bugün %-0.30, sınır -%4.5
   ✅ Haftalık ve toplam zarar sınırına ne kadar var? son 7 gün %+0.00 (sınır -%9) · tepeden düşüş %0.0 (sınır %18)
   ℹ️ Trend takibi şimdiye kadar ne yaptı? henüz kapanan işlem yok
-  ✅ Son tarama zamanında yapıldı mı? evet: 218 dk önce
+  ✅ Son tarama zamanında yapıldı mı? evet: 233 dk önce
   ✅ Son girişlerde fiyat ne kadar kaydı? son 5 girişte ortalama %0.13
   ✅ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? hayır
   ✅ Piyasa trend takibine uygun mu? evet: BTC günlük trend aşağı, 4 saatlik trend gücü 22 (orta)
-Son tarama: 2026-12-10T16:00:21+00:00
+Son tarama: 2026-12-10T20:00:20+00:00
 
 ## Borsadaki açık pozisyonlar
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| WOO-USDT | SHORT | 7974481 | 0.01244 | 0.01258 | -1,045.27 | elle/diğer |
+| WOO-USDT | SHORT | 1561237 | 0.01244 | 0.01282 | -579.18 | elle/diğer |
 
-Toplam anlık K/Z: -1,045.27 USDT
+Toplam anlık K/Z: -579.18 USDT
 
 ## Açık emirler (özet)
 
