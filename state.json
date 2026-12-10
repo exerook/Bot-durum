@@ -1,35 +1,5 @@
 {
- "trades": {
-  "cb1E96933657NCCOGO": {
-   "symbol": "NCCOGOLD2USD-USDT",
-   "side": "SHORT",
-   "strat": "E",
-   "entry": 3701.13,
-   "stop": 3767.25,
-   "stop0": 3767.25,
-   "target": null,
-   "dist": 66.11549010172575,
-   "qty": 279.6143,
-   "risk_usdt": 18486.836483950978,
-   "risk_pct": 0.0,
-   "opened_ms": 1796933657414,
-   "be": false,
-   "best": 3703.64,
-   "trail_bar": 499148,
-   "stop_id": "2131120819224010752",
-   "tp_id": "",
-   "reasons": [
-    "elle acildi, bot takipte"
-   ],
-   "unit_qty": 279.6143,
-   "units": [
-    [
-     3701.13,
-     279.6143
-    ]
-   ]
-  }
- },
+ "trades": {},
  "last_bar": {
   "A": 498765,
   "B": 124787,
@@ -352,12 +322,12 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1796933323496,
+  "t": 1796934224753,
   "satirlar": [
    [
     "poz",
     "Borsadaki pozisyonlar botun kayd\u0131yla ayn\u0131 m\u0131?",
-    "HAYIR: adet farkl\u0131: WOO (bot 1.56124e+06, borsa 2.03224e+06)",
+    "HAYIR: adet farkl\u0131: NCCOGOLD2USD (bot 279.614, borsa 1180.82)",
     "uyari"
    ],
    [
@@ -369,7 +339,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "1 i\u015flem, anl\u0131k toplam -530 USDT",
+    "1 i\u015flem, anl\u0131k toplam +2,461 USDT",
     "bilgi"
    ],
    [
@@ -381,14 +351,14 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 48,964 / hesap 49,901 USDT",
+    "evet: kullan\u0131labilir 4,274 / hesap 46,309 USDT",
     "ok"
    ],
    [
     "risk",
     "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
-    "~1,734 USDT (hesab\u0131n %3.5'i)",
-    "ok"
+    "~18,487 USDT (hesab\u0131n %39.9'i)",
+    "uyari"
    ],
    [
     "gun",
@@ -411,7 +381,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 6 dk \u00f6nce",
+    "evet: 21 dk \u00f6nce",
     "ok"
    ],
    [
@@ -429,8 +399,8 @@
    [
     "fon",
     "A\u00e7\u0131k i\u015flemlerde fonlama aleyhe mi?",
-    "evet: WOO g\u00fcnde %0.32",
-    "uyari"
+    "hay\u0131r",
+    "ok"
    ],
    [
     "hava",
@@ -443,7 +413,8 @@
  "oz_bildirim": {
   "teminat": 1796911657869,
   "poz": 1796933323496,
-  "fon": 1796933323496
+  "fon": 1796933323496,
+  "risk": 1796934224753
  },
  "fib_kul": {
   "SUI-USDT|1796644800000": 1796918421708,
