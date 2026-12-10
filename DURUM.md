@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-10 19:21 UTC
+# Bot durumu — 2026-12-10 19:32 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 53,151.22 USDT · kullanılabilir 53,151.22 USDT
@@ -15,14 +15,14 @@ Günlük koruma: bugünkü sonuç %-0.30 (kasaya göre) · sınır -%4.5: aşıl
 Son tarama kararı (10.12 16:00 UTC): BEKLE · trend kırılımı yapan coin yok (30 coine bakıldı); 4 saatte bir bakılır
 FİBONACCİ GERİ ÇEKİLME: trend yönünde 0,618'e gelince girer · zarar kes 0,786 altı · kâr al 1,272 uzantısı · işlem başı kasanın %1.5'i risk · en çok 3 işlem · en çok 5 gün
 Bekleyen Fibonacci kurulumları: SUI SHORT giriş 0.620986 · zarar kes 0.638357 · kâr al 0.552456; INJ SHORT giriş 5.34079 · zarar kes 5.49697 · kâr al 4.75784; TAO SHORT giriş 155.287 · zarar kes 158.997 · kâr al 142.071; ARB SHORT giriş 0.110079 · zarar kes 0.114592 · kâr al 0.0914598; DYM SHORT giriş 0.00955768 · zarar kes 0.0099265 · kâr al 0.00799128; COMP SHORT giriş 11.6167 · zarar kes 11.9481 · kâr al 10.3974
-Botun kendine sorduğu sorular (10.12 19:08 UTC):
+Botun kendine sorduğu sorular (10.12 19:23 UTC):
   ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (0 bot işlemi)
   ✅ Elle açılmış pozisyon var mı? yok
   ✅ Bot yeni işleme girebilecek kadar boş teminat var mı? evet: kullanılabilir 53,151 / hesap 53,151 USDT
   ✅ Bugünkü zarar sınırına ne kadar var? bugün %-0.30, sınır -%4.5
   ✅ Haftalık ve toplam zarar sınırına ne kadar var? son 7 gün %+0.00 (sınır -%9) · tepeden düşüş %0.0 (sınır %18)
   ℹ️ Trend takibi şimdiye kadar ne yaptı? henüz kapanan işlem yok
-  ✅ Son tarama zamanında yapıldı mı? evet: 188 dk önce
+  ✅ Son tarama zamanında yapıldı mı? evet: 203 dk önce
   ✅ Son girişlerde fiyat ne kadar kaydı? son 5 girişte ortalama %0.13
   ✅ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? hayır
   ✅ Piyasa trend takibine uygun mu? evet: BTC günlük trend aşağı, 4 saatlik trend gücü 22 (orta)
