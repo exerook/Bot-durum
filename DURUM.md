@@ -1,10 +1,10 @@
-# Bot durumu — 2026-12-10 19:46 UTC
+# Bot durumu — 2026-12-10 19:52 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 53,309.48 USDT · kullanılabilir 51,891.28 USDT
-Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 53,309.48 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
+Bakiye (özsermaye): 52,106.68 USDT · kullanılabilir 48,188.23 USDT
+Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 52,106.68 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
 Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 56,279.45 USDT · sıfırlamadan (09.12 14:57 UTC, 56,730.36 USDT) beri -450.91 USDT
-Elle işlemlerin payı (bakiye - bot kasası): -2,969.97 USDT
+Elle işlemlerin payı (bakiye - bot kasası): -4,172.77 USDT
 Botun işlemleri (net): OPENEDEN 12-09T15:00 -253; IOTX 12-10T06:00 +58; OPENEDEN 12-10T08:00 -382; OPENEDEN 12-10T09:00 +70; OPENEDEN 12-10T10:00 +56
 Çalışan sistem: B+F (long+short) · en çok 5 işlem · tek işlem en çok kasanın %18'i
 TREND TAKİBİ: 4 saatlik 20 mum kırılımı, günlük trend yönünde · işlem başı kasanın %1.5'i risk · zarar kes 2.5 ATR · kâr al yok, 3 ATR iz süren · en çok 20 gün · hafta sonu yeni işlem yok · mum kapanışından 20 dk sonrasına kadar girer
@@ -32,9 +32,9 @@ Son tarama: 2026-12-10T16:00:21+00:00
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| SYN-USDT | SHORT | 323646.26 | 0.07711 | 0.07659 | +170.28 | elle/diğer |
+| WOO-USDT | SHORT | 7974481 | 0.01244 | 0.01258 | -1,045.27 | elle/diğer |
 
-Toplam anlık K/Z: +170.28 USDT
+Toplam anlık K/Z: -1,045.27 USDT
 
 ## Açık emirler (özet)
 
