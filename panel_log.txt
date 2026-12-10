@@ -79,3 +79,8 @@ Dec 10 10:43:15 ubuntu-1gb-fsn1-1 python[509390]:     self._sock.sendall(b)
 Dec 10 10:43:15 ubuntu-1gb-fsn1-1 python[509390]:     ~~~~~~~~~~~~~~~~~~^^^
 Dec 10 10:43:15 ubuntu-1gb-fsn1-1 python[509390]: ConnectionResetError: [Errno 104] Connection reset by peer
 Dec 10 10:43:15 ubuntu-1gb-fsn1-1 python[509390]: ----------------------------------------
+Dec 10 11:01:50 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
+Dec 10 11:01:50 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
+Dec 10 11:01:50 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 10 11:01:50 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 12.960s CPU time over 20min 7.192s wall clock time, 72.2M memory peak.
+Dec 10 11:01:50 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).

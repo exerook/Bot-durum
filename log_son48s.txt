@@ -1,5 +1,3 @@
-Dec 08 11:05:28 ubuntu-1gb-fsn1-1 python[352966]: 2026-12-08 11:05:28 NCCOGOLD2USD-USDT STOP KONAMADI (BingX 110411: Stop Loss price should be lower than the current price) -> pozisyon kapatildi.
-Dec 08 11:05:28 ubuntu-1gb-fsn1-1 python[352966]: 2026-12-08 11:05:28 ntfy bildirimi gitti: Bot işlemi kapattı: NCCOGOLD2USD LONG
 Dec 08 11:06:13 ubuntu-1gb-fsn1-1 python[352966]: 2026-12-08 11:06:13 NCCOGOLD2USD-USDT STOP KONAMADI (BingX 110411: Stop Loss price should be lower than the current price) -> pozisyon kapatildi.
 Dec 08 11:06:14 ubuntu-1gb-fsn1-1 python[352966]: 2026-12-08 11:06:14 ntfy bildirimi gitti: Bot işlemi kapattı: NCCOGOLD2USD LONG
 Dec 08 11:10:21 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
@@ -579,3 +577,11 @@ Dec 10 10:51:26 ubuntu-1gb-fsn1-1 python[509386]: 2026-12-10 10:51:26 Hata (1): 
 Dec 10 10:51:37 ubuntu-1gb-fsn1-1 python[509386]: 2026-12-10 10:51:37 icra OPENEDEN-USDT v1 hedef: hedef 0.136465 -> dolum 0.13653 | kayma +4.8 bp
 Dec 10 10:51:37 ubuntu-1gb-fsn1-1 python[509386]: 2026-12-10 10:51:37 KAPANDI [R] OPENEDEN-USDT SHORT | yaklasik +0.20R (+59.40 USDT) | bugun %-0.30
 Dec 10 11:00:00 ubuntu-1gb-fsn1-1 python[509386]: 2026-12-10 11:00:00 YD+ saat 13:00: 0 işlem kapandı (net +0.000 USDT, tasfiye 0) · açık 0 (anlık +0.00) · bakiye 364.84 · varlık 364.84
+Dec 10 11:01:49 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 10 11:01:49 ubuntu-1gb-fsn1-1 python[509386]: 2026-12-10 11:01:49 Bot durduruldu (guvenli kapanis)
+Dec 10 11:01:49 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 10 11:01:49 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 10 11:01:49 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 26.105s CPU time over 20min 7.198s wall clock time, 79.5M memory peak.
+Dec 10 11:01:49 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 10 11:01:52 ubuntu-1gb-fsn1-1 python[510848]: 2026-12-10 11:01:52 Bot basladi | DEMO (VST) | bakiye 60926.74 USDT | risk/islem: B %1.0 | ayni anda en cok acik islem: B 5
+Dec 10 11:01:52 ubuntu-1gb-fsn1-1 python[510848]: 2026-12-10 11:01:52 YD+ (analiz yonu, 4 saat tut) sanal hesabi basladi: surum 2+o8, bakiye 364.84 USDT (baslangic 400.00), gercek fiyat
