@@ -1,13 +1,3 @@
-Dec 08 11:10:21 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 08 11:10:23 ubuntu-1gb-fsn1-1 python[352966]: 2026-12-08 11:10:23 NCCOGOLD2USD-USDT STOP KONAMADI (BingX 110411: Stop Loss price should be lower than the current price) -> pozisyon kapatildi.
-Dec 08 11:10:24 ubuntu-1gb-fsn1-1 python[352966]: 2026-12-08 11:10:24 ntfy bildirimi gitti: Bot işlemi kapattı: NCCOGOLD2USD LONG
-Dec 08 11:10:24 ubuntu-1gb-fsn1-1 python[352966]: 2026-12-08 11:10:24 Bot durduruldu (guvenli kapanis)
-Dec 08 11:10:24 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 08 11:10:24 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 08 11:10:24 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 889ms CPU time over 10min 8.167s wall clock time, 66.1M memory peak.
-Dec 08 11:10:24 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 08 11:10:26 ubuntu-1gb-fsn1-1 python[353418]: 2026-12-08 11:10:26 Bot basladi | DEMO (VST) | bakiye 64019.53 USDT | risk/islem: G %1.0 | ALTIN SCALP: her 5.0 sn trend (15dk+1s) + akis ayni yondeyse teminat kullanilabilir bakiyenin %95'i, kaldirac stopta %10 gidecek kadar; stop 2 ATR(1dk), kar al komisyon + 2 ATR, en cok 15 dk | ayni anda en cok acik islem: G 1
-Dec 08 11:10:29 ubuntu-1gb-fsn1-1 python[353418]: 2026-12-08 11:10:29 NCCOGOLD2USD-USDT acilis hatasi: BingX 101487: Exceeds the maximum open amount for market orders. Please lower the leverage or use a limit order.
 Dec 08 11:13:43 ubuntu-1gb-fsn1-1 python[353418]: 2026-12-08 11:13:43 NCCOGOLD2USD-USDT acilis hatasi: BingX 101487: Exceeds the maximum open amount for market orders. Please lower the leverage or use a limit order.
 Dec 08 11:20:28 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 08 11:20:29 ubuntu-1gb-fsn1-1 python[353418]: 2026-12-08 11:20:29 Bot durduruldu (guvenli kapanis)
@@ -583,3 +573,4 @@ Dec 10 11:01:49 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 26.105s
 Dec 10 11:01:49 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 10 11:01:52 ubuntu-1gb-fsn1-1 python[510848]: 2026-12-10 11:01:52 Bot basladi | DEMO (VST) | bakiye 60926.74 USDT | risk/islem: B %1.0 | ayni anda en cok acik islem: B 5
 Dec 10 11:01:52 ubuntu-1gb-fsn1-1 python[510848]: 2026-12-10 11:01:52 YD+ (analiz yonu, 4 saat tut) sanal hesabi basladi: surum 2+o8, bakiye 364.84 USDT (baslangic 400.00), gercek fiyat
+Dec 10 11:09:55 ubuntu-1gb-fsn1-1 python[510848]: 2026-12-10 11:09:55 YD+ analiz 14:00: 15 LONG / 15 SHORT oneri (318 coin) · giris penceresi 15 dk · suresi uzayan acik islem 0
