@@ -1,34 +1,5 @@
 {
  "trades": {
-  "cb1E96933558XAUT": {
-   "symbol": "XAUT-USDT",
-   "side": "SHORT",
-   "strat": "E",
-   "entry": 3682.23,
-   "stop": 3742.44,
-   "stop0": 3742.44,
-   "target": null,
-   "dist": 60.21137510383551,
-   "qty": 3.51,
-   "risk_usdt": 211.3419266144626,
-   "risk_pct": 0.0,
-   "opened_ms": 1796933558800,
-   "be": false,
-   "best": 3687.09,
-   "trail_bar": 499148,
-   "stop_id": "2131119931222745088",
-   "tp_id": "",
-   "reasons": [
-    "elle acildi, bot takipte"
-   ],
-   "unit_qty": 3.51,
-   "units": [
-    [
-     3682.23,
-     3.51
-    ]
-   ]
-  },
   "cb1E96933657NCCOGO": {
    "symbol": "NCCOGOLD2USD-USDT",
    "side": "SHORT",
@@ -43,7 +14,7 @@
    "risk_pct": 0.0,
    "opened_ms": 1796933657414,
    "be": false,
-   "best": 3705.73,
+   "best": 3703.64,
    "trail_bar": 499148,
    "stop_id": "2131120819224010752",
    "tp_id": "",
