@@ -1,16 +1,50 @@
 {
- "trades": {},
+ "trades": {
+  "cb1R96896825OPENED": {
+   "symbol": "OPENEDEN-USDT",
+   "side": "SHORT",
+   "strat": "R",
+   "entry": 0.13925,
+   "stop": 0.15317500000000003,
+   "stop0": 0.15317500000000003,
+   "target": 0.136465,
+   "dist": 0.01392500000000002,
+   "qty": 21840.0,
+   "risk_usdt": 304.12200000000047,
+   "risk_pct": 0.49962310180653446,
+   "opened_ms": 1796896825012,
+   "be": false,
+   "best": 0.13806,
+   "trail_bar": 499138,
+   "stop_id": "2130965865716867072",
+   "tp_id": "2130965866920632320",
+   "reasons": [
+    "R: hareket radari (24 saatte %+35.1)"
+   ],
+   "unit_qty": 21840.0,
+   "units": [
+    [
+     0.13925,
+     21840.0
+    ]
+   ],
+   "r_atr": 0.013832916666666667,
+   "r_en": 0.1399,
+   "r_bar": 499138,
+   "sure_bas": 1796896800000
+  }
+ },
  "last_bar": {
   "A": 498765,
   "B": 124741,
   "Y": 124750,
-  "R": 499137,
+  "R": 499138,
   "G": 29945470
  },
  "day": "2026-12-10",
- "trades_today": 3,
+ "trades_today": 4,
  "pct_today": -0.401,
- "last_scan": "2026-12-10T09:00:21+00:00",
+ "last_scan": "2026-12-10T10:00:25+00:00",
  "r3": {
   "w": 0.4,
   "w_day": "2026-11-25"
@@ -221,9 +255,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1796893221923,
+  "t": 1796896825012,
   "karar": "SHORT",
-  "sebep": "OPENEDEN 24 saatte %+40.9 \u2192 SHORT \u00b7 zarar kes %10.0 \u00b7 k\u00e2r al %2.0 \u00b7 atlanan: IOTX emrini borsa reddetmi\u015fti",
+  "sebep": "OPENEDEN 24 saatte %+35.1 \u2192 SHORT \u00b7 zarar kes %10.0 \u00b7 k\u00e2r al %2.0 \u00b7 atlanan: IOTX emrini borsa reddetmi\u015fti",
   "sembol": "OPENEDEN-USDT"
  },
  "r_red": {
