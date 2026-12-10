@@ -1,7 +1,7 @@
-Thu Dec 10 05:01:08 PM UTC 2026
- 17:01:08 up 12 days, 19:07,  0 users,  load average: 0.13, 0.15, 0.14
+Thu Dec 10 05:07:01 PM UTC 2026
+ 17:07:01 up 12 days, 19:13,  0 users,  load average: 0.18, 0.14, 0.12
                total        used        free      shared  buff/cache   available
-Mem:             927         357          43           4         551         569
+Mem:             927         389          10           4         552         537
 Swap:           2047          46        2001
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
@@ -9,7 +9,7 @@ ActiveState=active
 ActiveEnterTimestamp=Thu 2026-12-10 16:57:15 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-10T17:01:08+00:00
+heartbeat: 2026-12-10T17:07:00+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: 4203a82 Panel: uygulama gorunumu (renkli baslik, kutular, kartlar, yuzen menu); grafik dugmeleri hatasi ve Listem kimlik cakismasi duzeltildi
 oto guncelleme: active
