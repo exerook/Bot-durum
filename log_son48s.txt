@@ -463,3 +463,16 @@ Dec 10 20:01:25 ubuntu-1gb-fsn1-1 python[531414]: 2026-12-10 20:01:24 B taramasi
 Dec 10 20:01:58 ubuntu-1gb-fsn1-1 python[531414]: 2026-12-10 20:01:58 F taramasi bitti: 2 sinyal
 Dec 10 20:01:58 ubuntu-1gb-fsn1-1 python[531414]: 2026-12-10 20:01:58 [F] NEAR-USDT SHORT sinyal: giris seviyesi 2.90019, stop 2.99089, hedef 2.57445 (120.0 saat gecerli)
 Dec 10 20:01:58 ubuntu-1gb-fsn1-1 python[531414]: 2026-12-10 20:01:58 [F] COMP-USDT SHORT sinyal: giris seviyesi 11.5349, stop 11.8449, hedef 10.4046 (120.0 saat gecerli)
+Dec 10 20:02:24 ubuntu-1gb-fsn1-1 python[531414]: 2026-12-10 20:02:24 Hata (1): BingXError: BingX 100410: 请稍后重试
+Dec 10 20:02:24 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 10 20:02:29 ubuntu-1gb-fsn1-1 python[531414]: 2026-12-10 20:02:29 Bot durduruldu (guvenli kapanis)
+Dec 10 20:02:29 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 10 20:02:29 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 10 20:02:29 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 5.935s CPU time over 20min 10.225s wall clock time, 81.3M memory peak.
+Dec 10 20:02:29 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 10 20:02:31 ubuntu-1gb-fsn1-1 python[532287]: 2026-12-10 20:02:31 Bot basladi | DEMO (VST) | bakiye 49673.89 USDT | risk/islem: B %1.5, F %1.5, S %1.5 | piramit acik (B, en fazla 4 birim) | ayni anda en cok acik islem: B 5, F 3, S 3
+Dec 10 20:02:57 ubuntu-1gb-fsn1-1 python[532287]: 2026-12-10 20:02:57 Evren (30 gun ort. hacim, 80 aday): BTC-USDT, ETH-USDT, SOL-USDT, ZEC-USDT, XRP-USDT, EVAA-USDT, NEAR-USDT, HYPE-USDT, 1000PEPE-USDT, AAVE-USDT, AVAX-USDT, SUI-USDT, BNB-USDT, DOGE-USDT, UNI-USDT, LINK-USDT, INJ-USDT, ADA-USDT, BCH-USDT, TRB-USDT, STRK-USDT, WLD-USDT, ORDI-USDT, TAO-USDT, CFX-USDT, JTO-USDT, ONDO-USDT, ARB-USDT, DYM-USDT, COMP-USDT
+Dec 10 20:03:23 ubuntu-1gb-fsn1-1 python[532287]: 2026-12-10 20:03:23 S taramasi bitti: 0 sinyal
+Dec 10 20:03:30 ubuntu-1gb-fsn1-1 python[532287]: 2026-12-10 20:03:30 [E] WOO-USDT SHORT elle acilan pozisyon devralindi: 1.56124e+06 adet, giris 0.01244, zarar kes 0.0135506 (girisin 2.5 ATR gerisi)
+Dec 10 20:03:30 ubuntu-1gb-fsn1-1 python[532287]: 2026-12-10 20:03:30 ntfy bildirimi gitti: Bot takibe aldı: WOO SHORT
+Dec 10 20:03:31 ubuntu-1gb-fsn1-1 python[532287]: 2026-12-10 20:03:31 WOO-USDT: eksik stop yeniden konuldu (0.01355)

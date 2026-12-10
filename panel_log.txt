@@ -230,3 +230,43 @@ Dec 10 19:42:19 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot pane
 Dec 10 19:43:50 ubuntu-1gb-fsn1-1 python[531418]: panel emri: ac SYN-USDT sell 13000 -> Borsa reddetti: BingX 101209: The maximum position value for this leverage is 25000 USDT.
 Dec 10 19:43:59 ubuntu-1gb-fsn1-1 python[531418]: panel emri: ac SYN-USDT sell 1300 -> Borsa reddetti: BingX 101209: The maximum position value for this leverage is 25000 USDT.
 Dec 10 19:46:17 ubuntu-1gb-fsn1-1 python[531418]: panel emri: kapat SYN-USDT sell  -> tamam
+Dec 10 20:02:29 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
+Dec 10 20:02:29 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
+Dec 10 20:02:29 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 10 20:02:29 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 18.030s CPU time over 20min 10.218s wall clock time, 93.1M memory peak.
+Dec 10 20:02:29 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]: ----------------------------------------
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]: Exception occurred during processing of request from ('31.142.45.27', 7824)
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]: Traceback (most recent call last):
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:   File "/usr/lib/python3.14/socketserver.py", line 697, in process_request_thread
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:     self.finish_request(request, client_address)
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:   File "/usr/lib/python3.14/socketserver.py", line 362, in finish_request
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:     self.RequestHandlerClass(request, client_address, self)
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:     ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:   File "/usr/lib/python3.14/socketserver.py", line 766, in __init__
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:     self.handle()
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:     ~~~~~~~~~~~^^
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:   File "/usr/lib/python3.14/http/server.py", line 496, in handle
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:     self.handle_one_request()
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:     ~~~~~~~~~~~~~~~~~~~~~~~^^
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:   File "/usr/lib/python3.14/http/server.py", line 484, in handle_one_request
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:     method()
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:     ~~~~~~^^
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:   File "/opt/tradingbot/deploy/panel.py", line 1387, in do_GET
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:     return self._send(200, MT.json_bayt(d), js)
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:            ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:   File "/opt/tradingbot/deploy/panel.py", line 1325, in _send
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:     self.end_headers()
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:     ~~~~~~~~~~~~~~~~^^
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:   File "/usr/lib/python3.14/http/server.py", line 598, in end_headers
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:     self.flush_headers()
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:     ~~~~~~~~~~~~~~~~~~^^
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:   File "/usr/lib/python3.14/http/server.py", line 602, in flush_headers
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:     self.wfile.write(b"".join(self._headers_buffer))
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:   File "/usr/lib/python3.14/socketserver.py", line 845, in write
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:     self._sock.sendall(b)
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]:     ~~~~~~~~~~~~~~~~~~^^^
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]: ConnectionResetError: [Errno 104] Connection reset by peer
+Dec 10 20:06:37 ubuntu-1gb-fsn1-1 python[532291]: ----------------------------------------
