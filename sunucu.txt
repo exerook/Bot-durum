@@ -1,18 +1,18 @@
-Thu Dec 10 05:37:24 PM UTC 2026
- 17:37:24 up 12 days, 19:44,  0 users,  load average: 0.08, 0.14, 0.12
+Thu Dec 10 05:41:16 PM UTC 2026
+ 17:41:16 up 12 days, 19:47,  0 users,  load average: 0.05, 0.13, 0.12
                total        used        free      shared  buff/cache   available
-Mem:             927         360          48           4         542         566
+Mem:             927         356          52           4         543         571
 Swap:           2047          46        2001
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
 ActiveState=active
-ActiveEnterTimestamp=Thu 2026-12-10 17:27:24 UTC
+ActiveEnterTimestamp=Thu 2026-12-10 17:37:25 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-10T17:37:21+00:00
+heartbeat: 2026-12-10T17:41:12+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 445e796 Panel: MT5 sadeliği — arama Fiyatlar'da (ekle/düzenle), grafik doğrudan H1 ve göstergesiz, fazlalıklar gizli
+kod: 4c2e740 Panel: MT5 iOS birebir — tema telefona göre, iOS başlık, kota satırı, tam ekran grafik ve dokunma
 oto guncelleme: active
-2026-12-10 17:07:17 guncellendi 0704196 Panel: MT5 mobil koyu gorunum (renkli kutular geri alindi), ortada toplam K/Z, teminat cagrisinda kirmizi | yeniden baslatildi | degisen: deploy/mt5.py
 2026-12-10 17:17:24 guncellendi d3aac86 Panel: MT5 gibi Fiyatlar (kota listesi), Grafik M1-W1 + satis/alis cubugu, canli yenileme, baslik sekme adi | yeniden baslatildi | degisen: ayarlar.env deploy/grafik_arac.py deploy/mt5.py tests/test_grafik_arac.py tests/test_roket_bot.py
 2026-12-10 17:27:24 guncellendi 445e796 Panel: MT5 sadeliği — arama Fiyatlar'da (ekle/düzenle), grafik doğrudan H1 ve göstergesiz, fazlalıklar gi | yeniden baslatildi | degisen: deploy/mt5.py
+2026-12-10 17:37:25 guncellendi 4c2e740 Panel: MT5 iOS birebir — tema telefona göre, iOS başlık, kota satırı, tam ekran grafik ve dokunma | yeniden baslatildi | degisen: deploy/mt5.py
