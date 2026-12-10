@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-10 23:10 UTC
+# Bot durumu — 2026-12-10 23:20 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 39,021.69 USDT · kullanılabilir 39,021.69 USDT
@@ -9,10 +9,10 @@ Botun işlemleri (net): OPENEDEN 12-09T15:00 -253; IOTX 12-10T06:00 +58; OPENEDE
 Çalışan sistem: U (long+short) · en çok 5 işlem · tek işlem en çok kasanın %18'i
 USTA: 30 coin (demo makası dar) · günlük + 4s yön aynı, fiyat destek / direnç / Fibonacci seviyesine gelip 1 dk mum hacimle dönünce girer · yapı bozulursa kayıp kasanın %1.5'i · acil fren %5 · kâr zirveden geri verince çıkar · en çok 4 işlem, aynı yönde 2
 USTA evren (9): BTC, OPENEDEN, IOTX, 1INCH, BTW, FIGHTID, TRB, BLESS, POWER
-USTA kurulumlar: BTC SHORT 47477.1 (fib, seviyede); BTC SHORT 50943.2 (seviye); OPENEDEN LONG 0.0859548 (fib); 1INCH SHORT 0.0479263 (fib, seviyede); 1INCH SHORT 0.048695 (seviye); BTW LONG 2.5491 (seviye, seviyede, girilmedi: ölü saat (00:00-03:00)); BTW LONG 2.32195 (seviye); FIGHTID LONG 0.0292745 (seviye); FIGHTID LONG 0.0255233 (seviye); BLESS LONG 0.0128153 (seviye); BLESS LONG 0.0100101 (seviye); POWER LONG 0.115405 (fib); POWER LONG 0.072414 (seviye)
+USTA kurulumlar: BTC SHORT 47477.1 (fib, seviyede); BTC SHORT 50943.2 (seviye); OPENEDEN LONG 0.0859548 (fib); 1INCH SHORT 0.0479263 (fib, seviyede, girilmedi: ölü saat (00:00-03:00)); 1INCH SHORT 0.048695 (seviye); BTW LONG 2.5491 (seviye, seviyede, girilmedi: ölü saat (00:00-03:00)); BTW LONG 2.32195 (seviye); FIGHTID LONG 0.0292745 (seviye); FIGHTID LONG 0.0255233 (seviye); BLESS LONG 0.0128153 (seviye); BLESS LONG 0.0100101 (seviye); POWER LONG 0.115405 (fib); POWER LONG 0.072414 (seviye)
 USTA karne: henüz kapanan işlem yok
 Günlük koruma: bugünkü sonuç %-0.30 · sınır -%4.5
-Son tarama kararı (10.12 23:04 UTC): BEKLE · BTW seviyede döndü ama girilmedi: ölü saat (00:00-03:00)
+Son tarama kararı (10.12 23:17 UTC): BEKLE · 1INCH seviyede döndü ama girilmedi: ölü saat (00:00-03:00)
 ELLE AÇILANI TAKİP AÇIK (usta çıkışı: kâr zirveden geri verince alır): şu an devralınmış işlem yok
 Botun kendine sorduğu sorular (10.12 23:09 UTC):
   ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (0 bot işlemi)
