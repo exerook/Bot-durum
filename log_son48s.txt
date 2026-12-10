@@ -570,3 +570,5 @@ Dec 10 00:00:00 ubuntu-1gb-fsn1-1 python[462968]: 2026-12-10 00:00:00 YD+ saat 0
 Dec 10 00:01:33 ubuntu-1gb-fsn1-1 python[462968]: 2026-12-10 00:01:33 R: 30 gunluk hacim sirasi yenilendi (195 coin)
 Dec 10 00:02:33 ubuntu-1gb-fsn1-1 python[462968]: 2026-12-10 00:02:33 R taramasi bitti: 0 sinyal
 Dec 10 00:10:53 ubuntu-1gb-fsn1-1 python[462968]: 2026-12-10 00:10:53 YD+ analiz 03:00: 15 LONG / 15 SHORT oneri (311 coin) · giris penceresi 14 dk · suresi uzayan acik islem 13
+Dec 10 00:47:27 ubuntu-1gb-fsn1-1 python[462968]: 2026-12-10 00:47:27 YD+ ZARAR SINIRI: varlik 365.34 <= 365.38 (tepe 405.38) -> hesap durdu (yeni emir yok; acik islemler kendi kuraliyla kapanir)
+Dec 10 00:47:27 ubuntu-1gb-fsn1-1 python[462968]: 2026-12-10 00:47:27 YD+ ZARAR SINIRI: acik 30 islem piyasa emriyle kapatildi (bakiye 364.84)
