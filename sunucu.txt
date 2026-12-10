@@ -1,18 +1,18 @@
-Thu Dec 10 04:37:04 PM UTC 2026
- 16:37:04 up 12 days, 18:43,  0 users,  load average: 0.13, 0.17, 0.17
+Thu Dec 10 04:40:58 PM UTC 2026
+ 16:40:58 up 12 days, 18:47,  0 users,  load average: 0.12, 0.17, 0.17
                total        used        free      shared  buff/cache   available
-Mem:             927         374          32           4         545         552
+Mem:             927         382          23           4         546         544
 Swap:           2047          46        2001
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
 ActiveState=active
-ActiveEnterTimestamp=Thu 2026-12-10 16:16:58 UTC
+ActiveEnterTimestamp=Thu 2026-12-10 16:37:05 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-10T16:36:59+00:00
+heartbeat: 2026-12-10T16:40:52+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: ed8d568 CLAUDE.md: grafik gostergeleri
+kod: 784114d Panel grafik: varsayilan sade (yalniz botun baktiklari: EMA50, destek/direnc, Fibonacci, ADX), bot isareti, hazir dugmeler
 oto guncelleme: active
-2026-12-10 15:15:50 guncellendi 91d30a1 F: Fibonacci geri cekilme canli (trend yonunde 0,618 girisi, 1,272 hedef) | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py fib_canli.py sistem.py tests/test_bot.py tests/test_roket_bot.py
 2026-12-10 15:46:31 guncellendi 1897f8a CLAUDE.md: panel grafik sekmesi | yeniden baslatildi | degisen: deploy/grafik_arac.py deploy/mt5.py deploy/panel.py tests/test_grafik_arac.py
 2026-12-10 16:16:59 guncellendi ed8d568 CLAUDE.md: grafik gostergeleri | yeniden baslatildi | degisen: deploy/grafik_arac.py deploy/mt5.py
+2026-12-10 16:37:05 guncellendi 784114d Panel grafik: varsayilan sade (yalniz botun baktiklari: EMA50, destek/direnc, Fibonacci, ADX), bot isareti, hazi | yeniden baslatildi | degisen: deploy/mt5.py

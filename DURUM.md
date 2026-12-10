@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-10 16:37 UTC
+# Bot durumu — 2026-12-10 16:40 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 52,424.44 USDT · kullanılabilir 52,424.44 USDT
@@ -15,20 +15,20 @@ Günlük koruma: bugünkü sonuç %-0.30 (kasaya göre) · sınır -%4.5: aşıl
 Son tarama kararı (10.12 16:00 UTC): BEKLE · trend kırılımı yapan coin yok (30 coine bakıldı); 4 saatte bir bakılır
 FİBONACCİ GERİ ÇEKİLME: trend yönünde 0,618'e gelince girer · zarar kes 0,786 altı · kâr al 1,272 uzantısı · işlem başı kasanın %1.5'i risk · en çok 3 işlem · en çok 5 gün
 Bekleyen Fibonacci kurulumları: SUI SHORT giriş 0.620986 · zarar kes 0.638357 · kâr al 0.552456; INJ SHORT giriş 5.34079 · zarar kes 5.49697 · kâr al 4.75784; TAO SHORT giriş 155.287 · zarar kes 158.997 · kâr al 142.071; ARB SHORT giriş 0.110079 · zarar kes 0.114592 · kâr al 0.0914598; DYM SHORT giriş 0.00955768 · zarar kes 0.0099265 · kâr al 0.00799128; COMP SHORT giriş 11.6167 · zarar kes 11.9481 · kâr al 10.3974
-Botun kendine sorduğu sorular (10.12 16:22 UTC):
+Botun kendine sorduğu sorular (10.12 16:37 UTC):
   ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (0 bot işlemi)
   ✅ Elle açılmış pozisyon var mı? yok
   ✅ Bot yeni işleme girebilecek kadar boş teminat var mı? evet: kullanılabilir 52,424 / hesap 52,424 USDT
   ✅ Bugünkü zarar sınırına ne kadar var? bugün %-0.30, sınır -%4.5
   ✅ Haftalık ve toplam zarar sınırına ne kadar var? son 7 gün %+0.00 (sınır -%9) · tepeden düşüş %0.0 (sınır %18)
   ℹ️ Trend takibi şimdiye kadar ne yaptı? henüz kapanan işlem yok
-  ✅ Son tarama zamanında yapıldı mı? evet: 22 dk önce
+  ✅ Son tarama zamanında yapıldı mı? evet: 37 dk önce
   ✅ Son girişlerde fiyat ne kadar kaydı? son 5 girişte ortalama %0.13
   ✅ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? hayır
   ✅ Piyasa trend takibine uygun mu? evet: BTC günlük trend aşağı, 4 saatlik trend gücü 22 (orta)
 Son tarama: 2026-12-10T16:00:21+00:00
 
-YD+ sürüm 8 (analiz yönü, 4 saat tut, gerçek fiyatlı sanal hesap): bakiye 364.84 USDT (başlangıç 400.00) · VARLIK 364.84 (-35.16; açık 0 işlemin anlık K/Z +0.00) · 80 işlem kapandı, 26 kârlı (zarar kes 20, süre 60, tasfiye 0) · kapananların neti -35.16 · komisyon -2.00 · fonlama 1.81 · en büyük Varlık düşüşü %10.0 · kazanma %32.5 (başa baş için gereken %58.0) · kâr faktörü 0.349 · ort. zarar / ort. kâr 1.38 · yön yasağı:  · kasa freni 2 kez · kârla büyütme AÇIK: yeni işlem boyu 1 kat · limit emir: 192 kuruldu, 80 doldu, 112 iptal · fiyat: ticker · dolum kanıtı: 68 defter, 12 gerçek işlem (işlem listesi 2243 okuma, 0 hata) · ölçüm sürüyor (80/100 işlem, 32.7 saat)
+YD+ sürüm 8 (analiz yönü, 4 saat tut, gerçek fiyatlı sanal hesap): bakiye 364.84 USDT (başlangıç 400.00) · VARLIK 364.84 (-35.16; açık 0 işlemin anlık K/Z +0.00) · 80 işlem kapandı, 26 kârlı (zarar kes 20, süre 60, tasfiye 0) · kapananların neti -35.16 · komisyon -2.00 · fonlama 1.81 · en büyük Varlık düşüşü %10.0 · kazanma %32.5 (başa baş için gereken %58.0) · kâr faktörü 0.349 · ort. zarar / ort. kâr 1.38 · yön yasağı:  · kasa freni 2 kez · kârla büyütme AÇIK: yeni işlem boyu 1 kat · limit emir: 192 kuruldu, 80 doldu, 112 iptal · fiyat: ticker · dolum kanıtı: 68 defter, 12 gerçek işlem (işlem listesi 2243 okuma, 0 hata) · ölçüm sürüyor (80/100 işlem, 32.8 saat)
   denetim: bakiye zinciri DOĞRU · komisyon / brüt / net DOĞRU · kâr al neti >= işlemin hedefi DOĞRU
   analiz 16:00 UTC · giriş penceresi kapalı · öneriler: LONG BTW +4.6, FIGHTID +3.4, SKYAI +2.6, BLESS +2.3, SHELL +1.8, NMR +1.6, OPENEDEN +1.4, CKB +1.3, VVV +1.3, JTO +1.1, PIEVERSE +1.1, RIVER +1.0, TRUST +0.9, APE +0.9, WOO +0.9 | SHORT BNB -4.9, RUNE -4.4, ORDI -4.2, SOL -4.2, AVAX -4.0, UNI -4.0, FLOKI -4.0, DOGE -4.0, KAS -4.0, MEW -3.9, TAO -3.9, ATH -3.8, NEAR -3.8, ARB -3.8, ENS -3.8
   son durum: 19:00 analizi: 15 LONG / 15 SHORT öneri · açık 0 işlem (0 LONG, 0 SHORT), bekleyen 0 limit emir · giriş penceresi kapalı · bugün 38 işlem kapandı (16 kârlı) · yeni işlem boyu 1 kat · zarar sınırı: Varlık 365.34 oldu (sınır 365.38), hesap durdu: açık işlemler kapatıldı, yeni emir yok
