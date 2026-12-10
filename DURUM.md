@@ -1,10 +1,10 @@
-# Bot durumu — 2026-12-10 13:55 UTC
+# Bot durumu — 2026-12-10 14:05 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 52,259.89 USDT · kullanılabilir 0.00 USDT
-Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 52,259.89 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
+Bakiye (özsermaye): 52,267.39 USDT · kullanılabilir 0.00 USDT
+Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 52,267.39 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
 Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 56,279.45 USDT · sıfırlamadan (09.12 14:57 UTC, 56,730.36 USDT) beri -450.91 USDT
-Elle işlemlerin payı (bakiye - bot kasası): -4,019.56 USDT
+Elle işlemlerin payı (bakiye - bot kasası): -4,012.06 USDT
 Botun işlemleri (net): OPENEDEN 12-09T15:00 -253; IOTX 12-10T06:00 +58; OPENEDEN 12-10T08:00 -382; OPENEDEN 12-10T09:00 +70; OPENEDEN 12-10T10:00 +56
 Çalışan sistem: B (long+short) · en çok 5 işlem · tek işlem en çok kasanın %18'i
 TREND TAKİBİ: 4 saatlik 20 mum kırılımı, günlük trend yönünde · işlem başı kasanın %1.5'i risk · zarar kes 2.5 ATR · kâr al yok, 3 ATR iz süren · en çok 20 gün · hafta sonu yeni işlem yok · mum kapanışından 20 dk sonrasına kadar girer
@@ -26,7 +26,7 @@ Botun kendine sorduğu sorular (10.12 13:52 UTC):
   ✅ Piyasa trend takibine uygun mu? evet: BTC günlük trend aşağı, 4 saatlik trend gücü 24 (orta)
 Son tarama: 2026-12-10T12:00:23+00:00
 
-YD+ sürüm 8 (analiz yönü, 4 saat tut, gerçek fiyatlı sanal hesap): bakiye 364.84 USDT (başlangıç 400.00) · VARLIK 364.84 (-35.16; açık 0 işlemin anlık K/Z +0.00) · 80 işlem kapandı, 26 kârlı (zarar kes 20, süre 60, tasfiye 0) · kapananların neti -35.16 · komisyon -2.00 · fonlama 1.81 · en büyük Varlık düşüşü %10.0 · kazanma %32.5 (başa baş için gereken %58.0) · kâr faktörü 0.349 · ort. zarar / ort. kâr 1.38 · yön yasağı: SHORT (BTC 5 dk'da %+0.36) · kasa freni 2 kez · kârla büyütme AÇIK: yeni işlem boyu 1 kat · limit emir: 192 kuruldu, 80 doldu, 112 iptal · fiyat: ticker · dolum kanıtı: 68 defter, 12 gerçek işlem (işlem listesi 2243 okuma, 0 hata) · ölçüm sürüyor (80/100 işlem, 30.0 saat)
+YD+ sürüm 8 (analiz yönü, 4 saat tut, gerçek fiyatlı sanal hesap): bakiye 364.84 USDT (başlangıç 400.00) · VARLIK 364.84 (-35.16; açık 0 işlemin anlık K/Z +0.00) · 80 işlem kapandı, 26 kârlı (zarar kes 20, süre 60, tasfiye 0) · kapananların neti -35.16 · komisyon -2.00 · fonlama 1.81 · en büyük Varlık düşüşü %10.0 · kazanma %32.5 (başa baş için gereken %58.0) · kâr faktörü 0.349 · ort. zarar / ort. kâr 1.38 · yön yasağı: SHORT (BTC 5 dk'da %+0.35) · kasa freni 2 kez · kârla büyütme AÇIK: yeni işlem boyu 1 kat · limit emir: 192 kuruldu, 80 doldu, 112 iptal · fiyat: ticker · dolum kanıtı: 68 defter, 12 gerçek işlem (işlem listesi 2243 okuma, 0 hata) · ölçüm sürüyor (80/100 işlem, 30.2 saat)
   denetim: bakiye zinciri DOĞRU · komisyon / brüt / net DOĞRU · kâr al neti >= işlemin hedefi DOĞRU
   analiz 13:00 UTC · giriş penceresi kapalı · öneriler: LONG SKYAI +3.8, FIGHTID +3.8, BTW +3.7, VVV +3.6, OPENEDEN +3.1, PIEVERSE +2.9, AAVE +2.3, RIVER +2.2, IOTX +2.2, BLESS +1.9, UMA +1.9, PORTAL +1.8, TRUST +1.7, WOO +1.6, ACT +1.4 | SHORT MEW -4.0, NOT -3.6, ATH -3.4, KAS -3.4, BCH -3.4, FLOKI -3.3, ENS -3.2, TAO -3.2, BLUR -3.2, RUNE -2.9, SOL -2.7, JUP -2.7, XLM -2.7, ARB -2.7, OP -2.5
   son durum: 16:00 analizi: 15 LONG / 15 SHORT öneri · açık 0 işlem (0 LONG, 0 SHORT), bekleyen 0 limit emir · giriş penceresi kapalı · bugün 38 işlem kapandı (16 kârlı) · yeni işlem boyu 1 kat · zarar sınırı: Varlık 365.34 oldu (sınır 365.38), hesap durdu: açık işlemler kapatıldı, yeni emir yok
@@ -47,10 +47,10 @@ YD+ sürüm 8 (analiz yönü, 4 saat tut, gerçek fiyatlı sanal hesap): bakiye 
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| GTA6-USDT | LONG | 2813204.9 | 0.001355 | 0.001295 | -171.20 | elle/diğer |
+| GTA6-USDT | LONG | 2829002.6 | 0.001355 | 0.001300 | -157.72 | elle/diğer |
 
-Toplam anlık K/Z: -171.20 USDT
+Toplam anlık K/Z: -157.72 USDT
 
 ## Açık emirler (özet)
 
-- GTA6-USDT LONG: limit 0.001294
+- GTA6-USDT LONG: limit 0.001295
