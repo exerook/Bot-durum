@@ -36,7 +36,7 @@
  },
  "last_bar": {
   "A": 498765,
-  "B": 124741,
+  "B": 124784,
   "Y": 124750,
   "R": 499138,
   "G": 29945470
@@ -44,7 +44,7 @@
  "day": "2026-12-10",
  "trades_today": 4,
  "pct_today": -0.401,
- "last_scan": "2026-12-10T10:00:25+00:00",
+ "last_scan": "2026-12-10T10:41:44+00:00",
  "r3": {
   "w": 0.4,
   "w_day": "2026-11-25"
@@ -255,9 +255,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1796896825012,
-  "karar": "SHORT",
-  "sebep": "OPENEDEN 24 saatte %+35.1 \u2192 SHORT \u00b7 zarar kes %10.0 \u00b7 k\u00e2r al %2.0 \u00b7 atlanan: IOTX emrini borsa reddetmi\u015fti",
+  "t": 1796899304808,
+  "karar": "BEKLE",
+  "sebep": "bot yeni ba\u015flad\u0131; ge\u00e7 girmemek i\u00e7in s\u0131radaki 4 saatlik mum kapan\u0131\u015f\u0131n\u0131 bekliyor",
   "sembol": "OPENEDEN-USDT"
  },
  "r_red": {

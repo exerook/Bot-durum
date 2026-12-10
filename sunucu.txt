@@ -1,18 +1,18 @@
-Thu Dec 10 10:41:42 AM UTC 2026
- 10:41:42 up 12 days, 12:48,  0 users,  load average: 0.26, 0.18, 0.11
+Thu Dec 10 10:45:34 AM UTC 2026
+ 10:45:34 up 12 days, 12:52,  0 users,  load average: 0.19, 0.16, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         400          62           4         489         526
+Mem:             927         366          90           4         495         560
 Swap:           2047          46        2001
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Thu 2026-12-10 06:30:51 UTC
+ActiveEnterTimestamp=Thu 2026-12-10 10:41:42 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-10T10:41:37+00:00
+heartbeat: 2026-12-10T10:45:29+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 6ac7525 CLAUDE.md: araştırma 2 (yön tahmini için yayınlanmış kanıt)
+kod: 2b1028e Demo bot: trend takibi (B) + borsa mesgul/yasak beklemesi
 oto guncelleme: active
-2026-12-09 14:57:35 guncellendi 8da473c Demo bot sıfırlandı ve küçük boyla yeniden başlıyor (BOT_SIFIRLA, ROKET_RISK=0.5, günlük sınır %0,9) | yeniden baslatildi | degisen: ayarlar.env bot.py bot_net.py deploy/durum.py deploy/mt5.py tests/test_bot_net.py tests/test_mt5.py tests/test_roket_bot.py
 2026-12-09 21:13:45 guncellendi 12950a6 Demo bot = Roket Kart 14 + kâr al + iz süren stop (kullanıcı 10 Aralık 00:05) | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py tests/test_mt5.py tests/test_roket_bot.py
 2026-12-10 05:08:46 guncellendi c3ae348 Demo bot = ters radar: en çok yükselmiş coine SHORT, kâr al %2, zarar kes %10 (kullanıcı 10 Aralık 08:02  | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_mt5.py tests/test_roket_bot.py
+2026-12-10 10:41:42 guncellendi 2b1028e Demo bot: trend takibi (B) + borsa mesgul/yasak beklemesi | yeniden baslatildi | degisen: ayarlar.env bingx.py bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_bingx.py tests/test_bot.py tests/test_mt5.py tests/test_roket_bot.py

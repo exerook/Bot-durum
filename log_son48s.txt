@@ -579,3 +579,14 @@ Dec 10 10:10:47 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 10:10:47 Hata (1): 
 Dec 10 10:29:39 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 10:29:39 Hata (1): BingXError: BingX 109500: The current system is busy, please try again later
 Dec 10 10:29:50 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 10:29:50 Hata (2): BingXError: BingX 109500: The current system is busy, please try again later
 Dec 10 10:30:05 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 10:30:05 Hata (3): BingXError: BingX 109500: The current system is busy, please try again later
+Dec 10 10:41:42 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 10 10:41:42 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 10:41:42 Bot durduruldu (guvenli kapanis)
+Dec 10 10:41:42 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 10 10:41:42 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 10 10:41:42 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 5min 57.706s CPU time over 4h 10min 51.280s wall clock time, 81M memory peak.
+Dec 10 10:41:42 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 10 10:41:44 ubuntu-1gb-fsn1-1 python[509386]: 2026-12-10 10:41:44 Bot basladi | DEMO (VST) | bakiye 60808.32 USDT | risk/islem: B %1.0 | ayni anda en cok acik islem: B 5
+Dec 10 10:41:44 ubuntu-1gb-fsn1-1 python[509386]: 2026-12-10 10:41:44 YD+ (analiz yonu, 4 saat tut) sanal hesabi basladi: surum 2+o8, bakiye 364.84 USDT (baslangic 400.00), gercek fiyat
+Dec 10 10:42:08 ubuntu-1gb-fsn1-1 python[509386]: 2026-12-10 10:42:08 Evren (30 gun ort. hacim, 80 aday): BTC-USDT, ETH-USDT, SOL-USDT, ZEC-USDT, XRP-USDT, NEAR-USDT, HYPE-USDT, 1000PEPE-USDT, AAVE-USDT, AVAX-USDT, SUI-USDT, BNB-USDT, DOGE-USDT, UNI-USDT, LINK-USDT, INJ-USDT, ADA-USDT, BCH-USDT, TRB-USDT, STRK-USDT, WLD-USDT, ORDI-USDT, TAO-USDT, CFX-USDT, JTO-USDT, ONDO-USDT, ARB-USDT, DYM-USDT, COMP-USDT, LTC-USDT
+Dec 10 10:42:22 ubuntu-1gb-fsn1-1 python[509386]: 2026-12-10 10:42:22 B taramasi bitti: 0 sinyal (30 coinde mum kapanali cok oldu, gec girilmedi)
+Dec 10 10:45:34 ubuntu-1gb-fsn1-1 python[509386]: 2026-12-10 10:45:34 Hata (1): BingXError: BingX 100410: 请稍后重试
