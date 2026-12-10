@@ -1,9 +1,3 @@
-Dec 08 11:25:10 ubuntu-1gb-fsn1-1 python[353840]: 2026-12-08 11:25:10 NCCOGOLD2USD-USDT: G adet demo defter derinligine gore 2006.06 -> 1596.23 (en iyi 3794.37, sinir 3795.51)
-Dec 08 11:25:10 ubuntu-1gb-fsn1-1 python[353840]: 2026-12-08 11:25:10 NCCOGOLD2USD-USDT: borsa 101209 (BingX 101209: The maximum position value for this leverage is 6000000 USDT.) -> kaldirac 125x yerine 62x
-Dec 08 11:25:14 ubuntu-1gb-fsn1-1 python[353840]: 2026-12-08 11:25:14 NCCOGOLD2USD-USDT: stop reddedildi (BingX 110411: Stop Loss price should be lower than the current price) -> isaret fiyati 3789.68'den ayni uzakliga konuldu: 3786.65
-Dec 08 11:25:14 ubuntu-1gb-fsn1-1 python[353840]: 2026-12-08 11:25:14 NCCOGOLD2USD-USDT: stop emrine cevap alinamadi (BingXError) ama emir borsada var -> devam
-Dec 08 11:25:16 ubuntu-1gb-fsn1-1 python[353840]: 2026-12-08 11:25:16 ntfy bildirimi gitti: Bot işlem açtı: NCCOGOLD2USD LONG
-Dec 08 11:25:16 ubuntu-1gb-fsn1-1 python[353840]: 2026-12-08 11:25:16 ACILDI [G] NCCOGOLD2USD-USDT LONG | giris 3794.72 stop 3791.69 hedef 3802.07 | 995.005 adet, 62x, risk 3016.58 USDT (%9.50)
 Dec 08 11:31:31 ubuntu-1gb-fsn1-1 python[353840]: 2026-12-08 11:31:31 icra NCCOGOLD2USD-USDT v1 stop: hedef 3786.65 -> dolum 3780.62 | kayma +15.9 bp
 Dec 08 11:31:31 ubuntu-1gb-fsn1-1 python[353840]: 2026-12-08 11:31:31 KAPANDI [G] NCCOGOLD2USD-USDT LONG | yaklasik -1.75R (-14029.57 USDT) | bugun %-25.69
 Dec 08 11:41:13 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
@@ -566,3 +560,11 @@ Dec 10 11:01:49 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piram
 Dec 10 11:01:52 ubuntu-1gb-fsn1-1 python[510848]: 2026-12-10 11:01:52 Bot basladi | DEMO (VST) | bakiye 60926.74 USDT | risk/islem: B %1.0 | ayni anda en cok acik islem: B 5
 Dec 10 11:01:52 ubuntu-1gb-fsn1-1 python[510848]: 2026-12-10 11:01:52 YD+ (analiz yonu, 4 saat tut) sanal hesabi basladi: surum 2+o8, bakiye 364.84 USDT (baslangic 400.00), gercek fiyat
 Dec 10 11:09:55 ubuntu-1gb-fsn1-1 python[510848]: 2026-12-10 11:09:55 YD+ analiz 14:00: 15 LONG / 15 SHORT oneri (318 coin) · giris penceresi 15 dk · suresi uzayan acik islem 0
+Dec 10 11:22:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 10 11:22:16 ubuntu-1gb-fsn1-1 python[510848]: 2026-12-10 11:22:16 Bot durduruldu (guvenli kapanis)
+Dec 10 11:22:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 10 11:22:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 10 11:22:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 25.744s CPU time over 20min 26.694s wall clock time, 76.1M memory peak.
+Dec 10 11:22:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 10 11:22:18 ubuntu-1gb-fsn1-1 python[511870]: 2026-12-10 11:22:18 Bot basladi | DEMO (VST) | bakiye 60926.74 USDT | risk/islem: B %1.0 | ayni anda en cok acik islem: B 5
+Dec 10 11:22:18 ubuntu-1gb-fsn1-1 python[511870]: 2026-12-10 11:22:18 YD+ (analiz yonu, 4 saat tut) sanal hesabi basladi: surum 2+o8, bakiye 364.84 USDT (baslangic 400.00), gercek fiyat

@@ -233,5 +233,71 @@
   "id": "2026-12-09-1732",
   "t": 1796828258028,
   "kasa": 56730.36
- }
+ },
+ "oz": {
+  "t": 1796901739203,
+  "satirlar": [
+   [
+    "poz",
+    "Borsadaki pozisyonlar botun kayd\u0131yla ayn\u0131 m\u0131?",
+    "evet (0 bot i\u015flemi)",
+    "ok"
+   ],
+   [
+    "elle",
+    "Elle a\u00e7\u0131lm\u0131\u015f pozisyon var m\u0131?",
+    "yok",
+    "ok"
+   ],
+   [
+    "teminat",
+    "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
+    "evet: kullan\u0131labilir 60,927 / hesap 60,927 USDT",
+    "ok"
+   ],
+   [
+    "gun",
+    "Bug\u00fcnk\u00fc zarar s\u0131n\u0131r\u0131na ne kadar var?",
+    "bug\u00fcn %-0.30, s\u0131n\u0131r -%3",
+    "ok"
+   ],
+   [
+    "hafta",
+    "Haftal\u0131k ve toplam zarar s\u0131n\u0131r\u0131na ne kadar var?",
+    "son 7 g\u00fcn %+0.00 (s\u0131n\u0131r -%6) \u00b7 tepeden d\u00fc\u015f\u00fc\u015f %0.0 (s\u0131n\u0131r %12)",
+    "ok"
+   ],
+   [
+    "sonuc",
+    "Trend takibi \u015fimdiye kadar ne yapt\u0131?",
+    "hen\u00fcz kapanan i\u015flem yok",
+    "bilgi"
+   ],
+   [
+    "tarama",
+    "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
+    "evet: 40 dk \u00f6nce",
+    "ok"
+   ],
+   [
+    "kayma",
+    "Son giri\u015flerde fiyat ne kadar kayd\u0131?",
+    "son 5 giri\u015fte ortalama %0.13",
+    "ok"
+   ],
+   [
+    "borsa",
+    "Borsa botu yava\u015flatt\u0131 m\u0131 (me\u015fgul / k\u0131s\u0131tlama)?",
+    "hay\u0131r",
+    "ok"
+   ],
+   [
+    "hava",
+    "Piyasa trend takibine uygun mu?",
+    "evet: BTC g\u00fcnl\u00fck trend a\u015fa\u011f\u0131, 4 saatlik trend g\u00fcc\u00fc 24 (orta)",
+    "ok"
+   ]
+  ]
+ },
+ "oz_bildirim": {}
 }
