@@ -1,16 +1,50 @@
 {
- "trades": {},
+ "trades": {
+  "cb1R96882424IOTX": {
+   "symbol": "IOTX-USDT",
+   "side": "SHORT",
+   "strat": "R",
+   "entry": 0.00417,
+   "stop": 0.004587000000000001,
+   "stop0": 0.004587000000000001,
+   "target": 0.0040866,
+   "dist": 0.0004170000000000007,
+   "qty": 732467.0,
+   "risk_usdt": 305.4387390000005,
+   "risk_pct": 0.4997000306851188,
+   "opened_ms": 1796882424900,
+   "be": false,
+   "best": 0.00417,
+   "trail_bar": 499134,
+   "stop_id": "2130905466980098048",
+   "tp_id": "2130905468204834816",
+   "reasons": [
+    "R: hareket radari (24 saatte %+119.1)"
+   ],
+   "unit_qty": 732467.0,
+   "units": [
+    [
+     0.00417,
+     732467.0
+    ]
+   ],
+   "r_atr": 0.0004199166666666667,
+   "r_en": 0.004167,
+   "r_bar": 499134,
+   "sure_bas": 1796882400000
+  }
+ },
  "last_bar": {
   "A": 498765,
   "B": 124741,
   "Y": 124750,
-  "R": 499133,
+  "R": 499134,
   "G": 29945470
  },
  "day": "2026-12-10",
- "trades_today": 0,
+ "trades_today": 1,
  "pct_today": 0.0,
- "last_scan": "2026-12-10T05:00:22+00:00",
+ "last_scan": "2026-12-10T06:00:24+00:00",
  "r3": {
   "w": 0.4,
   "w_day": "2026-11-25"
@@ -221,10 +255,10 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1796878822272,
-  "karar": "BEKLE",
-  "sebep": "son saatte patlama mumu yapan coin yok (150 coine bak\u0131ld\u0131); s\u0131radaki saatte yeniden bak\u0131l\u0131r",
-  "sembol": "OPENEDEN-USDT"
+  "t": 1796882424900,
+  "karar": "SHORT",
+  "sebep": "IOTX 24 saatte %+119.1 \u2192 SHORT \u00b7 zarar kes %10.0 \u00b7 k\u00e2r al %2.0",
+  "sembol": "IOTX-USDT"
  },
  "r_red": {},
  "sifir": {

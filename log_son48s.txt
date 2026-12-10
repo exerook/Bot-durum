@@ -587,3 +587,7 @@ Dec 10 05:08:46 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 11min 5
 Dec 10 05:08:46 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 10 05:08:48 ubuntu-1gb-fsn1-1 python[487870]: 2026-12-10 05:08:48 Bot basladi | DEMO (VST) | bakiye 61124.42 USDT | risk/islem: R %1.0 | ROKET: hareket radari (24s hacim >= 1M, hacimde ilk 60, en cok YUKSELEN en az %25) coine SHORT (geri cekilme), islem basi kasanin %0.5'i risk (en cok 3x), stop en cok %10, iz suren 3 ATR, en cok 48 saat, makas %0.5'ten genisse atlar, kar al stop uzakliginin 0.2 katinda (tamami) | ayni anda en cok acik islem: R 1
 Dec 10 05:08:48 ubuntu-1gb-fsn1-1 python[487870]: 2026-12-10 05:08:48 YD+ (analiz yonu, 4 saat tut) sanal hesabi basladi: surum 2+o8, bakiye 364.84 USDT (baslangic 400.00), gercek fiyat
+Dec 10 06:00:01 ubuntu-1gb-fsn1-1 python[487870]: 2026-12-10 06:00:01 YD+ saat 08:00: 0 işlem kapandı (net +0.000 USDT, tasfiye 0) · açık 0 (anlık +0.00) · bakiye 364.84 · varlık 364.84
+Dec 10 06:00:26 ubuntu-1gb-fsn1-1 python[487870]: 2026-12-10 06:00:26 R radar: IOTX-USDT 24 saatte %+119.1 -> SHORT (stop %10.00)
+Dec 10 06:00:28 ubuntu-1gb-fsn1-1 python[487870]: 2026-12-10 06:00:28 ntfy bildirimi gitti: Bot işlem açtı: IOTX SHORT
+Dec 10 06:00:28 ubuntu-1gb-fsn1-1 python[487870]: 2026-12-10 06:00:28 ACILDI [R] IOTX-USDT SHORT | giris 0.00417 stop 0.004587 hedef 0.0040866 | 732467 adet, 3x, risk 305.44 USDT (%0.50)
