@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-11 06:47 UTC
+# Bot durumu — 2026-12-11 06:57 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 40,345.29 USDT · kullanılabilir 40,345.29 USDT
@@ -9,17 +9,17 @@ Botun işlemleri (net): OPENEDEN 12-09T15:00 -253; IOTX 12-10T06:00 +58; OPENEDE
 Çalışan sistem: U (long+short) · en çok 5 işlem · tek işlem en çok kasanın %18'i
 USTA: 30 coin (demo makası dar) · günlük + 4s yön aynı, fiyat destek / direnç / Fibonacci seviyesine gelip 1 dk mum hacimle dönünce girer · yapı bozulursa kayıp kasanın %1.5'i · acil fren %5 · kâr zirveden geri verince çıkar · en çok 4 işlem, aynı yönde 2
 USTA evren (9): BTC, OPENEDEN, BTW, IOTX, POWER, TRB, 1INCH, FIGHTID, BLESS
-USTA kurulumlar: OPENEDEN LONG 0.05405 (seviye); BTW LONG 3.02599 (fib); 1INCH SHORT 0.0477586 (fib); 1INCH SHORT 0.048695 (seviye); FIGHTID LONG 0.0292745 (seviye); FIGHTID LONG 0.0255233 (seviye)
+USTA kurulumlar: OPENEDEN LONG 0.05405 (seviye); BTW LONG 3.02599 (fib); 1INCH SHORT 0.0477586 (fib, seviyede); 1INCH SHORT 0.048695 (seviye); FIGHTID LONG 0.0292745 (seviye); FIGHTID LONG 0.0255233 (seviye)
 USTA karne: 4 işlem · 3 kazanan · +1,373.20 USDT · seviye 1 işlem +1.68R · fib 3 işlem +0.88R
 Günlük koruma: bugünkü sonuç %+3.49 · sınır -%4.5
 Son tarama kararı (11.12 06:00 UTC): BEKLE · 6 kurulum izleniyor: 1INCH SHORT 0.0477586 (Fibonacci), FIGHTID LONG 0.0292745 (seviye), BTW LONG 3.02599 (Fibonacci), 1INCH SHORT 0.048695 (seviye); fiyat seviyeye gelip 1 dakikalık mum dönünce girer
 ELLE AÇILANI TAKİP AÇIK (usta çıkışı: kâr zirveden geri verince alır): şu an devralınmış işlem yok
-Botun kendine sorduğu sorular (11.12 06:40 UTC):
+Botun kendine sorduğu sorular (11.12 06:55 UTC):
   ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (0 bot işlemi)
   ✅ Elle açılmış pozisyon var mı? yok
   ✅ Bot yeni işleme girebilecek kadar boş teminat var mı? evet: kullanılabilir 40,345 / hesap 40,345 USDT
   ✅ Bugünkü zarar sınırına ne kadar var? bugün %+3.49, sınır -%4.5
-  ✅ Son tarama zamanında yapıldı mı? evet: 40 dk önce
+  ✅ Son tarama zamanında yapıldı mı? evet: 55 dk önce
   ✅ Son girişlerde fiyat ne kadar kaydı? son 5 girişte ortalama %0.09
   ✅ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? hayır
   ✅ Piyasa trend takibine uygun mu? evet: BTC günlük trend aşağı, 4 saatlik trend gücü 21 (orta)
