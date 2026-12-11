@@ -130,3 +130,26 @@ Dec 11 19:25:04 ubuntu-1gb-fsn1-1 python[553676]: ConnectionResetError: [Errno 1
 Dec 11 19:25:04 ubuntu-1gb-fsn1-1 python[553676]: ----------------------------------------
 Dec 11 20:09:28 ubuntu-1gb-fsn1-1 python[553676]: analiz: 333 coin, 0 hata, 0 haber
 Dec 11 21:07:38 ubuntu-1gb-fsn1-1 python[553676]: analiz: 330 coin, 0 hata, 0 haber
+Dec 11 21:51:47 ubuntu-1gb-fsn1-1 python[553676]: ----------------------------------------
+Dec 11 21:51:47 ubuntu-1gb-fsn1-1 python[553676]: Exception occurred during processing of request from ('31.14.254.86', 33968)
+Dec 11 21:51:47 ubuntu-1gb-fsn1-1 python[553676]: Traceback (most recent call last):
+Dec 11 21:51:47 ubuntu-1gb-fsn1-1 python[553676]:   File "/usr/lib/python3.14/socketserver.py", line 697, in process_request_thread
+Dec 11 21:51:47 ubuntu-1gb-fsn1-1 python[553676]:     self.finish_request(request, client_address)
+Dec 11 21:51:47 ubuntu-1gb-fsn1-1 python[553676]:     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+Dec 11 21:51:47 ubuntu-1gb-fsn1-1 python[553676]:   File "/usr/lib/python3.14/socketserver.py", line 362, in finish_request
+Dec 11 21:51:47 ubuntu-1gb-fsn1-1 python[553676]:     self.RequestHandlerClass(request, client_address, self)
+Dec 11 21:51:47 ubuntu-1gb-fsn1-1 python[553676]:     ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Dec 11 21:51:47 ubuntu-1gb-fsn1-1 python[553676]:   File "/usr/lib/python3.14/socketserver.py", line 766, in __init__
+Dec 11 21:51:47 ubuntu-1gb-fsn1-1 python[553676]:     self.handle()
+Dec 11 21:51:47 ubuntu-1gb-fsn1-1 python[553676]:     ~~~~~~~~~~~^^
+Dec 11 21:51:47 ubuntu-1gb-fsn1-1 python[553676]:   File "/usr/lib/python3.14/http/server.py", line 496, in handle
+Dec 11 21:51:47 ubuntu-1gb-fsn1-1 python[553676]:     self.handle_one_request()
+Dec 11 21:51:47 ubuntu-1gb-fsn1-1 python[553676]:     ~~~~~~~~~~~~~~~~~~~~~~~^^
+Dec 11 21:51:47 ubuntu-1gb-fsn1-1 python[553676]:   File "/usr/lib/python3.14/http/server.py", line 464, in handle_one_request
+Dec 11 21:51:47 ubuntu-1gb-fsn1-1 python[553676]:     self.raw_requestline = self.rfile.readline(65537)
+Dec 11 21:51:47 ubuntu-1gb-fsn1-1 python[553676]:                            ~~~~~~~~~~~~~~~~~~~^^^^^^^
+Dec 11 21:51:47 ubuntu-1gb-fsn1-1 python[553676]:   File "/usr/lib/python3.14/socket.py", line 725, in readinto
+Dec 11 21:51:47 ubuntu-1gb-fsn1-1 python[553676]:     return self._sock.recv_into(b)
+Dec 11 21:51:47 ubuntu-1gb-fsn1-1 python[553676]:            ~~~~~~~~~~~~~~~~~~~~^^^
+Dec 11 21:51:47 ubuntu-1gb-fsn1-1 python[553676]: ConnectionResetError: [Errno 104] Connection reset by peer
+Dec 11 21:51:47 ubuntu-1gb-fsn1-1 python[553676]: ----------------------------------------
