@@ -224,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797030022637,
+  "t": 1797031260202,
   "karar": "BEKLE",
-  "sebep": "30 kurulum izleniyor: TAO SHORT 146.46 (seviye), DOGE SHORT 0.04779 (seviye), LINK SHORT 7.30602 (Fibonacci), SHELL LONG 0.0263419 (seviye); fiyat seviyeye gelip 1 dakikal\u0131k mum d\u00f6n\u00fcnce girer",
+  "sebep": "TAO seviyede d\u00f6nd\u00fc ama girilmedi: \u00f6l\u00fc saat (00:00-03:00)",
   "sembol": "TAO-USDT"
  },
  "r_red": {
@@ -238,7 +238,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797030853645,
+  "t": 1797031756097,
   "satirlar": [
    [
     "poz",
@@ -267,7 +267,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 13 dk \u00f6nce",
+    "evet: 28 dk \u00f6nce",
     "ok"
    ],
    [
@@ -540,7 +540,7 @@
     "neden": "\u00f6l\u00fc saat (00:00-03:00)",
     "ls": 1.8145,
     "oi": -0.003348306099082765,
-    "bak_dk": 29950519
+    "bak_dk": 29950529
    },
    {
     "s": -1,
@@ -651,7 +651,8 @@
     "oi": -0.015596141381500783,
     "kur_ms": 1797030022637,
     "uc": 145.78,
-    "bak_dk": 29950519
+    "bak_dk": 29950529,
+    "neden": "\u00f6l\u00fc saat (00:00-03:00)"
    },
    {
     "s": -1,
