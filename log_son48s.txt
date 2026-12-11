@@ -1,4 +1,3 @@
-Dec 09 14:07:24 ubuntu-1gb-fsn1-1 python[437929]: 2026-12-09 14:07:24 YD+ analiz 17:00: 15 LONG / 15 SHORT oneri (307 coin) · giris penceresi 18 dk · suresi uzayan acik islem 13
 Dec 09 14:57:34 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 09 14:57:35 ubuntu-1gb-fsn1-1 python[437929]: 2026-12-09 14:57:35 Bot durduruldu (guvenli kapanis)
 Dec 09 14:57:35 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
@@ -456,3 +455,9 @@ Dec 11 12:04:13 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 12:04:13 [U] ETC-US
 Dec 11 13:01:01 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 13:01:01 [U] tarama: 28 coine bakildi, 31 kurulum (19 coin)
 Dec 11 14:01:04 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 14:01:04 [U] tarama: 28 coine bakildi, 32 kurulum (19 coin)
 Dec 11 14:02:21 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 14:02:21 [U] ZEC-USDT SHORT: fiyat 714.45 seviyeye (725.617) geldi, 1 dk mum bekleniyor
+Dec 11 14:07:12 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 14:07:12 [U] SUI-USDT SHORT kapatildi: karşı seviyeye geldi: zirve 18, şimdi 16 USDT (%10 geri verince çıkar)
+Dec 11 14:07:12 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 14:07:12 ntfy bildirimi gitti: Bot kapattı: SUI SHORT +16 USDT
+Dec 11 14:07:18 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 14:07:18 KAPANDI [U] SUI-USDT SHORT | yaklasik +0.08R (+18.78 USDT) | bugun %+2.54
+Dec 11 14:08:11 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 14:08:11 ntfy bildirimi gitti: Bot işlem açtı: ETH SHORT
+Dec 11 14:08:11 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 14:08:11 ACILDI [U] ETH-USDT SHORT | giris 1444.59 stop 1552.94 hedef yok, stop iz surer | 4.84 adet, 10x, risk 524.41 USDT (%1.32)
+Dec 11 14:09:13 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 14:09:13 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: aynı yönde zaten 2 işlem var (coinler birlikte hareket eder)
