@@ -1,4 +1,3 @@
-Dec 09 16:00:01 ubuntu-1gb-fsn1-1 python[445954]: 2026-12-09 16:00:01 YD+ saat 18:00: 3 işlem kapandı (net -3.151 USDT, tasfiye 0) · açık 29 (anlık +11.19) · bakiye 373.78 · varlık 384.97
 Dec 09 16:08:59 ubuntu-1gb-fsn1-1 python[445954]: 2026-12-09 16:08:59 YD+ analiz 19:00: 15 LONG / 15 SHORT oneri (311 coin) · giris penceresi 16 dk · suresi uzayan acik islem 13
 Dec 09 17:00:01 ubuntu-1gb-fsn1-1 python[445954]: 2026-12-09 17:00:01 YD+ saat 19:00: 3 işlem kapandı (net -4.673 USDT, tasfiye 0) · açık 28 (anlık +8.83) · bakiye 369.12 · varlık 377.95
 Dec 09 17:07:36 ubuntu-1gb-fsn1-1 python[445954]: 2026-12-09 17:07:36 YD+ analiz 20:00: 15 LONG / 15 SHORT oneri (311 coin) · giris penceresi 17 dk · suresi uzayan acik islem 13
@@ -462,3 +461,5 @@ Dec 11 14:54:12 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 14:54:12 [U] ZEC-US
 Dec 11 14:59:08 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 14:59:08 [U] DOGE-USDT SHORT: tetik geldi ama girilmedi: koruma: gunluk islem limiti (10)
 Dec 11 15:00:47 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 15:00:47 [U] tarama: 30 coine bakildi, 30 kurulum (20 coin)
 Dec 11 15:00:54 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 15:00:54 [U] STX-USDT SHORT: fiyat 0.1934 seviyeye (0.194937) geldi, 1 dk mum bekleniyor
+Dec 11 16:00:36 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 16:00:36 [U] AVAX-USDT veri hatasi: BingX 100410: 请稍后重试
+Dec 11 16:01:04 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 16:01:04 [U] tarama: 29 coine bakildi, 31 kurulum (19 coin)
