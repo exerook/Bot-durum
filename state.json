@@ -37,8 +37,8 @@
    "u_tepe": 99.69,
    "u_lev": 10,
    "sure_bas": 1796972400000,
-   "u_net": -73.83,
-   "u_b5": 5989926
+   "u_net": -129.04,
+   "u_b5": 5989928
   },
   "cb1U96976967BTC": {
    "symbol": "BTC-USDT",
@@ -77,8 +77,8 @@
    "u_tepe": 14.11,
    "u_lev": 10,
    "sure_bas": 1796976000000,
-   "u_net": -107.3,
-   "u_b5": 5989926
+   "u_net": -138.6,
+   "u_b5": 5989928
   }
  },
  "last_bar": {
@@ -305,9 +305,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1796976967211,
-  "karar": "SHORT",
-  "sebep": "BTC SHORT: Fibonacci geri \u00e7ekilme 46756.5, 1 dakikal\u0131k mum hacimle d\u00f6nd\u00fc",
+  "t": 1796978351838,
+  "karar": "BEKLE",
+  "sebep": "SUI seviyede d\u00f6nd\u00fc ama girilmedi: ayn\u0131 y\u00f6nde zaten 2 i\u015flem var (coinler birlikte hareket eder)",
   "sembol": "BTC-USDT"
  },
  "r_red": {
@@ -693,7 +693,11 @@
     "anah": "SUI-USDT|-1|0.577267",
     "son_ms": 1796983224535,
     "ls": 1.8145,
-    "oi": 0.005098545001321009
+    "oi": 0.005098545001321009,
+    "kur_ms": 1796978169431,
+    "uc": 0.5729,
+    "bak_dk": 29949640,
+    "neden": "ayn\u0131 y\u00f6nde zaten 2 i\u015flem var (coinler birlikte hareket eder)"
    },
    {
     "s": -1,
