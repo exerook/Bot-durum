@@ -1,6 +1,3 @@
-Dec 09 14:00:01 ubuntu-1gb-fsn1-1 python[437929]: 2026-12-09 14:00:01 YD+ saat 16:00: 6 işlem kapandı (net -10.929 USDT, tasfiye 0) · açık 22 (anlık +6.79) · bakiye 383.75 · varlık 390.54
-Dec 09 14:00:26 ubuntu-1gb-fsn1-1 python[437929]: 2026-12-09 14:00:26 R radar: ZETA-USDT 24 saatte %-62.3 -> SHORT (stop %10.00)
-Dec 09 14:00:26 ubuntu-1gb-fsn1-1 python[437929]: 2026-12-09 14:00:26 Yeni islem yok: gunluk zarar limiti (-%10.0)
 Dec 09 14:07:24 ubuntu-1gb-fsn1-1 python[437929]: 2026-12-09 14:07:24 YD+ analiz 17:00: 15 LONG / 15 SHORT oneri (307 coin) · giris penceresi 18 dk · suresi uzayan acik islem 13
 Dec 09 14:57:34 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 09 14:57:35 ubuntu-1gb-fsn1-1 python[437929]: 2026-12-09 14:57:35 Bot durduruldu (guvenli kapanis)
@@ -457,3 +454,4 @@ Dec 11 12:01:56 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 12:01:56 [U] ETC-US
 Dec 11 12:02:10 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 12:02:10 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: aynı yönde zaten 2 işlem var (coinler birlikte hareket eder)
 Dec 11 12:04:13 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 12:04:13 [U] ETC-USDT SHORT: tetik geldi ama girilmedi: aynı yönde zaten 2 işlem var (coinler birlikte hareket eder)
 Dec 11 13:01:01 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 13:01:01 [U] tarama: 28 coine bakildi, 31 kurulum (19 coin)
+Dec 11 14:01:04 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 14:01:04 [U] tarama: 28 coine bakildi, 32 kurulum (19 coin)
