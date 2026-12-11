@@ -1,4 +1,3 @@
-Dec 09 09:00:01 ubuntu-1gb-fsn1-1 python[426140]: 2026-12-09 09:00:01 YD+ saat 11:00: 0 işlem kapandı (net +0.000 USDT, tasfiye 0) · açık 25 (anlık -1.61) · bakiye 399.82 · varlık 398.21
 Dec 09 09:07:04 ubuntu-1gb-fsn1-1 python[426140]: 2026-12-09 09:07:04 YD+ analiz 12:00: 15 LONG / 15 SHORT oneri (311 coin) · giris penceresi 18 dk · suresi uzayan acik islem 14
 Dec 09 10:00:01 ubuntu-1gb-fsn1-1 python[426140]: 2026-12-09 10:00:01 YD+ saat 12:00: 0 işlem kapandı (net +0.000 USDT, tasfiye 0) · açık 29 (anlık +4.93) · bakiye 399.79 · varlık 404.72
 Dec 09 10:04:50 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
@@ -496,3 +495,4 @@ Dec 11 08:16:11 ubuntu-1gb-fsn1-1 python[543460]: 2026-12-11 08:16:11 ACILDI [U]
 Dec 11 08:26:18 ubuntu-1gb-fsn1-1 python[543460]: 2026-12-11 08:26:18 ntfy bildirimi gitti: Bot kendini kontrol etti: dikkat
 Dec 11 08:36:10 ubuntu-1gb-fsn1-1 python[543460]: 2026-12-11 08:36:10 [U] SUI-USDT SHORT: fiyat 0.5724 seviyeye (0.577267) geldi, 1 dk mum bekleniyor
 Dec 11 08:39:13 ubuntu-1gb-fsn1-1 python[543460]: 2026-12-11 08:39:13 [U] SUI-USDT SHORT: tetik geldi ama girilmedi: aynı yönde zaten 2 işlem var (coinler birlikte hareket eder)
+Dec 11 09:01:02 ubuntu-1gb-fsn1-1 python[543460]: 2026-12-11 09:01:02 [U] tarama: 28 coine bakildi, 35 kurulum (20 coin)
