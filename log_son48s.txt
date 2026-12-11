@@ -1,4 +1,3 @@
-Dec 09 04:00:00 ubuntu-1gb-fsn1-1 python[391817]: 2026-12-09 04:00:00 YD+ saat 06:00: 3 işlem kapandı (net +0.190 USDT, tasfiye 0) · açık 0 (anlık +0.00) · bakiye 398.07 · varlık 398.07
 Dec 09 05:00:01 ubuntu-1gb-fsn1-1 python[391817]: 2026-12-09 05:00:01 YD+ saat 07:00: 7 işlem kapandı (net +0.646 USDT, tasfiye 0) · açık 1 (anlık -0.05) · bakiye 398.71 · varlık 398.67
 Dec 09 05:41:51 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 09 05:41:51 ubuntu-1gb-fsn1-1 python[391817]: 2026-12-09 05:41:51 Bot durduruldu (guvenli kapanis)
@@ -502,3 +501,9 @@ Dec 11 02:56:04 ubuntu-1gb-fsn1-1 python[534322]: 2026-12-11 02:56:04 [U] BTW-US
 Dec 11 02:56:04 ubuntu-1gb-fsn1-1 python[534322]: 2026-12-11 02:56:04 ntfy bildirimi gitti: Bot kapattı: BTW LONG +960 USDT
 Dec 11 02:56:12 ubuntu-1gb-fsn1-1 python[534322]: 2026-12-11 02:56:12 KAPANDI [U] BTW-USDT LONG | yaklasik +1.41R (+970.46 USDT) | bugun %+2.48
 Dec 11 03:00:34 ubuntu-1gb-fsn1-1 python[534322]: 2026-12-11 03:00:34 [U] tarama: 7 coine bakildi, 8 kurulum (5 coin)
+Dec 11 04:00:17 ubuntu-1gb-fsn1-1 python[534322]: 2026-12-11 04:00:17 [U] OPENEDEN-USDT LONG: fiyat 0.09045 seviyeye (0.0859548) geldi, 1 dk mum bekleniyor
+Dec 11 04:00:24 ubuntu-1gb-fsn1-1 python[534322]: 2026-12-11 04:00:24 [U] haber takvimi: 8 ABD yuksek etkili veri bu hafta
+Dec 11 04:00:38 ubuntu-1gb-fsn1-1 python[534322]: 2026-12-11 04:00:38 [U] evren (9 coin, demo makasi <= %0.15): BTC, OPENEDEN, BTW, IOTX, POWER, TRB, 1INCH, FIGHTID, BLESS | makasi genis / demoda yok: ETH, SOL, ZEC, HYPE, XRP, 1000PEPE, NEAR, STRK, APT, TAO, DOGE, AAVE, XAUT, ENA, BNB, LINK, STX, SUI, ARB, WLD
+Dec 11 04:00:49 ubuntu-1gb-fsn1-1 python[534322]: 2026-12-11 04:00:49 [U] tarama: 7 coine bakildi, 6 kurulum (4 coin)
+Dec 11 04:02:19 ubuntu-1gb-fsn1-1 python[534322]: 2026-12-11 04:02:19 ntfy bildirimi gitti: Bot işlem açtı: OPENEDEN LONG
+Dec 11 04:02:19 ubuntu-1gb-fsn1-1 python[534322]: 2026-12-11 04:02:19 ACILDI [U] OPENEDEN-USDT LONG | giris 0.09729 stop 0.07858 hedef yok, stop iz surer | 27183.2 adet, 3x, risk 508.60 USDT (%1.26)
