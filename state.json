@@ -14,7 +14,7 @@
    "risk_pct": 5.00097261303839,
    "opened_ms": 1796947320398,
    "be": false,
-   "best": 46810.4,
+   "best": 46794.1,
    "trail_bar": 499152,
    "stop_id": "2131177658984783872",
    "tp_id": "",
@@ -34,11 +34,11 @@
    "u_a4": 1392.799474916945,
    "u_tur": "fib",
    "u_R": 585.700993364436,
-   "u_tepe": 53.31,
+   "u_tepe": 63.63,
    "u_lev": 10,
    "sure_bas": 1796947200000,
-   "u_net": 7.73,
-   "u_b5": 5989826
+   "u_net": 37.26,
+   "u_b5": 5989828
   }
  },
  "last_bar": {
@@ -265,9 +265,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1796947320398,
-  "karar": "SHORT",
-  "sebep": "BTC SHORT: Fibonacci geri \u00e7ekilme 47477.1, 1 dakikal\u0131k mum hacimle d\u00f6nd\u00fc",
+  "t": 1796948163614,
+  "karar": "BEKLE",
+  "sebep": "BTW seviyede d\u00f6nd\u00fc ama girilmedi: demo defterinde al\u0131\u015f-sat\u0131\u015f fark\u0131 \u015fu an geni\u015f (%1.31)",
   "sembol": "BTC-USDT"
  },
  "r_red": {
@@ -447,10 +447,10 @@
     "son_ms": 1796954423859,
     "uc": 2.6158,
     "kur_ms": 1796943622743,
-    "neden": "\u00f6l\u00fc saat (00:00-03:00)",
+    "neden": "demo defterinde al\u0131\u015f-sat\u0131\u015f fark\u0131 \u015fu an geni\u015f (%1.31)",
     "ls": 0.6075,
     "oi": -0.019198801397982246,
-    "bak_dk": 29949131
+    "bak_dk": 29949141
    },
    {
     "s": 1,
