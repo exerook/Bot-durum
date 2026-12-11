@@ -1,18 +1,18 @@
-Fri Dec 11 06:04:51 AM UTC 2026
- 06:04:51 up 13 days,  8:11,  0 users,  load average: 0.04, 0.08, 0.08
+Fri Dec 11 06:07:04 AM UTC 2026
+ 06:07:04 up 13 days,  8:13,  0 users,  load average: 0.19, 0.12, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         415          25           4         512         512
+Mem:             927         360          68           4         523         566
 Swap:           2047          18        2029
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
 ActiveState=active
-ActiveEnterTimestamp=Thu 2026-12-10 21:04:44 UTC
+ActiveEnterTimestamp=Fri 2026-12-11 06:04:51 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-11T06:04:49+00:00
+heartbeat: 2026-12-11T06:07:02+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: d8ca203 USTA: evren demo makasi %0.35, kar takibi 0.35R'de baslar
 oto guncelleme: active
-2026-12-10 20:12:42 guncellendi 7793f25 Panel: Pozisyonlar ••• menüsü — bütün / kârdaki / zarardaki pozisyonları kapat (yalnız demo) | yeniden baslatildi | degisen: deploy/emir_arac.py deploy/mt5.py deploy/panel.py tests/test_emir_arac.py
 2026-12-10 20:33:15 guncellendi 9e69686 Test: pozisyon satırı kapanış fiyatıyla | yeniden baslatildi | degisen: deploy/grafik_arac.py deploy/mt5.py tests/test_grafik_arac.py tests/test_mt5.py
 2026-12-10 21:04:44 guncellendi ff66ad9 USTA (U): 30 coin, seviye + 1 dk donus girisi, kari zirveden geri verince cikis, elle acilani ayni sekilde takip | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_bot.py tests/test_mt5.py tests/test_roket_bot.py tests/test_usta.py usta.py
+2026-12-11 06:04:51 guncellendi d8ca203 USTA: evren demo makasi %0.35, kar takibi 0.35R'de baslar | yeniden baslatildi | degisen: ayarlar.env sistem.py

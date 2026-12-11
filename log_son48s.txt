@@ -504,3 +504,16 @@ Dec 11 04:33:07 ubuntu-1gb-fsn1-1 python[534322]: 2026-12-11 04:33:07 ntfy bildi
 Dec 11 04:33:14 ubuntu-1gb-fsn1-1 python[534322]: 2026-12-11 04:33:14 KAPANDI [U] OPENEDEN-USDT LONG | yaklasik +0.61R (+308.67 USDT) | bugun %+3.25
 Dec 11 05:00:37 ubuntu-1gb-fsn1-1 python[534322]: 2026-12-11 05:00:37 [U] tarama: 7 coine bakildi, 5 kurulum (4 coin)
 Dec 11 06:00:29 ubuntu-1gb-fsn1-1 python[534322]: 2026-12-11 06:00:29 [U] tarama: 7 coine bakildi, 6 kurulum (4 coin)
+Dec 11 06:04:51 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 11 06:04:51 ubuntu-1gb-fsn1-1 python[534322]: 2026-12-11 06:04:51 Bot durduruldu (guvenli kapanis)
+Dec 11 06:04:51 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 11 06:04:51 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 11 06:04:51 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 1min 43.190s CPU time over 9h 6.903s wall clock time, 76.6M memory peak.
+Dec 11 06:04:51 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 11 06:04:53 ubuntu-1gb-fsn1-1 python[543460]: 2026-12-11 06:04:53 Bot basladi | DEMO (VST) | bakiye 40359.86 USDT | risk/islem: U %1.5 | piramit acik (B, en fazla 4 birim) | ayni anda en cok acik islem: U 4
+Dec 11 06:04:55 ubuntu-1gb-fsn1-1 python[543460]: 2026-12-11 06:04:55 [U] BTC-USDT SHORT kapatildi: hareket yavaşladı: zirve 313, şimdi 204 USDT (%20 geri verince çıkar)
+Dec 11 06:04:55 ubuntu-1gb-fsn1-1 python[543460]: 2026-12-11 06:04:55 ntfy bildirimi gitti: Bot kapattı: BTC SHORT +204 USDT
+Dec 11 06:04:56 ubuntu-1gb-fsn1-1 python[543460]: 2026-12-11 06:04:56 [U] POWER-USDT LONG kapatildi: hareket yavaşladı: zirve 383, şimdi -144 USDT (%20 geri verince çıkar)
+Dec 11 06:04:56 ubuntu-1gb-fsn1-1 python[543460]: 2026-12-11 06:04:56 ntfy bildirimi gitti: Bot kapattı: POWER LONG -144 USDT
+Dec 11 06:05:02 ubuntu-1gb-fsn1-1 python[543460]: 2026-12-11 06:05:02 KAPANDI [U] BTC-USDT SHORT | yaklasik +0.12R (+233.75 USDT) | bugun %+3.85
+Dec 11 06:05:02 ubuntu-1gb-fsn1-1 python[543460]: 2026-12-11 06:05:02 KAPANDI [U] POWER-USDT LONG | yaklasik -0.20R (-139.68 USDT) | bugun %+3.49
