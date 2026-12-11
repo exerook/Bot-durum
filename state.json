@@ -37,8 +37,8 @@
    "u_tepe": 14.11,
    "u_lev": 10,
    "sure_bas": 1796976000000,
-   "u_net": -212.32,
-   "u_b5": 5989954
+   "u_net": -223.38,
+   "u_b5": 5989955
   },
   "cb1U96983560SHELL": {
    "symbol": "SHELL-USDT",
@@ -77,8 +77,8 @@
    "u_tepe": 43.25,
    "u_lev": 9,
    "sure_bas": 1796983200000,
-   "u_net": -164.29,
-   "u_b5": 5989954
+   "u_net": -161.74,
+   "u_b5": 5989955
   },
   "cb1U96984221SUI": {
    "symbol": "SUI-USDT",
@@ -117,8 +117,8 @@
    "u_tepe": 0.0,
    "u_lev": 10,
    "sure_bas": 1796983200000,
-   "u_net": -24.39,
-   "u_b5": 5989954
+   "u_net": -30.65,
+   "u_b5": 5989955
   }
  },
  "last_bar": {
@@ -345,9 +345,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1796985254052,
+  "t": 1796986574276,
   "karar": "BEKLE",
-  "sebep": "DOGE seviyede d\u00f6nd\u00fc ama girilmedi: ayn\u0131 y\u00f6nde zaten 2 i\u015flem var (coinler birlikte hareket eder)",
+  "sebep": "ETH seviyede d\u00f6nd\u00fc ama girilmedi: ayn\u0131 y\u00f6nde zaten 2 i\u015flem var (coinler birlikte hareket eder)",
   "sembol": "SUI-USDT"
  },
  "r_red": {
@@ -359,7 +359,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1796985709809,
+  "t": 1796986612460,
   "satirlar": [
    [
     "poz",
@@ -376,7 +376,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "3 i\u015flem, anl\u0131k toplam -242 USDT",
+    "3 i\u015flem, anl\u0131k toplam -394 USDT",
     "bilgi"
    ],
    [
@@ -388,7 +388,7 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 37,609 / hesap 39,885 USDT",
+    "evet: kullan\u0131labilir 37,609 / hesap 39,735 USDT",
     "ok"
    ],
    [
@@ -406,7 +406,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 41 dk \u00f6nce",
+    "evet: 56 dk \u00f6nce",
     "ok"
    ],
    [
@@ -525,9 +525,9 @@
     "ls": 1.8305,
     "oi": -0.00023185479477771942,
     "kur_ms": 1796983352486,
-    "uc": 1462.1,
-    "bak_dk": 29949770,
-    "neden": "BTC son 1 saatte ters y\u00f6nde (%+0.95)"
+    "uc": 1463.11,
+    "bak_dk": 29949776,
+    "neden": "ayn\u0131 y\u00f6nde zaten 2 i\u015flem var (coinler birlikte hareket eder)"
    },
    {
     "s": -1,
@@ -651,8 +651,8 @@
     "ls": 1.7917,
     "oi": -0.0030580578105817713,
     "kur_ms": 1796983324460,
-    "uc": 0.0476,
-    "bak_dk": 29949770,
+    "uc": 0.04763,
+    "bak_dk": 29949776,
     "neden": "ayn\u0131 y\u00f6nde zaten 2 i\u015flem var (coinler birlikte hareket eder)"
    },
    {
@@ -775,7 +775,10 @@
     "anah": "TAO-USDT|-1|146.46",
     "son_ms": 1796990421233,
     "ls": 1.1061,
-    "oi": 0.007189319139704331
+    "oi": 0.007189319139704331,
+    "kur_ms": 1796986589570,
+    "uc": 145.17,
+    "bak_dk": 29949776
    },
    {
     "s": -1,
@@ -883,8 +886,9 @@
     "ls": 1.1973,
     "oi": 0.007051004408322958,
     "kur_ms": 1796986073256,
-    "uc": 3.792,
-    "bak_dk": 29949770
+    "uc": 3.802,
+    "bak_dk": 29949776,
+    "neden": "ayn\u0131 y\u00f6nde zaten 2 i\u015flem var (coinler birlikte hareket eder)"
    },
    {
     "s": -1,

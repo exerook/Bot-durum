@@ -496,3 +496,6 @@ Dec 11 10:46:53 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 20.469s
 Dec 11 10:46:53 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 11 10:46:55 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 10:46:55 Bot basladi | DEMO (VST) | bakiye 39849.03 USDT | risk/islem: U %1.5 | piramit acik (B, en fazla 4 birim) | ayni anda en cok acik islem: U 4
 Dec 11 10:47:55 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 10:47:55 [U] UNI-USDT SHORT: fiyat 3.792 seviyeye (3.82667) geldi, 1 dk mum bekleniyor
+Dec 11 10:53:10 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 10:53:10 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: aynı yönde zaten 2 işlem var (coinler birlikte hareket eder)
+Dec 11 10:56:16 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 10:56:16 [U] ETH-USDT SHORT: tetik geldi ama girilmedi: aynı yönde zaten 2 işlem var (coinler birlikte hareket eder)
+Dec 11 10:56:31 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 10:56:31 [U] TAO-USDT SHORT: fiyat 145.17 seviyeye (146.46) geldi, 1 dk mum bekleniyor
