@@ -37,8 +37,8 @@
    "u_tepe": 108.01,
    "u_lev": 10,
    "sure_bas": 1796947200000,
-   "u_net": -221.22,
-   "u_b5": 5989840
+   "u_net": -160.16,
+   "u_b5": 5989843
   },
   "cb1U96949180BTW": {
    "symbol": "BTW-USDT",
@@ -54,7 +54,7 @@
    "risk_pct": 1.7578045097916721,
    "opened_ms": 1796949180278,
    "be": false,
-   "best": 2.8466,
+   "best": 2.8666,
    "trail_bar": 499152,
    "stop_id": "2131185462046973952",
    "tp_id": "",
@@ -74,11 +74,11 @@
    "u_a4": 0.24764957216288658,
    "u_tur": "seviye",
    "u_R": 577.6301850413063,
-   "u_tepe": 270.59,
+   "u_tepe": 318.1,
    "u_lev": 5,
    "sure_bas": 1796947200000,
-   "u_net": 263.02,
-   "u_b5": 5989840
+   "u_net": 233.24,
+   "u_b5": 5989843
   },
   "cb1U96950993POWER": {
    "symbol": "POWER-USDT",
@@ -117,8 +117,8 @@
    "u_tepe": 62.13,
    "u_lev": 3,
    "sure_bas": 1796950800000,
-   "u_net": 19.43,
-   "u_b5": 5989840
+   "u_net": 5.19,
+   "u_b5": 5989843
   }
  },
  "last_bar": {
@@ -359,7 +359,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1796951383697,
+  "t": 1796952288849,
   "satirlar": [
    [
     "poz",
@@ -376,7 +376,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "3 i\u015flem, anl\u0131k toplam +10 USDT",
+    "3 i\u015flem, anl\u0131k toplam +111 USDT",
     "bilgi"
    ],
    [
@@ -388,13 +388,13 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 33,460 / hesap 39,027 USDT",
+    "evet: kullan\u0131labilir 33,460 / hesap 39,109 USDT",
     "ok"
    ],
    [
     "risk",
     "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
-    "~3,339 USDT (hesab\u0131n %8.6'i)",
+    "~3,339 USDT (hesab\u0131n %8.5'i)",
     "uyari"
    ],
    [
@@ -406,7 +406,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 9 dk \u00f6nce",
+    "evet: 24 dk \u00f6nce",
     "ok"
    ],
    [
