@@ -37,8 +37,8 @@
    "u_tepe": 313.49,
    "u_lev": 10,
    "sure_bas": 1796947200000,
-   "u_net": 137.1,
-   "u_b5": 5989894
+   "u_net": 203.89,
+   "u_b5": 5989896
   },
   "cb1U96950993POWER": {
    "symbol": "POWER-USDT",
@@ -77,8 +77,8 @@
    "u_tepe": 383.14,
    "u_lev": 3,
    "sure_bas": 1796950800000,
-   "u_net": 28.21,
-   "u_b5": 5989894
+   "u_net": -158.65,
+   "u_b5": 5989896
   }
  },
  "last_bar": {
@@ -89,12 +89,12 @@
   "G": 29945470,
   "F": 124787,
   "S": 124787,
-  "U": 499157
+  "U": 499158
  },
  "day": "2026-12-11",
  "trades_today": 4,
  "pct_today": 3.246,
- "last_scan": "2026-12-11T05:00:24+00:00",
+ "last_scan": "2026-12-11T06:00:21+00:00",
  "r3": {
   "w": 0.4,
   "w_day": "2026-11-25"
@@ -305,9 +305,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1796965224522,
+  "t": 1796968821665,
   "karar": "BEKLE",
-  "sebep": "5 kurulum izleniyor: 1INCH SHORT 0.048695 (seviye), FIGHTID LONG 0.0292745 (seviye), BTW LONG 3.02599 (Fibonacci), FIGHTID LONG 0.0255233 (seviye); fiyat seviyeye gelip 1 dakikal\u0131k mum d\u00f6n\u00fcnce girer",
+  "sebep": "6 kurulum izleniyor: 1INCH SHORT 0.0477586 (Fibonacci), FIGHTID LONG 0.0292745 (seviye), BTW LONG 3.02599 (Fibonacci), 1INCH SHORT 0.048695 (seviye); fiyat seviyeye gelip 1 dakikal\u0131k mum d\u00f6n\u00fcnce girer",
   "sembol": "1INCH-USDT"
  },
  "r_red": {
@@ -319,7 +319,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1796967641011,
+  "t": 1796968546987,
   "satirlar": [
    [
     "poz",
@@ -336,7 +336,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "2 i\u015flem, anl\u0131k toplam +184 USDT",
+    "2 i\u015flem, anl\u0131k toplam +187 USDT",
     "bilgi"
    ],
    [
@@ -366,7 +366,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 40 dk \u00f6nce",
+    "evet: 55 dk \u00f6nce",
     "ok"
    ],
    [
@@ -453,9 +453,9 @@
     "kaynak": 1,
     "a4": 0.017086909624759943,
     "karsi": 0.1573,
-    "uz": 2.58,
+    "uz": 2.49,
     "anah": "OPENEDEN-USDT|1|0.05405",
-    "son_ms": 1796972424522,
+    "son_ms": 1796976021665,
     "ls": null,
     "oi": null
    }
@@ -468,15 +468,29 @@
     "guc": 2,
     "kaynak": 1,
     "a4": 0.27375317417577727,
-    "karsi": 3.9422063483515544,
-    "uz": 1.35,
+    "karsi": 3.8936063483515544,
+    "uz": 1.17,
     "anah": "BTW-USDT|1|3.02599",
-    "son_ms": 1796972424522,
+    "son_ms": 1796976021665,
     "ls": 0.6706,
     "oi": 0.0453431232289907
    }
   ],
   "1INCH-USDT": [
+   {
+    "s": -1,
+    "L": 0.04775857,
+    "tur": "fib",
+    "guc": 2,
+    "kaynak": 1,
+    "a4": 0.0011241643423846417,
+    "karsi": 0.04495,
+    "uz": 0.35,
+    "anah": "1INCH-USDT|-1|0.0477586",
+    "son_ms": 1796976021665,
+    "ls": 1.4184,
+    "oi": -0.005127638808674839
+   },
    {
     "s": -1,
     "L": 0.048695,
@@ -485,9 +499,9 @@
     "kaynak": 1,
     "a4": 0.0011241643423846417,
     "karsi": 0.04495,
-    "uz": 0.79,
+    "uz": 1.19,
     "anah": "1INCH-USDT|-1|0.048695",
-    "son_ms": 1796972424522,
+    "son_ms": 1796976021665,
     "ls": 1.4184,
     "oi": -0.005127638808674839
    }
@@ -500,10 +514,10 @@
     "guc": 2,
     "kaynak": 1,
     "a4": 0.002675426981427908,
-    "karsi": 0.03739685396285582,
-    "uz": 1.04,
+    "karsi": 0.037604853962855816,
+    "uz": 1.11,
     "anah": "FIGHTID-USDT|1|0.0292745",
-    "son_ms": 1796972424522,
+    "son_ms": 1796976021665,
     "ls": null,
     "oi": null
    },
@@ -514,10 +528,10 @@
     "guc": 3,
     "kaynak": 1,
     "a4": 0.002675426981427908,
-    "karsi": 0.03739685396285582,
-    "uz": 2.44,
+    "karsi": 0.037604853962855816,
+    "uz": 2.52,
     "anah": "FIGHTID-USDT|1|0.0255233",
-    "son_ms": 1796972424522,
+    "son_ms": 1796976021665,
     "ls": null,
     "oi": null
    }
