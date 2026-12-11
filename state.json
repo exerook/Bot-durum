@@ -1,5 +1,46 @@
 {
- "trades": {},
+ "trades": {
+  "cb1U96947320BTC": {
+   "symbol": "BTC-USDT",
+   "side": "SHORT",
+   "strat": "U",
+   "entry": 46941.4,
+   "stop": 50042.9,
+   "stop0": 50042.9,
+   "target": null,
+   "dist": 3101.5,
+   "qty": 0.6292,
+   "risk_usdt": 1951.4638,
+   "risk_pct": 5.00097261303839,
+   "opened_ms": 1796947320398,
+   "be": false,
+   "best": 46819.9,
+   "trail_bar": 499152,
+   "stop_id": "2131177658984783872",
+   "tp_id": "",
+   "reasons": [
+    "U: Fibonacci geri \u00e7ekilme 47477.1",
+    "guc 2"
+   ],
+   "unit_qty": 0.6292,
+   "units": [
+    [
+     46941.4,
+     0.6292
+    ]
+   ],
+   "u_yapi": 47825.32476872924,
+   "u_karsi": 42923.0,
+   "u_a4": 1392.799474916945,
+   "u_tur": "fib",
+   "u_R": 585.700993364436,
+   "u_tepe": 46.89,
+   "u_lev": 10,
+   "sure_bas": 1796947200000,
+   "u_net": 41.03,
+   "u_b5": 5989825
+  }
+ },
  "last_bar": {
   "A": 498765,
   "B": 124787,
@@ -11,7 +52,7 @@
   "U": 499152
  },
  "day": "2026-12-11",
- "trades_today": 0,
+ "trades_today": 1,
  "pct_today": 0.0,
  "last_scan": "2026-12-11T00:00:23+00:00",
  "r3": {
@@ -224,9 +265,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1796947223859,
-  "karar": "BEKLE",
-  "sebep": "12 kurulum izleniyor: BTC SHORT 47477.1 (Fibonacci), BTW LONG 2.5491 (seviye), POWER LONG 0.115405 (Fibonacci), 1INCH SHORT 0.048695 (seviye); fiyat seviyeye gelip 1 dakikal\u0131k mum d\u00f6n\u00fcnce girer",
+  "t": 1796947320398,
+  "karar": "SHORT",
+  "sebep": "BTC SHORT: Fibonacci geri \u00e7ekilme 47477.1, 1 dakikal\u0131k mum hacimle d\u00f6nd\u00fc",
   "sembol": "BTC-USDT"
  },
  "r_red": {
@@ -327,7 +368,9 @@
    "Core CPI y/y"
   ]
  ],
- "u_kul": {},
+ "u_kul": {
+  "BTC-USDT|-1|47477.1": 1796947320398
+ },
  "u_evren": [
   "BTC-USDT",
   "OPENEDEN-USDT",
@@ -340,40 +383,6 @@
   "POWER-USDT"
  ],
  "u_kur": {
-  "BTC-USDT": [
-   {
-    "s": -1,
-    "L": 47477.1249,
-    "tur": "fib",
-    "guc": 2,
-    "kaynak": 1,
-    "a4": 1392.799474916945,
-    "karsi": 42923.0,
-    "uz": 0.39,
-    "anah": "BTC-USDT|-1|47477.1",
-    "son_ms": 1796954423859,
-    "uc": 47245.3,
-    "kur_ms": 1796944143895,
-    "neden": "\u00f6l\u00fc saat (00:00-03:00)",
-    "ls": 2.0221,
-    "oi": 0.009680811906132458,
-    "bak_dk": 29949121
-   },
-   {
-    "s": -1,
-    "L": 50943.15,
-    "tur": "seviye",
-    "guc": 2,
-    "kaynak": 1,
-    "a4": 1392.799474916945,
-    "karsi": 42923.0,
-    "uz": 2.88,
-    "anah": "BTC-USDT|-1|50943.2",
-    "son_ms": 1796954423859,
-    "ls": 2.0221,
-    "oi": 0.009680811906132458
-   }
-  ],
   "OPENEDEN-USDT": [
    {
     "s": 1,
@@ -423,7 +432,7 @@
     "neden": "\u00f6l\u00fc saat (00:00-03:00)",
     "ls": 0.6075,
     "oi": -0.019198801397982246,
-    "bak_dk": 29949121
+    "bak_dk": 29949126
    },
    {
     "s": 1,
