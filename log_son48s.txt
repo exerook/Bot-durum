@@ -1,13 +1,3 @@
-Dec 09 10:00:01 ubuntu-1gb-fsn1-1 python[426140]: 2026-12-09 10:00:01 YD+ saat 12:00: 0 işlem kapandı (net +0.000 USDT, tasfiye 0) · açık 29 (anlık +4.93) · bakiye 399.79 · varlık 404.72
-Dec 09 10:04:50 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 09 10:04:51 ubuntu-1gb-fsn1-1 python[426140]: 2026-12-09 10:04:51 Bot durduruldu (guvenli kapanis)
-Dec 09 10:04:51 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 09 10:04:51 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 09 10:04:51 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 2min 57.077s CPU time over 2h 11min 42.049s wall clock time, 82.5M memory peak.
-Dec 09 10:04:51 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 09 10:04:53 ubuntu-1gb-fsn1-1 python[432700]: 2026-12-09 10:04:53 Bot basladi | DEMO (VST) | bakiye 43623.03 USDT | risk/islem:  | ayni anda en cok acik islem:
-Dec 09 10:04:53 ubuntu-1gb-fsn1-1 python[432700]: 2026-12-09 10:04:53 YD+ (analiz yonu, 4 saat tut) sanal hesabi basladi: surum 2+o8, bakiye 399.79 USDT (baslangic 400.00), gercek fiyat
-Dec 09 10:04:54 ubuntu-1gb-fsn1-1 python[432700]: 2026-12-09 10:04:54 YD+ buyukluk: 1 kat -> 2 kat (Varlik 404.07, baslangic 400.00)
 Dec 09 10:12:46 ubuntu-1gb-fsn1-1 python[432700]: 2026-12-09 10:12:46 YD+ analiz 13:00: 15 LONG / 15 SHORT oneri (309 coin) · giris penceresi 12 dk · suresi uzayan acik islem 13
 Dec 09 10:22:19 ubuntu-1gb-fsn1-1 python[432700]: 2026-12-09 10:22:19 YD+ buyukluk: 2 kat -> 1 kat (Varlik 399.54, baslangic 400.00)
 Dec 09 10:22:59 ubuntu-1gb-fsn1-1 python[432700]: 2026-12-09 10:22:59 YD+ buyukluk: 1 kat -> 2 kat (Varlik 400.01, baslangic 400.00)
@@ -502,3 +492,11 @@ Dec 11 09:23:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piram
 Dec 11 09:23:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 40.706s CPU time over 3h 18min 24.286s wall clock time, 82.8M memory peak, 61.8M memory swap peak.
 Dec 11 09:23:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 11 09:23:18 ubuntu-1gb-fsn1-1 python[552476]: 2026-12-11 09:23:18 Bot basladi | DEMO (VST) | bakiye 40331.35 USDT | risk/islem: U %1.5 | piramit acik (B, en fazla 4 birim) | ayni anda en cok acik islem: U 4
+Dec 11 10:00:33 ubuntu-1gb-fsn1-1 python[552476]: 2026-12-11 10:00:33 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, XRP, STRK, XAUT, OPENEDEN, AAVE, BTW, LINK, SUI, DOGE, BNB, AVAX, UMA, AT, POWER, KAS, TAO, FIGHTID, BLUR, IOTX, ETC, BCH, UNI, ZRO, TRB, SHELL, XLM | makasi genis / demoda yok: HYPE, 1000PEPE, NEAR, EVAA, ENA, ARB, WLD, LTC, INJ, JTO, ADA, APT, WOO, WIF, DOT, RENDER, ORDI, STX, DYM, FLOKI
+Dec 11 10:01:07 ubuntu-1gb-fsn1-1 python[552476]: 2026-12-11 10:01:07 [U] tarama: 29 coine bakildi, 32 kurulum (19 coin)
+Dec 11 10:01:14 ubuntu-1gb-fsn1-1 python[552476]: 2026-12-11 10:01:14 [U] SHELL-USDT LONG: fiyat 0.02957 seviyeye (0.0292375) geldi, 1 dk mum bekleniyor
+Dec 11 10:02:07 ubuntu-1gb-fsn1-1 python[552476]: 2026-12-11 10:02:07 [U] DOGE-USDT SHORT: fiyat 0.0474 seviyeye (0.04779) geldi, 1 dk mum bekleniyor
+Dec 11 10:02:34 ubuntu-1gb-fsn1-1 python[552476]: 2026-12-11 10:02:34 [U] ETH-USDT SHORT: fiyat 1461.4 seviyeye (1472.3) geldi, 1 dk mum bekleniyor
+Dec 11 10:04:06 ubuntu-1gb-fsn1-1 python[552476]: 2026-12-11 10:04:06 [U] ETH-USDT SHORT: tetik geldi ama girilmedi: aynı yönde zaten 2 işlem var (coinler birlikte hareket eder)
+Dec 11 10:05:05 ubuntu-1gb-fsn1-1 python[552476]: 2026-12-11 10:05:05 [U] 1INCH-USDT SHORT kapatildi: yapı bozuldu: 5 dakikalık mum 0.0481 seviyenin (0.0480396) ötesinde kapandı
+Dec 11 10:05:05 ubuntu-1gb-fsn1-1 python[552476]: 2026-12-11 10:05:05 ntfy bildirimi gitti: Bot kapattı: 1INCH SHORT -370 USDT
