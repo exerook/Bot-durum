@@ -1,7 +1,7 @@
-Fri Dec 11 09:13:04 AM UTC 2026
- 09:13:04 up 13 days, 11:19,  0 users,  load average: 0.12, 0.15, 0.10
+Fri Dec 11 09:23:15 AM UTC 2026
+ 09:23:15 up 13 days, 11:29,  0 users,  load average: 0.18, 0.15, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         336          33           4         582         590
+Mem:             927         343          42           4         566         584
 Swap:           2047         182        1865
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Fri 2026-12-11 06:04:51 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-11T09:12:58+00:00
+heartbeat: 2026-12-11T09:23:14+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: d8ca203 USTA: evren demo makasi %0.35, kar takibi 0.35R'de baslar
+kod: 53fc1e8 USTA: uzun vadeli koruma (tepeden %10 durur) + gunluk kar korumasi
 oto guncelleme: active
 2026-12-10 20:33:15 guncellendi 9e69686 Test: pozisyon satırı kapanış fiyatıyla | yeniden baslatildi | degisen: deploy/grafik_arac.py deploy/mt5.py tests/test_grafik_arac.py tests/test_mt5.py
 2026-12-10 21:04:44 guncellendi ff66ad9 USTA (U): 30 coin, seviye + 1 dk donus girisi, kari zirveden geri verince cikis, elle acilani ayni sekilde takip | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_bot.py tests/test_mt5.py tests/test_roket_bot.py tests/test_usta.py usta.py
