@@ -1,19 +1,19 @@
-# Bot durumu — 2026-12-11 01:13 UTC
+# Bot durumu — 2026-12-11 01:24 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 38,965.58 USDT · kullanılabilir 33,459.69 USDT
-Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 38,965.58 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
-Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 56,212.70 USDT · sıfırlamadan (09.12 14:57 UTC, 56,730.36 USDT) beri -517.66 USDT
-Elle işlemlerin payı (bakiye - bot kasası): -17,247.12 USDT
+Bakiye (özsermaye): 39,103.24 USDT · kullanılabilir 33,459.69 USDT
+Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 39,103.24 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
+Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 56,381.22 USDT · sıfırlamadan (09.12 14:57 UTC, 56,730.36 USDT) beri -349.14 USDT
+Elle işlemlerin payı (bakiye - bot kasası): -17,277.98 USDT
 Botun işlemleri (net): OPENEDEN 12-09T15:00 -253; IOTX 12-10T06:00 +58; OPENEDEN 12-10T08:00 -382; OPENEDEN 12-10T09:00 +70; OPENEDEN 12-10T10:00 +56
 Çalışan sistem: U (long+short) · en çok 5 işlem · tek işlem en çok kasanın %18'i
 USTA: 30 coin (demo makası dar) · günlük + 4s yön aynı, fiyat destek / direnç / Fibonacci seviyesine gelip 1 dk mum hacimle dönünce girer · yapı bozulursa kayıp kasanın %1.5'i · acil fren %5 · kâr zirveden geri verince çıkar · en çok 4 işlem, aynı yönde 2
 USTA evren (9): BTC, OPENEDEN, IOTX, 1INCH, BTW, FIGHTID, TRB, BLESS, POWER
 USTA kurulumlar: OPENEDEN LONG 0.0859548 (fib); OPENEDEN LONG 0.05405 (seviye); 1INCH SHORT 0.048695 (seviye); FIGHTID LONG 0.0292745 (seviye); FIGHTID LONG 0.0255233 (seviye); BLESS LONG 0.0128153 (seviye); BLESS LONG 0.0100101 (seviye)
 USTA karne: henüz kapanan işlem yok
-Bot işlemi (U): BTC-USDT SHORT giriş 46941.4 · acil fren 50042.9 · yapı 47825.3 · şimdi kapatsa -283 USDT · zirve +108
-Bot işlemi (U): BTW-USDT LONG giriş 2.7287 · acil fren 2.4381 · yapı 2.48719 · şimdi kapatsa +180 USDT · zirve +205
-Bot işlemi (U): POWER-USDT LONG giriş 0.12849 · acil fren 0.10538 · yapı 0.1092 · şimdi kapatsa +30 USDT · zirve +62
+Bot işlemi (U): BTC-USDT SHORT giriş 46941.4 · acil fren 50042.9 · yapı 47825.3 · şimdi kapatsa -235 USDT · zirve +108
+Bot işlemi (U): BTW-USDT LONG giriş 2.7287 · acil fren 2.4381 · yapı 2.48719 · şimdi kapatsa +265 USDT · zirve +271
+Bot işlemi (U): POWER-USDT LONG giriş 0.12849 · acil fren 0.10538 · yapı 0.1092 · şimdi kapatsa +14 USDT · zirve +62
 Günlük koruma: bugünkü sonuç %+0.00 · sınır -%4.5
 Son tarama kararı (11.12 01:03 UTC): LONG · POWER LONG: Fibonacci geri çekilme 0.115405, 1 dakikalık mum hacimle döndü
 ELLE AÇILANI TAKİP AÇIK (usta çıkışı: kâr zirveden geri verince alır): şu an devralınmış işlem yok
@@ -35,11 +35,11 @@ Son tarama: 2026-12-11T01:00:22+00:00
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| BTC-USDT | SHORT | 0.6292 | 46941.4 | 47358.0 | -262.05 | U |
-| BTW-USDT | LONG | 2365 | 2.7287 | 2.8091 | +190.15 | U |
-| POWER-USDT | LONG | 30299.6 | 0.12849 | 0.12924 | +22.66 | U |
+| BTC-USDT | SHORT | 0.6292 | 46941.4 | 47244.5 | -190.65 | U |
+| BTW-USDT | LONG | 2365 | 2.7287 | 2.8439 | +272.38 | U |
+| POWER-USDT | LONG | 30299.6 | 0.12849 | 0.12987 | +41.72 | U |
 
-Toplam anlık K/Z: -49.25 USDT
+Toplam anlık K/Z: +123.44 USDT
 
 ## Açık emirler (özet)
 
