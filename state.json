@@ -224,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797016506251,
+  "t": 1797017827293,
   "karar": "BEKLE",
-  "sebep": "BCH seviyede d\u00f6nd\u00fc ama girilmedi: koruma: gunluk islem limiti (10)",
+  "sebep": "OPENEDEN seviyede d\u00f6nd\u00fc ama girilmedi: koruma: gunluk islem limiti (10)",
   "sembol": "OPENEDEN-USDT"
  },
  "r_red": {
@@ -238,7 +238,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797017315344,
+  "t": 1797018216965,
   "satirlar": [
    [
     "poz",
@@ -267,7 +267,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 28 dk \u00f6nce",
+    "evet: 43 dk \u00f6nce",
     "ok"
    ],
    [
@@ -510,7 +510,7 @@
     "neden": "koruma: gunluk islem limiti (10)",
     "ls": 1.8321,
     "oi": -0.012201612199122414,
-    "bak_dk": 29950292
+    "bak_dk": 29950303
    },
    {
     "s": -1,
@@ -572,8 +572,9 @@
     "ls": null,
     "oi": null,
     "kur_ms": 1797015672622,
-    "uc": 0.09057,
-    "bak_dk": 29950292
+    "uc": 0.09031,
+    "bak_dk": 29950303,
+    "neden": "koruma: gunluk islem limiti (10)"
    },
    {
     "s": 1,
@@ -774,7 +775,7 @@
     "oi": -0.007512631932768854,
     "kur_ms": 1797016506251,
     "uc": 190.35,
-    "bak_dk": 29950292,
+    "bak_dk": 29950303,
     "neden": "koruma: gunluk islem limiti (10)"
    },
    {
