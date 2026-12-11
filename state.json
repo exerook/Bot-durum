@@ -37,8 +37,8 @@
    "u_tepe": 108.01,
    "u_lev": 10,
    "sure_bas": 1796947200000,
-   "u_net": -236.77,
-   "u_b5": 5989837
+   "u_net": -288.83,
+   "u_b5": 5989838
   },
   "cb1U96949180BTW": {
    "symbol": "BTW-USDT",
@@ -54,7 +54,7 @@
    "risk_pct": 1.7578045097916721,
    "opened_ms": 1796949180278,
    "be": false,
-   "best": 2.7993,
+   "best": 2.8196,
    "trail_bar": 499152,
    "stop_id": "2131185462046973952",
    "tp_id": "",
@@ -74,11 +74,11 @@
    "u_a4": 0.24764957216288658,
    "u_tur": "seviye",
    "u_R": 577.6301850413063,
-   "u_tepe": 159.96,
+   "u_tepe": 204.87,
    "u_lev": 5,
    "sure_bas": 1796947200000,
-   "u_net": 159.96,
-   "u_b5": 5989837
+   "u_net": 183.12,
+   "u_b5": 5989838
   },
   "cb1U96950993POWER": {
    "symbol": "POWER-USDT",
@@ -94,7 +94,7 @@
    "risk_pct": 1.8018619540031742,
    "opened_ms": 1796950993956,
    "be": false,
-   "best": 0.12954,
+   "best": 0.13065,
    "trail_bar": 499153,
    "stop_id": "2131193071177129984",
    "tp_id": "",
@@ -114,11 +114,11 @@
    "u_a4": 0.024818970050549068,
    "u_tur": "fib",
    "u_R": 588.3746767079037,
-   "u_tepe": 25.79,
+   "u_tepe": 62.13,
    "u_lev": 3,
    "sure_bas": 1796950800000,
-   "u_net": 9.43,
-   "u_b5": 5989837
+   "u_net": 13.07,
+   "u_b5": 5989838
   }
  },
  "last_bar": {
@@ -359,12 +359,12 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1796950483527,
+  "t": 1796951383697,
   "satirlar": [
    [
     "poz",
     "Borsadaki pozisyonlar botun kayd\u0131yla ayn\u0131 m\u0131?",
-    "evet (2 bot i\u015flemi)",
+    "evet (3 bot i\u015flemi)",
     "ok"
    ],
    [
@@ -376,7 +376,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "2 i\u015flem, anl\u0131k toplam -70 USDT",
+    "3 i\u015flem, anl\u0131k toplam +10 USDT",
     "bilgi"
    ],
    [
@@ -388,13 +388,13 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 34,759 / hesap 38,935 USDT",
+    "evet: kullan\u0131labilir 33,460 / hesap 39,027 USDT",
     "ok"
    ],
    [
     "risk",
     "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
-    "~2,639 USDT (hesab\u0131n %6.8'i)",
+    "~3,339 USDT (hesab\u0131n %8.6'i)",
     "uyari"
    ],
    [
@@ -406,13 +406,13 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 54 dk \u00f6nce",
+    "evet: 9 dk \u00f6nce",
     "ok"
    ],
    [
     "kayma",
     "Son giri\u015flerde fiyat ne kadar kayd\u0131?",
-    "son 5 giri\u015fte ortalama %0.10",
+    "son 5 giri\u015fte ortalama %0.09",
     "ok"
    ],
    [
