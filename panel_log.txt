@@ -1,8 +1,3 @@
-Dec 10 16:37:05 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
-Dec 10 16:37:05 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
-Dec 10 16:37:05 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
-Dec 10 16:37:05 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 13.697s CPU time over 20min 6.311s wall clock time, 78.5M memory peak.
-Dec 10 16:37:05 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
 Dec 10 16:45:58 ubuntu-1gb-fsn1-1 python[524329]: ----------------------------------------
 Dec 10 16:45:58 ubuntu-1gb-fsn1-1 python[524329]: Exception occurred during processing of request from ('31.142.45.27', 8404)
 Dec 10 16:45:58 ubuntu-1gb-fsn1-1 python[524329]: Traceback (most recent call last):
