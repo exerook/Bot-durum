@@ -1,18 +1,18 @@
-# Bot durumu — 2026-12-11 11:27 UTC
+# Bot durumu — 2026-12-11 11:38 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 39,605.14 USDT · kullanılabilir 37,789.14 USDT
-Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 39,605.14 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
-Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 57,236.17 USDT · sıfırlamadan (09.12 14:57 UTC, 56,730.36 USDT) beri +505.81 USDT
-Elle işlemlerin payı (bakiye - bot kasası): -17,631.03 USDT
+Bakiye (özsermaye): 39,634.04 USDT · kullanılabilir 37,789.14 USDT
+Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 39,634.04 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
+Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 57,263.87 USDT · sıfırlamadan (09.12 14:57 UTC, 56,730.36 USDT) beri +533.51 USDT
+Elle işlemlerin payı (bakiye - bot kasası): -17,629.83 USDT
 Botun işlemleri (net): OPENEDEN 12-09T15:00 -253; IOTX 12-10T06:00 +58; OPENEDEN 12-10T08:00 -382; OPENEDEN 12-10T09:00 +70; OPENEDEN 12-10T10:00 +56; BTW 12-11T00:33 +971; OPENEDEN 12-11T04:02 +290; BTC 12-11T00:02 +204; POWER 12-11T01:03 -141; BCH 12-11T07:01 +177; 1INCH 12-11T07:01 -7; SHELL 12-11T10:06 -250
 Çalışan sistem: U (long+short) · en çok 5 işlem · tek işlem en çok kasanın %18'i
 USTA: 30 coin (demo makası dar) · günlük + 4s yön aynı, fiyat destek / direnç / Fibonacci seviyesine gelip 1 dk mum hacimle dönünce girer · yapı bozulursa kayıp kasanın %1.5'i · acil fren %5 · kâr zirveden geri verince çıkar · en çok 4 işlem, aynı yönde 2
 USTA evren (30): BTC, ETH, SOL, ZEC, XRP, STRK, XAUT, BTW, OPENEDEN, AAVE, LINK, SUI, DOGE, AVAX, BNB, AT, POWER, UMA, KAS, FIGHTID, TAO, BLUR, IOTX, ETC, STX, DOT, ZRO, BCH, SHELL, BLESS
 USTA kurulumlar: ETH SHORT 1472.3 (seviye, seviyede, girilmedi: aynı yönde zaten 2 işlem var (coinler birlikte hareket eder)); ETH SHORT 1538.59 (seviye); SOL SHORT 59.077 (fib); SOL SHORT 63.0337 (seviye); ZEC SHORT 791.424 (seviye); ZEC SHORT 860.796 (fib); OPENEDEN LONG 0.05405 (seviye); LINK SHORT 7.71572 (seviye); DOGE SHORT 0.04779 (seviye, seviyede, girilmedi: aynı yönde zaten 2 işlem var (coinler birlikte hareket eder)); DOGE SHORT 0.0492415 (fib); AVAX SHORT 5.82375 (seviye); BNB SHORT 456.787 (fib); BNB SHORT 467.605 (seviye); POWER LONG 0.072414 (seviye); KAS SHORT 0.0252257 (seviye); KAS SHORT 0.0263 (seviye); FIGHTID LONG 0.0298387 (seviye); FIGHTID LONG 0.0265427 (fib); TAO SHORT 146.46 (seviye, seviyede, girilmedi: aynı yönde zaten 2 işlem var (coinler birlikte hareket eder)); TAO SHORT 150.811 (fib); ETC SHORT 4.59711 (fib); ETC SHORT 4.82767 (seviye); STX SHORT 0.200974 (fib); STX SHORT 0.22265 (seviye); ZRO SHORT 0.730151 (seviye); BCH SHORT 190.647 (seviye); BCH SHORT 193.658 (seviye)
 USTA karne: 7 işlem · 4 kazanan · +974.20 USDT · seviye 3 işlem +1.17R · fib 4 işlem -0.17R
-Bot işlemi (U): BTC-USDT SHORT giriş 46342.7 · acil fren 50057 · yapı 47088.8 · şimdi kapatsa -266 USDT · zirve +14
-Bot işlemi (U): SUI-USDT SHORT giriş 0.5734 · acil fren 0.62 · yapı 0.581472 · şimdi kapatsa -35 USDT · zirve +0
+Bot işlemi (U): BTC-USDT SHORT giriş 46342.7 · acil fren 50057 · yapı 47088.8 · şimdi kapatsa -239 USDT · zirve +14
+Bot işlemi (U): SUI-USDT SHORT giriş 0.5734 · acil fren 0.62 · yapı 0.581472 · şimdi kapatsa -32 USDT · zirve +0
 Günlük koruma: bugünkü sonuç %+2.49 · sınır -%4.5
 USTA koruma: kendi sonucu -597 USDT (tepe +0; tepeden hesabın %10'i kadar düşerse durur) · bugünün tepesi %3.11 (>= %3 olup yarısı geri giderse o gün yeni işlem yok)
 Son tarama kararı (11.12 11:00 UTC): BEKLE · 27 kurulum izleniyor: DOGE SHORT 0.04779 (seviye), ETH SHORT 1472.3 (seviye), TAO SHORT 146.46 (seviye), STX SHORT 0.200974 (Fibonacci); fiyat seviyeye gelip 1 dakikalık mum dönünce girer
@@ -35,10 +35,10 @@ Son tarama: 2026-12-11T11:00:24+00:00
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| BTC-USDT | SHORT | 0.3866 | 46342.7 | 46984.4 | -248.05 | U |
-| SUI-USDT | SHORT | 5216 | 0.5734 | 0.5787 | -27.64 | U |
+| BTC-USDT | SHORT | 0.3866 | 46342.7 | 46921.6 | -223.79 | U |
+| SUI-USDT | SHORT | 5216 | 0.5734 | 0.5780 | -23.87 | U |
 
-Toplam anlık K/Z: -275.70 USDT
+Toplam anlık K/Z: -247.66 USDT
 
 ## Açık emirler (özet)
 
