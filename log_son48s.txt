@@ -500,3 +500,8 @@ Dec 11 10:02:34 ubuntu-1gb-fsn1-1 python[552476]: 2026-12-11 10:02:34 [U] ETH-US
 Dec 11 10:04:06 ubuntu-1gb-fsn1-1 python[552476]: 2026-12-11 10:04:06 [U] ETH-USDT SHORT: tetik geldi ama girilmedi: aynı yönde zaten 2 işlem var (coinler birlikte hareket eder)
 Dec 11 10:05:05 ubuntu-1gb-fsn1-1 python[552476]: 2026-12-11 10:05:05 [U] 1INCH-USDT SHORT kapatildi: yapı bozuldu: 5 dakikalık mum 0.0481 seviyenin (0.0480396) ötesinde kapandı
 Dec 11 10:05:05 ubuntu-1gb-fsn1-1 python[552476]: 2026-12-11 10:05:05 ntfy bildirimi gitti: Bot kapattı: 1INCH SHORT -370 USDT
+Dec 11 10:05:12 ubuntu-1gb-fsn1-1 python[552476]: 2026-12-11 10:05:12 KAPANDI [U] 1INCH-USDT SHORT | yaklasik -0.23R (-350.81 USDT) | bugun %+3.11
+Dec 11 10:05:13 ubuntu-1gb-fsn1-1 python[552476]: 2026-12-11 10:05:13 [U] SUI-USDT SHORT: tetik geldi ama girilmedi: BTC son 1 saatte ters yönde (%+1.09)
+Dec 11 10:06:03 ubuntu-1gb-fsn1-1 python[552476]: 2026-12-11 10:06:03 [U] DOGE-USDT SHORT: tetik geldi ama girilmedi: BTC son 1 saatte ters yönde (%+1.06)
+Dec 11 10:06:07 ubuntu-1gb-fsn1-1 python[552476]: 2026-12-11 10:06:07 ntfy bildirimi gitti: Bot işlem açtı: SHELL LONG
+Dec 11 10:06:07 ubuntu-1gb-fsn1-1 python[552476]: 2026-12-11 10:06:07 ACILDI [U] SHELL-USDT LONG | giris 0.03028 stop 0.02778 hedef yok, stop iz surer | 127392 adet, 9x, risk 318.48 USDT (%0.80)
