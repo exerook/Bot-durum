@@ -14,7 +14,7 @@
    "risk_pct": 5.00097261303839,
    "opened_ms": 1796947320398,
    "be": false,
-   "best": 46819.9,
+   "best": 46810.4,
    "trail_bar": 499152,
    "stop_id": "2131177658984783872",
    "tp_id": "",
@@ -34,11 +34,11 @@
    "u_a4": 1392.799474916945,
    "u_tur": "fib",
    "u_R": 585.700993364436,
-   "u_tepe": 46.89,
+   "u_tepe": 53.31,
    "u_lev": 10,
    "sure_bas": 1796947200000,
-   "u_net": 41.03,
-   "u_b5": 5989825
+   "u_net": 7.73,
+   "u_b5": 5989826
   }
  },
  "last_bar": {
@@ -279,12 +279,12 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1796946867897,
+  "t": 1796947772789,
   "satirlar": [
    [
     "poz",
     "Borsadaki pozisyonlar botun kayd\u0131yla ayn\u0131 m\u0131?",
-    "evet (0 bot i\u015flemi)",
+    "evet (1 bot i\u015flemi)",
     "ok"
    ],
    [
@@ -294,27 +294,45 @@
     "ok"
    ],
    [
+    "kz",
+    "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
+    "1 i\u015flem, anl\u0131k toplam +52 USDT",
+    "bilgi"
+   ],
+   [
+    "stop",
+    "Botun her a\u00e7\u0131k i\u015fleminin borsada zarar kesi var m\u0131?",
+    "evet, hepsinde",
+    "ok"
+   ],
+   [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 39,022 / hesap 39,022 USDT",
+    "evet: kullan\u0131labilir 36,053 / hesap 39,059 USDT",
+    "ok"
+   ],
+   [
+    "risk",
+    "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
+    "~1,951 USDT (hesab\u0131n %5.0'i)",
     "ok"
    ],
    [
     "gun",
     "Bug\u00fcnk\u00fc zarar s\u0131n\u0131r\u0131na ne kadar var?",
-    "bug\u00fcn %-0.30, s\u0131n\u0131r -%4.5",
+    "bug\u00fcn %+0.00, s\u0131n\u0131r -%4.5",
     "ok"
    ],
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 54 dk \u00f6nce",
+    "evet: 9 dk \u00f6nce",
     "ok"
    ],
    [
     "kayma",
     "Son giri\u015flerde fiyat ne kadar kayd\u0131?",
-    "son 5 giri\u015fte ortalama %0.13",
+    "son 5 giri\u015fte ortalama %0.09",
     "ok"
    ],
    [
@@ -432,7 +450,7 @@
     "neden": "\u00f6l\u00fc saat (00:00-03:00)",
     "ls": 0.6075,
     "oi": -0.019198801397982246,
-    "bak_dk": 29949126
+    "bak_dk": 29949131
    },
    {
     "s": 1,
