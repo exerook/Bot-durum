@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-11 06:15 UTC
+# Bot durumu — 2026-12-11 06:26 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 40,345.29 USDT · kullanılabilir 40,345.29 USDT
@@ -14,12 +14,12 @@ USTA karne: 4 işlem · 3 kazanan · +1,373.20 USDT · seviye 1 işlem +1.68R ·
 Günlük koruma: bugünkü sonuç %+3.49 · sınır -%4.5
 Son tarama kararı (11.12 06:00 UTC): BEKLE · 6 kurulum izleniyor: 1INCH SHORT 0.0477586 (Fibonacci), FIGHTID LONG 0.0292745 (seviye), BTW LONG 3.02599 (Fibonacci), 1INCH SHORT 0.048695 (seviye); fiyat seviyeye gelip 1 dakikalık mum dönünce girer
 ELLE AÇILANI TAKİP AÇIK (usta çıkışı: kâr zirveden geri verince alır): şu an devralınmış işlem yok
-Botun kendine sorduğu sorular (11.12 06:10 UTC):
+Botun kendine sorduğu sorular (11.12 06:25 UTC):
   ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (0 bot işlemi)
   ✅ Elle açılmış pozisyon var mı? yok
   ✅ Bot yeni işleme girebilecek kadar boş teminat var mı? evet: kullanılabilir 40,345 / hesap 40,345 USDT
   ✅ Bugünkü zarar sınırına ne kadar var? bugün %+3.49, sınır -%4.5
-  ✅ Son tarama zamanında yapıldı mı? evet: 10 dk önce
+  ✅ Son tarama zamanında yapıldı mı? evet: 25 dk önce
   ✅ Son girişlerde fiyat ne kadar kaydı? son 5 girişte ortalama %0.09
   ✅ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? hayır
   ✅ Piyasa trend takibine uygun mu? evet: BTC günlük trend aşağı, 4 saatlik trend gücü 21 (orta)
