@@ -37,8 +37,8 @@
    "u_tepe": 0.0,
    "u_lev": 10,
    "sure_bas": 1797033600000,
-   "u_net": -146.75,
-   "u_b5": 5990161
+   "u_net": -140.91,
+   "u_b5": 5990163
   },
   "cb1U97037444DOGE": {
    "symbol": "DOGE-USDT",
@@ -77,8 +77,8 @@
    "u_tepe": 0.0,
    "u_lev": 10,
    "sure_bas": 1797037200000,
-   "u_net": -39.22,
-   "u_b5": 5990161
+   "u_net": -35.11,
+   "u_b5": 5990163
   }
  },
  "last_bar": {
@@ -305,9 +305,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797048067950,
+  "t": 1797048902931,
   "karar": "BEKLE",
-  "sebep": "BLUR seviyede d\u00f6nd\u00fc ama girilmedi: ayn\u0131 y\u00f6nde zaten 2 i\u015flem var (coinler birlikte hareket eder)",
+  "sebep": "SUI seviyede d\u00f6nd\u00fc ama girilmedi: ayn\u0131 y\u00f6nde zaten 2 i\u015flem var (coinler birlikte hareket eder)",
   "sembol": "BLUR-USDT"
  },
  "r_red": {
@@ -319,7 +319,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797047999612,
+  "t": 1797048906943,
   "satirlar": [
    [
     "poz",
@@ -336,7 +336,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "2 i\u015flem, anl\u0131k toplam -122 USDT",
+    "2 i\u015flem, anl\u0131k toplam -147 USDT",
     "bilgi"
    ],
    [
@@ -348,7 +348,7 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 37,459 / hesap 39,840 USDT",
+    "evet: kullan\u0131labilir 37,459 / hesap 39,807 USDT",
     "ok"
    ],
    [
@@ -366,7 +366,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 59 dk \u00f6nce",
+    "evet: 14 dk \u00f6nce",
     "ok"
    ],
    [
@@ -384,7 +384,7 @@
    [
     "hava",
     "Piyasa trend takibine uygun mu?",
-    "evet: BTC g\u00fcnl\u00fck trend a\u015fa\u011f\u0131, 4 saatlik trend g\u00fcc\u00fc 21 (orta)",
+    "evet: BTC g\u00fcnl\u00fck trend a\u015fa\u011f\u0131, 4 saatlik trend g\u00fcc\u00fc 20 (orta)",
     "ok"
    ]
   ]
@@ -548,8 +548,9 @@
     "ls": 1.7832,
     "oi": -0.005389885798052441,
     "kur_ms": 1797048389500,
-    "uc": 0.5852,
-    "bak_dk": 29950806
+    "uc": 0.5854,
+    "bak_dk": 29950816,
+    "neden": "ayn\u0131 y\u00f6nde zaten 2 i\u015flem var (coinler birlikte hareket eder)"
    },
    {
     "s": -1,
@@ -658,7 +659,7 @@
     "oi": -0.022532371576703958,
     "kur_ms": 1797048021895,
     "uc": 0.00345,
-    "bak_dk": 29950806,
+    "bak_dk": 29950816,
     "neden": "ayn\u0131 y\u00f6nde zaten 2 i\u015flem var (coinler birlikte hareket eder)"
    },
    {
@@ -693,7 +694,7 @@
     "neden": "a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.0)",
     "ls": null,
     "oi": null,
-    "bak_dk": 29950806
+    "bak_dk": 29950816
    },
    {
     "s": 1,
@@ -923,7 +924,7 @@
     "neden": "a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.0)",
     "ls": 1.7382,
     "oi": -0.002782826250176229,
-    "bak_dk": 29950806
+    "bak_dk": 29950816
    },
    {
     "s": 1,
