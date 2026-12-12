@@ -14,7 +14,7 @@
    "risk_pct": 0.6967194418883783,
    "opened_ms": 1797087010782,
    "be": false,
-   "best": 0.031273,
+   "best": 0.031662,
    "trail_bar": 499190,
    "stop_id": "2131763575348879360",
    "tp_id": "",
@@ -34,11 +34,11 @@
    "u_a4": 0.003127349066023525,
    "u_tur": "fib",
    "u_R": 233.81544609665855,
-   "u_tepe": 41.35,
+   "u_tepe": 67.04,
    "u_lev": 4,
    "sure_bas": 1797084000000,
-   "u_net": 37.54,
-   "u_b5": 5990346,
+   "u_net": 59.61,
+   "u_b5": 5990348,
    "u_fren_ok": true,
    "u_dip": -21.85
   },
@@ -80,8 +80,8 @@
    "u_lev": 1,
    "sure_bas": 1797091200000,
    "u_fren_ok": true,
-   "u_net": 118.39,
-   "u_b5": 5990346,
+   "u_net": 105.95,
+   "u_b5": 5990348,
    "u_dip": 0.0
   },
   "cb1U97098497SUI": {
@@ -123,7 +123,7 @@
    "sure_bas": 1797098400000,
    "u_fren_ok": true,
    "u_net": -36.44,
-   "u_b5": 5990346,
+   "u_b5": 5990348,
    "u_dip": -38.04
   }
  },
@@ -351,9 +351,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797102026483,
+  "t": 1797104047439,
   "karar": "BEKLE",
-  "sebep": "14 kurulum izleniyor: OPENEDEN LONG 0.0876318 (Fibonacci), ZEC SHORT 741.955 (seviye), SEI SHORT 0.0299767 (seviye), UNI SHORT 3.90961 (Fibonacci); fiyat seviyeye gelip 1 dakikal\u0131k mum d\u00f6n\u00fcnce girer",
+  "sebep": "OPENEDEN seviyede d\u00f6nd\u00fc ama girilmedi: ayn\u0131 y\u00f6nde zaten 2 i\u015flem var (coinler birlikte hareket eder; hafta sonu en \u00e7ok 1)",
   "sembol": "OPENEDEN-USDT"
  },
  "r_red": {
@@ -616,10 +616,10 @@
     "son_ms": 1797109226483,
     "uc": 0.09216,
     "kur_ms": 1797091764344,
-    "neden": "ayn\u0131 y\u00f6nde zaten 2 i\u015flem var (coinler birlikte hareket eder)",
+    "neden": "ayn\u0131 y\u00f6nde zaten 2 i\u015flem var (coinler birlikte hareket eder; hafta sonu en \u00e7ok 1)",
     "ls": null,
     "oi": null,
-    "bak_dk": 29951733
+    "bak_dk": 29951740
    },
    {
     "s": 1,
