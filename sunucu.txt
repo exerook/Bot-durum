@@ -1,17 +1,17 @@
-Sat Dec 12 07:23:26 PM UTC 2026
- 19:23:26 up 14 days, 21:30,  0 users,  load average: 0.16, 0.11, 0.09
+Sat Dec 12 07:30:15 PM UTC 2026
+ 19:30:15 up 14 days, 21:36,  0 users,  load average: 0.07, 0.08, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         342         125           4         484         585
+Mem:             927         372         111           4         468         554
 Swap:           2047          30        2017
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-ActiveState=active
+ActiveState=deactivating
 ActiveEnterTimestamp=Sat 2026-12-12 19:19:34 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-12T19:23:21+00:00
+heartbeat: 2026-12-12T19:30:08+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 83896f3 USTA: hafta sonu aynı yönde 1 / toplam 2 işlem, karne 25 işlemde karar, işlem ölçüm alanları
+kod: 2f00e1b Gerçek hesap hazırlığı: USTA ayarları, yapı en az %0,8, en küçük emrin 1,5 katı, 3x kaldıraç
 oto guncelleme: active
 2026-12-12 16:54:16 guncellendi 9c6c98d USTA: 4 saatlik trendi zayıf (ADX < 20) coine girmez | yeniden baslatildi | degisen: ayarlar.env bot.py sistem.py tests/test_bot.py
 2026-12-12 18:19:03 guncellendi f9d4346 USTA: demo fiyatı gerçek fiyattan %0,5'ten fazla ayrıksa girmez | yeniden baslatildi | degisen: ayarlar.env bot.py sistem.py tests/test_bot.py
