@@ -333,3 +333,9 @@ Dec 12 18:01:43 ubuntu-1gb-fsn1-1 python[597013]: 2026-12-12 18:01:43 ntfy bildi
 Dec 12 18:01:43 ubuntu-1gb-fsn1-1 python[597013]: 2026-12-12 18:01:43 ACILDI [U] SUI-USDT SHORT | giris 0.57 stop 0.6087 hedef yok, stop iz surer | 16046 adet, 10x, risk 620.98 USDT (%1.56)
 Dec 12 18:01:51 ubuntu-1gb-fsn1-1 python[597013]: 2026-12-12 18:01:51 SUI-USDT: acil fren yaklaştırıldı, stop -> 0.5977
 Dec 12 18:03:26 ubuntu-1gb-fsn1-1 python[597013]: 2026-12-12 18:03:26 ntfy bildirimi gitti: Bot kendini kontrol etti: dikkat
+Dec 12 18:19:03 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 12 18:19:03 ubuntu-1gb-fsn1-1 python[597013]: 2026-12-12 18:19:03 Bot durduruldu (guvenli kapanis)
+Dec 12 18:19:03 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 12 18:19:03 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 12 18:19:03 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 22.399s CPU time over 1h 24min 47.616s wall clock time, 91.8M memory peak.
+Dec 12 18:19:03 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.

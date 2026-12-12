@@ -1,18 +1,18 @@
-Sat Dec 12 06:08:15 PM UTC 2026
- 18:08:15 up 14 days, 20:14,  0 users,  load average: 0.06, 0.08, 0.09
+Sat Dec 12 06:19:04 PM UTC 2026
+ 18:19:04 up 14 days, 20:25,  0 users,  load average: 0.08, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         379         140           4         432         547
+Mem:             927         249         259           4         443         678
 Swap:           2047          30        2017
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Sat 2026-12-12 16:54:16 UTC
+ActiveEnterTimestamp=Sat 2026-12-12 18:19:03 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-12T18:08:09+00:00
+heartbeat: 2026-12-12T18:18:59+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 9c6c98d USTA: 4 saatlik trendi zayıf (ADX < 20) coine girmez
+kod: f9d4346 USTA: demo fiyatı gerçek fiyattan %0,5'ten fazla ayrıksa girmez
 oto guncelleme: active
-2026-12-11 09:23:16 guncellendi 53fc1e8 USTA: uzun vadeli koruma (tepeden %10 durur) + gunluk kar korumasi | yeniden baslatildi | degisen: bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_bot.py usta.py
 2026-12-11 10:46:53 guncellendi b64ab09 USTA: BTC son 4 saatte ters gidiyorsa girmez | yeniden baslatildi | degisen: bot.py deploy/mt5.py sistem.py tests/test_bot.py
 2026-12-12 16:54:16 guncellendi 9c6c98d USTA: 4 saatlik trendi zayıf (ADX < 20) coine girmez | yeniden baslatildi | degisen: ayarlar.env bot.py sistem.py tests/test_bot.py
+2026-12-12 18:19:03 guncellendi f9d4346 USTA: demo fiyatı gerçek fiyattan %0,5'ten fazla ayrıksa girmez | yeniden baslatildi | degisen: ayarlar.env bot.py sistem.py tests/test_bot.py

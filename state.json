@@ -14,7 +14,7 @@
    "risk_pct": 4.298092805604661,
    "opened_ms": 1797034321203,
    "be": false,
-   "best": 7.155,
+   "best": 7.131,
    "trail_bar": 499176,
    "stop_id": "2131794790978248704",
    "tp_id": "",
@@ -34,11 +34,11 @@
    "u_a4": 0.20561153806389923,
    "u_tur": "fib",
    "u_R": 448.84139361341954,
-   "u_tepe": 113.39,
+   "u_tepe": 180.62,
    "u_lev": 10,
    "sure_bas": 1797033600000,
-   "u_net": 63.7,
-   "u_b5": 5990329,
+   "u_net": 166.0,
+   "u_b5": 5990331,
    "u_fren_ok": true
   },
   "cb1U97087010FIGHTI": {
@@ -78,8 +78,8 @@
    "u_tepe": 21.11,
    "u_lev": 4,
    "sure_bas": 1797084000000,
-   "u_net": -159.29,
-   "u_b5": 5990329,
+   "u_net": -102.79,
+   "u_b5": 5990331,
    "u_fren_ok": true
   },
   "cb1U97094566BTW": {
@@ -120,8 +120,8 @@
    "u_lev": 1,
    "sure_bas": 1797091200000,
    "u_fren_ok": true,
-   "u_net": 74.24,
-   "u_b5": 5990329
+   "u_net": 72.41,
+   "u_b5": 5990331
   },
   "cb1U97098497SUI": {
    "symbol": "SUI-USDT",
@@ -161,8 +161,8 @@
    "u_lev": 10,
    "sure_bas": 1797098400000,
    "u_fren_ok": true,
-   "u_net": -36.44,
-   "u_b5": 5990329
+   "u_net": -38.04,
+   "u_b5": 5990331
   }
  },
  "last_bar": {
@@ -403,7 +403,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797098604380,
+  "t": 1797099507088,
   "satirlar": [
    [
     "poz",
@@ -420,7 +420,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "4 i\u015flem, anl\u0131k toplam -33 USDT",
+    "4 i\u015flem, anl\u0131k toplam +186 USDT",
     "bilgi"
    ],
    [
@@ -432,7 +432,7 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 34,935 / hesap 39,877 USDT",
+    "evet: kullan\u0131labilir 34,935 / hesap 40,077 USDT",
     "ok"
    ],
    [
@@ -450,7 +450,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 3 dk \u00f6nce",
+    "evet: 18 dk \u00f6nce",
     "ok"
    ],
    [
@@ -597,7 +597,7 @@
     "neden": "ayn\u0131 y\u00f6nde zaten 2 i\u015flem var (coinler birlikte hareket eder)",
     "ls": null,
     "oi": null,
-    "bak_dk": 29951647
+    "bak_dk": 29951658
    },
    {
     "s": 1,
