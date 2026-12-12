@@ -14,7 +14,7 @@
    "risk_pct": 4.298092805604661,
    "opened_ms": 1797034321203,
    "be": false,
-   "best": 7.2,
+   "best": 7.194,
    "trail_bar": 499176,
    "stop_id": "2131542570714095616",
    "tp_id": "",
@@ -37,8 +37,8 @@
    "u_tepe": 0.0,
    "u_lev": 10,
    "sure_bas": 1797033600000,
-   "u_net": -79.53,
-   "u_b5": 5990126
+   "u_net": -29.84,
+   "u_b5": 5990128
   },
   "cb1U97037444DOGE": {
    "symbol": "DOGE-USDT",
@@ -54,7 +54,7 @@
    "risk_pct": 0.7131119936565637,
    "opened_ms": 1797037444571,
    "be": false,
-   "best": 0.04737,
+   "best": 0.04733,
    "trail_bar": 499177,
    "stop_id": "2131555672352448512",
    "tp_id": "",
@@ -77,8 +77,8 @@
    "u_tepe": 0.0,
    "u_lev": 10,
    "sure_bas": 1797037200000,
-   "u_net": -20.32,
-   "u_b5": 5990126
+   "u_net": -14.57,
+   "u_b5": 5990128
   }
  },
  "last_bar": {
@@ -319,12 +319,12 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797037171856,
+  "t": 1797038072346,
   "satirlar": [
    [
     "poz",
     "Borsadaki pozisyonlar botun kayd\u0131yla ayn\u0131 m\u0131?",
-    "evet (1 bot i\u015flemi)",
+    "evet (2 bot i\u015flemi)",
     "ok"
    ],
    [
@@ -336,7 +336,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "1 i\u015flem, anl\u0131k toplam +32 USDT",
+    "2 i\u015flem, anl\u0131k toplam +25 USDT",
     "bilgi"
    ],
    [
@@ -348,13 +348,13 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 37,850 / hesap 39,986 USDT",
+    "evet: kullan\u0131labilir 37,459 / hesap 39,986 USDT",
     "ok"
    ],
    [
     "risk",
     "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
-    "~1,718 USDT (hesab\u0131n %4.3'i)",
+    "~2,003 USDT (hesab\u0131n %5.0'i)",
     "ok"
    ],
    [
@@ -366,13 +366,13 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 59 dk \u00f6nce",
+    "evet: 14 dk \u00f6nce",
     "ok"
    ],
    [
     "kayma",
     "Son giri\u015flerde fiyat ne kadar kayd\u0131?",
-    "son 5 giri\u015fte ortalama %0.22",
+    "son 5 giri\u015fte ortalama %0.19",
     "ok"
    ],
    [
@@ -909,7 +909,10 @@
     "anah": "PHAROS-USDT|1|0.698686",
     "son_ms": 1797044425677,
     "ls": 1.6802,
-    "oi": -0.0026380811936788096
+    "oi": -0.0026380811936788096,
+    "kur_ms": 1797038208741,
+    "uc": 0.7092,
+    "bak_dk": 29950640
    },
    {
     "s": 1,
