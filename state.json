@@ -37,8 +37,8 @@
    "u_tepe": 0.0,
    "u_lev": 10,
    "sure_bas": 1797033600000,
-   "u_net": -61.99,
-   "u_b5": 5990238
+   "u_net": -29.84,
+   "u_b5": 5990240
   },
   "cb1U97037444DOGE": {
    "symbol": "DOGE-USDT",
@@ -77,8 +77,8 @@
    "u_tepe": 0.0,
    "u_lev": 10,
    "sure_bas": 1797037200000,
-   "u_net": -35.11,
-   "u_b5": 5990238
+   "u_net": -32.65,
+   "u_b5": 5990240
   }
  },
  "last_bar": {
@@ -305,9 +305,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797069621025,
+  "t": 1797071763086,
   "karar": "BEKLE",
-  "sebep": "25 kurulum izleniyor: XAUT SHORT 3720.2 (seviye), FIGHTID LONG 0.0278441 (Fibonacci), SUI SHORT 0.58975 (seviye), ZRO SHORT 0.66115 (seviye); fiyat seviyeye gelip 1 dakikal\u0131k mum d\u00f6n\u00fcnce girer",
+  "sebep": "FIGHTID seviyede d\u00f6nd\u00fc ama girilmedi: a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.0)",
   "sembol": "XAUT-USDT"
  },
  "r_red": {
@@ -544,7 +544,7 @@
     "neden": "a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.0)",
     "ls": 0.6163,
     "oi": -0.06816559170202141,
-    "bak_dk": 29951193
+    "bak_dk": 29951204
    },
    {
     "s": 1,
@@ -578,7 +578,7 @@
     "neden": "ayn\u0131 y\u00f6nde zaten 2 i\u015flem var (coinler birlikte hareket eder)",
     "ls": 1.736,
     "oi": -0.00918694628318839,
-    "bak_dk": 29951193
+    "bak_dk": 29951204
    },
    {
     "s": -1,
@@ -612,7 +612,7 @@
     "neden": "ayn\u0131 y\u00f6nde zaten 2 i\u015flem var (coinler birlikte hareket eder)",
     "ls": 1.0032,
     "oi": 0.0004900441873001427,
-    "bak_dk": 29951193
+    "bak_dk": 29951204
    },
    {
     "s": -1,
@@ -704,7 +704,11 @@
     "anah": "FIGHTID-USDT|1|0.0278441",
     "son_ms": 1797076821025,
     "ls": null,
-    "oi": null
+    "oi": null,
+    "kur_ms": 1797071658253,
+    "uc": 0.028427,
+    "bak_dk": 29951204,
+    "neden": "a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.0)"
    },
    {
     "s": 1,
