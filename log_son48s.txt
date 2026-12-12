@@ -1,8 +1,3 @@
-Dec 10 08:00:01 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 08:00:01 YD+ saat 10:00: 0 işlem kapandı (net +0.000 USDT, tasfiye 0) · açık 0 (anlık +0.00) · bakiye 364.84 · varlık 364.84
-Dec 10 08:00:22 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 08:00:22 R radar: IOTX-USDT (%+99.4) borsa son 6 saatte emri reddetti, siradakine bakiliyor
-Dec 10 08:00:22 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 08:00:22 R radar: OPENEDEN-USDT 24 saatte %+45.3 -> SHORT (stop %10.00)
-Dec 10 08:00:25 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 08:00:25 ntfy bildirimi gitti: Bot işlem açtı: OPENEDEN SHORT
-Dec 10 08:00:25 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 08:00:25 ACILDI [R] OPENEDEN-USDT SHORT | giris 0.13975 stop 0.153725 hedef 0.136955 | 21839.9 adet, 3x, risk 305.21 USDT (%0.50)
 Dec 10 08:08:32 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 08:08:32 YD+ analiz 11:00: 15 LONG / 15 SHORT oneri (315 coin) · giris penceresi 16 dk · suresi uzayan acik islem 0
 Dec 10 08:33:09 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 08:33:09 icra OPENEDEN-USDT v1 stop: hedef 0.153725 -> dolum 0.15712 | kayma +220.8 bp
 Dec 10 08:33:09 ubuntu-1gb-fsn1-1 python[493470]: 2026-12-10 08:33:09 KAPANDI [R] OPENEDEN-USDT SHORT | yaklasik -1.24R (-379.36 USDT) | bugun %-0.52
@@ -445,3 +440,8 @@ Dec 12 06:10:04 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 06:10:04 [U] BTW-US
 Dec 12 07:00:59 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 07:00:59 [U] tarama: 28 coine bakildi, 32 kurulum (19 coin)
 Dec 12 07:01:11 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 07:01:11 [U] PHAROS-USDT LONG: fiyat 0.7146 seviyeye (0.698686) geldi, 1 dk mum bekleniyor
 Dec 12 07:17:03 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 07:17:03 [U] PHAROS-USDT LONG: tetik geldi ama girilmedi: açık işlemlerin acil fren toplamı zaten hesabın %5'i (%5.0)
+Dec 12 08:00:22 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 08:00:22 [U] haber takvimi: 8 ABD yuksek etkili veri bu hafta
+Dec 12 08:00:32 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 08:00:32 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, BTW, AT, XRP, ENA, SUI, LTC, RIVER, XAUT, AAVE, AVAX, LINK, STRK, DOGE, OPENEDEN, BNB, POWER, UNI, FIGHTID, TAO, BCH, BLESS, XLM, ZRO, TRX, PHAROS, BARD | makasi genis / demoda yok: HYPE, 1000PEPE, EVAA, NEAR, INJ, WLD, ARB, ADA, LDO, DOT, APT, ONDO, OP, IMX, ETHFI, ORDI, WOO
+Dec 12 08:00:58 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 08:00:58 [U] tarama: 28 coine bakildi, 24 kurulum (15 coin)
+Dec 12 08:01:15 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 08:01:15 [U] PHAROS-USDT LONG: fiyat 0.7453 seviyeye (0.7292) geldi, 1 dk mum bekleniyor
+Dec 12 08:02:10 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 08:02:10 [U] PHAROS-USDT LONG: tetik geldi ama girilmedi: açık işlemlerin acil fren toplamı zaten hesabın %5'i (%5.0)
