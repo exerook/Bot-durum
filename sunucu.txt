@@ -1,7 +1,7 @@
-Sat Dec 12 06:29:14 PM UTC 2026
- 18:29:14 up 14 days, 20:35,  0 users,  load average: 0.06, 0.11, 0.09
+Sat Dec 12 06:39:15 PM UTC 2026
+ 18:39:15 up 14 days, 20:45,  0 users,  load average: 0.23, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         345         172           4         434         582
+Mem:             927         342         174           4         435         585
 Swap:           2047          30        2017
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
@@ -9,7 +9,7 @@ ActiveState=active
 ActiveEnterTimestamp=Sat 2026-12-12 18:19:03 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-12T18:29:12+00:00
+heartbeat: 2026-12-12T18:39:13+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: f9d4346 USTA: demo fiyatı gerçek fiyattan %0,5'ten fazla ayrıksa girmez
 oto guncelleme: active
