@@ -37,8 +37,8 @@
    "u_tepe": 0.0,
    "u_lev": 10,
    "sure_bas": 1797033600000,
-   "u_net": -126.29,
-   "u_b5": 5990116
+   "u_net": -85.37,
+   "u_b5": 5990118
   }
  },
  "last_bar": {
@@ -265,9 +265,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797034321203,
-  "karar": "SHORT",
-  "sebep": "LINK SHORT: Fibonacci geri \u00e7ekilme 7.30602, 1 dakikal\u0131k mum hacimle d\u00f6nd\u00fc",
+  "t": 1797035231895,
+  "karar": "BEKLE",
+  "sebep": "DOGE seviyede d\u00f6nd\u00fc ama girilmedi: BTC son 1 saatte ters y\u00f6nde (%+0.82)",
   "sembol": "LINK-USDT"
  },
  "r_red": {
@@ -279,7 +279,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797034459260,
+  "t": 1797035365318,
   "satirlar": [
    [
     "poz",
@@ -296,7 +296,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "1 i\u015flem, anl\u0131k toplam -18 USDT",
+    "1 i\u015flem, anl\u0131k toplam -40 USDT",
     "bilgi"
    ],
    [
@@ -308,7 +308,7 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 37,850 / hesap 39,937 USDT",
+    "evet: kullan\u0131labilir 37,850 / hesap 39,916 USDT",
     "ok"
    ],
    [
@@ -326,7 +326,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 13 dk \u00f6nce",
+    "evet: 29 dk \u00f6nce",
     "ok"
    ],
    [
@@ -567,10 +567,10 @@
     "son_ms": 1797040823899,
     "uc": 0.04763,
     "kur_ms": 1796983324460,
-    "neden": "BTC son 1 saatte ters y\u00f6nde (%+1.10)",
+    "neden": "BTC son 1 saatte ters y\u00f6nde (%+0.82)",
     "ls": 1.8169,
     "oi": -0.0046602989390220895,
-    "bak_dk": 29950580
+    "bak_dk": 29950590
    },
    {
     "s": -1,
