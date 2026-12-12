@@ -1,4 +1,3 @@
-Dec 10 01:01:19 ubuntu-1gb-fsn1-1 python[462968]: 2026-12-10 01:01:19 R taramasi bitti: 0 sinyal
 Dec 10 01:07:27 ubuntu-1gb-fsn1-1 python[462968]: 2026-12-10 01:07:27 YD+ analiz 04:00: 15 LONG / 15 SHORT oneri (312 coin) · giris penceresi 18 dk · suresi uzayan acik islem 0
 Dec 10 02:00:01 ubuntu-1gb-fsn1-1 python[462968]: 2026-12-10 02:00:01 YD+ saat 04:00: 0 işlem kapandı (net +0.000 USDT, tasfiye 0) · açık 0 (anlık +0.00) · bakiye 364.84 · varlık 364.84
 Dec 10 02:01:03 ubuntu-1gb-fsn1-1 python[462968]: 2026-12-10 02:01:03 R taramasi bitti: 0 sinyal
@@ -467,3 +466,6 @@ Dec 12 00:12:06 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 00:12:06 ACILDI [U]
 Dec 12 00:27:13 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 00:27:13 [U] DOGE-USDT SHORT: tetik geldi ama girilmedi: BTC son 1 saatte ters yönde (%+0.82)
 Dec 12 01:00:26 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 01:00:26 [U] haber takvimi: 8 ABD yuksek etkili veri bu hafta
 Dec 12 01:00:37 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 01:00:37 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, BTW, AT, XRP, LINK, SUI, XAUT, AVAX, DOGE, STRK, AAVE, RIVER, OPENEDEN, BNB, POWER, BLUR, FIGHTID, UNI, TAO, ONDO, BLESS, KAS, BCH, XLM, ZRO, SHELL, PHAROS | makasi genis / demoda yok: HYPE, 1000PEPE, EVAA, NEAR, ENA, LTC, WLD, INJ, ARB, WOO, WIF, ADA, LDO, DOT, APT, ETHFI, DYM, STX, OP, ORDI
+Dec 12 01:01:11 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 01:01:11 [U] tarama: 29 coine bakildi, 33 kurulum (20 coin)
+Dec 12 01:04:09 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 01:04:09 ntfy bildirimi gitti: Bot işlem açtı: DOGE SHORT
+Dec 12 01:04:09 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 01:04:09 ACILDI [U] DOGE-USDT SHORT | giris 0.04737 stop 0.05084 hedef yok, stop iz surer | 82121 adet, 10x, risk 284.96 USDT (%0.71)
