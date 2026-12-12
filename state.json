@@ -37,8 +37,8 @@
    "u_tepe": 0.0,
    "u_lev": 10,
    "sure_bas": 1797033600000,
-   "u_net": -61.99,
-   "u_b5": 5990138
+   "u_net": -21.07,
+   "u_b5": 5990140
   },
   "cb1U97037444DOGE": {
    "symbol": "DOGE-USDT",
@@ -77,8 +77,8 @@
    "u_tepe": 0.0,
    "u_lev": 10,
    "sure_bas": 1797037200000,
-   "u_net": -23.61,
-   "u_b5": 5990138
+   "u_net": -14.57,
+   "u_b5": 5990140
   }
  },
  "last_bar": {
@@ -305,9 +305,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797041231268,
+  "t": 1797041769297,
   "karar": "BEKLE",
-  "sebep": "PHAROS seviyede d\u00f6nd\u00fc ama girilmedi: a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.0)",
+  "sebep": "FIGHTID seviyede d\u00f6nd\u00fc ama girilmedi: a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.0)",
   "sembol": "BLUR-USDT"
  },
  "r_red": {
@@ -319,7 +319,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797040780999,
+  "t": 1797041683407,
   "satirlar": [
    [
     "poz",
@@ -336,7 +336,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "2 i\u015flem, anl\u0131k toplam -35 USDT",
+    "2 i\u015flem, anl\u0131k toplam +3 USDT",
     "bilgi"
    ],
    [
@@ -348,7 +348,7 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 37,459 / hesap 39,918 USDT",
+    "evet: kullan\u0131labilir 37,459 / hesap 39,955 USDT",
     "ok"
    ],
    [
@@ -366,7 +366,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 59 dk \u00f6nce",
+    "evet: 14 dk \u00f6nce",
     "ok"
    ],
    [
@@ -668,8 +668,9 @@
     "ls": 0.5813,
     "oi": -0.02542937261145517,
     "kur_ms": 1797040821256,
-    "uc": 0.003442,
-    "bak_dk": 29950692
+    "uc": 0.003443,
+    "bak_dk": 29950702,
+    "neden": "ayn\u0131 y\u00f6nde zaten 2 i\u015flem var (coinler birlikte hareket eder)"
    },
    {
     "s": -1,
@@ -701,8 +702,9 @@
     "ls": null,
     "oi": null,
     "kur_ms": 1797041531372,
-    "uc": 0.030806,
-    "bak_dk": 29950692
+    "uc": 0.030782,
+    "bak_dk": 29950702,
+    "neden": "a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.0)"
    },
    {
     "s": 1,
@@ -901,7 +903,7 @@
     "kur_ms": 1797038208741,
     "ls": 1.6802,
     "oi": -0.0026380811936788096,
-    "bak_dk": 29950692,
+    "bak_dk": 29950702,
     "neden": "a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.0)"
    },
    {
