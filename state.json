@@ -37,8 +37,8 @@
    "u_tepe": 80.63,
    "u_lev": 4,
    "sure_bas": 1797084000000,
-   "u_net": 58.43,
-   "u_b5": 5990353,
+   "u_net": 40.63,
+   "u_b5": 5990354,
    "u_fren_ok": true,
    "u_dip": -21.85
   },
@@ -80,8 +80,8 @@
    "u_lev": 1,
    "sure_bas": 1797091200000,
    "u_fren_ok": true,
-   "u_net": 87.42,
-   "u_b5": 5990353,
+   "u_net": 97.62,
+   "u_b5": 5990354,
    "u_dip": 0.0
   },
   "cb1U97098497SUI": {
@@ -123,7 +123,7 @@
    "sure_bas": 1797098400000,
    "u_fren_ok": true,
    "u_net": -36.44,
-   "u_b5": 5990353,
+   "u_b5": 5990354,
    "u_dip": -38.04
   }
  },
@@ -351,9 +351,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797105624562,
+  "t": 1797106084836,
   "karar": "BEKLE",
-  "sebep": "17 kurulum izleniyor: OPENEDEN LONG 0.0879057 (Fibonacci), BNB SHORT 452.831 (Fibonacci), ZEC SHORT 741.955 (seviye), SEI SHORT 0.0299767 (seviye); fiyat seviyeye gelip 1 dakikal\u0131k mum d\u00f6n\u00fcnce girer",
+  "sebep": "BNB seviyede d\u00f6nd\u00fc ama girilmedi: ayn\u0131 y\u00f6nde zaten 1 i\u015flem var (coinler birlikte hareket eder; hafta sonu en \u00e7ok 1)",
   "sembol": "OPENEDEN-USDT"
  },
  "r_red": {
@@ -626,7 +626,7 @@
     "oi": null,
     "kur_ms": 1797105624562,
     "uc": 0.0916,
-    "bak_dk": 29951766
+    "bak_dk": 29951770
    },
    {
     "s": 1,
@@ -722,7 +722,11 @@
     "anah": "BNB-USDT|-1|452.831",
     "son_ms": 1797112824562,
     "ls": 2.3546,
-    "oi": -0.00547104121479669
+    "oi": -0.00547104121479669,
+    "kur_ms": 1797106028901,
+    "uc": 450.51,
+    "bak_dk": 29951770,
+    "neden": "ayn\u0131 y\u00f6nde zaten 1 i\u015flem var (coinler birlikte hareket eder; hafta sonu en \u00e7ok 1)"
    },
    {
     "s": -1,
