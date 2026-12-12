@@ -37,8 +37,8 @@
    "u_tepe": 0.0,
    "u_lev": 10,
    "sure_bas": 1797033600000,
-   "u_net": -97.06,
-   "u_b5": 5990137
+   "u_net": -61.99,
+   "u_b5": 5990138
   },
   "cb1U97037444DOGE": {
    "symbol": "DOGE-USDT",
@@ -77,8 +77,8 @@
    "u_tepe": 0.0,
    "u_lev": 10,
    "sure_bas": 1797037200000,
-   "u_net": -27.72,
-   "u_b5": 5990137
+   "u_net": -23.61,
+   "u_b5": 5990138
   }
  },
  "last_bar": {
@@ -305,9 +305,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797040821256,
+  "t": 1797041231268,
   "karar": "BEKLE",
-  "sebep": "30 kurulum izleniyor: BLUR SHORT 0.0034934 (seviye), PHAROS LONG 0.698686 (seviye), FIGHTID LONG 0.0298387 (seviye), AVAX SHORT 5.82375 (seviye); fiyat seviyeye gelip 1 dakikal\u0131k mum d\u00f6n\u00fcnce girer",
+  "sebep": "PHAROS seviyede d\u00f6nd\u00fc ama girilmedi: a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.0)",
   "sembol": "BLUR-USDT"
  },
  "r_red": {
@@ -669,7 +669,7 @@
     "oi": -0.02542937261145517,
     "kur_ms": 1797040821256,
     "uc": 0.003442,
-    "bak_dk": 29950686
+    "bak_dk": 29950692
    },
    {
     "s": -1,
@@ -699,7 +699,10 @@
     "anah": "FIGHTID-USDT|1|0.0298387",
     "son_ms": 1797048021256,
     "ls": null,
-    "oi": null
+    "oi": null,
+    "kur_ms": 1797041531372,
+    "uc": 0.030806,
+    "bak_dk": 29950692
    },
    {
     "s": 1,
@@ -898,7 +901,8 @@
     "kur_ms": 1797038208741,
     "ls": 1.6802,
     "oi": -0.0026380811936788096,
-    "bak_dk": 29950686
+    "bak_dk": 29950692,
+    "neden": "a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.0)"
    },
    {
     "s": 1,
