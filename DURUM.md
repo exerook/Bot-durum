@@ -1,44 +1,44 @@
-# Bot durumu — 2026-12-12 15:00 UTC
+# Bot durumu — 2026-12-12 15:07 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 39,885.70 USDT · kullanılabilir 37,279.65 USDT
-Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 39,885.70 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
-Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 57,509.20 USDT · sıfırlamadan (09.12 14:57 UTC, 56,730.36 USDT) beri +778.84 USDT
-Elle işlemlerin payı (bakiye - bot kasası): -17,623.50 USDT
+Bakiye (özsermaye): 39,834.55 USDT · kullanılabilir 37,279.65 USDT
+Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 39,834.55 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
+Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 57,462.83 USDT · sıfırlamadan (09.12 14:57 UTC, 56,730.36 USDT) beri +732.47 USDT
+Elle işlemlerin payı (bakiye - bot kasası): -17,628.28 USDT
 Botun işlemleri (net): OPENEDEN 12-09T15:00 -253; IOTX 12-10T06:00 +58; OPENEDEN 12-10T08:00 -382; OPENEDEN 12-10T09:00 +70; OPENEDEN 12-10T10:00 +56; BTW 12-11T00:33 +971; OPENEDEN 12-11T04:02 +290; BTC 12-11T00:02 +204; POWER 12-11T01:03 -141; BCH 12-11T07:01 +177; 1INCH 12-11T07:01 -7; SHELL 12-11T10:06 -250; SUI 12-11T10:17 +15; BTC 12-11T08:16 +76; ETH 12-11T14:08 +95; LINK 12-12T00:05 -109; DOGE 12-12T01:04 -67
 Çalışan sistem: U (long+short) · en çok 5 işlem · tek işlem en çok kasanın %18'i
 USTA: 30 coin (demo makası dar) · günlük + 4s yön aynı, fiyat destek / direnç / Fibonacci seviyesine gelip 1 dk mum hacimle dönünce girer · yapı bozulursa kayıp kasanın %1.5'i · acil fren %5 · kâr zirveden geri verince çıkar · en çok 4 işlem, aynı yönde 2
-USTA evren (30): BTC, ETH, SOL, ZEC, BTW, AT, XRP, ENA, SUI, LTC, RIVER, XAUT, AAVE, AVAX, LINK, STRK, DOGE, OPENEDEN, BNB, POWER, UNI, FIGHTID, TAO, BCH, BLESS, XLM, ZRO, TRX, PHAROS, BARD
-USTA kurulumlar: BTC SHORT 50943.2 (seviye); ETH SHORT 1538.59 (seviye); SOL SHORT 63.0337 (seviye); ZEC SHORT 791.1 (seviye); ZEC SHORT 859.803 (seviye); BTW LONG 3.10703 (fib, seviyede, girilmedi: açık işlemlerin acil fren toplamı zaten hesabın %5'i (%5.0)); BTW LONG 2.40702 (seviye); SUI SHORT 0.58975 (seviye, seviyede, girilmedi: aynı yönde zaten 2 işlem var (coinler birlikte hareket eder)); SUI SHORT 0.6044 (seviye); XAUT SHORT 3720.2 (seviye, seviyede, girilmedi: aynı yönde zaten 2 işlem var (coinler birlikte hareket eder)); XAUT SHORT 3740.03 (fib); OPENEDEN LONG 0.0873859 (fib); OPENEDEN LONG 0.0546152 (seviye); BNB SHORT 467.605 (seviye); POWER LONG 0.0719405 (seviye); POWER LONG 0.0547064 (seviye); UNI SHORT 3.90961 (fib); UNI SHORT 4.012 (seviye); TAO SHORT 151.584 (fib); TAO SHORT 155.18 (seviye); BCH SHORT 192.828 (seviye); BCH SHORT 202.762 (seviye); ZRO SHORT 0.66115 (seviye); ZRO SHORT 0.683697 (fib); PHAROS LONG 0.620262 (seviye); PHAROS LONG 0.57405 (seviye)
+USTA evren (30): BTC, ETH, SOL, ZEC, BTW, RIVER, XRP, AT, ENA, AVAX, AAVE, LTC, SUI, STRK, LINK, AUCTION, OPENEDEN, BNB, DOGE, SEI, ATH, STX, LDO, TAO, XAUT, ETC, TRX, FIGHTID, PEOPLE, NOT
+USTA kurulumlar: BTC SHORT 50943.2 (seviye); ETH SHORT 1538.59 (seviye); SOL SHORT 63.0337 (seviye); ZEC SHORT 791.1 (seviye); ZEC SHORT 859.803 (seviye); BTW LONG 3.10703 (fib, seviyede, girilmedi: açık işlemlerin acil fren toplamı zaten hesabın %5'i (%5.0)); BTW LONG 2.40702 (seviye); SUI SHORT 0.58975 (seviye, seviyede, girilmedi: aynı yönde zaten 2 işlem var (coinler birlikte hareket eder)); SUI SHORT 0.6044 (seviye); OPENEDEN LONG 0.0873859 (fib); OPENEDEN LONG 0.0546152 (seviye); BNB SHORT 467.605 (seviye); DOGE SHORT 0.0508733 (seviye); DOGE SHORT 0.051485 (seviye); SEI SHORT 0.0299767 (seviye); SEI SHORT 0.031665 (seviye); STX SHORT 0.2026 (seviye); TAO SHORT 151.584 (fib); TAO SHORT 155.18 (seviye); XAUT SHORT 3720.2 (seviye, seviyede, girilmedi: aynı yönde zaten 2 işlem var (coinler birlikte hareket eder)); XAUT SHORT 3740.03 (fib); ETC SHORT 4.82767 (seviye); PEOPLE SHORT 0.00413475 (seviye, seviyede); NOT SHORT 0.0002432 (seviye)
 USTA karne: 11 işlem · 7 kazanan · +1,125.92 USDT · seviye 6 işlem +1.07R · fib 5 işlem +0.15R
-Bot işlemi (U): LINK-USDT SHORT giriş 7.211 · acil fren 7.799 · yapı 7.35742 · şimdi kapatsa -24 USDT · zirve +75
-Bot işlemi (U): FIGHTID-USDT LONG giriş 0.030589 · acil fren 0.026362 · yapı 0.0270623 · şimdi kapatsa -42 USDT · zirve +9
+Bot işlemi (U): LINK-USDT SHORT giriş 7.211 · acil fren 7.799 · yapı 7.35742 · şimdi kapatsa -68 USDT · zirve +75
+Bot işlemi (U): FIGHTID-USDT LONG giriş 0.030589 · acil fren 0.026362 · yapı 0.0270623 · şimdi kapatsa -52 USDT · zirve +9
 Günlük koruma: bugünkü sonuç %-0.17 · sınır -%4.5
 USTA koruma: kendi sonucu -445 USDT (tepe +0; tepeden hesabın %10'i kadar düşerse durur) · bugünün tepesi %0.00 (>= %3 olup yarısı geri giderse o gün yeni işlem yok)
-Son tarama kararı (12.12 14:50 UTC): LONG · FIGHTID LONG: Fibonacci geri çekilme 0.0278441, 1 dakikalık mum hacimle döndü
+Son tarama kararı (12.12 15:00 UTC): BEKLE · 24 kurulum izleniyor: SUI SHORT 0.58975 (seviye), XAUT SHORT 3720.2 (seviye), PEOPLE SHORT 0.00413475 (seviye), OPENEDEN LONG 0.0873859 (Fibonacci); fiyat seviyeye gelip 1 dakikalık mum dönünce girer
 ELLE AÇILANI TAKİP AÇIK (usta çıkışı: kâr zirveden geri verince alır): şu an devralınmış işlem yok
-Botun kendine sorduğu sorular (12.12 14:47 UTC):
+Botun kendine sorduğu sorular (12.12 15:02 UTC):
   ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (2 bot işlemi)
   ✅ Elle açılmış pozisyon var mı? yok
-  ℹ️ Botun açık işlemleri şu an ne durumda? 2 işlem, anlık toplam -82 USDT
+  ℹ️ Botun açık işlemleri şu an ne durumda? 2 işlem, anlık toplam -46 USDT
   ✅ Botun her açık işleminin borsada zarar kesi var mı? evet, hepsinde
-  ✅ Bot yeni işleme girebilecek kadar boş teminat var mı? evet: kullanılabilir 37,459 / hesap 39,882 USDT
-  ✅ Açık işlemlerin hepsi zarar keste kapanırsa ne gider? ~2,003 USDT (hesabın %5.0'i)
-  ✅ Bugünkü zarar sınırına ne kadar var? bugün %+0.00, sınır -%4.5
-  ✅ Son tarama zamanında yapıldı mı? evet: 47 dk önce
+  ✅ Bot yeni işleme girebilecek kadar boş teminat var mı? evet: kullanılabilir 37,280 / hesap 39,854 USDT
+  ✅ Açık işlemlerin hepsi zarar keste kapanırsa ne gider? ~1,996 USDT (hesabın %5.0'i)
+  ✅ Bugünkü zarar sınırına ne kadar var? bugün %-0.17, sınır -%4.5
+  ✅ Son tarama zamanında yapıldı mı? evet: 2 dk önce
   ✅ Son girişlerde fiyat ne kadar kaydı? son 5 girişte ortalama %0.19
   ✅ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? hayır
   ℹ️ Piyasa trend takibine uygun mu? zayıf: BTC günlük trend aşağı, 4 saatlik trend gücü 19 (zayıf (yatay)); yatay piyasada bot az işlem açar, küçük zararlar olabilir
-Son tarama: 2026-12-12T14:00:20+00:00
+Son tarama: 2026-12-12T15:00:23+00:00
 
 ## Borsadaki açık pozisyonlar
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| LINK-USDT | SHORT | 2921.5 | 7.211 | 7.201 | +29.68 | U |
-| FIGHTID-USDT | LONG | 65728.6 | 0.030589 | 0.029958 | -41.52 | U |
+| LINK-USDT | SHORT | 2921.5 | 7.211 | 7.215 | -10.34 | U |
+| FIGHTID-USDT | LONG | 65728.6 | 0.030589 | 0.029846 | -48.87 | U |
 
-Toplam anlık K/Z: -11.84 USDT
+Toplam anlık K/Z: -59.21 USDT
 
 ## Açık emirler (özet)
 
