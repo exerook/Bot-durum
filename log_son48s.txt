@@ -1,12 +1,3 @@
-Dec 10 11:00:00 ubuntu-1gb-fsn1-1 python[509386]: 2026-12-10 11:00:00 YD+ saat 13:00: 0 işlem kapandı (net +0.000 USDT, tasfiye 0) · açık 0 (anlık +0.00) · bakiye 364.84 · varlık 364.84
-Dec 10 11:01:49 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 10 11:01:49 ubuntu-1gb-fsn1-1 python[509386]: 2026-12-10 11:01:49 Bot durduruldu (guvenli kapanis)
-Dec 10 11:01:49 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 10 11:01:49 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 10 11:01:49 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 26.105s CPU time over 20min 7.198s wall clock time, 79.5M memory peak.
-Dec 10 11:01:49 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 10 11:01:52 ubuntu-1gb-fsn1-1 python[510848]: 2026-12-10 11:01:52 Bot basladi | DEMO (VST) | bakiye 60926.74 USDT | risk/islem: B %1.0 | ayni anda en cok acik islem: B 5
-Dec 10 11:01:52 ubuntu-1gb-fsn1-1 python[510848]: 2026-12-10 11:01:52 YD+ (analiz yonu, 4 saat tut) sanal hesabi basladi: surum 2+o8, bakiye 364.84 USDT (baslangic 400.00), gercek fiyat
 Dec 10 11:09:55 ubuntu-1gb-fsn1-1 python[510848]: 2026-12-10 11:09:55 YD+ analiz 14:00: 15 LONG / 15 SHORT oneri (318 coin) · giris penceresi 15 dk · suresi uzayan acik islem 0
 Dec 10 11:22:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 10 11:22:16 ubuntu-1gb-fsn1-1 python[510848]: 2026-12-10 11:22:16 Bot durduruldu (guvenli kapanis)
@@ -415,3 +406,4 @@ Dec 12 09:00:58 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 09:00:58 [U] tarama
 Dec 12 10:00:45 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 10:00:45 [U] tarama: 28 coine bakildi, 25 kurulum (15 coin)
 Dec 12 10:34:19 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 10:34:19 [U] FIGHTID-USDT LONG: fiyat 0.028688 seviyeye (0.0278441) geldi, 1 dk mum bekleniyor
 Dec 12 10:36:07 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 10:36:07 [U] FIGHTID-USDT LONG: tetik geldi ama girilmedi: açık işlemlerin acil fren toplamı zaten hesabın %5'i (%5.0)
+Dec 12 11:00:57 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 11:00:57 [U] tarama: 28 coine bakildi, 25 kurulum (15 coin)
