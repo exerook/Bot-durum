@@ -1,11 +1,3 @@
-Dec 10 16:16:58 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 10 16:16:58 ubuntu-1gb-fsn1-1 python[521897]: 2026-12-10 16:16:58 Bot durduruldu (guvenli kapanis)
-Dec 10 16:16:58 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 10 16:16:58 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 10 16:16:58 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 50.550s CPU time over 30min 27.165s wall clock time, 92.8M memory peak.
-Dec 10 16:16:58 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 10 16:17:01 ubuntu-1gb-fsn1-1 python[523091]: 2026-12-10 16:17:01 Bot basladi | DEMO (VST) | bakiye 52424.44 USDT | risk/islem: B %1.5, F %1.5 | piramit acik (B, en fazla 4 birim) | ayni anda en cok acik islem: B 5, F 3
-Dec 10 16:17:01 ubuntu-1gb-fsn1-1 python[523091]: 2026-12-10 16:17:01 YD+ (analiz yonu, 4 saat tut) sanal hesabi basladi: surum 2+o8, bakiye 364.84 USDT (baslangic 400.00), gercek fiyat
 Dec 10 16:37:05 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 10 16:37:05 ubuntu-1gb-fsn1-1 python[523091]: 2026-12-10 16:37:05 Bot durduruldu (guvenli kapanis)
 Dec 10 16:37:05 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
@@ -373,3 +365,5 @@ Dec 12 16:01:07 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 16:01:07 [U] tarama
 Dec 12 16:01:15 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 16:01:15 [U] ZEC-USDT SHORT: fiyat 734.41 seviyeye (741.955) geldi, 1 dk mum bekleniyor
 Dec 12 16:04:10 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 16:04:10 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: açık işlemlerin acil fren toplamı zaten hesabın %5'i (%5.0)
 Dec 12 16:09:25 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 16:09:25 [U] OPENEDEN-USDT LONG: fiyat 0.09326 seviyeye (0.0876318) geldi, 1 dk mum bekleniyor
+Dec 12 16:14:04 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 16:14:04 [U] OPENEDEN-USDT LONG: tetik geldi ama girilmedi: açık işlemlerin acil fren toplamı zaten hesabın %5'i (%5.0)
+Dec 12 16:21:11 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 16:21:11 [U] STX-USDT SHORT: tetik geldi ama girilmedi: açık işlemlerin acil fren toplamı zaten hesabın %5'i (%5.0)
