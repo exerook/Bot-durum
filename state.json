@@ -37,8 +37,8 @@
    "u_tepe": 75.39,
    "u_lev": 10,
    "sure_bas": 1797033600000,
-   "u_net": -123.37,
-   "u_b5": 5990304
+   "u_net": -135.06,
+   "u_b5": 5990305
   },
   "cb1U97087010FIGHTI": {
    "symbol": "FIGHTID-USDT",
@@ -77,8 +77,8 @@
    "u_tepe": 21.11,
    "u_lev": 4,
    "sure_bas": 1797084000000,
-   "u_net": -40.05,
-   "u_b5": 5990304
+   "u_net": -68.1,
+   "u_b5": 5990305
   }
  },
  "last_bar": {
@@ -305,9 +305,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797091225580,
+  "t": 1797091448525,
   "karar": "BEKLE",
-  "sebep": "27 kurulum izleniyor: ZEC SHORT 741.955 (seviye), PEOPLE SHORT 0.00413475 (seviye), STX SHORT 0.2026 (seviye), XAUT SHORT 3720.2 (seviye); fiyat seviyeye gelip 1 dakikal\u0131k mum d\u00f6n\u00fcnce girer",
+  "sebep": "ZEC seviyede d\u00f6nd\u00fc ama girilmedi: a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.0)",
   "sembol": "ZEC-USDT"
  },
  "r_red": {
@@ -319,7 +319,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797090476458,
+  "t": 1797091383771,
   "satirlar": [
    [
     "poz",
@@ -336,7 +336,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "2 i\u015flem, anl\u0131k toplam +14 USDT",
+    "2 i\u015flem, anl\u0131k toplam -139 USDT",
     "bilgi"
    ],
    [
@@ -348,7 +348,7 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 37,280 / hesap 39,906 USDT",
+    "evet: kullan\u0131labilir 37,280 / hesap 39,759 USDT",
     "ok"
    ],
    [
@@ -366,7 +366,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 47 dk \u00f6nce",
+    "evet: 2 dk \u00f6nce",
     "ok"
    ],
    [
@@ -384,7 +384,7 @@
    [
     "hava",
     "Piyasa trend takibine uygun mu?",
-    "zay\u0131f: BTC g\u00fcnl\u00fck trend a\u015fa\u011f\u0131, 4 saatlik trend g\u00fcc\u00fc 19 (zay\u0131f (yatay)); yatay piyasada bot az i\u015flem a\u00e7ar, k\u00fc\u00e7\u00fck zararlar olabilir",
+    "zay\u0131f: BTC g\u00fcnl\u00fck trend a\u015fa\u011f\u0131, 4 saatlik trend g\u00fcc\u00fc 18 (zay\u0131f (yatay)); yatay piyasada bot az i\u015flem a\u00e7ar, k\u00fc\u00e7\u00fck zararlar olabilir",
     "bilgi"
    ]
   ]
@@ -524,8 +524,9 @@
     "ls": 1.1413,
     "oi": -0.01201413474332147,
     "kur_ms": 1797091272475,
-    "uc": 735.25,
-    "bak_dk": 29951522
+    "uc": 735.9,
+    "bak_dk": 29951526,
+    "neden": "a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.0)"
    },
    {
     "s": -1,
@@ -559,7 +560,7 @@
     "neden": "a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.0)",
     "ls": 0.4008,
     "oi": 0.02415762077722161,
-    "bak_dk": 29951522
+    "bak_dk": 29951526
    },
    {
     "s": 1,
@@ -728,7 +729,7 @@
     "kur_ms": 1797090743197,
     "ls": 0.8185,
     "oi": -0.0016487899060906308,
-    "bak_dk": 29951522
+    "bak_dk": 29951526
    },
    {
     "s": -1,
@@ -792,7 +793,7 @@
     "neden": "ayn\u0131 y\u00f6nde zaten 2 i\u015flem var (coinler birlikte hareket eder)",
     "ls": 1.0008,
     "oi": 0.0005787873273590538,
-    "bak_dk": 29951522
+    "bak_dk": 29951526
    },
    {
     "s": -1,
@@ -842,7 +843,7 @@
     "neden": "a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.0)",
     "ls": 1.5394,
     "oi": 0.006842261745644951,
-    "bak_dk": 29951522
+    "bak_dk": 29951526
    },
    {
     "s": -1,
