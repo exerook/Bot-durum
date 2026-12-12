@@ -37,8 +37,8 @@
    "u_tepe": 80.63,
    "u_lev": 4,
    "sure_bas": 1797084000000,
-   "u_net": 40.63,
-   "u_b5": 5990354,
+   "u_net": 45.88,
+   "u_b5": 5990356,
    "u_fren_ok": true,
    "u_dip": -21.85
   },
@@ -80,8 +80,8 @@
    "u_lev": 1,
    "sure_bas": 1797091200000,
    "u_fren_ok": true,
-   "u_net": 97.62,
-   "u_b5": 5990354,
+   "u_net": 95.51,
+   "u_b5": 5990356,
    "u_dip": 0.0
   },
   "cb1U97098497SUI": {
@@ -123,8 +123,8 @@
    "sure_bas": 1797098400000,
    "u_fren_ok": true,
    "u_net": -36.44,
-   "u_b5": 5990354,
-   "u_dip": -38.04
+   "u_b5": 5990356,
+   "u_dip": -39.65
   }
  },
  "last_bar": {
@@ -351,9 +351,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797106084836,
+  "t": 1797106326370,
   "karar": "BEKLE",
-  "sebep": "BNB seviyede d\u00f6nd\u00fc ama girilmedi: ayn\u0131 y\u00f6nde zaten 1 i\u015flem var (coinler birlikte hareket eder; hafta sonu en \u00e7ok 1)",
+  "sebep": "OPENEDEN seviyede d\u00f6nd\u00fc ama girilmedi: ayn\u0131 y\u00f6nde zaten 2 i\u015flem var (coinler birlikte hareket eder; hafta sonu en \u00e7ok 1)",
   "sembol": "OPENEDEN-USDT"
  },
  "r_red": {
@@ -365,7 +365,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797105827938,
+  "t": 1797106731864,
   "satirlar": [
    [
     "poz",
@@ -382,7 +382,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "3 i\u015flem, anl\u0131k toplam +148 USDT",
+    "3 i\u015flem, anl\u0131k toplam +118 USDT",
     "bilgi"
    ],
    [
@@ -394,7 +394,7 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 37,217 / hesap 40,211 USDT",
+    "evet: kullan\u0131labilir 37,217 / hesap 40,179 USDT",
     "ok"
    ],
    [
@@ -412,7 +412,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 3 dk \u00f6nce",
+    "evet: 18 dk \u00f6nce",
     "ok"
    ],
    [
@@ -625,8 +625,9 @@
     "ls": null,
     "oi": null,
     "kur_ms": 1797105624562,
-    "uc": 0.0916,
-    "bak_dk": 29951770
+    "uc": 0.09053,
+    "bak_dk": 29951780,
+    "neden": "ayn\u0131 y\u00f6nde zaten 2 i\u015flem var (coinler birlikte hareket eder; hafta sonu en \u00e7ok 1)"
    },
    {
     "s": 1,
@@ -725,7 +726,7 @@
     "oi": -0.00547104121479669,
     "kur_ms": 1797106028901,
     "uc": 450.51,
-    "bak_dk": 29951770,
+    "bak_dk": 29951780,
     "neden": "ayn\u0131 y\u00f6nde zaten 1 i\u015flem var (coinler birlikte hareket eder; hafta sonu en \u00e7ok 1)"
    },
    {
