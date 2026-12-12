@@ -1,4 +1,3 @@
-Dec 10 00:10:53 ubuntu-1gb-fsn1-1 python[462968]: 2026-12-10 00:10:53 YD+ analiz 03:00: 15 LONG / 15 SHORT oneri (311 coin) · giris penceresi 14 dk · suresi uzayan acik islem 13
 Dec 10 00:47:27 ubuntu-1gb-fsn1-1 python[462968]: 2026-12-10 00:47:27 YD+ ZARAR SINIRI: varlik 365.34 <= 365.38 (tepe 405.38) -> hesap durdu (yeni emir yok; acik islemler kendi kuraliyla kapanir)
 Dec 10 00:47:27 ubuntu-1gb-fsn1-1 python[462968]: 2026-12-10 00:47:27 YD+ ZARAR SINIRI: acik 30 islem piyasa emriyle kapatildi (bakiye 364.84)
 Dec 10 01:00:00 ubuntu-1gb-fsn1-1 python[462968]: 2026-12-10 01:00:00 YD+ saat 03:00: 32 işlem kapandı (net +1.448 USDT, tasfiye 0) · açık 0 (anlık +0.00) · bakiye 364.84 · varlık 364.84
@@ -466,3 +465,5 @@ Dec 12 00:05:53 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 00:05:53 LINK-USDT 
 Dec 12 00:05:53 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 00:05:53 ntfy bildirimi gitti: Bot işlemi kapattı: LINK SHORT
 Dec 12 00:07:05 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 00:07:05 [U] LINK-USDT SHORT: tetik geldi ama girilmedi: BTC son 1 saatte ters yönde (%+1.10)
 Dec 12 00:07:06 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 00:07:06 [U] DOGE-USDT SHORT: tetik geldi ama girilmedi: BTC son 1 saatte ters yönde (%+1.10)
+Dec 12 00:12:06 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 00:12:06 ntfy bildirimi gitti: Bot işlem açtı: LINK SHORT
+Dec 12 00:12:06 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-12 00:12:06 ACILDI [U] LINK-USDT SHORT | giris 7.211 stop 7.799 hedef yok, stop iz surer | 2921.5 adet, 10x, risk 1717.84 USDT (%4.30)
