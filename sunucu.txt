@@ -1,17 +1,17 @@
-Sun Dec 13 12:14:15 PM UTC 2026
- 12:14:15 up 15 days, 14:20,  0 users,  load average: 0.09, 0.10, 0.09
+Sun Dec 13 12:24:42 PM UTC 2026
+ 12:24:42 up 15 days, 14:31,  0 users,  load average: 0.15, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         375         137           4         440         552
+Mem:             927         411         108           4         433         516
 Swap:           2047          27        2020
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
-ActiveState=active
+ActiveState=deactivating
 ActiveEnterTimestamp=Sun 2026-12-13 12:03:55 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-13T12:14:12+00:00
+heartbeat: 2026-12-13T12:24:38+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: a5b1b8d Panel gecmis: net, komisyon ve fonlama hesabin gercek hareketlerinden (fonlama 0 gorunuyordu)
+kod: 2257eab Panel gecmis yedek yolu: acilis komisyonu ve fonlama dahil (demo positionHistory bos)
 oto guncelleme: active
 2026-12-13 10:29:16 guncellendi f8cb805 USTA: islem sayisi sinirlari kalkti, tek sinir toplam acil fren %5 | yeniden baslatildi | degisen: ayarlar.env deploy/mt5.py tests/test_roket_bot.py
 2026-12-13 10:40:07 guncellendi 573f00d USTA: kademeli geri verme (1R ustu %25), erken kesme olcumu, 15dk EMA devam ve sikisma golgede | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_bot.py usta.py
