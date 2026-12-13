@@ -38,8 +38,8 @@
    "u_lev": 10,
    "sure_bas": 1797098400000,
    "u_fren_ok": true,
-   "u_net": -205.01,
-   "u_b5": 5990593,
+   "u_net": -195.37,
+   "u_b5": 5990594,
    "u_dip": -370.36,
    "u_ek6": -0.73,
    "u_ek45": null
@@ -85,9 +85,9 @@
    "u_badx": 14.2,
    "sure_bas": 1797156000000,
    "u_fren_ok": true,
-   "u_net": -59.51,
+   "u_net": -49.5,
    "u_dip": -123.69,
-   "u_b5": 5990593,
+   "u_b5": 5990594,
    "u_ek6": 0.01,
    "u_e5": 5990532,
    "u_ek45": null
@@ -106,7 +106,7 @@
    "risk_pct": 1.8035658547789963,
    "opened_ms": 1797164772582,
    "be": false,
-   "best": 0.02963,
+   "best": 0.0296,
    "trail_bar": 499212,
    "stop_id": "2132089729565941760",
    "tp_id": "",
@@ -126,18 +126,18 @@
    "u_a4": 0.0006604360862500527,
    "u_tur": "seviye",
    "u_R": 258.34585344867986,
-   "u_tepe": 30.11,
+   "u_tepe": 42.09,
    "u_lev": 10,
    "u_adx": 28.5,
    "u_kov": 0.33,
    "u_badx": 13.3,
    "sure_bas": 1797163200000,
    "u_fren_ok": true,
-   "u_net": 24.12,
+   "u_net": 42.09,
    "u_dip": -185.52,
    "u_e5": 5990549,
    "u_ek45": -0.21,
-   "u_b5": 5990593,
+   "u_b5": 5990594,
    "u_ek6": null
   },
   "cb1U97172804BNB": {
@@ -181,11 +181,11 @@
    "u_badx": 13.3,
    "sure_bas": 1797170400000,
    "u_fren_ok": true,
-   "u_net": -27.31,
+   "u_net": -29.75,
    "u_dip": -76.26,
    "u_e5": 5990576,
    "u_ek45": -0.29,
-   "u_b5": 5990593,
+   "u_b5": 5990594,
    "u_ek6": -0.37
   }
  },
@@ -427,7 +427,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797177185377,
+  "t": 1797178089667,
   "satirlar": [
    [
     "poz",
@@ -444,7 +444,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "4 i\u015flem, anl\u0131k toplam -186 USDT",
+    "4 i\u015flem, anl\u0131k toplam -157 USDT",
     "bilgi"
    ],
    [
@@ -456,7 +456,7 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 35,618 / hesap 40,166 USDT",
+    "evet: kullan\u0131labilir 35,618 / hesap 40,207 USDT",
     "ok"
    ],
    [
@@ -474,7 +474,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 52 dk \u00f6nce",
+    "evet: 7 dk \u00f6nce",
     "ok"
    ],
    [
@@ -492,7 +492,7 @@
    [
     "hava",
     "Piyasa trend takibine uygun mu?",
-    "zay\u0131f: BTC g\u00fcnl\u00fck trend a\u015fa\u011f\u0131, 4 saatlik trend g\u00fcc\u00fc 13 (zay\u0131f (yatay)); yatay piyasada bot az i\u015flem a\u00e7ar, k\u00fc\u00e7\u00fck zararlar olabilir",
+    "zay\u0131f: BTC g\u00fcnl\u00fck trend a\u015fa\u011f\u0131, 4 saatlik trend g\u00fcc\u00fc 12 (zay\u0131f (yatay)); yatay piyasada bot az i\u015flem a\u00e7ar, k\u00fc\u00e7\u00fck zararlar olabilir",
     "bilgi"
    ]
   ]
@@ -974,22 +974,6 @@
    "kov": 0.33,
    "hs": true,
    "badx": 13.3
-  },
-  {
-   "a": "ONDO-USDT|E15|124803",
-   "c": "ONDO-USDT",
-   "s": -1,
-   "e": 0.2139,
-   "y": 0.21486310787316867,
-   "k": 0.19889739630537945,
-   "tur": "e15",
-   "n": "yeni: 15dk EMA devam",
-   "t": 1797174930405,
-   "tepe": 1.246,
-   "dip": -0.415,
-   "kov": 0.14,
-   "hs": true,
-   "badx": 13.3
   }
  ],
  "u_golge_gor": {
@@ -1162,6 +1146,19 @@
    0.738,
    -0.165,
    0.01,
+   true,
+   13.3
+  ],
+  [
+   1797174930405,
+   "ONDO-USDT",
+   "SHORT",
+   "e15",
+   "yeni: 15dk EMA devam",
+   0.49,
+   1.246,
+   -0.415,
+   0.14,
    true,
    13.3
   ]
