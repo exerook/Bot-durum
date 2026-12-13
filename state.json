@@ -38,8 +38,8 @@
    "u_lev": 10,
    "sure_bas": 1797098400000,
    "u_fren_ok": true,
-   "u_net": -213.03,
-   "u_b5": 5990641,
+   "u_net": -203.4,
+   "u_b5": 5990642,
    "u_dip": -370.36,
    "u_ek6": -0.73,
    "u_ek45": null
@@ -85,9 +85,9 @@
    "u_badx": 14.2,
    "sure_bas": 1797156000000,
    "u_fren_ok": true,
-   "u_net": -78.16,
+   "u_net": -67.49,
    "u_dip": -123.69,
-   "u_b5": 5990641,
+   "u_b5": 5990642,
    "u_ek6": 0.01,
    "u_e5": 5990532,
    "u_ek45": null
@@ -133,11 +133,11 @@
    "u_badx": 13.3,
    "sure_bas": 1797170400000,
    "u_fren_ok": true,
-   "u_net": -9.47,
+   "u_net": 2.16,
    "u_dip": -76.26,
    "u_e5": 5990576,
    "u_ek45": -0.29,
-   "u_b5": 5990641,
+   "u_b5": 5990642,
    "u_ek6": -0.37
   },
   "cb1U97189332LINK": {
@@ -154,7 +154,7 @@
    "risk_pct": 0.965628977926243,
    "opened_ms": 1797189332810,
    "be": false,
-   "best": 7.214,
+   "best": 7.203,
    "trail_bar": 499219,
    "stop_id": "2132192751411355648",
    "tp_id": "",
@@ -180,11 +180,11 @@
    "u_badx": 12.4,
    "sure_bas": 1797188400000,
    "u_fren_ok": true,
-   "u_net": -38.46,
+   "u_net": -12.05,
    "u_dip": -72.2,
    "u_e5": 5990631,
    "u_ek45": -0.63,
-   "u_b5": 5990641,
+   "u_b5": 5990642,
    "u_ek6": -0.73
   },
   "cb1U97192024ICNT": {
@@ -227,10 +227,10 @@
    "u_badx": 12.4,
    "sure_bas": 1797192000000,
    "u_fren_ok": true,
-   "u_net": -74.41,
-   "u_dip": -112.1,
+   "u_net": -114.32,
+   "u_dip": -114.32,
    "u_e5": 5990641,
-   "u_b5": 5990641,
+   "u_b5": 5990642,
    "u_ek45": -0.25,
    "u_ek6": null
   }
@@ -473,12 +473,12 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797191635719,
+  "t": 1797192541036,
   "satirlar": [
    [
     "poz",
     "Borsadaki pozisyonlar botun kayd\u0131yla ayn\u0131 m\u0131?",
-    "evet (4 bot i\u015flemi)",
+    "evet (5 bot i\u015flemi)",
     "ok"
    ],
    [
@@ -490,7 +490,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "4 i\u015flem, anl\u0131k toplam -302 USDT",
+    "5 i\u015flem, anl\u0131k toplam -285 USDT",
     "bilgi"
    ],
    [
@@ -502,13 +502,13 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 36,500 / hesap 40,206 USDT",
+    "evet: kullan\u0131labilir 35,708 / hesap 40,220 USDT",
     "ok"
    ],
    [
     "risk",
     "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
-    "~1,861 USDT (hesab\u0131n %4.6'i)",
+    "~2,203 USDT (hesab\u0131n %5.5'i)",
     "ok"
    ],
    [
@@ -520,13 +520,13 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 53 dk \u00f6nce",
+    "evet: 8 dk \u00f6nce",
     "ok"
    ],
    [
     "kayma",
     "Son giri\u015flerde fiyat ne kadar kayd\u0131?",
-    "son 5 giri\u015fte ortalama %0.10",
+    "son 5 giri\u015fte ortalama %0.08",
     "ok"
    ],
    [
@@ -1042,11 +1042,11 @@
    "n": "fonlama",
    "t": 1797181258075,
    "tepe": 0.0,
-   "dip": -0.795,
+   "dip": -0.796,
    "kov": 0.18,
    "hs": true,
    "badx": 12.4,
-   "son": 0.1169
+   "son": 0.11586
   }
  ],
  "u_golge_gor": {
