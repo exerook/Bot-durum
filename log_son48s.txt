@@ -1,5 +1,3 @@
-Dec 11 19:01:07 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 19:01:07 [U] tarama: 30 coine bakildi, 32 kurulum (20 coin)
-Dec 11 19:01:13 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 19:01:13 [U] OPENEDEN-USDT LONG: fiyat 0.09192 seviyeye (0.0869219) geldi, 1 dk mum bekleniyor
 Dec 11 19:15:08 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 19:15:08 [U] BCH-USDT SHORT: fiyat 189.4 seviyeye (190.647) geldi, 1 dk mum bekleniyor
 Dec 11 19:15:08 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 19:15:08 [U] BCH-USDT SHORT: tetik geldi ama girilmedi: koruma: gunluk islem limiti (10)
 Dec 11 19:37:09 ubuntu-1gb-fsn1-1 python[553672]: 2026-12-11 19:37:09 [U] OPENEDEN-USDT LONG: tetik geldi ama girilmedi: koruma: gunluk islem limiti (10)
@@ -328,3 +326,5 @@ Dec 13 18:07:18 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piram
 Dec 13 18:07:21 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-13 18:07:21 Bot basladi | DEMO (VST) | bakiye 40178.98 USDT | risk/islem: U %1.5 | piramit acik (B, en fazla 4 birim) | ayni anda en cok acik islem: U 30
 Dec 13 18:08:35 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-13 18:08:35 ntfy bildirimi gitti: Bot kendini kontrol etti: dikkat
 Dec 13 18:49:27 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-13 18:49:27 [U] INIT-USDT LONG: fiyat 0.17487 seviyeye (0.1705) geldi, 1 dk mum bekleniyor
+Dec 13 19:00:35 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-13 19:00:35 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, BTW, XRP, AVAX, RIVER, AAVE, OPENEDEN, BNB, POWER, INIT, STRK, ENA, AT, UNI, DOGE, SUI, DOT, RUNE, TRB, TAO, LINK, ETC, MEW, FIGHTID, ETHFI, ATH, ICNT | makasi genis / demoda yok: HYPE, NEAR, 1000PEPE, EVAA, LTC, ARB, INJ, CFX, DYM, ADA, APT, WLD, LDO
+Dec 13 19:01:06 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-13 19:01:06 [U] tarama: 27 coine bakildi, 17 kurulum (11 coin); 4s trendi zayif (ADX < 20.0): 11
