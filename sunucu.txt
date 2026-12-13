@@ -1,17 +1,17 @@
-Sun Dec 13 10:33:15 AM UTC 2026
- 10:33:15 up 15 days, 12:39,  0 users,  load average: 0.11, 0.11, 0.09
+Sun Dec 13 10:40:05 AM UTC 2026
+ 10:40:05 up 15 days, 12:46,  0 users,  load average: 0.02, 0.05, 0.07
                total        used        free      shared  buff/cache   available
-Mem:             927         343         166           4         443         584
+Mem:             927         366         138           4         447         560
 Swap:           2047          27        2020
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
-ActiveState=active
+ActiveState=deactivating
 ActiveEnterTimestamp=Sun 2026-12-13 10:29:16 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-13T10:33:14+00:00
+heartbeat: 2026-12-13T10:39:58+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: f8cb805 USTA: islem sayisi sinirlari kalkti, tek sinir toplam acil fren %5
+kod: 573f00d USTA: kademeli geri verme (1R ustu %25), erken kesme olcumu, 15dk EMA devam ve sikisma golgede
 oto guncelleme: active
 2026-12-13 07:32:16 guncellendi 9c87d58 USTA: golge kayit (suzgece takilan girislerin sanal sonucu) + karneye kovalama ve BTC 4s ADX | yeniden baslatildi | degisen: bot.py deploy/durum.py tests/test_bot.py usta.py
 2026-12-13 10:19:07 guncellendi 7499c34 USTA: dorduncu giris turu - 4 saatlik trend kirilimi (U_KIRILIM=1) | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/mt5.py sistem.py tests/test_bot.py usta.py
