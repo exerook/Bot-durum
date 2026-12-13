@@ -38,9 +38,9 @@
    "u_lev": 1,
    "sure_bas": 1797091200000,
    "u_fren_ok": true,
-   "u_net": 10.33,
-   "u_b5": 5990403,
-   "u_dip": 0.0
+   "u_net": 4.61,
+   "u_b5": 5990405,
+   "u_dip": -21.38
   },
   "cb1U97098497SUI": {
    "symbol": "SUI-USDT",
@@ -80,9 +80,9 @@
    "u_lev": 10,
    "sure_bas": 1797098400000,
    "u_fren_ok": true,
-   "u_net": -89.42,
-   "u_b5": 5990403,
-   "u_dip": -91.02
+   "u_net": -103.86,
+   "u_b5": 5990405,
+   "u_dip": -105.47
   }
  },
  "last_bar": {
@@ -309,9 +309,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797120023855,
+  "t": 1797121392627,
   "karar": "BEKLE",
-  "sebep": "16 kurulum izleniyor: BNB SHORT 452.831 (Fibonacci), ZEC SHORT 726.58 (seviye), FIGHTID LONG 0.0298387 (seviye), ZEC SHORT 744.377 (seviye); fiyat seviyeye gelip 1 dakikal\u0131k mum d\u00f6n\u00fcnce girer",
+  "sebep": "BNB seviyede d\u00f6nd\u00fc ama girilmedi: ayn\u0131 y\u00f6nde zaten 1 i\u015flem var (coinler birlikte hareket eder; hafta sonu en \u00e7ok 1)",
   "sembol": "BNB-USDT"
  },
  "r_red": {
@@ -323,7 +323,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797120277853,
+  "t": 1797121183552,
   "satirlar": [
    [
     "poz",
@@ -340,7 +340,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "2 i\u015flem, anl\u0131k toplam -32 USDT",
+    "2 i\u015flem, anl\u0131k toplam -97 USDT",
     "bilgi"
    ],
    [
@@ -352,7 +352,7 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 37,803 / hesap 40,114 USDT",
+    "evet: kullan\u0131labilir 37,803 / hesap 40,054 USDT",
     "ok"
    ],
    [
@@ -370,7 +370,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 4 dk \u00f6nce",
+    "evet: 19 dk \u00f6nce",
     "ok"
    ],
    [
@@ -485,7 +485,11 @@
     "anah": "ZEC-USDT|-1|726.58",
     "son_ms": 1797127223855,
     "ls": 1.1478,
-    "oi": -4.882983360521287e-05
+    "oi": -4.882983360521287e-05,
+    "kur_ms": 1797121051491,
+    "uc": 721.65,
+    "bak_dk": 29952027,
+    "neden": "ayn\u0131 y\u00f6nde zaten 1 i\u015flem var (coinler birlikte hareket eder; hafta sonu en \u00e7ok 1)"
    },
    {
     "s": -1,
@@ -662,7 +666,11 @@
     "anah": "BNB-USDT|-1|452.831",
     "son_ms": 1797127223855,
     "ls": 2.3478,
-    "oi": -0.001074547657297753
+    "oi": -0.001074547657297753,
+    "kur_ms": 1797121038531,
+    "uc": 451.26,
+    "bak_dk": 29952027,
+    "neden": "ayn\u0131 y\u00f6nde zaten 1 i\u015flem var (coinler birlikte hareket eder; hafta sonu en \u00e7ok 1)"
    },
    {
     "s": -1,
