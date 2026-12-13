@@ -38,8 +38,8 @@
    "u_lev": 1,
    "sure_bas": 1797091200000,
    "u_fren_ok": true,
-   "u_net": 12.94,
-   "u_b5": 5990490,
+   "u_net": 7.38,
+   "u_b5": 5990491,
    "u_dip": -27.55
   },
   "cb1U97098497SUI": {
@@ -80,8 +80,8 @@
    "u_lev": 10,
    "sure_bas": 1797098400000,
    "u_fren_ok": true,
-   "u_net": -344.68,
-   "u_b5": 5990490,
+   "u_net": -346.28,
+   "u_b5": 5990491,
    "u_dip": -354.31
   }
  },
@@ -470,7 +470,7 @@
     "neden": "ayn\u0131 y\u00f6nde zaten 1 i\u015flem var (coinler birlikte hareket eder; hafta sonu en \u00e7ok 1)",
     "ls": 3.207,
     "oi": -0.01190291270680699,
-    "bak_dk": 29952452
+    "bak_dk": 29952456
    },
    {
     "s": -1,
@@ -635,7 +635,7 @@
     "oi": 0.005488724104825593,
     "kur_ms": 1797147044339,
     "uc": 0.4021,
-    "bak_dk": 29952452,
+    "bak_dk": 29952456,
     "neden": "ayn\u0131 y\u00f6nde zaten 1 i\u015flem var (coinler birlikte hareket eder; hafta sonu en \u00e7ok 1)"
    },
    {
@@ -758,5 +758,27 @@
  "u_gt": [
   "2026-12-12",
   0.486
- ]
+ ],
+ "u_golge": [
+  {
+   "a": "SOL-USDT|-1|58.435",
+   "c": "SOL-USDT",
+   "s": -1,
+   "e": 58.162,
+   "y": 58.93715177584799,
+   "k": 55.938,
+   "tur": "tuzak",
+   "n": "ayn\u0131 y\u00f6n",
+   "t": 1797147242998,
+   "tepe": 0.0,
+   "dip": -0.037,
+   "kov": 0.22,
+   "hs": true,
+   "badx": null
+  }
+ ],
+ "u_golge_gor": {
+  "SOL-USDT|-1|58.435": 1797147242998
+ },
+ "u_golge_bitti": []
 }
