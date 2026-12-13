@@ -38,8 +38,8 @@
    "u_lev": 1,
    "sure_bas": 1797091200000,
    "u_fren_ok": true,
-   "u_net": 2.51,
-   "u_b5": 5990505,
+   "u_net": 35.03,
+   "u_b5": 5990507,
    "u_dip": -169.79
   },
   "cb1U97098497SUI": {
@@ -81,7 +81,7 @@
    "sure_bas": 1797098400000,
    "u_fren_ok": true,
    "u_net": -317.38,
-   "u_b5": 5990505,
+   "u_b5": 5990507,
    "u_dip": -370.36
   }
  },
@@ -323,7 +323,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797150991784,
+  "t": 1797151898365,
   "satirlar": [
    [
     "poz",
@@ -340,7 +340,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "2 i\u015flem, anl\u0131k toplam -315 USDT",
+    "2 i\u015flem, anl\u0131k toplam -255 USDT",
     "bilgi"
    ],
    [
@@ -352,7 +352,7 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 37,803 / hesap 39,830 USDT",
+    "evet: kullan\u0131labilir 37,803 / hesap 39,893 USDT",
     "ok"
    ],
    [
@@ -370,7 +370,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 36 dk \u00f6nce",
+    "evet: 51 dk \u00f6nce",
     "ok"
    ],
    [
@@ -502,7 +502,7 @@
     "neden": "ayn\u0131 y\u00f6nde zaten 1 i\u015flem var (coinler birlikte hareket eder; hafta sonu en \u00e7ok 1)",
     "ls": 1.2242,
     "oi": 0.005265393570965671,
-    "bak_dk": 29952525
+    "bak_dk": 29952535
    },
    {
     "s": -1,
@@ -798,25 +798,9 @@
    "tur": "tuzak",
    "n": "ayn\u0131 y\u00f6n",
    "t": 1797147242998,
-   "tepe": 0.369,
+   "tepe": 0.392,
    "dip": -0.141,
    "kov": 0.22,
-   "hs": true,
-   "badx": null
-  },
-  {
-   "a": "ZEC-USDT|-1|744.377",
-   "c": "ZEC-USDT",
-   "s": -1,
-   "e": 734.74,
-   "y": 751.1548226894474,
-   "k": 707.835,
-   "tur": "seviye",
-   "n": "ayn\u0131 y\u00f6n",
-   "t": 1797147665007,
-   "tepe": 0.643,
-   "dip": 0.0,
-   "kov": 0.36,
    "hs": true,
    "badx": null
   }
@@ -837,6 +821,19 @@
    0.453,
    -0.204,
    0.15,
+   true,
+   null
+  ],
+  [
+   1797147665007,
+   "ZEC-USDT",
+   "SHORT",
+   "seviye",
+   "ayn\u0131 y\u00f6n",
+   0.34,
+   0.698,
+   0.0,
+   0.36,
    true,
    null
   ]
