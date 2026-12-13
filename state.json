@@ -38,8 +38,8 @@
    "u_lev": 10,
    "sure_bas": 1797098400000,
    "u_fren_ok": true,
-   "u_net": -221.06,
-   "u_b5": 5990634,
+   "u_net": -219.45,
+   "u_b5": 5990636,
    "u_dip": -370.36,
    "u_ek6": -0.73,
    "u_ek45": null
@@ -85,9 +85,9 @@
    "u_badx": 14.2,
    "sure_bas": 1797156000000,
    "u_fren_ok": true,
-   "u_net": -49.73,
+   "u_net": -53.44,
    "u_dip": -123.69,
-   "u_b5": 5990634,
+   "u_b5": 5990636,
    "u_ek6": 0.01,
    "u_e5": 5990532,
    "u_ek45": null
@@ -133,61 +133,12 @@
    "u_badx": 13.3,
    "sure_bas": 1797170400000,
    "u_fren_ok": true,
-   "u_net": -16.23,
+   "u_net": -19.2,
    "u_dip": -76.26,
    "u_e5": 5990576,
    "u_ek45": -0.29,
-   "u_b5": 5990634,
+   "u_b5": 5990636,
    "u_ek6": -0.37
-  },
-  "cb1U97189190INIT": {
-   "symbol": "INIT-USDT",
-   "side": "LONG",
-   "strat": "U",
-   "entry": 0.18771,
-   "stop": 0.16268,
-   "stop0": 0.16268,
-   "target": null,
-   "dist": 0.025029999999999997,
-   "qty": 14141.72,
-   "risk_usdt": 353.96725159999994,
-   "risk_pct": 0.8801886290433338,
-   "opened_ms": 1797189190875,
-   "be": false,
-   "best": 0.19715,
-   "trail_bar": 499219,
-   "stop_id": "2132192147473522688",
-   "tp_id": "",
-   "reasons": [
-    "U: destek / diren\u00e7 0.1705",
-    "guc 2"
-   ],
-   "unit_qty": 14141.72,
-   "units": [
-    [
-     0.18771,
-     14141.72
-    ]
-   ],
-   "u_yapi": 0.1668262930706106,
-   "u_karsi": 0.23591,
-   "u_a4": 0.014694827717557646,
-   "u_tur": "seviye",
-   "u_R": 297.98607821868467,
-   "u_tepe": 129.08,
-   "u_lev": 4,
-   "u_adx": 30.2,
-   "u_kov": 1.14,
-   "u_badx": 12.4,
-   "sure_bas": 1797188400000,
-   "u_fren_ok": true,
-   "u_net": 84.98,
-   "u_dip": -15.52,
-   "u_e5": 5990630,
-   "u_ek45": 0.01,
-   "u_b5": 5990633,
-   "u_ek6": null,
-   "kendi_kapatti": 0.19391
   },
   "cb1U97189332LINK": {
    "symbol": "LINK-USDT",
@@ -230,10 +181,10 @@
    "sure_bas": 1797188400000,
    "u_fren_ok": true,
    "u_net": -60.47,
-   "u_dip": -69.27,
+   "u_dip": -72.2,
    "u_e5": 5990631,
    "u_ek45": -0.63,
-   "u_b5": 5990634,
+   "u_b5": 5990636,
    "u_ek6": -0.73
   }
  },
@@ -249,7 +200,7 @@
  },
  "day": "2026-12-13",
  "trades_today": 6,
- "pct_today": 0.764,
+ "pct_today": 0.982,
  "last_scan": "2026-12-13T19:00:25+00:00",
  "r3": {
   "w": 0.4,
@@ -475,12 +426,12 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797189831452,
+  "t": 1797190734634,
   "satirlar": [
    [
     "poz",
     "Borsadaki pozisyonlar botun kayd\u0131yla ayn\u0131 m\u0131?",
-    "evet (5 bot i\u015flemi)",
+    "evet (4 bot i\u015flemi)",
     "ok"
    ],
    [
@@ -492,7 +443,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "5 i\u015flem, anl\u0131k toplam -187 USDT",
+    "4 i\u015flem, anl\u0131k toplam -277 USDT",
     "bilgi"
    ],
    [
@@ -504,25 +455,25 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 35,756 / hesap 40,241 USDT",
+    "evet: kullan\u0131labilir 36,500 / hesap 40,233 USDT",
     "ok"
    ],
    [
     "risk",
     "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
-    "~2,215 USDT (hesab\u0131n %5.5'i)",
+    "~1,861 USDT (hesab\u0131n %4.6'i)",
     "ok"
    ],
    [
     "gun",
     "Bug\u00fcnk\u00fc zarar s\u0131n\u0131r\u0131na ne kadar var?",
-    "bug\u00fcn %+0.76, s\u0131n\u0131r -%4.5",
+    "bug\u00fcn %+0.98, s\u0131n\u0131r -%4.5",
     "ok"
    ],
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 23 dk \u00f6nce",
+    "evet: 38 dk \u00f6nce",
     "ok"
    ],
    [
@@ -1011,14 +962,29 @@
    13.3,
    null,
    -0.21
+  ],
+  [
+   1797190217170,
+   "seviye",
+   0.29,
+   87.68,
+   "INIT-USDT",
+   30.2,
+   11.13,
+   129.08,
+   -15.52,
+   1.14,
+   12.4,
+   null,
+   0.01
   ]
  ],
  "u_kapali": [],
- "u_kum": 121.74,
- "u_kum_tepe": 121.74,
+ "u_kum": 209.42,
+ "u_kum_tepe": 209.42,
  "u_gt": [
   "2026-12-13",
-  0.764
+  0.982
  ],
  "u_golge": [
   {
@@ -1036,7 +1002,7 @@
    "kov": 0.18,
    "hs": true,
    "badx": 12.4,
-   "son": 0.11763
+   "son": 0.11745
   }
  ],
  "u_golge_gor": {
@@ -1241,7 +1207,7 @@
   ]
  ],
  "u_btc_adx": 12.4,
- "u_y15": 1996877,
+ "u_y15": 1996878,
  "u_yon": {
   "SOL-USDT": [
    -1,
