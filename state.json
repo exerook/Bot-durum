@@ -38,8 +38,8 @@
    "u_lev": 1,
    "sure_bas": 1797091200000,
    "u_fren_ok": true,
-   "u_net": 16.02,
-   "u_b5": 5990559,
+   "u_net": 15.69,
+   "u_b5": 5990561,
    "u_dip": -169.79,
    "u_ek6": null,
    "u_ek45": null
@@ -82,8 +82,8 @@
    "u_lev": 10,
    "sure_bas": 1797098400000,
    "u_fren_ok": true,
-   "u_net": -192.16,
-   "u_b5": 5990559,
+   "u_net": -206.61,
+   "u_b5": 5990561,
    "u_dip": -370.36,
    "u_ek6": -0.73,
    "u_ek45": null
@@ -129,9 +129,9 @@
    "u_badx": 14.2,
    "sure_bas": 1797156000000,
    "u_fren_ok": true,
-   "u_net": 32.1,
+   "u_net": 32.66,
    "u_dip": -37.25,
-   "u_b5": 5990559,
+   "u_b5": 5990561,
    "u_ek6": 0.01,
    "u_e5": 5990532,
    "u_ek45": null
@@ -170,18 +170,18 @@
    "u_a4": 0.0006604360862500527,
    "u_tur": "seviye",
    "u_R": 258.34585344867986,
-   "u_tepe": 6.15,
+   "u_tepe": 12.14,
    "u_lev": 10,
    "u_adx": 28.5,
    "u_kov": 0.33,
    "u_badx": 13.3,
    "sure_bas": 1797163200000,
    "u_fren_ok": true,
-   "u_net": 6.15,
+   "u_net": -35.77,
    "u_dip": -185.52,
    "u_e5": 5990549,
    "u_ek45": -0.21,
-   "u_b5": 5990559,
+   "u_b5": 5990561,
    "u_ek6": null
   }
  },
@@ -423,7 +423,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797167244857,
+  "t": 1797168147529,
   "satirlar": [
    [
     "poz",
@@ -440,7 +440,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "4 i\u015flem, anl\u0131k toplam -110 USDT",
+    "4 i\u015flem, anl\u0131k toplam -79 USDT",
     "bilgi"
    ],
    [
@@ -452,7 +452,7 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 35,292 / hesap 40,126 USDT",
+    "evet: kullan\u0131labilir 35,292 / hesap 40,153 USDT",
     "ok"
    ],
    [
@@ -470,7 +470,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 7 dk \u00f6nce",
+    "evet: 22 dk \u00f6nce",
     "ok"
    ],
    [
@@ -653,7 +653,7 @@
     "kur_ms": 1797165405612,
     "ls": 2.3852,
     "oi": 0.01476134488123515,
-    "bak_dk": 29952797,
+    "bak_dk": 29952807,
     "neden": "a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.0)"
    },
    {
@@ -953,7 +953,7 @@
    "n": "fren dolu",
    "t": 1797167112659,
    "tepe": 0.082,
-   "dip": -0.002,
+   "dip": -0.112,
    "kov": 0.33,
    "hs": true,
    "badx": 13.3
