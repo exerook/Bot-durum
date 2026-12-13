@@ -1,7 +1,7 @@
-Sun Dec 13 11:32:15 AM UTC 2026
- 11:32:15 up 15 days, 13:38,  0 users,  load average: 0.11, 0.10, 0.09
+Sun Dec 13 11:42:18 AM UTC 2026
+ 11:42:18 up 15 days, 13:48,  0 users,  load average: 0.17, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         384         138           4         437         542
+Mem:             927         375         139           4         437         551
 Swap:           2047          27        2020
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
@@ -9,7 +9,7 @@ ActiveState=active
 ActiveEnterTimestamp=Sun 2026-12-13 10:40:07 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-13T11:32:15+00:00
+heartbeat: 2026-12-13T11:42:11+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: 573f00d USTA: kademeli geri verme (1R ustu %25), erken kesme olcumu, 15dk EMA devam ve sikisma golgede
 oto guncelleme: active

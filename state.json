@@ -38,8 +38,8 @@
    "u_lev": 1,
    "sure_bas": 1797091200000,
    "u_fren_ok": true,
-   "u_net": -19.86,
-   "u_b5": 5990538,
+   "u_net": -3.56,
+   "u_b5": 5990540,
    "u_dip": -169.79,
    "u_ek6": null,
    "u_ek45": null
@@ -82,8 +82,8 @@
    "u_lev": 10,
    "sure_bas": 1797098400000,
    "u_fren_ok": true,
-   "u_net": -261.19,
-   "u_b5": 5990538,
+   "u_net": -245.14,
+   "u_b5": 5990540,
    "u_dip": -370.36,
    "u_ek6": -0.73,
    "u_ek45": null
@@ -102,7 +102,7 @@
    "risk_pct": 0.8825388382880853,
    "opened_ms": 1797157201992,
    "be": false,
-   "best": 719.35,
+   "best": 718.08,
    "trail_bar": 499210,
    "stop_id": "2132057982686027776",
    "tp_id": "",
@@ -122,16 +122,16 @@
    "u_a4": 26.516008088764398,
    "u_tur": "seviye",
    "u_R": 303.09802355062834,
-   "u_tepe": 37.83,
+   "u_tepe": 49.18,
    "u_lev": 10,
    "u_adx": 24.4,
    "u_kov": 0.71,
    "u_badx": 14.2,
    "sure_bas": 1797156000000,
    "u_fren_ok": true,
-   "u_net": 32.32,
+   "u_net": 28.16,
    "u_dip": -37.25,
-   "u_b5": 5990538,
+   "u_b5": 5990540,
    "u_ek6": 0.01,
    "u_e5": 5990532,
    "u_ek45": null
@@ -150,7 +150,7 @@
    "risk_pct": 0.8813205867676372,
    "opened_ms": 1797161467680,
    "be": false,
-   "best": 0.09667,
+   "best": 0.10067,
    "trail_bar": 499211,
    "stop_id": "2132075868402049024",
    "tp_id": "",
@@ -170,18 +170,19 @@
    "u_a4": 0.01871494946180117,
    "u_tur": "fib",
    "u_R": 295.89759824220323,
-   "u_tepe": 13.82,
+   "u_tepe": 119.06,
    "u_lev": 4,
    "u_adx": 37.2,
    "u_kov": 0.33,
    "u_badx": 14.2,
    "sure_bas": 1797159600000,
    "u_fren_ok": true,
-   "u_net": -7.63,
-   "u_dip": -18.35,
+   "u_net": 107.84,
+   "u_dip": -42.29,
    "u_e5": 5990538,
    "u_ek45": 0.05,
-   "u_b5": 5990538
+   "u_b5": 5990540,
+   "u_ek6": null
   }
  },
  "last_bar": {
@@ -422,12 +423,12 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797160925301,
+  "t": 1797161825573,
   "satirlar": [
    [
     "poz",
     "Borsadaki pozisyonlar botun kayd\u0131yla ayn\u0131 m\u0131?",
-    "evet (3 bot i\u015flemi)",
+    "evet (4 bot i\u015flemi)",
     "ok"
    ],
    [
@@ -439,7 +440,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "3 i\u015flem, anl\u0131k toplam -217 USDT",
+    "4 i\u015flem, anl\u0131k toplam -114 USDT",
     "bilgi"
    ],
    [
@@ -451,13 +452,13 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 36,985 / hesap 39,924 USDT",
+    "evet: kullan\u0131labilir 36,386 / hesap 40,043 USDT",
     "ok"
    ],
    [
     "risk",
     "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
-    "~1,472 USDT (hesab\u0131n %3.7'i)",
+    "~1,824 USDT (hesab\u0131n %4.6'i)",
     "ok"
    ],
    [
@@ -469,13 +470,13 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 21 dk \u00f6nce",
+    "evet: 36 dk \u00f6nce",
     "ok"
    ],
    [
     "kayma",
     "Son giri\u015flerde fiyat ne kadar kayd\u0131?",
-    "son 5 giri\u015fte ortalama %0.62",
+    "son 5 giri\u015fte ortalama %0.61",
     "uyari"
    ],
    [
@@ -839,22 +840,6 @@
  ],
  "u_golge": [
   {
-   "a": "LINK-USDT|E15|124802",
-   "c": "LINK-USDT",
-   "s": -1,
-   "e": 7.245,
-   "y": 7.2846783923803216,
-   "k": 6.766076107750292,
-   "tur": "e15",
-   "n": "yeni: 15dk EMA devam",
-   "t": 1797159670504,
-   "tepe": 0.454,
-   "dip": -0.227,
-   "kov": 0.01,
-   "hs": true,
-   "badx": 14.2
-  },
-  {
    "a": "SEI-USDT|E15|124802",
    "c": "SEI-USDT",
    "s": -1,
@@ -929,6 +914,19 @@
    0.737,
    -0.436,
    0.21,
+   true,
+   14.2
+  ],
+  [
+   1797159670504,
+   "LINK-USDT",
+   "SHORT",
+   "e15",
+   "yeni: 15dk EMA devam",
+   0.16,
+   0.857,
+   -0.227,
+   0.01,
    true,
    14.2
   ]
