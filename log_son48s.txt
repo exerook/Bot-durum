@@ -287,3 +287,6 @@ Dec 13 11:20:53 ubuntu-1gb-fsn1-1 python[617847]: 2026-12-13 11:20:53 [U] OPENED
 Dec 13 11:25:19 ubuntu-1gb-fsn1-1 python[617847]: 2026-12-13 11:25:19 [U] OPENEDEN-USDT LONG: tetik geldi ama girilmedi: BTC son 4 saatte ters yönde (%-1.63)
 Dec 13 11:31:14 ubuntu-1gb-fsn1-1 python[617847]: 2026-12-13 11:31:14 ntfy bildirimi gitti: Bot işlem açtı: OPENEDEN LONG
 Dec 13 11:31:14 ubuntu-1gb-fsn1-1 python[617847]: 2026-12-13 11:31:14 ACILDI [U] OPENEDEN-USDT LONG | giris 0.09584 stop 0.08174 hedef yok, stop iz surer | 24951 adet, 4x, risk 351.81 USDT (%0.88)
+Dec 13 11:43:14 ubuntu-1gb-fsn1-1 python[617847]: 2026-12-13 11:43:14 [U] OPENEDEN-USDT LONG kapatildi: hareket yavaşladı: zirve 119, şimdi 95 USDT (%20 geri verince çıkar)
+Dec 13 11:43:14 ubuntu-1gb-fsn1-1 python[617847]: 2026-12-13 11:43:14 ntfy bildirimi gitti: Bot kapattı: OPENEDEN LONG +95 USDT
+Dec 13 11:43:22 ubuntu-1gb-fsn1-1 python[617847]: 2026-12-13 11:43:22 KAPANDI [U] OPENEDEN-USDT LONG | yaklasik +0.28R (+97.56 USDT) | bugun %+0.24
