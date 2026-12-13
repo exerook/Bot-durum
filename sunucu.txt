@@ -1,7 +1,7 @@
-Sun Dec 13 03:02:11 AM UTC 2026
- 03:02:11 up 15 days,  5:08,  0 users,  load average: 0.25, 0.16, 0.10
+Sun Dec 13 03:07:14 AM UTC 2026
+ 03:07:14 up 15 days,  5:13,  0 users,  load average: 0.09, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         396         132           4         430         530
+Mem:             927         379         133           4         438         547
 Swap:           2047          36        2011
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
@@ -9,7 +9,7 @@ ActiveState=active
 ActiveEnterTimestamp=Sat 2026-12-12 19:30:15 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-13T03:02:09+00:00
+heartbeat: 2026-12-13T03:07:14+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: 2f00e1b Gerçek hesap hazırlığı: USTA ayarları, yapı en az %0,8, en küçük emrin 1,5 katı, 3x kaldıraç
 oto guncelleme: active
