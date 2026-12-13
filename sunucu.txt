@@ -1,7 +1,7 @@
-Sun Dec 13 10:08:15 AM UTC 2026
- 10:08:15 up 15 days, 12:14,  0 users,  load average: 0.25, 0.16, 0.11
+Sun Dec 13 10:19:05 AM UTC 2026
+ 10:19:05 up 15 days, 12:25,  0 users,  load average: 0.05, 0.12, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         385         132           4         434         541
+Mem:             927         410         105           4         436         516
 Swap:           2047          27        2020
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Sun 2026-12-13 07:32:16 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-13T10:08:14+00:00
+heartbeat: 2026-12-13T10:19:00+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 9c87d58 USTA: golge kayit (suzgece takilan girislerin sanal sonucu) + karneye kovalama ve BTC 4s ADX
+kod: 7499c34 USTA: dorduncu giris turu - 4 saatlik trend kirilimi (U_KIRILIM=1)
 oto guncelleme: active
 2026-12-12 19:30:15 guncellendi 2f00e1b Gerçek hesap hazırlığı: USTA ayarları, yapı en az %0,8, en küçük emrin 1,5 katı, 3x kaldıraç | yeniden baslatildi | degisen: bot.py deploy/bgercek.service deploy/gercek_kur.sh sistem.py tests/test_bot.py
 2026-12-13 04:24:17 guncellendi 9a3660b Not: panel Geçmiş başlangıcı | yeniden baslatildi | degisen: ayarlar.env deploy/mt5.py tests/test_borsa_gecmisi.py
