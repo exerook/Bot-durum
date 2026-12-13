@@ -38,8 +38,8 @@
    "u_lev": 1,
    "sure_bas": 1797091200000,
    "u_fren_ok": true,
-   "u_net": 28.97,
-   "u_b5": 5990426,
+   "u_net": 24.36,
+   "u_b5": 5990428,
    "u_dip": -27.55
   },
   "cb1U97098497SUI": {
@@ -80,9 +80,9 @@
    "u_lev": 10,
    "sure_bas": 1797098400000,
    "u_fren_ok": true,
-   "u_net": -123.13,
-   "u_b5": 5990426,
-   "u_dip": -126.34
+   "u_net": -140.79,
+   "u_b5": 5990428,
+   "u_dip": -142.39
   }
  },
  "last_bar": {
@@ -309,9 +309,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797127220473,
+  "t": 1797128044972,
   "karar": "BEKLE",
-  "sebep": "16 kurulum izleniyor: FIGHTID LONG 0.0298387 (seviye), UNI SHORT 3.90961 (Fibonacci), SEI SHORT 0.0299767 (seviye), ZEC SHORT 744.377 (seviye); fiyat seviyeye gelip 1 dakikal\u0131k mum d\u00f6n\u00fcnce girer",
+  "sebep": "UNI seviyede d\u00f6nd\u00fc ama girilmedi: ayn\u0131 y\u00f6nde zaten 1 i\u015flem var (coinler birlikte hareket eder; hafta sonu en \u00e7ok 1)",
   "sembol": "FIGHTID-USDT"
  },
  "r_red": {
@@ -515,7 +515,11 @@
     "anah": "UNI-USDT|-1|3.90961",
     "son_ms": 1797134420473,
     "ls": 1.1983,
-    "oi": -0.00772937239965088
+    "oi": -0.00772937239965088,
+    "kur_ms": 1797127916023,
+    "uc": 3.908,
+    "bak_dk": 29952139,
+    "neden": "ayn\u0131 y\u00f6nde zaten 1 i\u015flem var (coinler birlikte hareket eder; hafta sonu en \u00e7ok 1)"
    },
    {
     "s": -1,
