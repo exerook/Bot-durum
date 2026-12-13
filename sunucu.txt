@@ -1,17 +1,17 @@
-Sun Dec 13 06:07:15 PM UTC 2026
- 18:07:15 up 15 days, 20:13,  0 users,  load average: 0.16, 0.16, 0.11
+Sun Dec 13 06:07:18 PM UTC 2026
+ 18:07:18 up 15 days, 20:13,  0 users,  load average: 0.31, 0.19, 0.12
                total        used        free      shared  buff/cache   available
-Mem:             927         387         143           4         422         539
+Mem:             927         382         172           4         397         544
 Swap:           2047          27        2020
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
-ActiveState=active
+ActiveState=deactivating
 ActiveEnterTimestamp=Sun 2026-12-13 15:33:53 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
 heartbeat: 2026-12-13T18:07:15+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: cdfc71a USTA: 15 dk EMA20 devam gercek giris (U_E15=1)
+kod: 6d94c87 Golge kaydi: giris / cikis fiyati, raporda acik ve biten golgeler
 oto guncelleme: active
 2026-12-13 12:35:16 guncellendi 4572c1f Panel gecmis teshis loglari (bir kez) | yeniden baslatildi | degisen: deploy/mt5.py
 2026-12-13 12:45:56 guncellendi d994d76 Panel gecmis: giris botun kaydindan, cikis gerceklesen kardan (BingX karti ile ayni) | yeniden baslatildi | degisen: deploy/mt5.py tests/test_borsa_gecmisi.py
