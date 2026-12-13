@@ -38,8 +38,8 @@
    "u_lev": 10,
    "sure_bas": 1797098400000,
    "u_fren_ok": true,
-   "u_net": -222.66,
-   "u_b5": 5990582,
+   "u_net": -224.27,
+   "u_b5": 5990584,
    "u_dip": -370.36,
    "u_ek6": -0.73,
    "u_ek45": null
@@ -85,9 +85,9 @@
    "u_badx": 14.2,
    "sure_bas": 1797156000000,
    "u_fren_ok": true,
-   "u_net": -76.48,
+   "u_net": -59.51,
    "u_dip": -123.69,
-   "u_b5": 5990582,
+   "u_b5": 5990584,
    "u_ek6": 0.01,
    "u_e5": 5990532,
    "u_ek45": null
@@ -133,11 +133,11 @@
    "u_badx": 13.3,
    "sure_bas": 1797163200000,
    "u_fren_ok": true,
-   "u_net": -5.83,
+   "u_net": -23.8,
    "u_dip": -185.52,
    "u_e5": 5990549,
    "u_ek45": -0.21,
-   "u_b5": 5990582,
+   "u_b5": 5990584,
    "u_ek6": null
   },
   "cb1U97172804BNB": {
@@ -181,11 +181,11 @@
    "u_badx": 13.3,
    "sure_bas": 1797170400000,
    "u_fren_ok": true,
-   "u_net": -69.77,
+   "u_net": -58.95,
    "u_dip": -76.26,
    "u_e5": 5990576,
    "u_ek45": -0.29,
-   "u_b5": 5990582,
+   "u_b5": 5990584,
    "u_ek6": -0.37
   }
  },
@@ -427,7 +427,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797174473864,
+  "t": 1797175378127,
   "satirlar": [
    [
     "poz",
@@ -444,7 +444,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "4 i\u015flem, anl\u0131k toplam -280 USDT",
+    "4 i\u015flem, anl\u0131k toplam -258 USDT",
     "bilgi"
    ],
    [
@@ -456,7 +456,7 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 35,618 / hesap 40,068 USDT",
+    "evet: kullan\u0131labilir 35,618 / hesap 40,099 USDT",
     "ok"
    ],
    [
@@ -474,7 +474,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 7 dk \u00f6nce",
+    "evet: 22 dk \u00f6nce",
     "ok"
    ],
    [
@@ -724,7 +724,7 @@
     "neden": "a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.0)",
     "ls": 1.0446,
     "oi": 0.0011141597419666027,
-    "bak_dk": 29952912
+    "bak_dk": 29952922
    },
    {
     "s": -1,
@@ -976,6 +976,38 @@
    "kov": 0.33,
    "hs": true,
    "badx": 13.3
+  },
+  {
+   "a": "ONDO-USDT|E15|124803",
+   "c": "ONDO-USDT",
+   "s": -1,
+   "e": 0.2139,
+   "y": 0.21486310787316867,
+   "k": 0.19889739630537945,
+   "tur": "e15",
+   "n": "yeni: 15dk EMA devam",
+   "t": 1797174930405,
+   "tepe": 0.208,
+   "dip": -0.415,
+   "kov": 0.14,
+   "hs": true,
+   "badx": 13.3
+  },
+  {
+   "a": "BTW-USDT|E15|124803",
+   "c": "BTW-USDT",
+   "s": 1,
+   "e": 4.3017,
+   "y": 4.165704951994867,
+   "k": 5.825277306450091,
+   "tur": "e15",
+   "n": "yeni: 15dk EMA devam",
+   "t": 1797174930405,
+   "tepe": 0.178,
+   "dip": -0.165,
+   "kov": 0.01,
+   "hs": true,
+   "badx": 13.3
   }
  ],
  "u_golge_gor": {
@@ -990,7 +1022,9 @@
   "OPENEDEN-USDT|E15|124803": 1797165943254,
   "BNB-USDT|-1|452.831": 1797167112659,
   "JTO-USDT|-1|0.15835": 1797169146229,
-  "UNI-USDT|E15|124803": 1797171344853
+  "UNI-USDT|E15|124803": 1797171344853,
+  "ONDO-USDT|E15|124803": 1797174930405,
+  "BTW-USDT|E15|124803": 1797174930405
  },
  "u_golge_bitti": [
   [
@@ -1138,7 +1172,7 @@
   ]
  ],
  "u_btc_adx": 13.3,
- "u_y15": 1996860,
+ "u_y15": 1996861,
  "u_yon": {
   "SOL-USDT": [
    -1,
