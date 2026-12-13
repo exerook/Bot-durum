@@ -38,8 +38,8 @@
    "u_lev": 1,
    "sure_bas": 1797091200000,
    "u_fren_ok": true,
-   "u_net": 58.99,
-   "u_b5": 5990456,
+   "u_net": 53.23,
+   "u_b5": 5990458,
    "u_dip": -27.55
   },
   "cb1U97098497SUI": {
@@ -80,9 +80,9 @@
    "u_lev": 10,
    "sure_bas": 1797098400000,
    "u_fren_ok": true,
-   "u_net": -224.27,
-   "u_b5": 5990456,
-   "u_dip": -224.27
+   "u_net": -225.88,
+   "u_b5": 5990458,
+   "u_dip": -243.53
   }
  },
  "last_bar": {
@@ -309,9 +309,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797135552437,
+  "t": 1797137522136,
   "karar": "BEKLE",
-  "sebep": "ZEC seviyede d\u00f6nd\u00fc ama girilmedi: ayn\u0131 y\u00f6nde zaten 1 i\u015flem var (coinler birlikte hareket eder; hafta sonu en \u00e7ok 1)",
+  "sebep": "UNI seviyede d\u00f6nd\u00fc ama girilmedi: ayn\u0131 y\u00f6nde zaten 1 i\u015flem var (coinler birlikte hareket eder; hafta sonu en \u00e7ok 1)",
   "sembol": "ZEC-USDT"
  },
  "r_red": {
@@ -323,7 +323,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797136535197,
+  "t": 1797137436417,
   "satirlar": [
    [
     "poz",
@@ -340,7 +340,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "2 i\u015flem, anl\u0131k toplam -143 USDT",
+    "2 i\u015flem, anl\u0131k toplam -159 USDT",
     "bilgi"
    ],
    [
@@ -352,7 +352,7 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 37,803 / hesap 40,002 USDT",
+    "evet: kullan\u0131labilir 37,803 / hesap 39,985 USDT",
     "ok"
    ],
    [
@@ -370,7 +370,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 35 dk \u00f6nce",
+    "evet: 50 dk \u00f6nce",
     "ok"
    ],
    [
@@ -500,8 +500,8 @@
     "ls": 1.1863,
     "oi": -0.006936512990933896,
     "kur_ms": 1797134421514,
-    "uc": 722.34,
-    "bak_dk": 29952284,
+    "uc": 723.15,
+    "bak_dk": 29952294,
     "neden": "ayn\u0131 y\u00f6nde zaten 1 i\u015flem var (coinler birlikte hareket eder; hafta sonu en \u00e7ok 1)"
    },
    {
@@ -534,7 +534,11 @@
     "anah": "UNI-USDT|-1|4.012",
     "son_ms": 1797141621514,
     "ls": 1.1825,
-    "oi": 0.00360939979319852
+    "oi": 0.00360939979319852,
+    "kur_ms": 1797137258516,
+    "uc": 3.986,
+    "bak_dk": 29952294,
+    "neden": "ayn\u0131 y\u00f6nde zaten 1 i\u015flem var (coinler birlikte hareket eder; hafta sonu en \u00e7ok 1)"
    }
   ],
   "LINK-USDT": [
