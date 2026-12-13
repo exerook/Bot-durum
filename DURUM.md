@@ -1,11 +1,11 @@
-# Bot durumu — 2026-12-13 14:41 UTC
+# Bot durumu — 2026-12-13 14:51 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 40,117.54 USDT · kullanılabilir 35,618.03 USDT
-Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 40,117.54 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
-Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 57,629.58 USDT · sıfırlamadan (09.12 14:57 UTC, 56,730.36 USDT) beri +899.22 USDT
-Elle işlemlerin payı (bakiye - bot kasası): -17,512.04 USDT
-Botun işlemleri (net): OPENEDEN 12-09T15:00 -253; IOTX 12-10T06:00 +58; OPENEDEN 12-10T08:00 -382; OPENEDEN 12-10T09:00 +70; OPENEDEN 12-10T10:00 +56; BTW 12-11T00:33 +971; OPENEDEN 12-11T04:02 +290; BTC 12-11T00:02 +204; POWER 12-11T01:03 -141; BCH 12-11T07:01 +177; 1INCH 12-11T07:01 -7; SHELL 12-11T10:06 -250; SUI 12-11T10:17 +15; BTC 12-11T08:16 +76; ETH 12-11T14:08 +95; LINK 12-12T00:05 -109; DOGE 12-12T01:04 -67; LINK 12-12T00:12 +164; FIGHTID 12-12T14:50 +83; OPENEDEN 12-13T11:31 +97; BTW 12-12T16:56 +2
+Bakiye (özsermaye): 40,198.93 USDT · kullanılabilir 35,618.03 USDT
+Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 40,198.93 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
+Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 57,829.97 USDT · sıfırlamadan (09.12 14:57 UTC, 56,730.36 USDT) beri +1,099.61 USDT
+Elle işlemlerin payı (bakiye - bot kasası): -17,631.04 USDT
+Botun işlemleri (net): OPENEDEN 12-09T15:00 -253; IOTX 12-10T06:00 +58; OPENEDEN 12-10T08:00 -382; OPENEDEN 12-10T09:00 +70; OPENEDEN 12-10T10:00 +56; BTW 12-11T00:33 +971; OPENEDEN 12-11T04:02 +290; BTC 12-11T00:02 +204; POWER 12-11T01:03 -141; BCH 12-11T07:01 +177; 1INCH 12-11T07:01 -7; SHELL 12-11T10:06 -250; SUI 12-11T10:17 +15; BTC 12-11T08:16 +76; ETH 12-11T14:08 +95; LINK 12-12T00:05 -109; DOGE 12-12T01:04 -67; LINK 12-12T00:12 +164; FIGHTID 12-12T14:50 +83; OPENEDEN 12-13T11:31 +97; BTW 12-12T16:56 +123
 Çalışan sistem: U (long+short) · en çok 5 işlem · tek işlem en çok kasanın %18'i
 USTA: 30 coin (demo makası dar) · günlük + 4s yön aynı, fiyat destek / direnç / Fibonacci seviyesine gelip 1 dk mum hacimle dönünce girer · yapı bozulursa kayıp kasanın %1.5'i · acil fren %5 · kâr zirveden geri verince çıkar · en çok 30 işlem, aynı yönde 30
 USTA evren (30): BTC, ETH, SOL, ZEC, HYPE, BTW, XRP, AVAX, RIVER, AAVE, SUI, POWER, ENA, STRK, AT, BNB, DOGE, ETC, TAO, LINK, JTO, RUNE, OPENEDEN, TRB, MEW, UNI, NOT, ONDO, FIGHTID, ZRO
@@ -13,10 +13,10 @@ USTA kurulumlar: SOL SHORT 58.435 (seviye); SOL SHORT 60.012 (fib); POWER LONG 0
 USTA karne: 15 işlem · 11 kazanan · +1,608.80 USDT · seviye 6 işlem +1.07R · fib 9 işlem +1.54R
 USTA erken kesme ölçümü (2 işlem): 6 dk kuralı 0 işlemde tetiklenirdi, fark +0.00R · 45 dk kuralı 1 işlemde, fark -0.28R (artı = kural daha iyi)
 USTA gölge (süzgece takılan girişler, sanal): 11 bitti +3.09R · yeni: 15dk EMA devam 6 giriş +1.89R · aynı yön 4 giriş +1.04R · fren dolu 1 giriş +0.16R · izleniyor 1
-Bot işlemi (U): SUI-USDT SHORT giriş 0.57 · acil fren 0.5977 · yapı 0.593103 · şimdi kapatsa -211 USDT · zirve +0
-Bot işlemi (U): ZEC-USDT SHORT giriş 724.75 · acil fren 756.08 · yapı 751.006 · şimdi kapatsa -92 USDT · zirve +62
-Bot işlemi (U): SEI-USDT SHORT giriş 0.02974 · acil fren 0.03095 · yapı 0.0301418 · şimdi kapatsa -6 USDT · zirve +18
-Bot işlemi (U): BNB-USDT SHORT giriş 450.22 · acil fren 468.23 · yapı 454.67 · şimdi kapatsa -43 USDT · zirve +0
+Bot işlemi (U): SUI-USDT SHORT giriş 0.57 · acil fren 0.5977 · yapı 0.593103 · şimdi kapatsa -200 USDT · zirve +0
+Bot işlemi (U): ZEC-USDT SHORT giriş 724.75 · acil fren 756.08 · yapı 751.006 · şimdi kapatsa -54 USDT · zirve +62
+Bot işlemi (U): SEI-USDT SHORT giriş 0.02974 · acil fren 0.03095 · yapı 0.0301418 · şimdi kapatsa +18 USDT · zirve +30
+Bot işlemi (U): BNB-USDT SHORT giriş 450.22 · acil fren 468.23 · yapı 454.67 · şimdi kapatsa -30 USDT · zirve +0
 Günlük koruma: bugünkü sonuç %+0.56 · sınır -%4.5
 USTA koruma: kendi sonucu +38 USDT (tepe +38; tepeden hesabın %10'i kadar düşerse durur) · bugünün tepesi %0.56 (>= %3 olup yarısı geri giderse o gün yeni işlem yok)
 Son tarama kararı (13.12 14:40 UTC): SHORT · BNB SHORT: Fibonacci geri çekilme 452.831, 1 dakikalık mum hacimle döndü
@@ -39,12 +39,12 @@ Son tarama: 2026-12-13T14:00:26+00:00
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| SUI-USDT | SHORT | 16046 | 0.5700 | 0.5818 | -189.33 | U |
-| SEI-USDT | SHORT | 598694 | 0.02974 | 0.02967 | +41.15 | U |
-| ZEC-USDT | SHORT | 11.234 | 724.75 | 730.74 | -67.33 | U |
-| BNB-USDT | SHORT | 27.03 | 450.22 | 450.85 | -16.76 | U |
+| SUI-USDT | SHORT | 16046 | 0.5700 | 0.5810 | -176.27 | U |
+| SEI-USDT | SHORT | 598694 | 0.02974 | 0.02963 | +64.35 | U |
+| ZEC-USDT | SHORT | 11.234 | 724.75 | 727.39 | -29.61 | U |
+| BNB-USDT | SHORT | 27.03 | 450.22 | 450.42 | -5.21 | U |
 
-Toplam anlık K/Z: -232.26 USDT
+Toplam anlık K/Z: -146.73 USDT
 
 ## Açık emirler (özet)
 
