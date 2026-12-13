@@ -1,18 +1,18 @@
-Sun Dec 13 12:45:55 PM UTC 2026
- 12:45:55 up 15 days, 14:52,  0 users,  load average: 0.24, 0.15, 0.10
+Sun Dec 13 12:50:15 PM UTC 2026
+ 12:50:15 up 15 days, 14:56,  0 users,  load average: 0.13, 0.13, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         368         146           4         437         558
+Mem:             927         343         171           4         437         583
 Swap:           2047          27        2020
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
-ActiveState=deactivating
-ActiveEnterTimestamp=Sun 2026-12-13 12:35:16 UTC
+ActiveState=active
+ActiveEnterTimestamp=Sun 2026-12-13 12:45:56 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-13T12:45:54+00:00
+heartbeat: 2026-12-13T12:50:12+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: d994d76 Panel gecmis: giris botun kaydindan, cikis gerceklesen kardan (BingX karti ile ayni)
 oto guncelleme: active
-2026-12-13 12:03:55 guncellendi a5b1b8d Panel gecmis: net, komisyon ve fonlama hesabin gercek hareketlerinden (fonlama 0 gorunuyordu) | yeniden baslatildi | degisen: deploy/mt5.py tests/test_borsa_gecmisi.py
 2026-12-13 12:24:43 guncellendi 2257eab Panel gecmis yedek yolu: acilis komisyonu ve fonlama dahil (demo positionHistory bos) | yeniden baslatildi | degisen: deploy/mt5.py tests/test_borsa_gecmisi.py
 2026-12-13 12:35:16 guncellendi 4572c1f Panel gecmis teshis loglari (bir kez) | yeniden baslatildi | degisen: deploy/mt5.py
+2026-12-13 12:45:56 guncellendi d994d76 Panel gecmis: giris botun kaydindan, cikis gerceklesen kardan (BingX karti ile ayni) | yeniden baslatildi | degisen: deploy/mt5.py tests/test_borsa_gecmisi.py
