@@ -1,18 +1,18 @@
-Sun Dec 13 03:23:15 PM UTC 2026
- 15:23:15 up 15 days, 17:29,  0 users,  load average: 0.04, 0.08, 0.08
+Sun Dec 13 03:33:53 PM UTC 2026
+ 15:33:53 up 15 days, 17:40,  0 users,  load average: 0.14, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         369         142           4         440         557
+Mem:             927         238         277           4         437         689
 Swap:           2047          27        2020
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Sun 2026-12-13 12:45:56 UTC
+ActiveEnterTimestamp=Sun 2026-12-13 15:33:53 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-13T15:23:09+00:00
+heartbeat: 2026-12-13T15:33:49+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 1d69268 Not: zamanlanmis kontrol gorevi
+kod: cdfc71a USTA: 15 dk EMA20 devam gercek giris (U_E15=1)
 oto guncelleme: active
-2026-12-13 12:24:43 guncellendi 2257eab Panel gecmis yedek yolu: acilis komisyonu ve fonlama dahil (demo positionHistory bos) | yeniden baslatildi | degisen: deploy/mt5.py tests/test_borsa_gecmisi.py
 2026-12-13 12:35:16 guncellendi 4572c1f Panel gecmis teshis loglari (bir kez) | yeniden baslatildi | degisen: deploy/mt5.py
 2026-12-13 12:45:56 guncellendi d994d76 Panel gecmis: giris botun kaydindan, cikis gerceklesen kardan (BingX karti ile ayni) | yeniden baslatildi | degisen: deploy/mt5.py tests/test_borsa_gecmisi.py
+2026-12-13 15:33:53 guncellendi cdfc71a USTA: 15 dk EMA20 devam gercek giris (U_E15=1) | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/mt5.py sistem.py tests/test_bot.py
