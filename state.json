@@ -38,8 +38,8 @@
    "u_lev": 1,
    "sure_bas": 1797091200000,
    "u_fren_ok": true,
-   "u_net": 23.28,
-   "u_b5": 5990563,
+   "u_net": 29.48,
+   "u_b5": 5990565,
    "u_dip": -169.79,
    "u_ek6": null,
    "u_ek45": null
@@ -82,8 +82,8 @@
    "u_lev": 10,
    "sure_bas": 1797098400000,
    "u_fren_ok": true,
-   "u_net": -232.3,
-   "u_b5": 5990563,
+   "u_net": -246.75,
+   "u_b5": 5990565,
    "u_dip": -370.36,
    "u_ek6": -0.73,
    "u_ek45": null
@@ -129,9 +129,9 @@
    "u_badx": 14.2,
    "sure_bas": 1797156000000,
    "u_fren_ok": true,
-   "u_net": -12.41,
-   "u_dip": -37.25,
-   "u_b5": 5990563,
+   "u_net": -31.86,
+   "u_dip": -41.64,
+   "u_b5": 5990565,
    "u_ek6": 0.01,
    "u_e5": 5990532,
    "u_ek45": null
@@ -181,7 +181,7 @@
    "u_dip": -185.52,
    "u_e5": 5990549,
    "u_ek45": -0.21,
-   "u_b5": 5990563,
+   "u_b5": 5990565,
    "u_ek6": null
   }
  },
@@ -409,9 +409,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797167112659,
+  "t": 1797169693686,
   "karar": "BEKLE",
-  "sebep": "BNB seviyede d\u00f6nd\u00fc ama girilmedi: a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.0)",
+  "sebep": "BNB seviyede d\u00f6nd\u00fc ama girilmedi: a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.1)",
   "sembol": "BNB-USDT"
  },
  "r_red": {
@@ -649,12 +649,12 @@
     "adx": 21.0,
     "anah": "BNB-USDT|-1|452.831",
     "son_ms": 1797174021443,
-    "uc": 451.57,
+    "uc": 452.29,
     "kur_ms": 1797165405612,
     "ls": 2.3852,
     "oi": 0.01476134488123515,
-    "bak_dk": 29952817,
-    "neden": "a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.0)"
+    "bak_dk": 29952828,
+    "neden": "a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.1)"
    },
    {
     "s": -1,
@@ -735,7 +735,11 @@
     "anah": "JTO-USDT|-1|0.15835",
     "son_ms": 1797174021443,
     "ls": 1.045,
-    "oi": -0.014106217255323794
+    "oi": -0.014106217255323794,
+    "kur_ms": 1797169101374,
+    "uc": 0.1569,
+    "bak_dk": 29952828,
+    "neden": "a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.1)"
    },
    {
     "s": -1,
@@ -953,8 +957,24 @@
    "n": "fren dolu",
    "t": 1797167112659,
    "tepe": 0.082,
-   "dip": -0.261,
+   "dip": -0.445,
    "kov": 0.33,
+   "hs": true,
+   "badx": 13.3
+  },
+  {
+   "a": "JTO-USDT|-1|0.15835",
+   "c": "JTO-USDT",
+   "s": -1,
+   "e": 0.1566,
+   "y": 0.15971916511342968,
+   "k": 0.1503,
+   "tur": "seviye",
+   "n": "fren dolu",
+   "t": 1797169146229,
+   "tepe": 0.128,
+   "dip": 0.0,
+   "kov": 0.32,
    "hs": true,
    "badx": 13.3
   }
@@ -969,7 +989,8 @@
   "SOL-USDT|E15|124802": 1797162330502,
   "OPENEDEN-USDT|E15|124802": 1797162330502,
   "OPENEDEN-USDT|E15|124803": 1797165943254,
-  "BNB-USDT|-1|452.831": 1797167112659
+  "BNB-USDT|-1|452.831": 1797167112659,
+  "JTO-USDT|-1|0.15835": 1797169146229
  },
  "u_golge_bitti": [
   [
@@ -1091,7 +1112,7 @@
   ]
  ],
  "u_btc_adx": 13.3,
- "u_y15": 1996854,
+ "u_y15": 1996855,
  "u_yon": {
   "SOL-USDT": [
    -1,
