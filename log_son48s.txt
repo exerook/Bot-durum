@@ -319,3 +319,9 @@ Dec 13 13:48:16 ubuntu-1gb-fsn1-1 python[620350]: 2026-12-13 13:48:16 [U] BNB-US
 Dec 13 13:52:08 ubuntu-1gb-fsn1-1 python[620350]: 2026-12-13 13:52:08 [U] JTO-USDT SHORT: tetik geldi ama girilmedi: açık işlemlerin acil fren toplamı zaten hesabın %5'i (%5.0)
 Dec 13 13:53:11 ubuntu-1gb-fsn1-1 python[620350]: 2026-12-13 13:53:11 [U] BNB-USDT SHORT: tetik geldi ama girilmedi: açık işlemlerin acil fren toplamı zaten hesabın %5'i (%5.0)
 Dec 13 14:00:58 ubuntu-1gb-fsn1-1 python[620350]: 2026-12-13 14:00:58 [U] tarama: 27 coine bakildi, 15 kurulum (10 coin); 4s trendi zayif (ADX < 20.0): 13
+Dec 13 14:35:18 ubuntu-1gb-fsn1-1 python[620350]: 2026-12-13 14:35:18 [U] BTW-USDT LONG kapatildi: hareket yavaşladı: zirve 157, şimdi 122 USDT (%20 geri verince çıkar)
+Dec 13 14:35:18 ubuntu-1gb-fsn1-1 python[620350]: 2026-12-13 14:35:18 ntfy bildirimi gitti: Bot kapattı: BTW LONG +122 USDT
+Dec 13 14:35:26 ubuntu-1gb-fsn1-1 python[620350]: 2026-12-13 14:35:26 KAPANDI [U] BTW-USDT LONG | yaklasik +0.25R (+123.63 USDT) | bugun %+0.56
+Dec 13 14:40:14 ubuntu-1gb-fsn1-1 python[620350]: 2026-12-13 14:40:14 ntfy bildirimi gitti: Bot işlem açtı: BNB SHORT
+Dec 13 14:40:14 ubuntu-1gb-fsn1-1 python[620350]: 2026-12-13 14:40:14 ACILDI [U] BNB-USDT SHORT | giris 450.22 stop 468.71 hedef yok, stop iz surer | 27.03 adet, 10x, risk 499.78 USDT (%1.24)
+Dec 13 14:40:23 ubuntu-1gb-fsn1-1 python[620350]: 2026-12-13 14:40:23 BNB-USDT: acil fren yaklaştırıldı, stop -> 468.23
