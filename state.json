@@ -38,8 +38,8 @@
    "u_lev": 1,
    "sure_bas": 1797091200000,
    "u_fren_ok": true,
-   "u_net": 29.48,
-   "u_b5": 5990565,
+   "u_net": 39.2,
+   "u_b5": 5990567,
    "u_dip": -169.79,
    "u_ek6": null,
    "u_ek45": null
@@ -82,8 +82,8 @@
    "u_lev": 10,
    "sure_bas": 1797098400000,
    "u_fren_ok": true,
-   "u_net": -246.75,
-   "u_b5": 5990565,
+   "u_net": -222.66,
+   "u_b5": 5990567,
    "u_dip": -370.36,
    "u_ek6": -0.73,
    "u_ek45": null
@@ -129,9 +129,9 @@
    "u_badx": 14.2,
    "sure_bas": 1797156000000,
    "u_fren_ok": true,
-   "u_net": -31.86,
+   "u_net": -29.72,
    "u_dip": -41.64,
-   "u_b5": 5990565,
+   "u_b5": 5990567,
    "u_ek6": 0.01,
    "u_e5": 5990532,
    "u_ek45": null
@@ -177,11 +177,11 @@
    "u_badx": 13.3,
    "sure_bas": 1797163200000,
    "u_fren_ok": true,
-   "u_net": -107.65,
+   "u_net": -77.7,
    "u_dip": -185.52,
    "u_e5": 5990549,
    "u_ek45": -0.21,
-   "u_b5": 5990565,
+   "u_b5": 5990567,
    "u_ek6": null
   }
  },
@@ -409,9 +409,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797169693686,
+  "t": 1797169986677,
   "karar": "BEKLE",
-  "sebep": "BNB seviyede d\u00f6nd\u00fc ama girilmedi: a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.1)",
+  "sebep": "BNB seviyede d\u00f6nd\u00fc ama girilmedi: a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.0)",
   "sembol": "BNB-USDT"
  },
  "r_red": {
@@ -423,7 +423,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797169048482,
+  "t": 1797169950039,
   "satirlar": [
    [
     "poz",
@@ -440,7 +440,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "4 i\u015flem, anl\u0131k toplam -258 USDT",
+    "4 i\u015flem, anl\u0131k toplam -220 USDT",
     "bilgi"
    ],
    [
@@ -452,7 +452,7 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 35,292 / hesap 39,983 USDT",
+    "evet: kullan\u0131labilir 35,292 / hesap 40,021 USDT",
     "ok"
    ],
    [
@@ -470,7 +470,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 37 dk \u00f6nce",
+    "evet: 52 dk \u00f6nce",
     "ok"
    ],
    [
@@ -653,8 +653,8 @@
     "kur_ms": 1797165405612,
     "ls": 2.3852,
     "oi": 0.01476134488123515,
-    "bak_dk": 29952828,
-    "neden": "a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.1)"
+    "bak_dk": 29952838,
+    "neden": "a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.0)"
    },
    {
     "s": -1,
@@ -738,8 +738,8 @@
     "oi": -0.014106217255323794,
     "kur_ms": 1797169101374,
     "uc": 0.1569,
-    "bak_dk": 29952828,
-    "neden": "a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.1)"
+    "bak_dk": 29952838,
+    "neden": "a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %5'i (%5.0)"
    },
    {
     "s": -1,
@@ -972,7 +972,7 @@
    "tur": "seviye",
    "n": "fren dolu",
    "t": 1797169146229,
-   "tepe": 0.128,
+   "tepe": 0.321,
    "dip": 0.0,
    "kov": 0.32,
    "hs": true,
