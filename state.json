@@ -38,8 +38,8 @@
    "u_lev": 1,
    "sure_bas": 1797091200000,
    "u_fren_ok": true,
-   "u_net": 20.57,
-   "u_b5": 5990523,
+   "u_net": 7.83,
+   "u_b5": 5990524,
    "u_dip": -169.79
   },
   "cb1U97098497SUI": {
@@ -80,9 +80,54 @@
    "u_lev": 10,
    "sure_bas": 1797098400000,
    "u_fren_ok": true,
-   "u_net": -317.38,
-   "u_b5": 5990523,
+   "u_net": -294.91,
+   "u_b5": 5990524,
    "u_dip": -370.36
+  },
+  "cb1U97157201ZEC": {
+   "symbol": "ZEC-USDT",
+   "side": "SHORT",
+   "strat": "U",
+   "entry": 724.75,
+   "stop": 756.08,
+   "stop0": 756.08,
+   "target": null,
+   "dist": 31.33000000000004,
+   "qty": 11.234,
+   "risk_usdt": 351.9612200000005,
+   "risk_pct": 0.8825388382880853,
+   "opened_ms": 1797157201992,
+   "be": false,
+   "best": 724.27,
+   "trail_bar": 499210,
+   "stop_id": "2132057982686027776",
+   "tp_id": "",
+   "reasons": [
+    "U: destek / diren\u00e7 744.377",
+    "guc 3"
+   ],
+   "unit_qty": 11.234,
+   "units": [
+    [
+     724.75,
+     11.234
+    ]
+   ],
+   "u_yapi": 751.0056686888578,
+   "u_karsi": 707.835,
+   "u_a4": 26.516008088764398,
+   "u_tur": "seviye",
+   "u_R": 303.09802355062834,
+   "u_tepe": 0.0,
+   "u_lev": 10,
+   "u_adx": 24.4,
+   "u_kov": 0.71,
+   "u_badx": 14.2,
+   "sure_bas": 1797156000000,
+   "u_fren_ok": true,
+   "u_net": -19.94,
+   "u_dip": -37.25,
+   "u_b5": 5990524
   }
  },
  "last_bar": {
@@ -96,7 +141,7 @@
   "U": 499210
  },
  "day": "2026-12-13",
- "trades_today": 0,
+ "trades_today": 1,
  "pct_today": 0.0,
  "last_scan": "2026-12-13T10:00:22+00:00",
  "r3": {
@@ -309,10 +354,10 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797156022743,
-  "karar": "BEKLE",
-  "sebep": "14 kurulum izleniyor: SOL SHORT 58.435 (seviye), ZEC SHORT 744.377 (seviye), LINK SHORT 7.37894 (Fibonacci), SEI SHORT 0.0309595 (Fibonacci); fiyat seviyeye gelip 1 dakikal\u0131k mum d\u00f6n\u00fcnce girer",
-  "sembol": "SOL-USDT"
+  "t": 1797157201992,
+  "karar": "SHORT",
+  "sebep": "ZEC SHORT: destek / diren\u00e7 744.377, 1 dakikal\u0131k mum hacimle d\u00f6nd\u00fc",
+  "sembol": "ZEC-USDT"
  },
  "r_red": {
   "IOTX-USDT": 1796886024094
@@ -323,12 +368,12 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797156405426,
+  "t": 1797157307265,
   "satirlar": [
    [
     "poz",
     "Borsadaki pozisyonlar botun kayd\u0131yla ayn\u0131 m\u0131?",
-    "evet (2 bot i\u015flemi)",
+    "evet (3 bot i\u015flemi)",
     "ok"
    ],
    [
@@ -340,7 +385,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "2 i\u015flem, anl\u0131k toplam -266 USDT",
+    "3 i\u015flem, anl\u0131k toplam -247 USDT",
     "bilgi"
    ],
    [
@@ -352,13 +397,13 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 37,803 / hesap 39,880 USDT",
+    "evet: kullan\u0131labilir 36,985 / hesap 39,895 USDT",
     "ok"
    ],
    [
     "risk",
     "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
-    "~1,120 USDT (hesab\u0131n %2.8'i)",
+    "~1,472 USDT (hesab\u0131n %3.7'i)",
     "ok"
    ],
    [
@@ -370,7 +415,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 6 dk \u00f6nce",
+    "evet: 21 dk \u00f6nce",
     "ok"
    ],
    [
@@ -434,7 +479,8 @@
  "u_kul": {
   "FIGHTID-USDT|1|0.0278441": 1797087010782,
   "BTW-USDT|1|3.10703": 1797094566177,
-  "SUI-USDT|-1|0.58975": 1797098497003
+  "SUI-USDT|-1|0.58975": 1797098497003,
+  "ZEC-USDT|-1|744.377": 1797157201992
  },
  "u_evren": [
   "BTC-USDT",
@@ -499,42 +545,6 @@
     "son_ms": 1797163222743,
     "ls": 3.2373,
     "oi": -0.008841284099381674
-   }
-  ],
-  "ZEC-USDT": [
-   {
-    "s": -1,
-    "L": 744.3766666666667,
-    "tur": "seviye",
-    "guc": 3,
-    "kaynak": 1,
-    "a4": 26.516008088764398,
-    "karsi": 707.835,
-    "uz": 0.58,
-    "adx": 24.4,
-    "anah": "ZEC-USDT|-1|744.377",
-    "son_ms": 1797163222743,
-    "uc": 737.32,
-    "kur_ms": 1797147611624,
-    "neden": "ayn\u0131 y\u00f6nde zaten 1 i\u015flem var (coinler birlikte hareket eder; hafta sonu en \u00e7ok 1)",
-    "ls": 1.2217,
-    "oi": -0.007145737011882813,
-    "bak_dk": 29952618
-   },
-   {
-    "s": -1,
-    "L": 763.47,
-    "tur": "seviye",
-    "guc": 2,
-    "kaynak": 1,
-    "a4": 26.516008088764398,
-    "karsi": 707.835,
-    "uz": 1.3,
-    "adx": 24.4,
-    "anah": "ZEC-USDT|-1|763.47",
-    "son_ms": 1797163222743,
-    "ls": 1.2217,
-    "oi": -0.007145737011882813
    }
   ],
   "LINK-USDT": [
