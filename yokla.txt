@@ -35,107 +35,107 @@
 {"symbol": "NCCOXAUXPT2USD-USDT", "status": 25, "apiStateOpen": "true", "apiStateClose": "true", "makerFeeRate": 0.0002, "takerFeeRate": 0.0005, "feeRate": 0.0005, "maxLongLeverage": null, "maxShortLeverage": null, "tradeMinQuantity": 0.705, "tradeMinUSDT": 2, "quantityPrecision": 3, "pricePrecision": 2, "size": "0.001"}
 {"symbol": "NCCOXAUZAR2USD-USDT", "status": 25, "apiStateOpen": "true", "apiStateClose": "true", "makerFeeRate": 0.0002, "takerFeeRate": 0.0005, "feeRate": 0.0005, "maxLongLeverage": null, "maxShortLeverage": null, "tradeMinQuantity": 0.0005358, "tradeMinUSDT": 2, "quantityPrecision": 7, "pricePrecision": 2, "size": "0.0000001"}
 {"symbol": "NCCOXAUKRW2USD-USDT", "status": 25, "apiStateOpen": "true", "apiStateClose": "true", "makerFeeRate": 0.0002, "takerFeeRate": 0.0005, "feeRate": 0.0005, "maxLongLeverage": null, "maxShortLeverage": null, "tradeMinQuantity": 0.000536564, "tradeMinUSDT": 2, "quantityPrecision": 9, "pricePrecision": 2, "size": "0.000000001"}
-ticker NCCOGOLD2USD-USDT last 3734.08 24s hacim 347758054.92 deg% 0.08
-ticker XAUT-USDT last 3708.78 24s hacim 932747.37 deg% 0.10
-ticker PAXG-USDT last 3707.99 24s hacim 68789.10 deg% 0.14
+ticker NCCOGOLD2USD-USDT last 3733.85 24s hacim 353106927.81 deg% 0.05
+ticker PAXG-USDT last 3707.24 24s hacim 69168.96 deg% 0.12
+ticker XAUT-USDT last 3708.78 24s hacim 933066.05 deg% 0.09
 == YD ticker: 922 kontrat, 922 tanesinde bidPrice/askPrice var; BTC alanlari: ['askPrice', 'askQty', 'bidPrice', 'bidQty', 'closeTime', 'highPrice', 'lastPrice', 'lastQty', 'lowPrice', 'openPrice', 'openTime', 'priceChange', 'priceChangePercent', 'quoteVolume', 'symbol', 'volume']
-   BTC-USDT: ticker bid 47594.4 ask 47594.5 last 47594.5 deg% -0.11 | defter bid 47594.4 ask 47594.7
-   ETH-USDT: ticker bid 1472.95 ask 1472.96 last 1472.96 deg% 0.66 | defter bid 1472.95 ask 1472.98
-   CLAWDE-USDT: ticker bid 0.003631 ask 0.003632 last 0.003632 deg% 102.45 | defter bid 0.003631 ask 0.003636
-   ICNT-USDT: ticker bid 0.3455 ask 0.3457 last 0.3462 deg% 44.85 | defter bid 0.3455 ask 0.3459
-   gecikme 0 BTC-USDT: ticker last 47594.5 bid 47589.8 ask 47589.9 | gercek son islem 47584.5 (125 ms once) | ticker last fiyatindaki en yeni islem 1038 ms once
-   gecikme 0 ETH-USDT: ticker last 1473.00 bid 1472.84 ask 1472.85 | gercek son islem 1472.71 (220 ms once) | ticker last fiyatindaki en yeni islem 2221 ms once
-   gecikme 1 BTC-USDT: ticker last 47594.5 bid 47579.6 ask 47579.7 | gercek son islem 47580.7 (109 ms once) | ticker last fiyatindaki en yeni islem 2909 ms once
-   gecikme 1 ETH-USDT: ticker last 1473.00 bid 1472.56 ask 1472.57 | gercek son islem 1472.60 (276 ms once) | ticker last fiyatindaki en yeni islem 4076 ms once
-   gecikme 2 BTC-USDT: ticker last 47594.5 bid 47580.9 ask 47581.0 | gercek son islem 47570.7 (157 ms once) | ticker last fiyatindaki en yeni islem 5157 ms once
-   gecikme 2 ETH-USDT: ticker last 1472.95 bid 1472.57 ask 1472.58 | gercek son islem 1472.12 (131 ms once) | ticker last fiyatindaki en yeni islem 5532 ms once
-   gecikme 3 BTC-USDT: ticker last 47580.7 bid 47558.6 ask 47558.7 | gercek son islem 47560.6 (193 ms once) | ticker last fiyatindaki en yeni islem 4364 ms once
-   gecikme 3 ETH-USDT: ticker last 1472.60 bid 1471.79 ask 1471.80 | gercek son islem 1471.80 (161 ms once) | ticker last fiyatindaki en yeni islem 4362 ms once
-   gecikme 4 BTC-USDT: ticker last 47575.7 bid 47558.0 ask 47558.1 | gercek son islem 47556.5 (236 ms once) | ticker last fiyatindaki en yeni islem 4115 ms once
-   gecikme 4 ETH-USDT: ticker last 1472.20 bid 1471.56 ask 1471.57 | gercek son islem 1471.41 (205 ms once) | ticker last fiyatindaki en yeni islem 4205 ms once
-== YD premiumIndex (hepsi) http 200: 922 kontrat; BTC: {"symbol": "BTC-USDT", "markPrice": "47560.8", "indexPrice": "47583.4", "lastFundingRate": "0.00008300", "nextFundingTime": 1797177600000, "fundingIntervalHours": 8, "minFundingRate": "-0.003000", "maxFundingRate": "0.003000", "updateTime": 1797148800000}
+   BTC-USDT: ticker bid 47643.9 ask 47644.0 last 47641.9 deg% -0.10 | defter bid 47647.2 ask 47647.6
+   ETH-USDT: ticker bid 1469.02 ask 1469.03 last 1469.03 deg% 0.27 | defter bid 1469.02 ask 1469.05
+   CLAWDE-USDT: ticker bid 0.003486 ask 0.003506 last 0.003485 deg% 97.46 | defter bid 0.003486 ask 0.003506
+   ICNT-USDT: ticker bid 0.3329 ask 0.3332 last 0.3324 deg% 39.19 | defter bid 0.3332 ask 0.3335
+   gecikme 0 BTC-USDT: ticker last 47641.9 bid 47648.1 ask 47648.2 | gercek son islem 47648.3 (175 ms once) | ticker last fiyatindaki en yeni islem 2676 ms once
+   gecikme 0 ETH-USDT: ticker last 1469.03 bid 1469.07 ask 1469.08 | gercek son islem 1469.13 (269 ms once) | ticker last fiyatindaki en yeni islem 2069 ms once
+   gecikme 1 BTC-USDT: ticker last 47648.3 bid 47655.7 ask 47655.8 | gercek son islem 47648.3 (165 ms once) | ticker last fiyatindaki en yeni islem 165 ms once
+   gecikme 1 ETH-USDT: ticker last 1469.07 bid 1469.30 ask 1469.31 | gercek son islem 1469.25 (114 ms once) | ticker last fiyatindaki en yeni islem 2509 ms once
+   gecikme 2 BTC-USDT: ticker last 47648.3 bid 47648.9 ask 47649.0 | gercek son islem 47644.5 (182 ms once) | ticker last fiyatindaki en yeni islem 2182 ms once
+   gecikme 2 ETH-USDT: ticker last 1469.07 bid 1469.26 ask 1469.27 | gercek son islem 1469.17 (160 ms once) | ticker last fiyatindaki en yeni islem 4555 ms once
+   gecikme 3 BTC-USDT: ticker last 47648.3 bid 47641.5 ask 47641.6 | gercek son islem 47641.6 (301 ms once) | ticker last fiyatindaki en yeni islem 4102 ms once
+   gecikme 3 ETH-USDT: ticker last 1469.25 bid 1469.28 ask 1469.29 | gercek son islem 1469.26 (270 ms once) | ticker last fiyatindaki en yeni islem 2869 ms once
+   gecikme 4 BTC-USDT: ticker last 47644.4 bid 47643.1 ask 47643.2 | gercek son islem 47642.6 (184 ms once) | ticker last fiyatindaki en yeni islem 3383 ms once
+   gecikme 4 ETH-USDT: ticker last 1469.18 bid 1469.26 ask 1469.27 | gercek son islem 1469.11 (155 ms once) | ticker last fiyatindaki en yeni islem 3554 ms once
+== YD premiumIndex (hepsi) http 200: 922 kontrat; BTC: {"symbol": "BTC-USDT", "markPrice": "47643.7", "indexPrice": "47660.4", "lastFundingRate": "0.00007300", "nextFundingTime": 1797177600000, "fundingIntervalHours": 8, "minFundingRate": "-0.003000", "maxFundingRate": "0.003000", "updateTime": 1797148800000}
 == tradingSchedule NCCOGOLD2USD-USDT http 200: {"code": 0, "msg": "", "data": [{"symbol": "NCCOGOLD2USD-USDT", "contractType": "nonCryptoCommodity", "marketStatus": "open", "timeZone": "UTC+08:00", "updateTime": 1792124138000, "sessions": [{"startTime": 1797091200000, "endTime": 1797696000000, "type": "REGULAR"}]}]}
-== trades NCCOGOLD2USD-USDT http 200 n=1000 ilk: [{"time": 1797163246576, "isBuyerMaker": true, "price": "3733.82", "qty": "0.0003", "quoteQty": "1.12", "fillId": "214069964", "ts": 1797163246576}, {"time": 1797163246976, "isBuyerMaker": true, "price": "3733.82", "qty": "0.0010", "quoteQty": "3.73", "fillId": "214069965", "ts": 1797163246976}] son: [{"time": 1797163447776, "isBuyerMaker": false, "price": "3734.09", "qty": "0.0005", "quoteQty": "1.87", "fillId": "214070963", "ts": 1797163447776}]
-   kapsadigi sure: 201 sn
-== klines NCCOGOLD2USD-USDT 1m http 200: [{"open": "3734.08", "close": "3734.09", "high": "3734.09", "low": "3734.08", "volume": "0.0229", "time": 1797163440000}, {"open": "3734.09", "close": "3734.08", "high": "3734.09", "low": "3734.08", "volume": "147.3128", "time": 1797163380000}, {"open": "3734.05", "close": "3734.09", "high": "3734.09", "low": "3734.04", "volume": "185.7019", "time": 1797163320000}]
-== klines NCCOGOLD2USD-USDT 15m http 200: [{"open": "3733.82", "close": "3734.09", "high": "3734.09", "low": "3733.81", "volume": "577.0160", "time": 1797163200000}, {"open": "3734.12", "close": "3733.82", "high": "3734.13", "low": "3733.82", "volume": "1445.6497", "time": 1797162300000}, {"open": "3734.74", "close": "3734.12", "high": "3734.74", "low": "3734.12", "volume": "1739.7292", "time": 1797161400000}]
-== klines NCCOGOLD2USD-USDT 1h http 200: [{"open": "3733.82", "close": "3734.09", "high": "3734.09", "low": "3733.81", "volume": "577.0160", "time": 1797163200000}, {"open": "3734.40", "close": "3733.82", "high": "3734.84", "low": "3733.82", "volume": "8092.8940", "time": 1797159600000}, {"open": "3733.87", "close": "3734.40", "high": "3734.98", "low": "3733.32", "volume": "9035.5265", "time": 1797156000000}]
-== depth NCCOGOLD2USD-USDT http 200: bids [['3734.08', '786.6619'], ['3734.07', '0.0178']] asks [['3734.10', '0.0123'], ['3734.11', '0.2545']]
-== premiumIndex NCCOGOLD2USD-USDT http 200: {"symbol": "NCCOGOLD2USD-USDT", "markPrice": "3734.08", "indexPrice": "3734.08", "lastFundingRate": "-0.00005000", "nextFundingTime": 1797177600000, "fundingIntervalHours": 4, "minFundingRate": "-0.005", "maxFundingRate": "0.005", "updateTime": 1797163200000}
-== price NCCOGOLD2USD-USDT http 200: {"symbol": "NCCOGOLD2USD-USDT", "price": "3734.08", "time": 1797163448981}
-== price VST NCCOGOLD2USD-USDT http 200: {"code": 0, "msg": "", "data": {"symbol": "NCCOGOLD2USD-USDT", "price": "3734.17", "time": 1797163449499}}
+== trades NCCOGOLD2USD-USDT http 200 n=1000 ilk: [{"time": 1797164500576, "isBuyerMaker": true, "price": "3734.12", "qty": "0.0007", "quoteQty": "2.61", "fillId": "214076385", "ts": 1797164500576}, {"time": 1797164500576, "isBuyerMaker": true, "price": "3734.12", "qty": "0.0010", "quoteQty": "3.73", "fillId": "214076386", "ts": 1797164500576}] son: [{"time": 1797164697776, "isBuyerMaker": false, "price": "3733.85", "qty": "0.0011", "quoteQty": "4.11", "fillId": "214077384", "ts": 1797164697776}]
+   kapsadigi sure: 197 sn
+== klines NCCOGOLD2USD-USDT 1m http 200: [{"open": "3733.85", "close": "3733.85", "high": "3733.85", "low": "3733.84", "volume": "127.9581", "time": 1797164640000}, {"open": "3733.85", "close": "3733.85", "high": "3733.86", "low": "3733.84", "volume": "246.5911", "time": 1797164580000}, {"open": "3734.11", "close": "3733.85", "high": "3734.12", "low": "3733.84", "volume": "334.4295", "time": 1797164520000}]
+== klines NCCOGOLD2USD-USDT 15m http 200: [{"open": "3734.46", "close": "3733.85", "high": "3734.47", "low": "3733.69", "volume": "1566.2066", "time": 1797164100000}, {"open": "3733.82", "close": "3734.46", "high": "3734.73", "low": "3733.81", "volume": "1957.2967", "time": 1797163200000}, {"open": "3734.12", "close": "3733.82", "high": "3734.13", "low": "3733.82", "volume": "1445.6497", "time": 1797162300000}]
+== klines NCCOGOLD2USD-USDT 1h http 200: [{"open": "3733.82", "close": "3733.85", "high": "3734.73", "low": "3733.69", "volume": "3523.5033", "time": 1797163200000}, {"open": "3734.40", "close": "3733.82", "high": "3734.84", "low": "3733.82", "volume": "8092.8940", "time": 1797159600000}, {"open": "3733.87", "close": "3734.40", "high": "3734.98", "low": "3733.32", "volume": "9035.5265", "time": 1797156000000}]
+== depth NCCOGOLD2USD-USDT http 200: bids [['3733.84', '284.7650'], ['3733.83', '0.0110']] asks [['3733.86', '56.5946'], ['3733.93', '5.6755']]
+== premiumIndex NCCOGOLD2USD-USDT http 200: {"symbol": "NCCOGOLD2USD-USDT", "markPrice": "3733.85", "indexPrice": "3733.85", "lastFundingRate": "-0.00005000", "nextFundingTime": 1797177600000, "fundingIntervalHours": 4, "minFundingRate": "-0.005", "maxFundingRate": "0.005", "updateTime": 1797163200000}
+== price NCCOGOLD2USD-USDT http 200: {"symbol": "NCCOGOLD2USD-USDT", "price": "3733.84", "time": 1797164698976}
+== price VST NCCOGOLD2USD-USDT http 200: {"code": 0, "msg": "", "data": {"symbol": "NCCOGOLD2USD-USDT", "price": "3734.25", "time": 1797164699299}}
 == tradingSchedule XAUT-USDT http 200: {"code": 109419, "msg": "trading schedules are only available for online or paused non-crypto symbols supported in open api", "data": []}
-== trades XAUT-USDT http 200 n=1000 ilk: [{"time": 1797162848578, "isBuyerMaker": false, "price": "3708.78", "qty": "0.000216", "quoteQty": "0.80", "fillId": "506278065", "ts": 1797162848578}, {"time": 1797162848578, "isBuyerMaker": true, "price": "3708.77", "qty": "0.000383", "quoteQty": "1.42", "fillId": "506278066", "ts": 1797162848578}] son: [{"time": 1797163449779, "isBuyerMaker": true, "price": "3708.77", "qty": "0.000501", "quoteQty": "1.86", "fillId": "506279064", "ts": 1797163449779}]
-   kapsadigi sure: 601 sn
-== klines XAUT-USDT 1m http 200: [{"open": "3708.77", "close": "3708.77", "high": "3708.78", "low": "3708.77", "volume": "0.005302", "time": 1797163440000}, {"open": "3708.77", "close": "3708.77", "high": "3708.78", "low": "3708.77", "volume": "0.046146", "time": 1797163380000}, {"open": "3708.77", "close": "3708.77", "high": "3708.78", "low": "3708.77", "volume": "0.044025", "time": 1797163320000}]
-== klines XAUT-USDT 15m http 200: null
-== klines XAUT-USDT 1h http 200: [{"open": "3708.78", "close": "3708.78", "high": "3708.78", "low": "3708.77", "volume": "0.175218", "time": 1797163200000}, {"open": "3707.59", "close": "3708.78", "high": "3709.53", "low": "3707.58", "volume": "58.761419", "time": 1797159600000}, {"open": "3707.97", "close": "3707.59", "high": "3707.98", "low": "3706.43", "volume": "10.354526", "time": 1797156000000}]
-== depth XAUT-USDT http 200: bids [['3708.77', '18.638868'], ['3708.75', '0.537509']] asks [['3708.86', '0.020032'], ['3708.87', '1.327929']]
-== premiumIndex XAUT-USDT http 200: {"symbol": "XAUT-USDT", "markPrice": "3708.77", "indexPrice": "3709.08", "lastFundingRate": "0.00005000", "nextFundingTime": 1797177600000, "fundingIntervalHours": 4, "minFundingRate": "-0.0005", "maxFundingRate": "0.0005", "updateTime": 1797163200000}
-== price XAUT-USDT http 200: {"symbol": "XAUT-USDT", "price": "3708.78", "time": 1797163450977}
-== price VST XAUT-USDT http 200: {"code": 0, "msg": "", "data": {"symbol": "XAUT-USDT", "price": "3708.42", "time": 1797163451315}}
-== defter GERCEK NCCOGOLD2USD-USDT: bid (3734.08, 786.6619) ask (3734.1, 0.0123) makas 0.1bp | alis derinligi 3bp: 11,421,540 USDT · 10bp: 40,400,710 USDT · 30bp: 51,150,673 USDT | ilk 5 ask [(3734.1, 0.0123), (3734.11, 0.2545), (3734.15, 18.9046), (3734.18, 5.3001), (3734.2, 21.3894)]
-== defter DEMO-VST NCCOGOLD2USD-USDT: bid (3733.32, 2.6785) ask (3739.78, 494.8842) makas 17.3bp | alis derinligi 3bp: 2,848,727 USDT · 10bp: 15,475,071 USDT · 30bp: 40,154,521 USDT | ilk 5 ask [(3739.78, 494.8842), (3740.03, 266.8345), (3741.27, 1006.5571), (3741.28, 901.892), (3742.55, 736.0975)]
-== defter GERCEK XAUT-USDT: bid (3708.77, 18.638868) ask (3708.86, 0.020032) makas 0.2bp | alis derinligi 3bp: 260,189 USDT · 10bp: 1,528,747 USDT · 30bp: 2,176,894 USDT | ilk 5 ask [(3708.86, 0.020032), (3708.87, 1.327929), (3708.88, 2.003106), (3708.9, 9.151895), (3709.01, 0.16948)]
-== defter DEMO-VST XAUT-USDT: bid (3703.46, 10.903959) ask (3712.9, 6.484386) makas 25.4bp | alis derinligi 3bp: 24,076 USDT · 10bp: 271,370 USDT · 30bp: 556,329 USDT | ilk 5 ask [(3712.9, 6.484386), (3714.29, 19.86761), (3714.38, 23.09732), (3715.18, 12.043563), (3715.92, 11.56197)]
-== NCCOGOLD2USD-USDT 1dk ATR ort 0.069, medyan 0.020, fiyat 3734.08, dakika basi hacim ort 113.28
-== XAUT-USDT 1dk ATR ort 0.045, medyan 0.010, fiyat 3708.78, dakika basi hacim ort 0.34
-== 50 COIN DEFTER (gercek / demo VST): 50 / 50 coin olculdu · makas medyan gercek 5.0bp, demo 33.3bp · demo makasi <= 5bp: 2 coin · demo orta fiyat farki medyan 1.3bp
-   BTC-USDT: makas gercek 0.1bp / demo 0.4bp · demo orta fiyat farki +0.0bp · 10bp alis derinligi gercek 40,754,231 / demo 10,218,932 USDT
-   ETH-USDT: makas gercek 0.1bp / demo 27.8bp · demo orta fiyat farki +0.8bp · 10bp alis derinligi gercek 15,902,777 / demo 403,654 USDT
-   SOL-USDT: makas gercek 1.9bp / demo 28.4bp · demo orta fiyat farki -0.5bp · 10bp alis derinligi gercek 2,890,034 / demo 8,507,760 USDT
-   ZEC-USDT: makas gercek 0.3bp / demo 33.4bp · demo orta fiyat farki +2.4bp · 10bp alis derinligi gercek 1,025,478 / demo 45,773 USDT
-   HYPE-USDT: makas gercek 0.3bp / demo 39.0bp · demo orta fiyat farki +0.1bp · 10bp alis derinligi gercek 1,118,831 / demo 192,801 USDT
-   NEAR-USDT: makas gercek 8.0bp / demo 40.1bp · demo orta fiyat farki +0.0bp · 10bp alis derinligi gercek 750,039 / demo 401,747 USDT
-   1000PEPE-USDT: makas gercek 1.1bp / demo 265.0bp · demo orta fiyat farki +6.8bp · 10bp alis derinligi gercek 520,163 / demo 2,470 USDT
-   BTW-USDT: makas gercek 5.4bp / demo 2.4bp · demo orta fiyat farki -0.1bp · 10bp alis derinligi gercek 24,679 / demo 30,529 USDT
-   XRP-USDT: makas gercek 2.6bp / demo 25.6bp · demo orta fiyat farki -1.3bp · 10bp alis derinligi gercek 2,542,409 / demo 944,169 USDT
-   AVAX-USDT: makas gercek 3.4bp / demo 29.3bp · demo orta fiyat farki -0.9bp · 10bp alis derinligi gercek 1,701,255 / demo 178,877 USDT
-   RIVER-USDT: makas gercek 2.7bp / demo 7.1bp · demo orta fiyat farki +1.3bp · 10bp alis derinligi gercek 44,337 / demo 19,811 USDT
-   UNI-USDT: makas gercek 7.6bp / demo 28.0bp · demo orta fiyat farki +0.0bp · 10bp alis derinligi gercek 1,067,948 / demo 157,154 USDT
-   AAVE-USDT: makas gercek 2.2bp / demo 31.3bp · demo orta fiyat farki +2.2bp · 10bp alis derinligi gercek 693,815 / demo 64,372 USDT
-   DYM-USDT: makas gercek 21.6bp / demo 64.9bp · demo orta fiyat farki +0.0bp · 10bp alis derinligi gercek 7,500 / demo 6,007 USDT
-   SUI-USDT: makas gercek 3.4bp / demo 29.2bp · demo orta fiyat farki -0.9bp · 10bp alis derinligi gercek 728,649 / demo 305,264 USDT
-   STRK-USDT: makas gercek 5.3bp / demo 21.1bp · demo orta fiyat farki -2.6bp · 10bp alis derinligi gercek 151,511 / demo 51,515 USDT
-   EVAA-USDT: makas gercek 3.1bp / demo 45.6bp · demo orta fiyat farki +10.2bp · 10bp alis derinligi gercek 9,369 / demo 24,736 USDT
-   LTC-USDT: makas gercek 5.0bp / demo 37.3bp · demo orta fiyat farki +1.2bp · 10bp alis derinligi gercek 1,017,239 / demo 138,970 USDT
-   ENA-USDT: makas gercek 3.0bp / demo 26.1bp · demo orta fiyat farki -0.5bp · 10bp alis derinligi gercek 1,201,046 / demo 471,388 USDT
-   AT-USDT: makas gercek 10.6bp / demo 16.7bp · demo orta fiyat farki +1.5bp · 10bp alis derinligi gercek 7,721 / demo 12,748 USDT
-   AUCTION-USDT: makas gercek 15.1bp / demo 35.3bp · demo orta fiyat farki +0.0bp · 10bp alis derinligi gercek 6,294 / demo 3,735 USDT
-   CFX-USDT: makas gercek 10.7bp / demo 131.7bp · demo orta fiyat farki +0.0bp · 10bp alis derinligi gercek 151,142 / demo 12,041 USDT
-   ADA-USDT: makas gercek 16.2bp / demo 40.4bp · demo orta fiyat farki +4.0bp · 10bp alis derinligi gercek 1,513,892 / demo 639,897 USDT
-   ARB-USDT: makas gercek 2.0bp / demo 160.3bp · demo orta fiyat farki +78.8bp · 10bp alis derinligi gercek 354,842 / demo 871,412 USDT
-   FLOKI-USDT: makas gercek 14.3bp / demo 64.1bp · demo orta fiyat farki +3.6bp · 10bp alis derinligi gercek 160,628 / demo 108,723 USDT
-   ETC-USDT: makas gercek 4.0bp / demo 16.0bp · demo orta fiyat farki +2.0bp · 10bp alis derinligi gercek 7,215 / demo 13,541 USDT
-   BNB-USDT: makas gercek 0.4bp / demo 21.3bp · demo orta fiyat farki +0.9bp · 10bp alis derinligi gercek 1,768,442 / demo 680,669 USDT
-   INJ-USDT: makas gercek 4.2bp / demo 114.2bp · demo orta fiyat farki +1.0bp · 10bp alis derinligi gercek 1,480,002 / demo 63,693 USDT
-   DOGE-USDT: makas gercek 4.2bp / demo 33.3bp · demo orta fiyat farki +2.1bp · 10bp alis derinligi gercek 1,274,231 / demo 1,288,070 USDT
-   ATH-USDT: makas gercek 11.4bp / demo 34.1bp · demo orta fiyat farki +0.0bp · 10bp alis derinligi gercek 3,777 / demo 5,497 USDT
-   JTO-USDT: makas gercek 12.9bp / demo 32.0bp · demo orta fiyat farki +61.2bp · 10bp alis derinligi gercek 39,657 / demo 455,059 USDT
-   TAO-USDT: makas gercek 3.4bp / demo 23.5bp · demo orta fiyat farki -1.3bp · 10bp alis derinligi gercek 200,515 / demo 343,376 USDT
-   SEI-USDT: makas gercek 10.1bp / demo 23.5bp · demo orta fiyat farki +3.4bp · 10bp alis derinligi gercek 38,185 / demo 38,662 USDT
-   DOT-USDT: makas gercek 3.6bp / demo 34.5bp · demo orta fiyat farki -0.9bp · 10bp alis derinligi gercek 196,693 / demo 75,168 USDT
-   RUNE-USDT: makas gercek 6.9bp / demo 13.7bp · demo orta fiyat farki +1.1bp · 10bp alis derinligi gercek 13,982 / demo 20,566 USDT
-   LINK-USDT: makas gercek 2.8bp / demo 29.2bp · demo orta fiyat farki +2.1bp · 10bp alis derinligi gercek 707,838 / demo 275,609 USDT
-   TRB-USDT: makas gercek 3.3bp / demo 5.0bp · demo orta fiyat farki +0.8bp · 10bp alis derinligi gercek 8,737 / demo 21,100 USDT
-   OPENEDEN-USDT: makas gercek 4.9bp / demo 6.9bp · demo orta fiyat farki -2.0bp · 10bp alis derinligi gercek 7,820 / demo 9,500 USDT
-   DYDX-USDT: makas gercek 5.4bp / demo 45.2bp · demo orta fiyat farki -1.8bp · 10bp alis derinligi gercek 11,830 / demo 9,751 USDT
-   STX-USDT: makas gercek 10.1bp / demo 35.2bp · demo orta fiyat farki -7.5bp · 10bp alis derinligi gercek 12,348 / demo 7,021 USDT
-   OP-USDT: makas gercek 3.2bp / demo 111.7bp · demo orta fiyat farki +2.4bp · 10bp alis derinligi gercek 234,867 / demo 112,667 USDT
-   APT-USDT: makas gercek 5.9bp / demo 61.8bp · demo orta fiyat farki +99.6bp · 10bp alis derinligi gercek 963,078 / demo 232,704 USDT
-   PEOPLE-USDT: makas gercek 7.3bp / demo 14.6bp · demo orta fiyat farki +1.2bp · 10bp alis derinligi gercek 9,591 / demo 11,112 USDT
-   MEW-USDT: makas gercek 7.8bp / demo 23.5bp · demo orta fiyat farki +0.0bp · 10bp alis derinligi gercek 5,045 / demo 6,459 USDT
-   NOT-USDT: makas gercek 8.5bp / demo 29.9bp · demo orta fiyat farki +2.1bp · 10bp alis derinligi gercek 5,783 / demo 10,260 USDT
-   WIF-USDT: makas gercek 26.6bp / demo 79.7bp · demo orta fiyat farki +0.0bp · 10bp alis derinligi gercek 324,213 / demo 63,406 USDT
-   JUP-USDT: makas gercek 14.9bp / demo 59.7bp · demo orta fiyat farki -7.5bp · 10bp alis derinligi gercek 492,119 / demo 32,671 USDT
-   FIL-USDT: makas gercek 4.9bp / demo 39.4bp · demo orta fiyat farki +0.0bp · 10bp alis derinligi gercek 232,661 / demo 95,861 USDT
-   WLD-USDT: makas gercek 14.5bp / demo 43.6bp · demo orta fiyat farki +0.0bp · 10bp alis derinligi gercek 902,855 / demo 140,750 USDT
-   GALA-USDT: makas gercek 17.7bp / demo 53.0bp · demo orta fiyat farki +8.8bp · 10bp alis derinligi gercek 83,123 / demo 51,351 USDT
+== trades XAUT-USDT http 200 n=1000 ilk: [{"time": 1797164107377, "isBuyerMaker": true, "price": "3708.77", "qty": "0.000288", "quoteQty": "1.07", "fillId": "506280194", "ts": 1797164107377}, {"time": 1797164107377, "isBuyerMaker": false, "price": "3708.78", "qty": "0.000515", "quoteQty": "1.91", "fillId": "506280195", "ts": 1797164107377}] son: [{"time": 1797164698978, "isBuyerMaker": false, "price": "3708.78", "qty": "0.000691", "quoteQty": "2.56", "fillId": "506281193", "ts": 1797164698978}]
+   kapsadigi sure: 592 sn
+== klines XAUT-USDT 1m http 200: [{"open": "3708.77", "close": "3708.78", "high": "3708.78", "low": "3708.77", "volume": "0.043095", "time": 1797164640000}, {"open": "3708.77", "close": "3708.77", "high": "3708.78", "low": "3708.77", "volume": "0.314345", "time": 1797164580000}, {"open": "3708.77", "close": "3708.77", "high": "3708.78", "low": "3708.77", "volume": "0.039738", "time": 1797164520000}]
+== klines XAUT-USDT 15m http 200: [{"open": "3708.77", "close": "3708.77", "high": "3708.78", "low": "3708.77", "volume": "0.693511", "time": 1797164100000}, {"open": "3708.78", "close": "3708.77", "high": "3708.78", "low": "3708.77", "volume": "4.177801", "time": 1797163200000}, {"open": "3708.77", "close": "3708.78", "high": "3708.78", "low": "3708.77", "volume": "0.817266", "time": 1797162300000}]
+== klines XAUT-USDT 1h http 200: [{"open": "3708.78", "close": "3708.77", "high": "3708.78", "low": "3708.77", "volume": "4.871312", "time": 1797163200000}, {"open": "3707.59", "close": "3708.78", "high": "3709.53", "low": "3707.58", "volume": "58.761419", "time": 1797159600000}, {"open": "3707.97", "close": "3707.59", "high": "3707.98", "low": "3706.43", "volume": "10.354526", "time": 1797156000000}]
+== depth XAUT-USDT http 200: bids [['3708.77', '16.169369'], ['3708.75', '0.537509']] asks [['3708.86', '0.020032'], ['3708.87', '1.097224']]
+== premiumIndex XAUT-USDT http 200: {"symbol": "XAUT-USDT", "markPrice": "3708.78", "indexPrice": "3709.33", "lastFundingRate": "0.00005000", "nextFundingTime": 1797177600000, "fundingIntervalHours": 4, "minFundingRate": "-0.0005", "maxFundingRate": "0.0005", "updateTime": 1797163200000}
+== price XAUT-USDT http 200: {"symbol": "XAUT-USDT", "price": "3708.77", "time": 1797164700178}
+== price VST XAUT-USDT http 200: {"code": 0, "msg": "", "data": {"symbol": "XAUT-USDT", "price": "3708.50", "time": 1797164700322}}
+== defter GERCEK NCCOGOLD2USD-USDT: bid (3733.84, 315.7744) ask (3733.86, 74.4856) makas 0.1bp | alis derinligi 3bp: 14,084,565 USDT · 10bp: 41,277,518 USDT · 30bp: 51,820,310 USDT | ilk 5 ask [(3733.86, 74.4856), (3733.93, 7.7098), (3733.95, 0.0439), (3733.97, 0.7462), (3733.98, 8.8621)]
+== defter DEMO-VST NCCOGOLD2USD-USDT: bid (3729.15, 389.7994) ask (3739.86, 237.4011) makas 28.6bp | alis derinligi 3bp: 4,032,236 USDT · 10bp: 9,280,800 USDT · 30bp: 39,903,012 USDT | ilk 5 ask [(3739.86, 237.4011), (3740.61, 840.6086), (3741.93, 457.1579), (3742.67, 488.4726), (3742.85, 456.7962)]
+== defter GERCEK XAUT-USDT: bid (3708.77, 16.169369) ask (3708.86, 0.020032) makas 0.2bp | alis derinligi 3bp: 260,183 USDT · 10bp: 1,528,741 USDT · 30bp: 2,176,888 USDT | ilk 5 ask [(3708.86, 0.020032), (3708.87, 1.097224), (3708.88, 2.337533), (3708.9, 9.211433), (3709.01, 0.133456)]
+== defter DEMO-VST XAUT-USDT: bid (3703.95, 15.513211) ask (3713.55, 8.657278) makas 25.9bp | alis derinligi 3bp: 70,616 USDT · 10bp: 182,040 USDT · 30bp: 459,521 USDT | ilk 5 ask [(3713.55, 8.657278), (3714.3, 10.356455), (3715.04, 8.27839), (3715.78, 11.289327), (3716.71, 10.418094)]
+== NCCOGOLD2USD-USDT 1dk ATR ort 0.078, medyan 0.020, fiyat 3733.85, dakika basi hacim ort 122.00
+== XAUT-USDT 1dk ATR ort 0.045, medyan 0.010, fiyat 3708.78, dakika basi hacim ort 0.35
+== 50 COIN DEFTER (gercek / demo VST): 50 / 50 coin olculdu · makas medyan gercek 4.9bp, demo 32.4bp · demo makasi <= 5bp: 2 coin · demo orta fiyat farki medyan 1.8bp
+   BTC-USDT: makas gercek 0.1bp / demo 0.3bp · demo orta fiyat farki +0.3bp · 10bp alis derinligi gercek 66,615,362 / demo 10,853,004 USDT
+   ETH-USDT: makas gercek 0.2bp / demo 28.0bp · demo orta fiyat farki -39.6bp · 10bp alis derinligi gercek 21,984,698 / demo 315,872 USDT
+   SOL-USDT: makas gercek 0.5bp / demo 29.4bp · demo orta fiyat farki +1.7bp · 10bp alis derinligi gercek 2,236,928 / demo 4,432,121 USDT
+   ZEC-USDT: makas gercek 0.4bp / demo 30.4bp · demo orta fiyat farki +4.9bp · 10bp alis derinligi gercek 1,411,281 / demo 50,046 USDT
+   HYPE-USDT: makas gercek 0.3bp / demo 34.7bp · demo orta fiyat farki +2.1bp · 10bp alis derinligi gercek 1,103,853 / demo 272,682 USDT
+   NEAR-USDT: makas gercek 8.0bp / demo 40.0bp · demo orta fiyat farki +4.0bp · 10bp alis derinligi gercek 838,186 / demo 486,418 USDT
+   1000PEPE-USDT: makas gercek 0.6bp / demo 253.9bp · demo orta fiyat farki +47.8bp · 10bp alis derinligi gercek 569,122 / demo 2,564,334 USDT
+   BTW-USDT: makas gercek 2.4bp / demo 2.6bp · demo orta fiyat farki -2.5bp · 10bp alis derinligi gercek 20,413 / demo 21,812 USDT
+   XRP-USDT: makas gercek 3.8bp / demo 26.9bp · demo orta fiyat farki -1.3bp · 10bp alis derinligi gercek 2,937,699 / demo 1,089,627 USDT
+   AVAX-USDT: makas gercek 3.4bp / demo 29.3bp · demo orta fiyat farki -0.9bp · 10bp alis derinligi gercek 1,368,543 / demo 184,168 USDT
+   RIVER-USDT: makas gercek 2.7bp / demo 7.1bp · demo orta fiyat farki -0.4bp · 10bp alis derinligi gercek 44,884 / demo 19,957 USDT
+   UNI-USDT: makas gercek 5.1bp / demo 33.1bp · demo orta fiyat farki -1.3bp · 10bp alis derinligi gercek 626,880 / demo 144,706 USDT
+   AAVE-USDT: makas gercek 3.3bp / demo 32.4bp · demo orta fiyat farki -1.1bp · 10bp alis derinligi gercek 374,806 / demo 39,415 USDT
+   DYM-USDT: makas gercek 21.7bp / demo 76.1bp · demo orta fiyat farki -5.4bp · 10bp alis derinligi gercek 5,253 / demo 10,628 USDT
+   SUI-USDT: makas gercek 3.4bp / demo 29.3bp · demo orta fiyat farki +0.9bp · 10bp alis derinligi gercek 718,810 / demo 341,492 USDT
+   EVAA-USDT: makas gercek 3.2bp / demo 43.0bp · demo orta fiyat farki +2.4bp · 10bp alis derinligi gercek 13,844 / demo 18,074 USDT
+   STRK-USDT: makas gercek 5.3bp / demo 18.4bp · demo orta fiyat farki +1.3bp · 10bp alis derinligi gercek 241,992 / demo 46,604 USDT
+   LTC-USDT: makas gercek 5.0bp / demo 37.4bp · demo orta fiyat farki +1.2bp · 10bp alis derinligi gercek 950,403 / demo 126,979 USDT
+   ENA-USDT: makas gercek 4.0bp / demo 28.2bp · demo orta fiyat farki -3.0bp · 10bp alis derinligi gercek 863,300 / demo 589,570 USDT
+   ARB-USDT: makas gercek 2.0bp / demo 207.9bp · demo orta fiyat farki -33.2bp · 10bp alis derinligi gercek 308,548 / demo 303 USDT
+   CFX-USDT: makas gercek 7.1bp / demo 124.4bp · demo orta fiyat farki +1.8bp · 10bp alis derinligi gercek 120,658 / demo 18,323 USDT
+   AT-USDT: makas gercek 6.1bp / demo 12.2bp · demo orta fiyat farki -0.0bp · 10bp alis derinligi gercek 7,631 / demo 9,050 USDT
+   AUCTION-USDT: makas gercek 10.1bp / demo 35.3bp · demo orta fiyat farki +2.5bp · 10bp alis derinligi gercek 7,418 / demo 4,657 USDT
+   ADA-USDT: makas gercek 16.2bp / demo 73.0bp · demo orta fiyat farki -4.1bp · 10bp alis derinligi gercek 1,295,704 / demo 735,584 USDT
+   FLOKI-USDT: makas gercek 14.3bp / demo 64.3bp · demo orta fiyat farki -3.6bp · 10bp alis derinligi gercek 85,809 / demo 143,086 USDT
+   BNB-USDT: makas gercek 0.4bp / demo 21.6bp · demo orta fiyat farki -0.1bp · 10bp alis derinligi gercek 1,447,609 / demo 860,374 USDT
+   INJ-USDT: makas gercek 6.2bp / demo 114.0bp · demo orta fiyat farki -2.1bp · 10bp alis derinligi gercek 1,405,719 / demo 51,013 USDT
+   DOGE-USDT: makas gercek 4.2bp / demo 31.3bp · demo orta fiyat farki +1.0bp · 10bp alis derinligi gercek 1,239,977 / demo 1,898,882 USDT
+   ATH-USDT: makas gercek 18.9bp / demo 45.2bp · demo orta fiyat farki +1.9bp · 10bp alis derinligi gercek 1,507 / demo 1,377 USDT
+   ETC-USDT: makas gercek 4.1bp / demo 14.2bp · demo orta fiyat farki +1.0bp · 10bp alis derinligi gercek 14,749 / demo 24,472 USDT
+   TAO-USDT: makas gercek 2.0bp / demo 23.5bp · demo orta fiyat farki -1.3bp · 10bp alis derinligi gercek 171,485 / demo 171,274 USDT
+   SEI-USDT: makas gercek 10.1bp / demo 23.5bp · demo orta fiyat farki -3.4bp · 10bp alis derinligi gercek 69,173 / demo 60,798 USDT
+   DOT-USDT: makas gercek 3.6bp / demo 36.2bp · demo orta fiyat farki -1.8bp · 10bp alis derinligi gercek 257,783 / demo 76,509 USDT
+   JTO-USDT: makas gercek 19.3bp / demo 32.0bp · demo orta fiyat farki +32.1bp · 10bp alis derinligi gercek 108,113 / demo 374,992 USDT
+   LINK-USDT: makas gercek 2.8bp / demo 29.2bp · demo orta fiyat farki -0.7bp · 10bp alis derinligi gercek 578,260 / demo 327,207 USDT
+   RUNE-USDT: makas gercek 6.9bp / demo 16.0bp · demo orta fiyat farki +0.0bp · 10bp alis derinligi gercek 11,757 / demo 18,971 USDT
+   APT-USDT: makas gercek 6.0bp / demo 61.8bp · demo orta fiyat farki +123.7bp · 10bp alis derinligi gercek 993,072 / demo 128,406 USDT
+   TRB-USDT: makas gercek 3.3bp / demo 5.0bp · demo orta fiyat farki +0.8bp · 10bp alis derinligi gercek 12,517 / demo 13,765 USDT
+   OPENEDEN-USDT: makas gercek 3.8bp / demo 10.5bp · demo orta fiyat farki +1.4bp · 10bp alis derinligi gercek 2,185 / demo 3,771 USDT
+   DYDX-USDT: makas gercek 3.6bp / demo 38.2bp · demo orta fiyat farki +0.9bp · 10bp alis derinligi gercek 6,486 / demo 11,930 USDT
+   STX-USDT: makas gercek 15.1bp / demo 30.3bp · demo orta fiyat farki +2.5bp · 10bp alis derinligi gercek 12,548 / demo 13,925 USDT
+   OP-USDT: makas gercek 3.2bp / demo 110.2bp · demo orta fiyat farki -0.0bp · 10bp alis derinligi gercek 155,903 / demo 90,395 USDT
+   MEW-USDT: makas gercek 7.9bp / demo 23.6bp · demo orta fiyat farki -3.9bp · 10bp alis derinligi gercek 8,087 / demo 7,985 USDT
+   PEOPLE-USDT: makas gercek 4.9bp / demo 14.6bp · demo orta fiyat farki +0.0bp · 10bp alis derinligi gercek 3,032 / demo 14,439 USDT
+   WIF-USDT: makas gercek 17.7bp / demo 79.7bp · demo orta fiyat farki -4.4bp · 10bp alis derinligi gercek 164,620 / demo 60,116 USDT
+   NOT-USDT: makas gercek 12.8bp / demo 34.2bp · demo orta fiyat farki +2.1bp · 10bp alis derinligi gercek 4,123 / demo 7,763 USDT
+   ONDO-USDT: makas gercek 9.4bp / demo 32.8bp · demo orta fiyat farki -2.3bp · 10bp alis derinligi gercek 294,632 / demo 501,262 USDT
+   WLD-USDT: makas gercek 9.7bp / demo 53.2bp · demo orta fiyat farki +2.4bp · 10bp alis derinligi gercek 776,007 / demo 140,036 USDT
+   FIL-USDT: makas gercek 7.4bp / demo 39.3bp · demo orta fiyat farki -1.2bp · 10bp alis derinligi gercek 251,700 / demo 95,550 USDT
+   GALA-USDT: makas gercek 17.7bp / demo 53.1bp · demo orta fiyat farki +0.0bp · 10bp alis derinligi gercek 92,995 / demo 52,059 USDT
 == DEMO hesap tabani: https://open-api-vst.bingx.com
 commissionRate: {"commission": {"takerCommissionRate": 0.0005, "makerCommissionRate": 0.0002}}
-hesap: {"bakiye": 40238.5688, "varlik": 40134.6281, "kz": -103.9407, "serbest": 37081.7485, "teminat": 3156.8203}
-leverage NCCOGOLD2USD-USDT: {"symbol": "NCCOGOLD2USD-USDT", "longLeverage": 2, "shortLeverage": 300, "maxLongLeverage": 500, "maxShortLeverage": 500, "availableLongVol": "19.8407", "availableShortVol": "1606.7655", "availableLongVal": "74089.34", "availableShortVal": "5999999.80", "maxPositionLongVal": "90000000.00", "maxPositionShortVal": "6000000.00"}
-leverage XAUT-USDT: {"symbol": "XAUT-USDT", "longLeverage": 20, "shortLeverage": 10, "maxLongLeverage": 50, "maxShortLeverage": 50, "availableLongVol": "26.965517", "availableShortVol": "53.931034", "availableLongVal": "100000.00", "availableShortVal": "200000.00", "maxPositionLongVal": "100000.00", "maxPositionShortVal": "200000.00"}
-leverage PAXG-USDT: {"symbol": "PAXG-USDT", "longLeverage": 20, "shortLeverage": 20, "maxLongLeverage": 25, "maxShortLeverage": 25, "availableLongVol": "0.269672", "availableShortVol": "0.269672", "availableLongVal": "1000.00", "availableShortVal": "1000.00", "maxPositionLongVal": "1000.00", "maxPositionShortVal": "1000.00"}
+hesap: {"bakiye": 40238.5688, "varlik": 40173.1506, "kz": -65.4182, "serbest": 37081.7485, "teminat": 3156.8203}
+leverage NCCOGOLD2USD-USDT: {"symbol": "NCCOGOLD2USD-USDT", "longLeverage": 2, "shortLeverage": 300, "maxLongLeverage": 500, "maxShortLeverage": 500, "availableLongVol": "19.8405", "availableShortVol": "1606.7483", "availableLongVal": "74089.78", "availableShortVal": "6000031.97", "maxPositionLongVal": "90000000.00", "maxPositionShortVal": "6000000.00"}
+leverage XAUT-USDT: {"symbol": "XAUT-USDT", "longLeverage": 20, "shortLeverage": 10, "maxLongLeverage": 50, "maxShortLeverage": 50, "availableLongVol": "26.965080", "availableShortVol": "53.930161", "availableLongVal": "100000.00", "availableShortVal": "200000.00", "maxPositionLongVal": "100000.00", "maxPositionShortVal": "200000.00"}
+leverage PAXG-USDT: {"symbol": "PAXG-USDT", "longLeverage": 20, "shortLeverage": 20, "maxLongLeverage": 25, "maxShortLeverage": 25, "availableLongVol": "0.269762", "availableShortVol": "0.269762", "availableLongVal": "1000.00", "availableShortVal": "1000.00", "maxPositionLongVal": "1000.00", "maxPositionShortVal": "1000.00"}
 leverage NCSKGLD2USD-USDT HATA: BingX 109415: NCSKGLD2USD-USDT is pause currently,all validted symbols in api:/openApi/swap/v2/quote/contracts, please verify it
-bitti 2026-12-13 12:04:42 UTC
+bitti 2026-12-13 12:25:32 UTC

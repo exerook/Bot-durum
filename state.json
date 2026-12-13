@@ -38,8 +38,8 @@
    "u_lev": 1,
    "sure_bas": 1797091200000,
    "u_fren_ok": true,
-   "u_net": 2.54,
-   "u_b5": 5990548,
+   "u_net": -9.12,
+   "u_b5": 5990549,
    "u_dip": -169.79,
    "u_ek6": null,
    "u_ek45": null
@@ -82,8 +82,8 @@
    "u_lev": 10,
    "sure_bas": 1797098400000,
    "u_fren_ok": true,
-   "u_net": -190.56,
-   "u_b5": 5990548,
+   "u_net": -176.11,
+   "u_b5": 5990549,
    "u_dip": -370.36,
    "u_ek6": -0.73,
    "u_ek45": null
@@ -102,7 +102,7 @@
    "risk_pct": 0.8825388382880853,
    "opened_ms": 1797157201992,
    "be": false,
-   "best": 717.16,
+   "best": 716.94,
    "trail_bar": 499210,
    "stop_id": "2132057982686027776",
    "tp_id": "",
@@ -122,19 +122,66 @@
    "u_a4": 26.516008088764398,
    "u_tur": "seviye",
    "u_R": 303.09802355062834,
-   "u_tepe": 60.76,
+   "u_tepe": 61.99,
    "u_lev": 10,
    "u_adx": 24.4,
    "u_kov": 0.71,
    "u_badx": 14.2,
    "sure_bas": 1797156000000,
    "u_fren_ok": true,
-   "u_net": 55.25,
+   "u_net": 55.02,
    "u_dip": -37.25,
-   "u_b5": 5990548,
+   "u_b5": 5990549,
    "u_ek6": 0.01,
    "u_e5": 5990532,
    "u_ek45": null
+  },
+  "cb1U97164772SEI": {
+   "symbol": "SEI-USDT",
+   "side": "SHORT",
+   "strat": "U",
+   "entry": 0.02974,
+   "stop": 0.03095,
+   "stop0": 0.03095,
+   "target": null,
+   "dist": 0.0012099999999999993,
+   "qty": 598694.0,
+   "risk_usdt": 724.4197399999996,
+   "risk_pct": 1.8035658547789963,
+   "opened_ms": 1797164772582,
+   "be": false,
+   "best": 0.02974,
+   "trail_bar": 499212,
+   "stop_id": "2132089729565941760",
+   "tp_id": "",
+   "reasons": [
+    "U: destek / diren\u00e7 0.0299767",
+    "guc 3"
+   ],
+   "unit_qty": 598694.0,
+   "units": [
+    [
+     0.02974,
+     598694.0
+    ]
+   ],
+   "u_yapi": 0.030141775688229178,
+   "u_karsi": 0.028895,
+   "u_a4": 0.0006604360862500527,
+   "u_tur": "seviye",
+   "u_R": 258.34585344867986,
+   "u_tepe": 0.0,
+   "u_lev": 10,
+   "u_adx": 28.5,
+   "u_kov": 0.33,
+   "u_badx": 13.3,
+   "sure_bas": 1797163200000,
+   "u_fren_ok": true,
+   "u_net": -65.72,
+   "u_dip": -71.71,
+   "u_e5": 5990549,
+   "u_ek45": -0.21,
+   "u_b5": 5990549
   }
  },
  "last_bar": {
@@ -148,7 +195,7 @@
   "U": 499212
  },
  "day": "2026-12-13",
- "trades_today": 2,
+ "trades_today": 3,
  "pct_today": 0.244,
  "last_scan": "2026-12-13T12:00:25+00:00",
  "r3": {
@@ -361,10 +408,10 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797163225245,
-  "karar": "BEKLE",
-  "sebep": "13 kurulum izleniyor: BNB SHORT 452.831 (Fibonacci), SEI SHORT 0.0299767 (seviye), DOGE SHORT 0.0487721 (Fibonacci), UNI SHORT 4.012 (seviye); fiyat seviyeye gelip 1 dakikal\u0131k mum d\u00f6n\u00fcnce girer",
-  "sembol": "BNB-USDT"
+  "t": 1797164772582,
+  "karar": "SHORT",
+  "sebep": "SEI SHORT: destek / diren\u00e7 0.0299767, 1 dakikal\u0131k mum hacimle d\u00f6nd\u00fc",
+  "sembol": "SEI-USDT"
  },
  "r_red": {
   "IOTX-USDT": 1796886024094
@@ -488,7 +535,8 @@
   "BTW-USDT|1|3.10703": 1797094566177,
   "SUI-USDT|-1|0.58975": 1797098497003,
   "ZEC-USDT|-1|744.377": 1797157201992,
-  "OPENEDEN-USDT|1|0.0887554": 1797161467680
+  "OPENEDEN-USDT|1|0.0887554": 1797161467680,
+  "SEI-USDT|-1|0.0299767": 1797164772582
  },
  "u_evren": [
   "BTC-USDT",
@@ -651,41 +699,6 @@
     "son_ms": 1797170425245,
     "ls": 1.9146,
     "oi": -0.002332319776426117
-   }
-  ],
-  "SEI-USDT": [
-   {
-    "s": -1,
-    "L": 0.029976666666666665,
-    "tur": "seviye",
-    "guc": 3,
-    "kaynak": 1,
-    "a4": 0.0006604360862500527,
-    "karsi": 0.028895,
-    "uz": 0.39,
-    "adx": 28.5,
-    "anah": "SEI-USDT|-1|0.0299767",
-    "son_ms": 1797170425245,
-    "ls": 0.7584,
-    "oi": 0.003396237801197133,
-    "kur_ms": 1797163851867,
-    "uc": 0.02987,
-    "bak_dk": 29952744
-   },
-   {
-    "s": -1,
-    "L": 0.030959479999999998,
-    "tur": "fib",
-    "guc": 2,
-    "kaynak": 1,
-    "a4": 0.0006604360862500527,
-    "karsi": 0.028895,
-    "uz": 1.88,
-    "adx": 28.5,
-    "anah": "SEI-USDT|-1|0.0309595",
-    "son_ms": 1797170425245,
-    "ls": 0.7584,
-    "oi": 0.003396237801197133
    }
   ],
   "BNB-USDT": [
