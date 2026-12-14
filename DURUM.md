@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-14 23:40 UTC
+# Bot durumu — 2026-12-14 23:50 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 37,138.76 USDT · kullanılabilir 37,138.76 USDT
@@ -33,12 +33,12 @@ Günlük koruma: bugünkü sonuç %+0.00 · sınır -%18
 USTA koruma: kendi sonucu +0 USDT (tepe +0; tepeden hesabın %40'i kadar düşerse durur)
 Son tarama kararı (14.12 23:24 UTC): BEKLE · UNI seviyede döndü ama girilmedi: uzak giriş: fiyat seviyeden 0.69 ATR ötede (sınır 0.5)
 ELLE AÇILANI TAKİP AÇIK (usta çıkışı: kâr zirveden geri verince alır): şu an devralınmış işlem yok
-Botun kendine sorduğu sorular (14.12 23:29 UTC):
+Botun kendine sorduğu sorular (14.12 23:44 UTC):
   ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (0 bot işlemi)
   ✅ Elle açılmış pozisyon var mı? yok
   ✅ Bot yeni işleme girebilecek kadar boş teminat var mı? evet: kullanılabilir 37,139 / hesap 37,139 USDT
   ✅ Bugünkü zarar sınırına ne kadar var? bugün %+0.00, sınır -%18
-  ✅ Son tarama zamanında yapıldı mı? evet: 28 dk önce
+  ✅ Son tarama zamanında yapıldı mı? evet: 43 dk önce
   ✅ Son girişlerde fiyat ne kadar kaydı? son 5 girişte ortalama %0.31
   ✅ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? hayır
   ℹ️ Piyasa trend takibine uygun mu? zayıf: BTC günlük trend aşağı, 4 saatlik trend gücü 14 (zayıf (yatay)); yatay piyasada bot az işlem açar, küçük zararlar olabilir
