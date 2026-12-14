@@ -41,10 +41,10 @@
    "u_badx": 12.7,
    "sure_bas": 1797267600000,
    "u_fren_ok": true,
-   "u_net": -2009.37,
+   "u_net": -1227.64,
    "u_dip": -2746.05,
    "u_e5": 5990903,
-   "u_b5": 5990918,
+   "u_b5": 5990920,
    "u_ek45": -0.09,
    "u_ek6": -0.23
   },
@@ -89,11 +89,11 @@
    "u_badx": 12.7,
    "sure_bas": 1797271200000,
    "u_fren_ok": true,
-   "u_net": -736.21,
+   "u_net": -718.29,
    "u_dip": -1435.26,
    "u_e5": 5990907,
    "u_ek45": -0.32,
-   "u_b5": 5990918,
+   "u_b5": 5990920,
    "u_ek6": null
   }
  },
@@ -321,9 +321,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797275353316,
+  "t": 1797276069888,
   "karar": "BEKLE",
-  "sebep": "ETHFI seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.85 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+  "sebep": "NEAR seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.96 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
   "sembol": "ETHFI-USDT"
  },
  "r_red": {
@@ -335,7 +335,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797274713768,
+  "t": 1797275613784,
   "satirlar": [
    [
     "poz",
@@ -352,7 +352,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "2 i\u015flem, anl\u0131k toplam -2,998 USDT",
+    "2 i\u015flem, anl\u0131k toplam -2,285 USDT",
     "bilgi"
    ],
    [
@@ -364,13 +364,13 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 14,041 / hesap 37,175 USDT",
+    "evet: kullan\u0131labilir 14,041 / hesap 37,981 USDT",
     "ok"
    ],
    [
     "risk",
     "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
-    "~13,550 USDT (hesab\u0131n %36.4'i)",
+    "~13,550 USDT (hesab\u0131n %35.7'i)",
     "uyari"
    ],
    [
@@ -382,7 +382,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 58 dk \u00f6nce",
+    "evet: 13 dk \u00f6nce",
     "ok"
    ],
    [
@@ -618,10 +618,10 @@
     "son_ms": 1797282021040,
     "uc": 2.518,
     "kur_ms": 1797260574354,
-    "neden": "uzak giri\u015f: fiyat seviyeden 2.25 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.96 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.2614,
     "oi": 0.016803162214485523,
-    "bak_dk": 29954591
+    "bak_dk": 29954601
    }
   ],
   "ETHFI-USDT": [
@@ -642,7 +642,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.85 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 0.5466,
     "oi": -0.0051657534568452235,
-    "bak_dk": 29954591
+    "bak_dk": 29954601
    },
    {
     "s": -1,
@@ -1241,12 +1241,12 @@
    "tur": "fib",
    "n": "uzak giri\u015f",
    "t": 1797274142351,
-   "tepe": 0.233,
+   "tepe": 0.245,
    "dip": -0.058,
    "kov": 0.64,
    "hs": false,
    "badx": 12.7,
-   "son": 0.346
+   "son": 0.3463
   }
  ],
  "u_golge_gor": {
@@ -1883,7 +1883,7 @@
   ]
  ],
  "u_btc_adx": 12.7,
- "u_y15": 1996972,
+ "u_y15": 1996973,
  "u_yon": {
   "SOL-USDT": [
    -1,
@@ -2538,7 +2538,7 @@
   "bas": 39711.0343,
   "tepe": 6.61,
   "dur": null,
-  "son_ms": 1797275486579,
-  "pct": -4.85
+  "son_ms": 1797276116168,
+  "pct": -2.6
  }
 }
