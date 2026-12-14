@@ -40,10 +40,10 @@
    "u_badx": 11.0,
    "sure_bas": 1797242400000,
    "u_fren_ok": true,
-   "u_net": -564.79,
+   "u_net": -615.62,
    "u_dip": -683.83,
    "u_e5": 5990809,
-   "u_b5": 5990821,
+   "u_b5": 5990823,
    "u_ek45": -0.22,
    "u_ek6": null
   },
@@ -87,11 +87,11 @@
    "u_badx": 11.0,
    "sure_bas": 1797242400000,
    "u_fren_ok": true,
-   "u_net": -78.43,
-   "u_dip": -279.24,
+   "u_net": 32.42,
+   "u_dip": -340.29,
    "u_e5": 5990817,
    "u_ek45": -0.01,
-   "u_b5": 5990821,
+   "u_b5": 5990823,
    "u_ek6": null
   }
  },
@@ -333,12 +333,12 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797245809125,
+  "t": 1797246714357,
   "satirlar": [
    [
     "poz",
     "Borsadaki pozisyonlar botun kayd\u0131yla ayn\u0131 m\u0131?",
-    "evet (3 bot i\u015flemi)",
+    "evet (2 bot i\u015flemi)",
     "ok"
    ],
    [
@@ -350,7 +350,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "3 i\u015flem, anl\u0131k toplam +719 USDT",
+    "2 i\u015flem, anl\u0131k toplam -682 USDT",
     "bilgi"
    ],
    [
@@ -362,25 +362,25 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 30,321 / hesap 40,267 USDT",
+    "evet: kullan\u0131labilir 35,025 / hesap 39,951 USDT",
     "ok"
    ],
    [
     "risk",
     "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
-    "~4,994 USDT (hesab\u0131n %12.4'i)",
+    "~3,004 USDT (hesab\u0131n %7.5'i)",
     "uyari"
    ],
    [
     "gun",
     "Bug\u00fcnk\u00fc zarar s\u0131n\u0131r\u0131na ne kadar var?",
-    "bug\u00fcn %-1.00, s\u0131n\u0131r -%18",
+    "bug\u00fcn %+1.68, s\u0131n\u0131r -%18",
     "ok"
    ],
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 56 dk \u00f6nce",
+    "evet: 11 dk \u00f6nce",
     "ok"
    ],
    [
@@ -1452,7 +1452,7 @@
   ]
  ],
  "u_btc_adx": 11.0,
- "u_y15": 1996940,
+ "u_y15": 1996941,
  "u_yon": {
   "SOL-USDT": [
    -1,
@@ -1640,7 +1640,7 @@
    "k": 0.19378385657715905,
    "t": 1797245140667,
    "tepe": 0.348,
-   "dip": -0.157,
+   "dip": -0.23,
    "es": 0.35,
    "tur": "e15"
   },
@@ -1652,7 +1652,7 @@
    "k": 0.19378385657715905,
    "t": 1797245140667,
    "tepe": 0.348,
-   "dip": -0.157,
+   "dip": -0.23,
    "es": 0.7,
    "tur": "e15"
   }
@@ -1741,7 +1741,7 @@
   "bas": 39711.0343,
   "tepe": 2.65,
   "dur": null,
-  "son_ms": 1797246382927,
+  "son_ms": 1797246948300,
   "pct": 0.8
  }
 }
