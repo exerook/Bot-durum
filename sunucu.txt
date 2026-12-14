@@ -1,18 +1,18 @@
-Mon Dec 14 08:29:14 AM UTC 2026
- 08:29:14 up 16 days, 10:35,  0 users,  load average: 0.21, 0.15, 0.10
+Mon Dec 14 08:33:14 AM UTC 2026
+ 08:33:14 up 16 days, 10:39,  0 users,  load average: 0.17, 0.15, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         381         137           4         433         546
+Mem:             927         342         168           4         442         584
 Swap:           2047          34        2013
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Mon 2026-12-14 06:14:16 UTC
+ActiveEnterTimestamp=Mon 2026-12-14 08:29:16 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-14T08:29:09+00:00
+heartbeat: 2026-12-14T08:33:13+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: ca23470 Boy 4 kat (kullanici), acik islemler bir kez kapanir (KAPAT_ONCESI)
+kod: fcf0bbc Mola kaldir (kullanici): MOLA_KALDIR kimligi degisince ust uste zarar molasi bir kez silinir
 oto guncelleme: active
-2026-12-14 05:42:35 guncellendi 7ebfb90 Golge: yapinin otesine tasan kayip gercek fiyatla (tam -1R'de kesilmiyor) | yeniden baslatildi | degisen: tests/test_usta.py usta.py
 2026-12-14 06:04:02 guncellendi 51b4482 USTA: uzak giris kurali, bot ac/kapa tusu, esik ve duz gun olcumu | yeniden baslatildi | degisen: algo.py ayarlar.env bot.py deploy/durum.py deploy/mt5.py deploy/panel.py sistem.py tests/test_bot.py usta.py
 2026-12-14 06:14:16 guncellendi ca23470 Boy 4 kat (kullanici), acik islemler bir kez kapanir (KAPAT_ONCESI) | yeniden baslatildi | degisen: ayarlar.env bot.py tests/test_bot.py tests/test_roket_bot.py
+2026-12-14 08:29:16 guncellendi fcf0bbc Mola kaldir (kullanici): MOLA_KALDIR kimligi degisince ust uste zarar molasi bir kez silinir | yeniden baslatildi | degisen: ayarlar.env bot.py tests/test_bot.py

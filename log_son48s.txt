@@ -371,3 +371,14 @@ Dec 14 07:30:36 ubuntu-1gb-fsn1-1 python[640747]: 2026-12-14 07:30:36 [U] SOL-US
 Dec 14 08:00:45 ubuntu-1gb-fsn1-1 python[640747]: 2026-12-14 08:00:45 [U] tarama: 30 coine bakildi, 15 kurulum (8 coin); 4s trendi zayif (ADX < 20.0): 12
 Dec 14 08:00:56 ubuntu-1gb-fsn1-1 python[640747]: 2026-12-14 08:00:56 [U] ONDO-USDT SHORT: 15 dk EMA20 devam ama girilmedi: koruma: ust uste kayip molasi
 Dec 14 08:15:36 ubuntu-1gb-fsn1-1 python[640747]: 2026-12-14 08:15:36 [U] ICNT-USDT LONG: 15 dk EMA20 devam ama girilmedi: koruma: ust uste kayip molasi
+Dec 14 08:29:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 14 08:29:16 ubuntu-1gb-fsn1-1 python[640747]: 2026-12-14 08:29:16 Bot durduruldu (guvenli kapanis)
+Dec 14 08:29:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 14 08:29:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 14 08:29:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 21.398s CPU time over 2h 15min 546ms wall clock time, 86.8M memory peak.
+Dec 14 08:29:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 14 08:29:18 ubuntu-1gb-fsn1-1 python[642503]: 2026-12-14 08:29:18 MOLA_KALDIR (2026-12-14-1130): ust uste zarar molasi kaldirildi (kullanicinin istegiyle)
+Dec 14 08:29:18 ubuntu-1gb-fsn1-1 python[642503]: 2026-12-14 08:29:18 Bot basladi | DEMO (VST) | bakiye 39217.81 USDT | risk/islem: U %6.0 | piramit acik (B, en fazla 4 birim) | ayni anda en cok acik islem: U 30
+Dec 14 08:30:39 ubuntu-1gb-fsn1-1 python[642503]: 2026-12-14 08:30:39 ntfy bildirimi gitti: Bot işlem açtı: SOL SHORT
+Dec 14 08:30:39 ubuntu-1gb-fsn1-1 python[642503]: 2026-12-14 08:30:39 ACILDI [U] SOL-USDT SHORT | giris 57.411 stop 59.781 hedef yok, stop iz surer | 2046.78 adet, 10x, risk 4850.87 USDT (%12.37)
+Dec 14 08:30:51 ubuntu-1gb-fsn1-1 python[642503]: 2026-12-14 08:30:51 SOL-USDT: acil fren yaklaştırıldı, stop -> 59.707
