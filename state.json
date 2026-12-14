@@ -1,5 +1,54 @@
 {
- "trades": {},
+ "trades": {
+  "cb1U97270787INIT": {
+   "symbol": "INIT-USDT",
+   "side": "LONG",
+   "strat": "U",
+   "entry": 0.17923,
+   "stop": 0.14986,
+   "stop0": 0.1428,
+   "target": null,
+   "dist": 0.03642999999999999,
+   "qty": 225396.11,
+   "risk_usdt": 8211.180287299998,
+   "risk_pct": 20.389787732468363,
+   "opened_ms": 1797270787641,
+   "be": false,
+   "best": 0.17923,
+   "trail_bar": 499241,
+   "stop_id": "2132534409449529344",
+   "tp_id": "",
+   "reasons": [
+    "U: tuzak k\u0131r\u0131l\u0131m (seviye delinip geri al\u0131nd\u0131) 0.166981",
+    "guc 5"
+   ],
+   "unit_qty": 225396.11,
+   "units": [
+    [
+     0.17923,
+     225396.11
+    ]
+   ],
+   "u_yapi": 0.1547514749722488,
+   "u_karsi": 0.2379,
+   "u_a4": 0.024194100111004722,
+   "u_tur": "tuzak",
+   "u_R": 5557.762064588061,
+   "u_tepe": 0.0,
+   "u_lev": 3,
+   "u_adx": 31.2,
+   "u_kov": 0.48,
+   "u_badx": 12.7,
+   "sure_bas": 1797267600000,
+   "u_fren_ok": true,
+   "u_net": -1301.98,
+   "u_dip": -1439.41,
+   "u_e5": 5990903,
+   "u_b5": 5990903,
+   "u_ek45": -0.09,
+   "u_ek6": -0.23
+  }
+ },
  "last_bar": {
   "A": 498765,
   "B": 124787,
@@ -11,7 +60,7 @@
   "U": 499241
  },
  "day": "2026-12-14",
- "trades_today": 22,
+ "trades_today": 23,
  "pct_today": 6.086,
  "last_scan": "2026-12-14T17:00:22+00:00",
  "r3": {
@@ -224,10 +273,10 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797270367034,
+  "t": 1797271145917,
   "karar": "BEKLE",
-  "sebep": "NEAR seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 2.01 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
-  "sembol": "ETHFI-USDT"
+  "sebep": "NEAR seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.94 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+  "sembol": "INIT-USDT"
  },
  "r_red": {
   "IOTX-USDT": 1796886024094
@@ -238,12 +287,12 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797270199593,
+  "t": 1797271102683,
   "satirlar": [
    [
     "poz",
     "Borsadaki pozisyonlar botun kayd\u0131yla ayn\u0131 m\u0131?",
-    "evet (0 bot i\u015flemi)",
+    "evet (1 bot i\u015flemi)",
     "ok"
    ],
    [
@@ -253,10 +302,28 @@
     "ok"
    ],
    [
+    "kz",
+    "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
+    "1 i\u015flem, anl\u0131k toplam -974 USDT",
+    "bilgi"
+   ],
+   [
+    "stop",
+    "Botun her a\u00e7\u0131k i\u015fleminin borsada zarar kesi var m\u0131?",
+    "evet, hepsinde",
+    "ok"
+   ],
+   [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 40,271 / hesap 40,271 USDT",
+    "evet: kullan\u0131labilir 26,785 / hesap 39,041 USDT",
     "ok"
+   ],
+   [
+    "risk",
+    "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
+    "~8,211 USDT (hesab\u0131n %21.0'i)",
+    "uyari"
    ],
    [
     "gun",
@@ -267,13 +334,13 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 42 dk \u00f6nce",
+    "evet: 58 dk \u00f6nce",
     "ok"
    ],
    [
     "kayma",
     "Son giri\u015flerde fiyat ne kadar kayd\u0131?",
-    "son 5 giri\u015fte ortalama %0.18",
+    "son 5 giri\u015fte ortalama %0.22",
     "ok"
    ],
    [
@@ -369,7 +436,8 @@
   "NEAR-USDT|E15|124809": 1797261338997,
   "LINK-USDT|-1|7.3218": 1797261665995,
   "OPENEDEN-USDT|K|1797249600000": 1797264022439,
-  "NEAR-USDT|K|1797249600000": 1797264022439
+  "NEAR-USDT|K|1797249600000": 1797264022439,
+  "INIT-USDT|1|0.166981": 1797270787641
  },
  "u_evren": [
   "BTC-USDT",
@@ -470,27 +538,6 @@
     "oi": null
    }
   ],
-  "INIT-USDT": [
-   {
-    "s": 1,
-    "L": 0.16698122399999998,
-    "tur": "seviye",
-    "guc": 5,
-    "kaynak": 2,
-    "a4": 0.024194100111004722,
-    "karsi": 0.2379,
-    "uz": 0.54,
-    "adx": 31.2,
-    "anah": "INIT-USDT|1|0.166981",
-    "son_ms": 1797274822779,
-    "ls": 0.616,
-    "oi": -0.020687687191636717,
-    "kur_ms": 1797267867210,
-    "uc": 0.1608,
-    "bak_dk": 29954508,
-    "neden": "uzak giri\u015f: fiyat seviyeden 0.69 ATR \u00f6tede (s\u0131n\u0131r 0.5)"
-   }
-  ],
   "BTW-USDT": [
    {
     "s": 1,
@@ -523,10 +570,10 @@
     "son_ms": 1797274822779,
     "uc": 2.518,
     "kur_ms": 1797260574354,
-    "neden": "uzak giri\u015f: fiyat seviyeden 2.01 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.94 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.2691,
     "oi": 0.016148094801516244,
-    "bak_dk": 29954508
+    "bak_dk": 29954519
    }
   ],
   "ETHFI-USDT": [
@@ -1933,7 +1980,7 @@
    "y": 3.7064799744860264,
    "k": 5.4650909404135675,
    "t": 1797248737372,
-   "tepe": 0.521,
+   "tepe": 0.566,
    "dip": -0.204,
    "es": 0.7,
    "tur": "e15"
@@ -1973,6 +2020,42 @@
    "dip": -0.513,
    "es": 0.7,
    "tur": "kirilim"
+  },
+  {
+   "c": "INIT-USDT",
+   "s": 1,
+   "e": 0.17923,
+   "y": 0.1547514749722488,
+   "k": 0.2379,
+   "t": 1797270787641,
+   "tepe": 0.001,
+   "dip": -0.241,
+   "es": 0.2,
+   "tur": "tuzak"
+  },
+  {
+   "c": "INIT-USDT",
+   "s": 1,
+   "e": 0.17923,
+   "y": 0.1547514749722488,
+   "k": 0.2379,
+   "t": 1797270787641,
+   "tepe": 0.001,
+   "dip": -0.241,
+   "es": 0.35,
+   "tur": "tuzak"
+  },
+  {
+   "c": "INIT-USDT",
+   "s": 1,
+   "e": 0.17923,
+   "y": 0.1547514749722488,
+   "k": 0.2379,
+   "t": 1797270787641,
+   "tepe": 0.001,
+   "dip": -0.241,
+   "es": 0.7,
+   "tur": "tuzak"
   }
  ],
  "u_esik_bitti": [
@@ -2353,7 +2436,7 @@
   "bas": 39711.0343,
   "tepe": 6.61,
   "dur": null,
-  "son_ms": 1797270510942,
-  "pct": 1.41
+  "son_ms": 1797271145917,
+  "pct": -2.17
  }
 }
