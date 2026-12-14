@@ -1,18 +1,18 @@
-Mon Dec 14 06:14:15 AM UTC 2026
- 06:14:15 up 16 days,  8:20,  0 users,  load average: 0.12, 0.14, 0.10
+Mon Dec 14 06:18:15 AM UTC 2026
+ 06:18:15 up 16 days,  8:24,  0 users,  load average: 0.09, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         396          96           4         459         530
+Mem:             927         339         138           4         474         587
 Swap:           2047          33        2014
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Mon 2026-12-14 06:04:02 UTC
+ActiveEnterTimestamp=Mon 2026-12-14 06:14:16 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-14T06:14:14+00:00
+heartbeat: 2026-12-14T06:18:13+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: ca23470 Boy 4 kat (kullanici), acik islemler bir kez kapanir (KAPAT_ONCESI)
 oto guncelleme: active
-2026-12-14 05:11:05 guncellendi 476ee5a Bot kasasi: kapanis hareketi okunmayan islem kalici yazilmaz, yeniden sorulur (1INCH/SEI/ICNT ~640 fazla sayiliy | yeniden baslatildi | degisen: bot_net.py deploy/durum.py deploy/mt5.py tests/test_bot_net.py
 2026-12-14 05:42:35 guncellendi 7ebfb90 Golge: yapinin otesine tasan kayip gercek fiyatla (tam -1R'de kesilmiyor) | yeniden baslatildi | degisen: tests/test_usta.py usta.py
 2026-12-14 06:04:02 guncellendi 51b4482 USTA: uzak giris kurali, bot ac/kapa tusu, esik ve duz gun olcumu | yeniden baslatildi | degisen: algo.py ayarlar.env bot.py deploy/durum.py deploy/mt5.py deploy/panel.py sistem.py tests/test_bot.py usta.py
+2026-12-14 06:14:16 guncellendi ca23470 Boy 4 kat (kullanici), acik islemler bir kez kapanir (KAPAT_ONCESI) | yeniden baslatildi | degisen: ayarlar.env bot.py tests/test_bot.py tests/test_roket_bot.py
