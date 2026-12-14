@@ -332,3 +332,5 @@ Dec 14 00:10:40 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-14 00:10:40 [U] INIT-U
 Dec 14 00:19:13 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-14 00:19:13 [U] INIT-USDT LONG: tetik geldi ama girilmedi: açık işlemlerin acil fren toplamı zaten hesabın %5'i (%5.0)
 Dec 14 00:40:10 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-14 00:40:10 icra ICNT-USDT v1 stop: hedef 0.3401 -> dolum 0.3395 | kayma +17.6 bp
 Dec 14 00:40:10 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-14 00:40:10 KAPANDI [U] ICNT-USDT LONG | yaklasik -1.04R (-354.94 USDT) | bugun %-0.88
+Dec 14 00:51:21 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-14 00:51:21 ntfy bildirimi gitti: Bot işlem açtı: INIT LONG
+Dec 14 00:51:21 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-14 00:51:21 ACILDI [U] INIT-USDT LONG | giris 0.15247 stop 0.13978 hedef yok, stop iz surer | 25631.8 adet, 7x, risk 325.27 USDT (%0.81)
