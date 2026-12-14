@@ -224,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797287167647,
+  "t": 1797287942109,
   "karar": "BEKLE",
-  "sebep": "SOL seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.56 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+  "sebep": "UNI seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.88 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
   "sembol": "UNI-USDT"
  },
  "r_red": {},
@@ -236,7 +236,7 @@
   "kasa": 37138.76
  },
  "oz": {
-  "t": 1797286446576,
+  "t": 1797287348252,
   "satirlar": [
    [
     "poz",
@@ -265,7 +265,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 13 dk \u00f6nce",
+    "evet: 28 dk \u00f6nce",
     "ok"
    ],
    [
@@ -416,10 +416,10 @@
     "son_ms": 1797292822622,
     "uc": 56.613,
     "kur_ms": 1797282857941,
-    "neden": "uzak giri\u015f: fiyat seviyeden 0.56 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.45 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 3.2159,
     "oi": 0.00020878381876698882,
-    "bak_dk": 29954788
+    "bak_dk": 29954799
    },
    {
     "s": -1,
@@ -554,8 +554,8 @@
     "oi": -0.01272911645316055,
     "kur_ms": 1797285665681,
     "uc": 3.844,
-    "bak_dk": 29954788,
-    "neden": "\u00f6l\u00fc saat (00:00-03:00)"
+    "bak_dk": 29954799,
+    "neden": "uzak giri\u015f: fiyat seviyeden 0.88 ATR \u00f6tede (s\u0131n\u0131r 0.5)"
    },
    {
     "s": -1,
@@ -622,8 +622,8 @@
     "oi": -0.012061620917049098,
     "kur_ms": 1797285665681,
     "uc": 4.637,
-    "bak_dk": 29954788,
-    "neden": "\u00f6l\u00fc saat (00:00-03:00)"
+    "bak_dk": 29954799,
+    "neden": "uzak giri\u015f: fiyat seviyeden 0.94 ATR \u00f6tede (s\u0131n\u0131r 0.5)"
    }
   ],
   "INIT-USDT": [
@@ -649,42 +649,7 @@
  "u_kum": 0.0,
  "u_kum_tepe": 0.0,
  "u_gt": null,
- "u_golge": [
-  {
-   "a": "ETC-USDT|-1|4.67025",
-   "c": "ETC-USDT",
-   "s": -1,
-   "e": 4.627,
-   "y": 4.701538141390981,
-   "k": 4.431,
-   "tur": "fib",
-   "n": "gece saati",
-   "t": 1797286026600,
-   "tepe": 0.134,
-   "dip": -0.134,
-   "kov": 0.35,
-   "hs": false,
-   "badx": 13.7,
-   "son": 4.627
-  },
-  {
-   "a": "UNI-USDT|-1|3.85483",
-   "c": "UNI-USDT",
-   "s": -1,
-   "e": 3.826,
-   "y": 3.878244547144542,
-   "k": 3.771,
-   "tur": "fib",
-   "n": "gece saati",
-   "t": 1797286205105,
-   "tepe": 0.153,
-   "dip": -0.249,
-   "kov": 0.31,
-   "hs": false,
-   "badx": 13.7,
-   "son": 3.818
-  }
- ],
+ "u_golge": [],
  "u_golge_gor": {
   "SOL-USDT|-1|58.435": 1797147242998,
   "ZEC-USDT|-1|744.377": 1797147665007,
@@ -1443,10 +1408,44 @@
    0.16298,
    1797287213070,
    0.1635163221140057
+  ],
+  [
+   1797286205105,
+   "UNI-USDT",
+   "SHORT",
+   "fib",
+   "gece saati",
+   1.16,
+   1.302,
+   -0.249,
+   0.31,
+   false,
+   13.7,
+   3.826,
+   3.758,
+   1797287639366,
+   3.878244547144542
+  ],
+  [
+   1797286026600,
+   "ETC-USDT",
+   "SHORT",
+   "fib",
+   "gece saati",
+   0.56,
+   1.073,
+   -0.134,
+   0.35,
+   false,
+   13.7,
+   4.627,
+   4.576,
+   1797287695347,
+   4.701538141390981
   ]
  ],
  "u_btc_adx": 13.7,
- "u_y15": 1996985,
+ "u_y15": 1996986,
  "u_yon": {
   "SOL-USDT": [
    -1,
@@ -1652,30 +1651,6 @@
    "dip": -0.891,
    "es": 0.7,
    "tur": "tuzak"
-  },
-  {
-   "c": "TURBO-USDT",
-   "s": -1,
-   "e": 0.0004614,
-   "y": 0.000473209847806376,
-   "k": 0.000439301304516777,
-   "t": 1797278422729,
-   "tepe": 0.525,
-   "dip": -0.288,
-   "es": 0.7,
-   "tur": "kirilim"
-  },
-  {
-   "c": "TURBO-USDT",
-   "s": -1,
-   "e": 0.0004614,
-   "y": 0.000473209847806376,
-   "k": 0.000439301304516777,
-   "t": 1797278422729,
-   "tepe": 0.525,
-   "dip": -0.288,
-   "es": 1.0,
-   "tur": "kirilim"
   }
  ],
  "u_esik_bitti": [
@@ -2112,6 +2087,20 @@
    0.7,
    0.78,
    "kirilim"
+  ],
+  [
+   1797278422729,
+   "TURBO-USDT",
+   0.7,
+   0.62,
+   "kirilim"
+  ],
+  [
+   1797278422729,
+   "TURBO-USDT",
+   1.0,
+   0.62,
+   "kirilim"
   ]
  ],
  "gun_kilit": {
@@ -2119,7 +2108,7 @@
   "bas": 39711.0343,
   "tepe": 6.61,
   "dur": "zarar",
-  "son_ms": 1797287313470,
+  "son_ms": 1797287919983,
   "pct": -6.48,
   "dip": -6.48
  },
