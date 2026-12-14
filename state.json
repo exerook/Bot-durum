@@ -238,12 +238,12 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797240392480,
+  "t": 1797241297119,
   "satirlar": [
    [
     "poz",
     "Borsadaki pozisyonlar botun kayd\u0131yla ayn\u0131 m\u0131?",
-    "evet (1 bot i\u015flemi)",
+    "evet (0 bot i\u015flemi)",
     "ok"
    ],
    [
@@ -253,45 +253,27 @@
     "ok"
    ],
    [
-    "kz",
-    "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "1 i\u015flem, anl\u0131k toplam +364 USDT",
-    "bilgi"
-   ],
-   [
-    "stop",
-    "Botun her a\u00e7\u0131k i\u015fleminin borsada zarar kesi var m\u0131?",
-    "evet, hepsinde",
-    "ok"
-   ],
-   [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 27,408 / hesap 39,501 USDT",
+    "evet: kullan\u0131labilir 39,711 / hesap 39,711 USDT",
     "ok"
-   ],
-   [
-    "risk",
-    "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
-    "~4,851 USDT (hesab\u0131n %12.3'i)",
-    "uyari"
    ],
    [
     "gun",
     "Bug\u00fcnk\u00fc zarar s\u0131n\u0131r\u0131na ne kadar var?",
-    "bug\u00fcn %-3.13, s\u0131n\u0131r -%18",
+    "bug\u00fcn %-1.00, s\u0131n\u0131r -%18",
     "ok"
    ],
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 26 dk \u00f6nce",
+    "evet: 41 dk \u00f6nce",
     "ok"
    ],
    [
     "kayma",
     "Son giri\u015flerde fiyat ne kadar kayd\u0131?",
-    "son 5 giri\u015fte ortalama %0.10",
+    "son 5 giri\u015fte ortalama %0.09",
     "ok"
    ],
    [
@@ -533,7 +515,10 @@
     "anah": "ICNT-USDT|1|0.299367",
     "son_ms": 1797246020199,
     "ls": 0.8416,
-    "oi": -0.061914764267509304
+    "oi": -0.061914764267509304,
+    "kur_ms": 1797240866560,
+    "uc": 0.3029,
+    "bak_dk": 29954021
    },
    {
     "s": 1,
@@ -1501,7 +1486,7 @@
    "y": 57.975400636448036,
    "k": 54.219476492508996,
    "t": 1797237034754,
-   "tepe": 0.431,
+   "tepe": 0.464,
    "dip": -0.248,
    "es": 0.7,
    "tur": "e15"
@@ -1513,7 +1498,7 @@
    "y": 3.6141424216322027,
    "k": 4.817266666666666,
    "t": 1797240544417,
-   "tepe": 0.254,
+   "tepe": 0.264,
    "dip": 0.0,
    "es": 0.35,
    "tur": "seviye"
@@ -1525,7 +1510,7 @@
    "y": 3.6141424216322027,
    "k": 4.817266666666666,
    "t": 1797240544417,
-   "tepe": 0.254,
+   "tepe": 0.264,
    "dip": 0.0,
    "es": 0.7,
    "tur": "seviye"
