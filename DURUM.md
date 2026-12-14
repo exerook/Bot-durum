@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-14 21:47 UTC
+# Bot durumu — 2026-12-14 21:57 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 37,138.76 USDT · kullanılabilir 37,138.76 USDT
@@ -10,10 +10,8 @@ USTA: 30 coin (demo makası dar) · günlük + 4s yön aynı, fiyat destek / dir
 USTA evren (30): BTC, ETH, SOL, ZEC, LINK, OPENEDEN, JUP, XRP, STRK, AAVE, BTW, BNB, LTC, UNI, AVAX, 1INCH, TURBO, TAO, TRB, RUNE, KAS, ETHFI, ENA, SUI, BOME, INIT, ETC, DOGE, TRX, XAUT
 USTA kurulumlar: SOL SHORT 56.8245 (seviye, seviyede, girilmedi: ölü saat (00:00-03:00)); SOL SHORT 58.44 (seviye); ZEC SHORT 675.647 (seviye); ZEC SHORT 683.56 (seviye); LINK SHORT 7.32664 (seviye); OPENEDEN LONG 0.10394 (fib); BTW LONG 3.10703 (fib); UNI SHORT 4.012 (seviye); UNI SHORT 4.1 (seviye); TURBO SHORT 0.000482533 (seviye); TURBO SHORT 0.00049035 (seviye); INIT LONG 0.115142 (seviye)
 USTA karne: henüz kapanan işlem yok
-USTA gölge (süzgece takılan girişler, sanal): 42 bitti +2.33R · yeni: 15dk EMA devam 13 giriş +6.26R · fren dolu 10 giriş -1.73R · gece saati 5 giriş -2.17R · aynı yön 4 giriş +1.04R · günlük koruma 3 giriş -1.13R · makas 3 giriş +0.40R · BTC 1 saat 2 giriş +0.42R · fonlama 1 giriş -1.02R · uzak giriş 1 giriş +0.26R · izleniyor 2
-  Gölge açık: POWER LONG 15.12 00:30 giriş 0.12667 · şimdi 0.12762 (+0.44R) · yapı 0.124512 · yeni: 15dk EMA devam
-  Gölge açık: FIGHTID LONG 15.12 00:45 giriş 0.039997 · şimdi 0.04006 (+0.06R) · yapı 0.0388574 · yeni: 15dk EMA devam
-  Gölge bitti: SOL SHORT 14.12 10:30 giriş 57.713 → çıkış 57.586 (14.12 11:29) · +0.02R (zirve +0.40R) · günlük koruma
+USTA gölge (süzgece takılan girişler, sanal): 43 bitti +2.75R · yeni: 15dk EMA devam 14 giriş +6.68R · fren dolu 10 giriş -1.73R · gece saati 5 giriş -2.17R · aynı yön 4 giriş +1.04R · günlük koruma 3 giriş -1.13R · makas 3 giriş +0.40R · BTC 1 saat 2 giriş +0.42R · fonlama 1 giriş -1.02R · uzak giriş 1 giriş +0.26R · izleniyor 1
+  Gölge açık: FIGHTID LONG 15.12 00:45 giriş 0.039997 · şimdi 0.040408 (+0.36R) · yapı 0.0388574 · yeni: 15dk EMA devam
   Gölge bitti: ICNT LONG 14.12 11:15 giriş 0.3292 → çıkış 0.3113 (14.12 12:25) · -1.19R (zirve +0.24R) · günlük koruma
   Gölge bitti: NEAR SHORT 14.12 15:05 giriş 2.49 → çıkış 2.485 (14.12 15:10) · +0.00R (zirve +0.41R) · makas
   Gölge bitti: FIGHTID LONG 14.12 16:45 giriş 0.037179 → çıkış 0.0375 (14.12 17:09) · +0.26R (zirve +0.56R) · fren dolu
@@ -28,9 +26,10 @@ USTA gölge (süzgece takılan girişler, sanal): 42 bitti +2.33R · yeni: 15dk 
   Gölge bitti: ZEC SHORT 14.12 23:15 giriş 669.01 → çıkış 659.11 (14.12 23:30) · +0.34R (zirve +0.64R) · yeni: 15dk EMA devam
   Gölge bitti: ETC SHORT 14.12 23:15 giriş 4.696 → çıkış 4.62 (15.12 00:01) · +1.14R (zirve +1.80R) · yeni: 15dk EMA devam
   Gölge bitti: SOL SHORT 15.12 00:34 giriş 56.517 → çıkış 56.49 (15.12 00:45) · -0.15R (zirve +0.37R) · gece saati
+  Gölge bitti: POWER LONG 15.12 00:30 giriş 0.12667 → çıkış 0.12782 (15.12 00:52) · +0.42R (zirve +0.94R) · yeni: 15dk EMA devam
 Günlük kilit (bakiye, UTC gün 2026-12-14): bugün %-6.48 · en yüksek %+6.61 · DURDU: zarar sınırı
 USTA eşik ölçümü (gerçek işlemlerin sanal kopyası; takip şu eşikte başlasaydı): 0.2R: 21 işlem -3.42R · 0.35R: 20 işlem -2.30R · 0.7R: 19 işlem +3.57R · süren 3
-USTA düz gün ölçümü: gerçek işlemler düz (BTC ADX<20) 0 +0.00R / trendli 0 +0.00R · gölge düz (BTC ADX<20) 39 +1.74R / trendli 0 +0.00R
+USTA düz gün ölçümü: gerçek işlemler düz (BTC ADX<20) 0 +0.00R / trendli 0 +0.00R · gölge düz (BTC ADX<20) 40 +2.16R / trendli 0 +0.00R
 Günlük koruma: bugünkü sonuç %+0.00 · sınır -%18
 USTA koruma: kendi sonucu +0 USDT (tepe +0; tepeden hesabın %40'i kadar düşerse durur)
 Son tarama kararı (14.12 21:34 UTC): BEKLE · SOL seviyede döndü ama girilmedi: ölü saat (00:00-03:00)
