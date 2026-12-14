@@ -38,8 +38,8 @@
    "u_lev": 10,
    "sure_bas": 1797098400000,
    "u_fren_ok": true,
-   "u_net": -216.24,
-   "u_b5": 5990761,
+   "u_net": -245.14,
+   "u_b5": 5990762,
    "u_dip": -370.36,
    "u_ek6": -0.73,
    "u_ek45": null
@@ -85,11 +85,11 @@
    "u_badx": 10.9,
    "sure_bas": 1797206400000,
    "u_fren_ok": true,
-   "u_net": -197.62,
-   "u_dip": -204.47,
+   "u_net": -226.4,
+   "u_dip": -234.63,
    "u_e5": 5990688,
    "u_ek45": -0.19,
-   "u_b5": 5990761,
+   "u_b5": 5990762,
    "u_ek6": -0.24
   }
  },
@@ -331,12 +331,12 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797227752761,
+  "t": 1797228656497,
   "satirlar": [
    [
     "poz",
     "Borsadaki pozisyonlar botun kayd\u0131yla ayn\u0131 m\u0131?",
-    "evet (3 bot i\u015flemi)",
+    "evet (2 bot i\u015flemi)",
     "ok"
    ],
    [
@@ -348,7 +348,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "3 i\u015flem, anl\u0131k toplam -433 USDT",
+    "2 i\u015flem, anl\u0131k toplam -363 USDT",
     "bilgi"
    ],
    [
@@ -360,25 +360,25 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 35,299 / hesap 39,651 USDT",
+    "evet: kullan\u0131labilir 37,774 / hesap 39,310 USDT",
     "ok"
    ],
    [
     "risk",
     "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
-    "~2,215 USDT (hesab\u0131n %5.6'i)",
+    "~1,031 USDT (hesab\u0131n %2.6'i)",
     "ok"
    ],
    [
     "gun",
     "Bug\u00fcnk\u00fc zarar s\u0131n\u0131r\u0131na ne kadar var?",
-    "bug\u00fcn %-1.05, s\u0131n\u0131r -%4.5",
+    "bug\u00fcn %-2.08, s\u0131n\u0131r -%4.5",
     "ok"
    ],
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 55 dk \u00f6nce",
+    "evet: 10 dk \u00f6nce",
     "ok"
    ],
    [
