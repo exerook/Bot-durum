@@ -1,5 +1,3 @@
-Dec 12 22:00:22 ubuntu-1gb-fsn1-1 python[600038]: 2026-12-12 22:00:22 [U] haber takvimi: 8 ABD yuksek etkili veri bu hafta
-Dec 12 22:00:56 ubuntu-1gb-fsn1-1 python[600038]: 2026-12-12 22:00:56 [U] tarama: 28 coine bakildi, 17 kurulum (11 coin); 4s trendi zayif (ADX < 20.0): 13
 Dec 12 23:00:43 ubuntu-1gb-fsn1-1 python[600038]: 2026-12-12 23:00:43 [U] tarama: 28 coine bakildi, 17 kurulum (11 coin); 4s trendi zayif (ADX < 20.0): 13
 Dec 13 00:00:57 ubuntu-1gb-fsn1-1 python[600038]: 2026-12-13 00:00:57 [U] tarama: 28 coine bakildi, 16 kurulum (10 coin); 4s trendi zayif (ADX < 20.0): 14
 Dec 13 00:04:39 ubuntu-1gb-fsn1-1 python[600038]: 2026-12-13 00:04:39 ntfy bildirimi gitti: Bot kendini kontrol etti: dikkat
@@ -545,3 +543,8 @@ Dec 14 21:05:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piram
 Dec 14 21:05:18 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 21:05:18 Bot basladi | DEMO (VST) | bakiye 37138.76 USDT | risk/islem: U her islem bakiyenin %33'i teminat, tek islem acil freni en cok %12 | ayni anda en cok acik islem: U 3
 Dec 14 21:14:19 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 21:14:19 [U] SOL-USDT SHORT: fiyat 56.502 seviyeye (56.8245) geldi, 1 dk mum bekleniyor
 Dec 14 21:34:07 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 21:34:07 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: ölü saat (00:00-03:00)
+Dec 14 22:00:30 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 22:00:30 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, LINK, OPENEDEN, XRP, STRK, AAVE, DYDX, BNB, LTC, BTW, AVAX, UNI, TURBO, 1INCH, TAO, SUI, RUNE, TRB, KAS, ENA, ETHFI, BOME, ETC, DOGE, TRX, INIT, XAUT | makasi genis / demoda yok: HYPE, 1000PEPE, ATOM, JUP, NEAR, WLD, OP, INJ, APT, RENDER
+Dec 14 22:01:00 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 22:01:00 [U] tarama: 30 coine bakildi, 14 kurulum (10 coin); 4s trendi zayif (ADX < 20.0): 16
+Dec 14 22:01:15 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 22:01:15 [U] UNI-USDT SHORT: fiyat 3.84 seviyeye (3.85483) geldi, 1 dk mum bekleniyor
+Dec 14 22:01:15 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 22:01:15 [U] ETC-USDT SHORT: fiyat 4.635 seviyeye (4.67025) geldi, 1 dk mum bekleniyor
+Dec 14 22:07:07 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 22:07:07 [U] ETC-USDT SHORT: tetik geldi ama girilmedi: ölü saat (00:00-03:00)
