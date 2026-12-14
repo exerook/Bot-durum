@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-14 20:37 UTC
+# Bot durumu — 2026-12-14 20:44 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 37,138.76 USDT · kullanılabilir 37,138.76 USDT
@@ -11,7 +11,7 @@ USTA evren (30): BTC, ETH, SOL, ZEC, LINK, OPENEDEN, XRP, STRK, AAVE, BTW, BNB, 
 USTA kurulumlar: SOL SHORT 58.44 (seviye); SOL SHORT 60.012 (fib); ZEC SHORT 735.741 (seviye); OPENEDEN LONG 0.10394 (fib); BTW LONG 3.10703 (fib); UNI SHORT 4.012 (seviye); UNI SHORT 4.1 (seviye)
 USTA karne: henüz kapanan işlem yok
 USTA gölge (süzgece takılan girişler, sanal): 40 bitti +1.34R · yeni: 15dk EMA devam 12 giriş +5.12R · fren dolu 10 giriş -1.73R · aynı yön 4 giriş +1.04R · gece saati 4 giriş -2.02R · günlük koruma 3 giriş -1.13R · makas 3 giriş +0.40R · BTC 1 saat 2 giriş +0.42R · fonlama 1 giriş -1.02R · uzak giriş 1 giriş +0.26R · izleniyor 1
-  Gölge açık: ETC SHORT 14.12 23:15 giriş 4.696 · şimdi 4.685 (+0.19R) · yapı 4.75428 · yeni: 15dk EMA devam
+  Gölge açık: ETC SHORT 14.12 23:15 giriş 4.696 · şimdi 4.679 (+0.29R) · yapı 4.75428 · yeni: 15dk EMA devam
   Gölge bitti: FIGHTID LONG 14.12 08:30 giriş 0.037964 → çıkış 0.036678 (14.12 09:00) · -1.31R (zirve +0.19R) · fren dolu
   Gölge bitti: ONDO SHORT 14.12 11:00 giriş 0.2158 → çıkış 0.2153 (14.12 11:19) · +0.04R (zirve +0.45R) · günlük koruma
   Gölge bitti: SOL SHORT 14.12 10:30 giriş 57.713 → çıkış 57.586 (14.12 11:29) · +0.02R (zirve +0.40R) · günlük koruma
@@ -34,12 +34,12 @@ Günlük koruma: bugünkü sonuç %+0.00 · sınır -%18
 USTA koruma: kendi sonucu +0 USDT (tepe +0; tepeden hesabın %40'i kadar düşerse durur)
 Son tarama kararı (14.12 20:33 UTC): BEKLE · sıfırlandı: bot yeniden başladı; sıradaki saat başında bakıp girer
 ELLE AÇILANI TAKİP AÇIK (usta çıkışı: kâr zirveden geri verince alır): şu an devralınmış işlem yok
-Botun kendine sorduğu sorular (14.12 20:28 UTC):
+Botun kendine sorduğu sorular (14.12 20:43 UTC):
   ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (0 bot işlemi)
   ✅ Elle açılmış pozisyon var mı? yok
   ✅ Bot yeni işleme girebilecek kadar boş teminat var mı? evet: kullanılabilir 37,139 / hesap 37,139 USDT
-  ✅ Bugünkü zarar sınırına ne kadar var? bugün %+1.43, sınır -%18
-  ✅ Son tarama zamanında yapıldı mı? evet: 28 dk önce
+  ✅ Bugünkü zarar sınırına ne kadar var? bugün %+0.00, sınır -%18
+  ✅ Son tarama zamanında yapıldı mı? evet: 43 dk önce
   ✅ Son girişlerde fiyat ne kadar kaydı? son 5 girişte ortalama %0.31
   ✅ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? hayır
   ℹ️ Piyasa trend takibine uygun mu? zayıf: BTC günlük trend aşağı, 4 saatlik trend gücü 14 (zayıf (yatay)); yatay piyasada bot az işlem açar, küçük zararlar olabilir
