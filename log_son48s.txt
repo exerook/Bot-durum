@@ -511,3 +511,10 @@ Dec 14 19:29:09 ubuntu-1gb-fsn1-1 python[652395]: 2026-12-14 19:29:09 [U] ETHFI-
 Dec 14 19:31:08 ubuntu-1gb-fsn1-1 python[652395]: 2026-12-14 19:31:08 [U] ETHFI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.00 ATR ötede (sınır 0.5)
 Dec 14 19:38:14 ubuntu-1gb-fsn1-1 python[652395]: 2026-12-14 19:38:14 [U] NEAR-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 2.43 ATR ötede (sınır 0.5)
 Dec 14 19:47:05 ubuntu-1gb-fsn1-1 python[652395]: 2026-12-14 19:47:05 [U] NEAR-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 2.41 ATR ötede (sınır 0.5)
+Dec 14 19:52:11 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 14 19:52:11 ubuntu-1gb-fsn1-1 python[652395]: 2026-12-14 19:52:11 Bot durduruldu (guvenli kapanis)
+Dec 14 19:52:11 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 14 19:52:11 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 14 19:52:11 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 59.468s CPU time over 4h 17min 525ms wall clock time, 86.6M memory peak.
+Dec 14 19:52:11 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 14 19:52:14 ubuntu-1gb-fsn1-1 python[658772]: 2026-12-14 19:52:14 Bot basladi | DEMO (VST) | bakiye 37736.96 USDT | risk/islem: U %6.0 | piramit acik (B, en fazla 4 birim) | ayni anda en cok acik islem: U 3
