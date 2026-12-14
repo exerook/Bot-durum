@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-14 21:26 UTC
+# Bot durumu — 2026-12-14 21:37 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 37,138.76 USDT · kullanılabilir 37,138.76 USDT
@@ -8,9 +8,11 @@ Botun işlemleri (net):
 Çalışan sistem: U (long+short) · en çok 3 işlem · her işlemde teminat bakiyenin %33 kadarı (kaldıraç en çok 10) · tek işlemin acil fren kaybı en çok hesabın %12 kadarı
 USTA: 30 coin (demo makası dar) · günlük + 4s yön aynı, fiyat destek / direnç / Fibonacci seviyesine gelip 1 dk mum hacimle dönünce girer · her işlemde teminat bakiyenin %33 kadarı · açık işlemlerin acil fren kaybı toplam en çok %42 · kâr zirveden geri verince çıkar · en çok 3 işlem
 USTA evren (30): BTC, ETH, SOL, ZEC, LINK, OPENEDEN, JUP, XRP, STRK, AAVE, BTW, BNB, LTC, UNI, AVAX, 1INCH, TURBO, TAO, TRB, RUNE, KAS, ETHFI, ENA, SUI, BOME, INIT, ETC, DOGE, TRX, XAUT
-USTA kurulumlar: SOL SHORT 56.8245 (seviye, seviyede); SOL SHORT 58.44 (seviye); ZEC SHORT 675.647 (seviye); ZEC SHORT 683.56 (seviye); LINK SHORT 7.32664 (seviye); OPENEDEN LONG 0.10394 (fib); BTW LONG 3.10703 (fib); UNI SHORT 4.012 (seviye); UNI SHORT 4.1 (seviye); TURBO SHORT 0.000482533 (seviye); TURBO SHORT 0.00049035 (seviye); INIT LONG 0.115142 (seviye)
+USTA kurulumlar: SOL SHORT 56.8245 (seviye, seviyede, girilmedi: ölü saat (00:00-03:00)); SOL SHORT 58.44 (seviye); ZEC SHORT 675.647 (seviye); ZEC SHORT 683.56 (seviye); LINK SHORT 7.32664 (seviye); OPENEDEN LONG 0.10394 (fib); BTW LONG 3.10703 (fib); UNI SHORT 4.012 (seviye); UNI SHORT 4.1 (seviye); TURBO SHORT 0.000482533 (seviye); TURBO SHORT 0.00049035 (seviye); INIT LONG 0.115142 (seviye)
 USTA karne: henüz kapanan işlem yok
-USTA gölge (süzgece takılan girişler, sanal): 41 bitti +2.48R · yeni: 15dk EMA devam 13 giriş +6.26R · fren dolu 10 giriş -1.73R · aynı yön 4 giriş +1.04R · gece saati 4 giriş -2.02R · günlük koruma 3 giriş -1.13R · makas 3 giriş +0.40R · BTC 1 saat 2 giriş +0.42R · fonlama 1 giriş -1.02R · uzak giriş 1 giriş +0.26R · izleniyor 0
+USTA gölge (süzgece takılan girişler, sanal): 41 bitti +2.48R · yeni: 15dk EMA devam 13 giriş +6.26R · fren dolu 10 giriş -1.73R · aynı yön 4 giriş +1.04R · gece saati 4 giriş -2.02R · günlük koruma 3 giriş -1.13R · makas 3 giriş +0.40R · BTC 1 saat 2 giriş +0.42R · fonlama 1 giriş -1.02R · uzak giriş 1 giriş +0.26R · izleniyor 2
+  Gölge açık: POWER LONG 15.12 00:30 giriş 0.12667 · şimdi 0.12653 (-0.06R) · yapı 0.124512 · yeni: 15dk EMA devam
+  Gölge açık: SOL SHORT 15.12 00:34 giriş 56.517 · şimdi 56.514 (+0.01R) · yapı 57.0967 · gece saati
   Gölge bitti: ONDO SHORT 14.12 11:00 giriş 0.2158 → çıkış 0.2153 (14.12 11:19) · +0.04R (zirve +0.45R) · günlük koruma
   Gölge bitti: SOL SHORT 14.12 10:30 giriş 57.713 → çıkış 57.586 (14.12 11:29) · +0.02R (zirve +0.40R) · günlük koruma
   Gölge bitti: ICNT LONG 14.12 11:15 giriş 0.3292 → çıkış 0.3113 (14.12 12:25) · -1.19R (zirve +0.24R) · günlük koruma
@@ -31,14 +33,14 @@ USTA eşik ölçümü (gerçek işlemlerin sanal kopyası; takip şu eşikte ba�
 USTA düz gün ölçümü: gerçek işlemler düz (BTC ADX<20) 0 +0.00R / trendli 0 +0.00R · gölge düz (BTC ADX<20) 38 +1.89R / trendli 0 +0.00R
 Günlük koruma: bugünkü sonuç %+0.00 · sınır -%18
 USTA koruma: kendi sonucu +0 USDT (tepe +0; tepeden hesabın %40'i kadar düşerse durur)
-Son tarama kararı (14.12 21:00 UTC): BEKLE · 12 kurulum izleniyor: SOL SHORT 56.8245 (seviye), ZEC SHORT 675.647 (seviye), ZEC SHORT 683.56 (seviye), UNI SHORT 4.012 (seviye); fiyat seviyeye gelip 1 dakikalık mum dönünce girer
+Son tarama kararı (14.12 21:34 UTC): BEKLE · SOL seviyede döndü ama girilmedi: ölü saat (00:00-03:00)
 ELLE AÇILANI TAKİP AÇIK (usta çıkışı: kâr zirveden geri verince alır): şu an devralınmış işlem yok
-Botun kendine sorduğu sorular (14.12 21:13 UTC):
+Botun kendine sorduğu sorular (14.12 21:28 UTC):
   ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (0 bot işlemi)
   ✅ Elle açılmış pozisyon var mı? yok
   ✅ Bot yeni işleme girebilecek kadar boş teminat var mı? evet: kullanılabilir 37,139 / hesap 37,139 USDT
   ✅ Bugünkü zarar sınırına ne kadar var? bugün %+0.00, sınır -%18
-  ✅ Son tarama zamanında yapıldı mı? evet: 13 dk önce
+  ✅ Son tarama zamanında yapıldı mı? evet: 28 dk önce
   ✅ Son girişlerde fiyat ne kadar kaydı? son 5 girişte ortalama %0.31
   ✅ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? hayır
   ℹ️ Piyasa trend takibine uygun mu? zayıf: BTC günlük trend aşağı, 4 saatlik trend gücü 14 (zayıf (yatay)); yatay piyasada bot az işlem açar, küçük zararlar olabilir

@@ -544,3 +544,4 @@ Dec 14 21:05:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 3.186s 
 Dec 14 21:05:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 14 21:05:18 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 21:05:18 Bot basladi | DEMO (VST) | bakiye 37138.76 USDT | risk/islem: U her islem bakiyenin %33'i teminat, tek islem acil freni en cok %12 | ayni anda en cok acik islem: U 3
 Dec 14 21:14:19 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 21:14:19 [U] SOL-USDT SHORT: fiyat 56.502 seviyeye (56.8245) geldi, 1 dk mum bekleniyor
+Dec 14 21:34:07 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 21:34:07 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: ölü saat (00:00-03:00)
