@@ -1,18 +1,18 @@
-Mon Dec 14 09:05:14 PM UTC 2026
- 21:05:14 up 16 days, 23:11,  0 users,  load average: 0.30, 0.15, 0.11
+Mon Dec 14 09:07:04 PM UTC 2026
+ 21:07:04 up 16 days, 23:13,  0 users,  load average: 0.20, 0.16, 0.11
                total        used        free      shared  buff/cache   available
-Mem:             927         342         155           4         454         584
+Mem:             927         329         168           4         455         598
 Swap:           2047          56        1991
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Mon 2026-12-14 20:55:05 UTC
+ActiveEnterTimestamp=Mon 2026-12-14 21:05:16 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-14T21:05:14+00:00
+heartbeat: 2026-12-14T21:07:04+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: c340065 USTA: gunluk hedef %5'e ulasinca o gun yeni islem yok, gunluk zarar siniri %5 (kullanici: hedef gunde %5, kasayi katlamak)
+kod: 72cc1cf Olcum: 1 aylik analiz icin gun ozeti, karnede gun % ve BTC yonu, daha uzun saklama, gunluk hedef golge kategorisi; FIKIRLER.md (kullanici)
 oto guncelleme: active
-2026-12-14 19:52:11 guncellendi 1c7f4df USTA: tek islem acil fren tavani %12, ayni yonde 15 dk icinde ikinci islem yok; gercekci net / 1.0R esik olcumu  | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_bot.py tests/test_roket_bot.py tests/test_usta.py usta.py
 2026-12-14 20:33:15 guncellendi 93ffc1a USTA: gercek sonuc (cikis dolumu + komisyon, karne/gunluk/koruma netle), acil fren giriste son haliyle, rapor ya | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py tests/test_bot.py tests/test_mt5.py tests/test_roket_bot.py
 2026-12-14 20:55:05 guncellendi c340065 USTA: gunluk hedef %5'e ulasinca o gun yeni islem yok, gunluk zarar siniri %5 (kullanici: hedef gunde %5, kasayi | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_bot.py tests/test_roket_bot.py
+2026-12-14 21:05:16 guncellendi 72cc1cf Olcum: 1 aylik analiz icin gun ozeti, karnede gun % ve BTC yonu, daha uzun saklama, gunluk hedef golge kategoris | yeniden baslatildi | degisen: bot.py deploy/durum.py tests/test_bot.py usta.py
