@@ -434,3 +434,19 @@ Dec 14 12:01:08 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:01:08 [U] NEAR-U
 Dec 14 12:05:07 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:05:07 [U] NEAR-USDT SHORT: tetik geldi ama girilmedi: demo defterinde alış-satış farkı şu an geniş (%0.40)
 Dec 14 12:15:48 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:15:48 ntfy bildirimi gitti: Bot işlem açtı: ICNT LONG
 Dec 14 12:15:48 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:15:48 ACILDI [U] ICNT-USDT LONG | giris 0.3331 stop 0.2998 hedef yok, stop iz surer | 59797.2 adet, 6x, risk 1991.25 USDT (%5.00)
+Dec 14 12:30:01 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:30:01 [U] BTW-USDT LONG kapatildi: hareket yavaşladı: zirve 419, şimdi 278 USDT (%20 geri verince çıkar)
+Dec 14 12:30:01 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:30:01 ntfy bildirimi gitti: Bot kapattı: BTW LONG +278 USDT
+Dec 14 12:30:09 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:30:09 KAPANDI [U] BTW-USDT LONG | yaklasik +0.15R (+295.83 USDT) | bugun %+0.88
+Dec 14 12:30:49 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:30:49 ntfy bildirimi gitti: Bot işlem açtı: BTW LONG
+Dec 14 12:30:49 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:30:49 ACILDI [U] BTW-USDT LONG | giris 4.1269 stop 3.9296 hedef yok, stop iz surer | 10204 adet, 10x, risk 2013.25 USDT (%5.00)
+Dec 14 12:30:54 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:30:54 ntfy bildirimi gitti: Bot işlem açtı: INIT LONG
+Dec 14 12:30:54 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:30:54 ACILDI [U] INIT-USDT LONG | giris 0.15696 stop 0.13549 hedef yok, stop iz surer | 93139.7 adet, 4x, risk 1999.71 USDT (%4.98)
+Dec 14 12:31:10 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:31:10 ntfy bildirimi gitti: Bot işlem açtı: NEAR SHORT
+Dec 14 12:31:10 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:31:10 ACILDI [U] NEAR-USDT SHORT | giris 2.493 stop 2.596 hedef yok, stop iz surer | 19856 adet, 10x, risk 2045.17 USDT (%5.12)
+Dec 14 12:31:18 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:31:18 NEAR-USDT: acil fren yaklaştırıldı, stop -> 2.593
+Dec 14 12:35:30 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:35:30 [U] BTW-USDT LONG kapatildi: kâr zirveden geri veriyordu: zirve 744, şimdi 457 USDT (%35 geri verince çıkar)
+Dec 14 12:35:31 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:35:31 ntfy bildirimi gitti: Bot kapattı: BTW LONG +457 USDT
+Dec 14 12:35:38 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:35:38 KAPANDI [U] BTW-USDT LONG | yaklasik +0.25R (+498.98 USDT) | bugun %+2.12
+Dec 14 12:38:29 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:38:29 [U] INIT-USDT LONG kapatildi: hareket yavaşladı: zirve 650, şimdi 514 USDT (%20 geri verince çıkar)
+Dec 14 12:38:30 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:38:30 ntfy bildirimi gitti: Bot kapattı: INIT LONG +514 USDT
+Dec 14 12:38:37 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:38:37 KAPANDI [U] INIT-USDT LONG | yaklasik +0.26R (+529.03 USDT) | bugun %+3.43
