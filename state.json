@@ -41,11 +41,11 @@
    "u_badx": 11.8,
    "sure_bas": 1797249600000,
    "u_fren_ok": true,
-   "u_net": -128.96,
+   "u_net": -208.43,
    "u_dip": -426.95,
    "u_e5": 5990838,
    "u_ek45": -0.25,
-   "u_b5": 5990848,
+   "u_b5": 5990850,
    "u_ek6": null
   },
   "cb1U97253031ETC": {
@@ -89,11 +89,11 @@
    "u_badx": 11.8,
    "sure_bas": 1797249600000,
    "u_fren_ok": true,
-   "u_net": 56.95,
+   "u_net": -98.06,
    "u_dip": -640.61,
    "u_e5": 5990843,
    "u_ek45": -0.25,
-   "u_b5": 5990848,
+   "u_b5": 5990850,
    "u_ek6": null
   },
   "cb1U97253511INIT": {
@@ -137,11 +137,11 @@
    "u_badx": 11.8,
    "sure_bas": 1797253200000,
    "u_fren_ok": true,
-   "u_net": -114.0,
+   "u_net": -167.76,
    "u_dip": -375.68,
    "u_e5": 5990845,
    "u_ek45": -0.06,
-   "u_b5": 5990848,
+   "u_b5": 5990850,
    "u_ek6": null
   }
  },
@@ -383,7 +383,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797253939300,
+  "t": 1797254844778,
   "satirlar": [
    [
     "poz",
@@ -400,7 +400,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "3 i\u015flem, anl\u0131k toplam -524 USDT",
+    "3 i\u015flem, anl\u0131k toplam -339 USDT",
     "bilgi"
    ],
    [
@@ -412,13 +412,13 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 21,748 / hesap 40,762 USDT",
+    "evet: kullan\u0131labilir 21,748 / hesap 41,018 USDT",
     "ok"
    ],
    [
     "risk",
     "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
-    "~8,609 USDT (hesab\u0131n %21.1'i)",
+    "~8,609 USDT (hesab\u0131n %21.0'i)",
     "uyari"
    ],
    [
@@ -430,7 +430,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 11 dk \u00f6nce",
+    "evet: 27 dk \u00f6nce",
     "ok"
    ],
    [
@@ -1630,7 +1630,7 @@
   ]
  ],
  "u_btc_adx": 11.8,
- "u_y15": 1996949,
+ "u_y15": 1996950,
  "u_yon": {
   "SOL-USDT": [
    -1,
@@ -1823,7 +1823,7 @@
    "k": 5.490190940413568,
    "t": 1797251438725,
    "tepe": 0.413,
-   "dip": -0.23,
+   "dip": -0.348,
    "es": 0.7,
    "tur": "e15"
   },
@@ -1846,7 +1846,7 @@
    "y": 4.860889055493844,
    "k": 4.670252,
    "t": 1797253031034,
-   "tepe": 0.175,
+   "tepe": 0.191,
    "dip": -0.27,
    "es": 0.2,
    "tur": "seviye"
@@ -1858,7 +1858,7 @@
    "y": 4.860889055493844,
    "k": 4.670252,
    "t": 1797253031034,
-   "tepe": 0.175,
+   "tepe": 0.191,
    "dip": -0.27,
    "es": 0.35,
    "tur": "seviye"
@@ -1870,7 +1870,7 @@
    "y": 4.860889055493844,
    "k": 4.670252,
    "t": 1797253031034,
-   "tepe": 0.175,
+   "tepe": 0.191,
    "dip": -0.27,
    "es": 0.7,
    "tur": "seviye"
@@ -2101,7 +2101,7 @@
   "bas": 39711.0343,
   "tepe": 4.72,
   "dur": null,
-  "son_ms": 1797254508343,
-  "pct": 4.55
+  "son_ms": 1797255113138,
+  "pct": 3.79
  }
 }
