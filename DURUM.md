@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-14 23:10 UTC
+# Bot durumu — 2026-12-14 23:20 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 37,138.76 USDT · kullanılabilir 37,138.76 USDT
@@ -8,7 +8,7 @@ Botun işlemleri (net):
 Çalışan sistem: U (long+short) · en çok 3 işlem · her işlemde teminat bakiyenin %33 kadarı (kaldıraç en çok 10) · tek işlemin acil fren kaybı en çok hesabın %12 kadarı
 USTA: 30 coin (demo makası dar) · günlük + 4s yön aynı, fiyat destek / direnç / Fibonacci seviyesine gelip 1 dk mum hacimle dönünce girer · her işlemde teminat bakiyenin %33 kadarı · açık işlemlerin acil fren kaybı toplam en çok %42 · kâr zirveden geri verince çıkar · en çok 3 işlem
 USTA evren (30): BTC, ETH, SOL, ZEC, LINK, OPENEDEN, XRP, STRK, AAVE, DYDX, BNB, LTC, BTW, AVAX, UNI, TURBO, 1INCH, TAO, SUI, RUNE, TRB, KAS, ENA, ETHFI, BOME, ETC, DOGE, TRX, INIT, XAUT
-USTA kurulumlar: SOL SHORT 56.8245 (seviye, seviyede, girilmedi: uzak giriş: fiyat seviyeden 1.47 ATR ötede (sınır 0.5)); SOL SHORT 58.44 (seviye); ZEC SHORT 675.647 (seviye); ZEC SHORT 683.56 (seviye); LINK SHORT 6.89867 (seviye); OPENEDEN LONG 0.10394 (fib); DYDX SHORT 0.054332 (seviye); DYDX SHORT 0.05527 (seviye); BTW LONG 3.10703 (fib); UNI SHORT 3.771 (seviye, seviyede); UNI SHORT 3.85483 (fib, seviyede, girilmedi: uzak giriş: fiyat seviyeden 0.88 ATR ötede (sınır 0.5)); TURBO SHORT 0.000482533 (seviye); ETC SHORT 4.67025 (fib, seviyede, girilmedi: uzak giriş: fiyat seviyeden 0.94 ATR ötede (sınır 0.5)); INIT LONG 0.115142 (seviye)
+USTA kurulumlar: SOL SHORT 56.8245 (seviye, seviyede, girilmedi: uzak giriş: fiyat seviyeden 1.41 ATR ötede (sınır 0.5)); SOL SHORT 58.44 (seviye); ZEC SHORT 675.647 (seviye); ZEC SHORT 683.56 (seviye); LINK SHORT 6.89867 (seviye, seviyede); OPENEDEN LONG 0.10394 (fib); DYDX SHORT 0.054332 (seviye); DYDX SHORT 0.05527 (seviye); BTW LONG 3.10703 (fib); UNI SHORT 3.771 (seviye, seviyede); UNI SHORT 3.85483 (fib, seviyede, girilmedi: uzak giriş: fiyat seviyeden 0.88 ATR ötede (sınır 0.5)); TURBO SHORT 0.000482533 (seviye); ETC SHORT 4.67025 (fib, seviyede, girilmedi: uzak giriş: fiyat seviyeden 0.80 ATR ötede (sınır 0.5)); INIT LONG 0.115142 (seviye)
 USTA karne: henüz kapanan işlem yok
 USTA gölge (süzgece takılan girişler, sanal): 47 bitti +3.70R · yeni: 15dk EMA devam 16 giriş +5.91R · fren dolu 10 giriş -1.73R · gece saati 7 giriş -0.45R · aynı yön 4 giriş +1.04R · günlük koruma 3 giriş -1.13R · makas 3 giriş +0.40R · BTC 1 saat 2 giriş +0.42R · fonlama 1 giriş -1.02R · uzak giriş 1 giriş +0.26R · izleniyor 0
   Gölge bitti: NEAR SHORT 14.12 18:15 giriş 2.491 → çıkış 2.479 (14.12 18:29) · +0.22R (zirve +0.62R) · makas
@@ -31,14 +31,14 @@ USTA eşik ölçümü (gerçek işlemlerin sanal kopyası; takip şu eşikte ba�
 USTA düz gün ölçümü: gerçek işlemler düz (BTC ADX<20) 0 +0.00R / trendli 0 +0.00R · gölge düz (BTC ADX<20) 44 +3.11R / trendli 0 +0.00R
 Günlük koruma: bugünkü sonuç %+0.00 · sınır -%18
 USTA koruma: kendi sonucu +0 USDT (tepe +0; tepeden hesabın %40'i kadar düşerse durur)
-Son tarama kararı (14.12 23:09 UTC): BEKLE · SOL seviyede döndü ama girilmedi: uzak giriş: fiyat seviyeden 1.47 ATR ötede (sınır 0.5)
+Son tarama kararı (14.12 23:14 UTC): BEKLE · ETC seviyede döndü ama girilmedi: uzak giriş: fiyat seviyeden 0.80 ATR ötede (sınır 0.5)
 ELLE AÇILANI TAKİP AÇIK (usta çıkışı: kâr zirveden geri verince alır): şu an devralınmış işlem yok
-Botun kendine sorduğu sorular (14.12 22:59 UTC):
+Botun kendine sorduğu sorular (14.12 23:14 UTC):
   ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (0 bot işlemi)
   ✅ Elle açılmış pozisyon var mı? yok
   ✅ Bot yeni işleme girebilecek kadar boş teminat var mı? evet: kullanılabilir 37,139 / hesap 37,139 USDT
   ✅ Bugünkü zarar sınırına ne kadar var? bugün %+0.00, sınır -%18
-  ✅ Son tarama zamanında yapıldı mı? evet: 58 dk önce
+  ✅ Son tarama zamanında yapıldı mı? evet: 13 dk önce
   ✅ Son girişlerde fiyat ne kadar kaydı? son 5 girişte ortalama %0.31
   ✅ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? hayır
   ℹ️ Piyasa trend takibine uygun mu? zayıf: BTC günlük trend aşağı, 4 saatlik trend gücü 14 (zayıf (yatay)); yatay piyasada bot az işlem açar, küçük zararlar olabilir
