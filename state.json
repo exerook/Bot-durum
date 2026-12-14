@@ -224,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797269763014,
+  "t": 1797270367034,
   "karar": "BEKLE",
-  "sebep": "INIT seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.54 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+  "sebep": "NEAR seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 2.01 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
   "sembol": "ETHFI-USDT"
  },
  "r_red": {
@@ -238,7 +238,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797269296838,
+  "t": 1797270199593,
   "satirlar": [
    [
     "poz",
@@ -267,7 +267,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 27 dk \u00f6nce",
+    "evet: 42 dk \u00f6nce",
     "ok"
    ],
    [
@@ -487,8 +487,8 @@
     "oi": -0.020687687191636717,
     "kur_ms": 1797267867210,
     "uc": 0.1608,
-    "bak_dk": 29954498,
-    "neden": "uzak giri\u015f: fiyat seviyeden 0.54 ATR \u00f6tede (s\u0131n\u0131r 0.5)"
+    "bak_dk": 29954508,
+    "neden": "uzak giri\u015f: fiyat seviyeden 0.69 ATR \u00f6tede (s\u0131n\u0131r 0.5)"
    }
   ],
   "BTW-USDT": [
@@ -523,10 +523,10 @@
     "son_ms": 1797274822779,
     "uc": 2.518,
     "kur_ms": 1797260574354,
-    "neden": "uzak giri\u015f: fiyat seviyeden 2.03 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 2.01 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.2691,
     "oi": 0.016148094801516244,
-    "bak_dk": 29954498
+    "bak_dk": 29954508
    }
   ],
   "ETHFI-USDT": [
@@ -1131,25 +1131,7 @@
   "2026-12-14",
   6.171
  ],
- "u_golge": [
-  {
-   "a": "INIT-USDT|1|0.166981",
-   "c": "INIT-USDT",
-   "s": 1,
-   "e": 0.17538,
-   "y": 0.1547514749722488,
-   "k": 0.2379,
-   "tur": "tuzak",
-   "n": "BTC 1 saat",
-   "t": 1797269403262,
-   "tepe": 0.249,
-   "dip": -0.011,
-   "kov": 0.35,
-   "hs": false,
-   "badx": 12.7,
-   "son": 0.18003
-  }
- ],
+ "u_golge": [],
  "u_golge_gor": {
   "SOL-USDT|-1|58.435": 1797147242998,
   "ZEC-USDT|-1|744.377": 1797147665007,
@@ -1763,10 +1745,27 @@
    0.12102,
    1797268758673,
    0.11892120972957246
+  ],
+  [
+   1797269403262,
+   "INIT-USDT",
+   "LONG",
+   "tuzak",
+   "BTC 1 saat",
+   0.24,
+   0.403,
+   -0.011,
+   0.35,
+   false,
+   12.7,
+   0.17538,
+   0.1806,
+   1797270064630,
+   0.1547514749722488
   ]
  ],
  "u_btc_adx": 12.7,
- "u_y15": 1996966,
+ "u_y15": 1996967,
  "u_yon": {
   "SOL-USDT": [
    -1,
@@ -2354,7 +2353,7 @@
   "bas": 39711.0343,
   "tepe": 6.61,
   "dur": null,
-  "son_ms": 1797269870546,
+  "son_ms": 1797270510942,
   "pct": 1.41
  }
 }
