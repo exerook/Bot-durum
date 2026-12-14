@@ -335,3 +335,11 @@ Dec 14 02:10:06 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-14 02:10:06 [U] INIT-U
 Dec 14 02:10:06 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-14 02:10:06 ntfy bildirimi gitti: Bot kapattı: INIT LONG -265 USDT
 Dec 14 02:10:13 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-14 02:10:13 KAPANDI [U] INIT-USDT LONG | yaklasik -0.80R (-261.70 USDT) | bugun %-1.05
 Dec 14 03:00:51 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-14 03:00:51 [U] tarama: 28 coine bakildi, 17 kurulum (9 coin); 4s trendi zayif (ADX < 20.0): 13
+Dec 14 03:28:38 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-14 03:28:38 [U] INIT-USDT LONG: fiyat 0.12087 seviyeye (0.115142) geldi, 1 dk mum bekleniyor
+Dec 14 03:30:41 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-14 03:30:41 ntfy bildirimi gitti: Bot işlem açtı: SOL SHORT
+Dec 14 03:30:41 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-14 03:30:41 ACILDI [U] SOL-USDT SHORT | giris 57.348 stop 59.695 hedef yok, stop iz surer | 504.69 adet, 10x, risk 1184.51 USDT (%2.96)
+Dec 14 03:30:54 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-14 03:30:54 SOL-USDT: acil fren yaklaştırıldı, stop -> 59.642
+Dec 14 03:31:09 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-14 03:31:09 [U] INIT-USDT LONG: tetik geldi ama girilmedi: açık işlemlerin acil fren toplamı zaten hesabın %5'i (%5.0)
+Dec 14 03:35:51 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-14 03:35:51 Hata (1): BingXError: BingX 109500: The current system is busy, please try again later
+Dec 14 03:36:01 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-14 03:36:01 Hata (2): BingXError: BingX 109500: The current system is busy, please try again later
+Dec 14 03:36:16 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-14 03:36:16 Hata (3): BingXError: BingX 109500: The current system is busy, please try again later
