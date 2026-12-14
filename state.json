@@ -224,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797267622779,
+  "t": 1797268202269,
   "karar": "BEKLE",
-  "sebep": "9 kurulum izleniyor: ETHFI SHORT 0.354072 (Fibonacci), INIT LONG 0.166981 (seviye), SOL SHORT 58.5003 (seviye), NEAR SHORT 2.527 (seviye); fiyat seviyeye gelip 1 dakikal\u0131k mum d\u00f6n\u00fcnce girer",
+  "sebep": "NEAR seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.67 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
   "sembol": "ETHFI-USDT"
  },
  "r_red": {
@@ -238,7 +238,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797267489612,
+  "t": 1797268393334,
   "satirlar": [
    [
     "poz",
@@ -267,7 +267,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 57 dk \u00f6nce",
+    "evet: 12 dk \u00f6nce",
     "ok"
    ],
    [
@@ -486,8 +486,8 @@
     "ls": 0.616,
     "oi": -0.020687687191636717,
     "kur_ms": 1797267867210,
-    "uc": 0.16474,
-    "bak_dk": 29954467
+    "uc": 0.1608,
+    "bak_dk": 29954477
    }
   ],
   "BTW-USDT": [
@@ -522,10 +522,10 @@
     "son_ms": 1797274822779,
     "uc": 2.518,
     "kur_ms": 1797260574354,
-    "neden": "uzak giri\u015f: fiyat seviyeden 1.68 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.67 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.2691,
     "oi": 0.016148094801516244,
-    "bak_dk": 29954467
+    "bak_dk": 29954477
    }
   ],
   "ETHFI-USDT": [
@@ -1130,7 +1130,25 @@
   "2026-12-14",
   6.171
  ],
- "u_golge": [],
+ "u_golge": [
+  {
+   "a": "POWER-USDT|E15|124810",
+   "c": "POWER-USDT",
+   "s": 1,
+   "e": 0.12048,
+   "y": 0.11892120972957246,
+   "k": 0.1813157781790875,
+   "tur": "e15",
+   "n": "yeni: 15dk EMA devam",
+   "t": 1797268537864,
+   "tepe": 0.334,
+   "dip": -0.237,
+   "kov": 0.02,
+   "hs": false,
+   "badx": 12.7,
+   "son": 0.12083
+  }
+ ],
  "u_golge_gor": {
   "SOL-USDT|-1|58.435": 1797147242998,
   "ZEC-USDT|-1|744.377": 1797147665007,
@@ -1167,7 +1185,8 @@
   "NEAR-USDT|E15|124809": 1797261338997,
   "NEAR-USDT|K|1797249600000": 1797264022439,
   "ETC-USDT|E15|124810": 1797265833609,
-  "ZEC-USDT|E15|124810": 1797265833609
+  "ZEC-USDT|E15|124810": 1797265833609,
+  "POWER-USDT|E15|124810": 1797268537864
  },
  "u_golge_bitti": [
   [
@@ -1728,7 +1747,7 @@
   ]
  ],
  "u_btc_adx": 12.7,
- "u_y15": 1996964,
+ "u_y15": 1996965,
  "u_yon": {
   "SOL-USDT": [
    -1,
@@ -1909,7 +1928,7 @@
    "k": 0.22807960082387027,
    "t": 1797264022439,
    "tepe": 0.193,
-   "dip": -0.26,
+   "dip": -0.367,
    "es": 0.2,
    "tur": "kirilim"
   },
@@ -1921,7 +1940,7 @@
    "k": 0.22807960082387027,
    "t": 1797264022439,
    "tepe": 0.193,
-   "dip": -0.26,
+   "dip": -0.367,
    "es": 0.35,
    "tur": "kirilim"
   },
@@ -1933,7 +1952,7 @@
    "k": 0.22807960082387027,
    "t": 1797264022439,
    "tepe": 0.193,
-   "dip": -0.26,
+   "dip": -0.367,
    "es": 0.7,
    "tur": "kirilim"
   }
@@ -2316,7 +2335,7 @@
   "bas": 39711.0343,
   "tepe": 6.61,
   "dur": null,
-  "son_ms": 1797267995289,
+  "son_ms": 1797268631182,
   "pct": 1.41
  }
 }
