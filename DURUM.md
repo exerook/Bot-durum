@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-14 09:42 UTC
+# Bot durumu — 2026-12-14 09:53 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 39,711.03 USDT · kullanılabilir 39,711.03 USDT
@@ -28,7 +28,7 @@ USTA gölge (süzgece takılan girişler, sanal): 29 bitti -2.37R · fren dolu 9
   Gölge bitti: ONDO SHORT 14.12 11:00 giriş 0.2158 → çıkış 0.2153 (14.12 11:19) · +0.04R (zirve +0.45R) · günlük koruma
   Gölge bitti: SOL SHORT 14.12 10:30 giriş 57.713 → çıkış 57.586 (14.12 11:29) · +0.02R (zirve +0.40R) · günlük koruma
   Gölge bitti: ICNT LONG 14.12 11:15 giriş 0.3292 → çıkış 0.3113 (14.12 12:25) · -1.19R (zirve +0.24R) · günlük koruma
-USTA eşik ölçümü (gerçek işlemlerin sanal kopyası; takip şu eşikte başlasaydı): 0.2R: 2 işlem -0.02R · 0.35R: 1 işlem +0.02R · süren 1
+USTA eşik ölçümü (gerçek işlemlerin sanal kopyası; takip şu eşikte başlasaydı): 0.2R: 2 işlem -0.02R · 0.35R: 2 işlem +0.29R · süren 0
 USTA düz gün ölçümü: gerçek işlemler düz (BTC ADX<20) 12 -1.46R / trendli 0 +0.00R · gölge düz (BTC ADX<20) 26 -2.96R / trendli 0 +0.00R
 Günlük koruma: bugünkü sonuç %-1.00 · sınır -%18
 USTA koruma: kendi sonucu -169 USDT (tepe +246; tepeden hesabın %40'i kadar düşerse durur) · bugünün tepesi %0.00 (>= %12 olup yarısı geri giderse o gün yeni işlem yok)
