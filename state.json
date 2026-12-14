@@ -41,10 +41,10 @@
    "u_badx": 12.7,
    "sure_bas": 1797267600000,
    "u_fren_ok": true,
-   "u_net": -2061.19,
+   "u_net": -2009.37,
    "u_dip": -2746.05,
    "u_e5": 5990903,
-   "u_b5": 5990917,
+   "u_b5": 5990918,
    "u_ek45": -0.09,
    "u_ek6": -0.23
   },
@@ -89,11 +89,11 @@
    "u_badx": 12.7,
    "sure_bas": 1797271200000,
    "u_fren_ok": true,
-   "u_net": -682.44,
+   "u_net": -736.21,
    "u_dip": -1435.26,
    "u_e5": 5990907,
    "u_ek45": -0.32,
-   "u_b5": 5990917,
+   "u_b5": 5990918,
    "u_ek6": null
   }
  },
@@ -321,9 +321,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797274821040,
+  "t": 1797275353316,
   "karar": "BEKLE",
-  "sebep": "8 kurulum izleniyor: ETHFI SHORT 0.354072 (Fibonacci), SOL SHORT 58.5003 (seviye), NEAR SHORT 2.527 (seviye), ZEC SHORT 735.741 (seviye); fiyat seviyeye gelip 1 dakikal\u0131k mum d\u00f6n\u00fcnce girer",
+  "sebep": "ETHFI seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.85 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
   "sembol": "ETHFI-USDT"
  },
  "r_red": {
@@ -621,7 +621,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 2.25 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.2614,
     "oi": 0.016803162214485523,
-    "bak_dk": 29954586
+    "bak_dk": 29954591
    }
   ],
   "ETHFI-USDT": [
@@ -639,10 +639,10 @@
     "son_ms": 1797282021040,
     "uc": 0.3521,
     "kur_ms": 1797271405744,
-    "neden": "uzak giri\u015f: fiyat seviyeden 0.64 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 0.85 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 0.5466,
     "oi": -0.0051657534568452235,
-    "bak_dk": 29954586
+    "bak_dk": 29954591
    },
    {
     "s": -1,
@@ -1241,12 +1241,12 @@
    "tur": "fib",
    "n": "uzak giri\u015f",
    "t": 1797274142351,
-   "tepe": 0.186,
+   "tepe": 0.233,
    "dip": -0.058,
    "kov": 0.64,
    "hs": false,
    "badx": 12.7,
-   "son": 0.3464
+   "son": 0.346
   }
  ],
  "u_golge_gor": {
@@ -2538,7 +2538,7 @@
   "bas": 39711.0343,
   "tepe": 6.61,
   "dur": null,
-  "son_ms": 1797275189172,
-  "pct": -4.87
+  "son_ms": 1797275486579,
+  "pct": -4.85
  }
 }
