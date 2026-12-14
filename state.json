@@ -38,8 +38,8 @@
    "u_lev": 10,
    "sure_bas": 1797098400000,
    "u_fren_ok": true,
-   "u_net": -160.05,
-   "u_b5": 5990701,
+   "u_net": -121.52,
+   "u_b5": 5990702,
    "u_dip": -370.36,
    "u_ek6": -0.73,
    "u_ek45": null
@@ -85,9 +85,9 @@
    "u_badx": 14.2,
    "sure_bas": 1797156000000,
    "u_fren_ok": true,
-   "u_net": -12.08,
+   "u_net": 37.04,
    "u_dip": -123.69,
-   "u_b5": 5990701,
+   "u_b5": 5990702,
    "u_ek6": 0.01,
    "u_e5": 5990532,
    "u_ek45": null
@@ -133,11 +133,11 @@
    "u_badx": 13.3,
    "sure_bas": 1797170400000,
    "u_fren_ok": true,
-   "u_net": -37.59,
+   "u_net": 10.82,
    "u_dip": -78.16,
    "u_e5": 5990576,
    "u_ek45": -0.29,
-   "u_b5": 5990701,
+   "u_b5": 5990702,
    "u_ek6": -0.37
   },
   "cb1U97206471LINK": {
@@ -181,11 +181,11 @@
    "u_badx": 10.9,
    "sure_bas": 1797206400000,
    "u_fren_ok": true,
-   "u_net": -86.6,
+   "u_net": -42.74,
    "u_dip": -141.43,
    "u_e5": 5990688,
    "u_ek45": -0.19,
-   "u_b5": 5990701,
+   "u_b5": 5990702,
    "u_ek6": -0.24
   },
   "cb1U97209474INIT": {
@@ -229,10 +229,10 @@
    "u_badx": 10.9,
    "sure_bas": 1797206400000,
    "u_fren_ok": true,
-   "u_net": -15.69,
-   "u_dip": -29.78,
+   "u_net": -40.29,
+   "u_dip": -42.85,
    "u_e5": 5990700,
-   "u_b5": 5990701,
+   "u_b5": 5990702,
    "u_ek6": null,
    "u_ek45": -0.1
   }
@@ -475,7 +475,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797209690934,
+  "t": 1797210597202,
   "satirlar": [
    [
     "poz",
@@ -492,7 +492,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "5 i\u015flem, anl\u0131k toplam -211 USDT",
+    "5 i\u015flem, anl\u0131k toplam -173 USDT",
     "bilgi"
    ],
    [
@@ -504,7 +504,7 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 35,681 / hesap 39,973 USDT",
+    "evet: kullan\u0131labilir 35,681 / hesap 40,003 USDT",
     "ok"
    ],
    [
@@ -522,7 +522,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 54 dk \u00f6nce",
+    "evet: 9 dk \u00f6nce",
     "ok"
    ],
    [
@@ -1094,11 +1094,11 @@
    "n": "fren dolu",
    "t": 1797207549427,
    "tepe": 0.149,
-   "dip": -0.191,
+   "dip": -0.216,
    "kov": 0.35,
    "hs": false,
    "badx": 10.9,
-   "son": 0.15212
+   "son": 0.15118
   }
  ],
  "u_golge_gor": {
