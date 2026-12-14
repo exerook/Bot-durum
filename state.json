@@ -41,12 +41,59 @@
    "u_badx": 12.7,
    "sure_bas": 1797267600000,
    "u_fren_ok": true,
-   "u_net": -2477.96,
+   "u_net": -1743.54,
    "u_dip": -2746.05,
    "u_e5": 5990903,
-   "u_b5": 5990906,
+   "u_b5": 5990908,
    "u_ek45": -0.09,
    "u_ek6": -0.23
+  },
+  "cb1U97272171LINK": {
+   "symbol": "LINK-USDT",
+   "side": "SHORT",
+   "strat": "U",
+   "entry": 7.077,
+   "stop": 7.36,
+   "stop0": 7.375,
+   "target": null,
+   "dist": 0.29800000000000004,
+   "qty": 17915.3,
+   "risk_usdt": 5338.759400000001,
+   "risk_pct": 14.006954080034168,
+   "opened_ms": 1797272171609,
+   "be": false,
+   "best": 7.075,
+   "trail_bar": 499242,
+   "stop_id": "2132540224378068992",
+   "tp_id": "",
+   "reasons": [
+    "U: destek / diren\u00e7 7.12033",
+    "guc 3"
+   ],
+   "unit_qty": 17915.3,
+   "units": [
+    [
+     7.077,
+     17915.3
+    ]
+   ],
+   "u_yapi": 7.155666996427992,
+   "u_karsi": 6.898666666666667,
+   "u_a4": 0.14133465237863246,
+   "u_tur": "seviye",
+   "u_R": 1536.1294192064015,
+   "u_tepe": 0.0,
+   "u_lev": 10,
+   "u_adx": 24.6,
+   "u_kov": 0.19,
+   "u_badx": 12.7,
+   "sure_bas": 1797271200000,
+   "u_fren_ok": true,
+   "u_net": -288.1,
+   "u_dip": -503.2,
+   "u_e5": 5990907,
+   "u_ek45": -0.32,
+   "u_b5": 5990908
   }
  },
  "last_bar": {
@@ -60,7 +107,7 @@
   "U": 499242
  },
  "day": "2026-12-14",
- "trades_today": 23,
+ "trades_today": 24,
  "pct_today": 6.086,
  "last_scan": "2026-12-14T18:00:20+00:00",
  "r3": {
@@ -273,10 +320,10 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797271220040,
+  "t": 1797272223215,
   "karar": "BEKLE",
-  "sebep": "NEAR seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 2.03 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
-  "sembol": "ETHFI-USDT"
+  "sebep": "NEAR seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 2.10 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+  "sembol": "LINK-USDT"
  },
  "r_red": {
   "IOTX-USDT": 1796886024094
@@ -287,7 +334,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797271102683,
+  "t": 1797272005518,
   "satirlar": [
    [
     "poz",
@@ -304,7 +351,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "1 i\u015flem, anl\u0131k toplam -974 USDT",
+    "1 i\u015flem, anl\u0131k toplam -2,290 USDT",
     "bilgi"
    ],
    [
@@ -316,13 +363,13 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 26,785 / hesap 39,041 USDT",
+    "evet: kullan\u0131labilir 26,785 / hesap 37,955 USDT",
     "ok"
    ],
    [
     "risk",
     "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
-    "~8,211 USDT (hesab\u0131n %21.0'i)",
+    "~8,211 USDT (hesab\u0131n %21.6'i)",
     "uyari"
    ],
    [
@@ -334,7 +381,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 58 dk \u00f6nce",
+    "evet: 13 dk \u00f6nce",
     "ok"
    ],
    [
@@ -436,7 +483,8 @@
   "LINK-USDT|-1|7.3218": 1797261665995,
   "OPENEDEN-USDT|K|1797249600000": 1797264022439,
   "NEAR-USDT|K|1797249600000": 1797264022439,
-  "INIT-USDT|1|0.166981": 1797270787641
+  "INIT-USDT|1|0.166981": 1797270787641,
+  "LINK-USDT|-1|7.12033": 1797272171609
  },
  "u_evren": [
   "BTC-USDT",
@@ -520,26 +568,6 @@
     "oi": 0.0030363782351821023
    }
   ],
-  "LINK-USDT": [
-   {
-    "s": -1,
-    "L": 7.120333333333334,
-    "tur": "seviye",
-    "guc": 3,
-    "kaynak": 1,
-    "a4": 0.14133465237863246,
-    "karsi": 6.898666666666667,
-    "uz": 0.42,
-    "adx": 24.6,
-    "anah": "LINK-USDT|-1|7.12033",
-    "son_ms": 1797278420040,
-    "ls": 1.4931,
-    "oi": 0.0063467302902211475,
-    "kur_ms": 1797271615861,
-    "uc": 7.08,
-    "bak_dk": 29954529
-   }
-  ],
   "OPENEDEN-USDT": [
    {
     "s": 1,
@@ -589,10 +617,10 @@
     "son_ms": 1797278420040,
     "uc": 2.518,
     "kur_ms": 1797260574354,
-    "neden": "uzak giri\u015f: fiyat seviyeden 2.03 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 2.10 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.2691,
     "oi": 0.016148094801516244,
-    "bak_dk": 29954529
+    "bak_dk": 29954539
    }
   ],
   "ETHFI-USDT": [
@@ -611,8 +639,8 @@
     "ls": 0.5487,
     "oi": -0.005933588958043523,
     "kur_ms": 1797271405744,
-    "uc": 0.3513,
-    "bak_dk": 29954529
+    "uc": 0.3521,
+    "bak_dk": 29954539
    },
    {
     "s": -1,
@@ -1834,7 +1862,7 @@
   ]
  ],
  "u_btc_adx": 12.7,
- "u_y15": 1996968,
+ "u_y15": 1996969,
  "u_yon": {
   "SOL-USDT": [
    -1,
@@ -2002,7 +2030,7 @@
    "y": 3.7064799744860264,
    "k": 5.4650909404135675,
    "t": 1797248737372,
-   "tepe": 0.566,
+   "tepe": 0.69,
    "dip": -0.204,
    "es": 0.7,
    "tur": "e15"
@@ -2078,6 +2106,42 @@
    "dip": -0.484,
    "es": 0.7,
    "tur": "tuzak"
+  },
+  {
+   "c": "LINK-USDT",
+   "s": -1,
+   "e": 7.077,
+   "y": 7.155666996427992,
+   "k": 6.898666666666667,
+   "t": 1797272171609,
+   "tepe": 0.025,
+   "dip": -0.127,
+   "es": 0.2,
+   "tur": "seviye"
+  },
+  {
+   "c": "LINK-USDT",
+   "s": -1,
+   "e": 7.077,
+   "y": 7.155666996427992,
+   "k": 6.898666666666667,
+   "t": 1797272171609,
+   "tepe": 0.025,
+   "dip": -0.127,
+   "es": 0.35,
+   "tur": "seviye"
+  },
+  {
+   "c": "LINK-USDT",
+   "s": -1,
+   "e": 7.077,
+   "y": 7.155666996427992,
+   "k": 6.898666666666667,
+   "t": 1797272171609,
+   "tepe": 0.025,
+   "dip": -0.127,
+   "es": 0.7,
+   "tur": "seviye"
   }
  ],
  "u_esik_bitti": [
@@ -2458,7 +2522,7 @@
   "bas": 39711.0343,
   "tepe": 6.61,
   "dur": null,
-  "son_ms": 1797271788516,
-  "pct": -5.01
+  "son_ms": 1797272395208,
+  "pct": -2.92
  }
 }
