@@ -1,18 +1,18 @@
-Mon Dec 14 09:53:14 AM UTC 2026
- 09:53:14 up 16 days, 11:59,  0 users,  load average: 0.29, 0.18, 0.11
+Mon Dec 14 09:57:14 AM UTC 2026
+ 09:57:14 up 16 days, 12:03,  0 users,  load average: 0.30, 0.17, 0.11
                total        used        free      shared  buff/cache   available
-Mem:             927         390         140           4         422         537
+Mem:             927         341         171           4         439         585
 Swap:           2047          35        2012
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Mon 2026-12-14 08:29:16 UTC
+ActiveEnterTimestamp=Mon 2026-12-14 09:53:16 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-14T09:53:11+00:00
+heartbeat: 2026-12-14T09:57:11+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: fcf0bbc Mola kaldir (kullanici): MOLA_KALDIR kimligi degisince ust uste zarar molasi bir kez silinir
+kod: 4aef5d7 Gunluk kilit: bakiye -%10 ya da +%10'a cikip altina inince o gun yeni islem yok (aciklara dokunmaz)
 oto guncelleme: active
-2026-12-14 06:04:02 guncellendi 51b4482 USTA: uzak giris kurali, bot ac/kapa tusu, esik ve duz gun olcumu | yeniden baslatildi | degisen: algo.py ayarlar.env bot.py deploy/durum.py deploy/mt5.py deploy/panel.py sistem.py tests/test_bot.py usta.py
 2026-12-14 06:14:16 guncellendi ca23470 Boy 4 kat (kullanici), acik islemler bir kez kapanir (KAPAT_ONCESI) | yeniden baslatildi | degisen: ayarlar.env bot.py tests/test_bot.py tests/test_roket_bot.py
 2026-12-14 08:29:16 guncellendi fcf0bbc Mola kaldir (kullanici): MOLA_KALDIR kimligi degisince ust uste zarar molasi bir kez silinir | yeniden baslatildi | degisen: ayarlar.env bot.py tests/test_bot.py
+2026-12-14 09:53:16 guncellendi 4aef5d7 Gunluk kilit: bakiye -%10 ya da +%10'a cikip altina inince o gun yeni islem yok (aciklara dokunmaz) | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_bot.py
