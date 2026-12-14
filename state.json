@@ -14,7 +14,7 @@
    "risk_pct": 24.03519356687488,
    "opened_ms": 1797264022439,
    "be": false,
-   "best": 0.17141,
+   "best": 0.17231,
    "trail_bar": 499240,
    "stop_id": "2132506195813556224",
    "tp_id": "",
@@ -33,17 +33,17 @@
    "u_a4": 0.020436533607956754,
    "u_tur": "kirilim",
    "u_R": 6387.666171431137,
-   "u_tepe": 909.98,
+   "u_tepe": 1132.0,
    "u_lev": 3,
    "u_adx": 36.0,
    "u_kov": 0.94,
    "u_badx": 11.8,
    "sure_bas": 1797264000000,
    "u_fren_ok": true,
-   "u_net": 865.1,
+   "u_net": 595.83,
    "u_dip": -124.57,
    "u_e5": 5990881,
-   "u_b5": 5990881,
+   "u_b5": 5990883,
    "u_ek6": null
   }
  },
@@ -285,7 +285,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797263876503,
+  "t": 1797264777923,
   "satirlar": [
    [
     "poz",
@@ -302,7 +302,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "1 i\u015flem, anl\u0131k toplam +693 USDT",
+    "1 i\u015flem, anl\u0131k toplam +818 USDT",
     "bilgi"
    ],
    [
@@ -314,31 +314,31 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 29,131 / hesap 39,574 USDT",
+    "evet: kullan\u0131labilir 26,275 / hesap 40,272 USDT",
     "ok"
    ],
    [
     "risk",
     "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
-    "~4,069 USDT (hesab\u0131n %10.3'i)",
+    "~9,488 USDT (hesab\u0131n %23.6'i)",
     "uyari"
    ],
    [
     "gun",
     "Bug\u00fcnk\u00fc zarar s\u0131n\u0131r\u0131na ne kadar var?",
-    "bug\u00fcn %+1.49, s\u0131n\u0131r -%18",
+    "bug\u00fcn %+3.36, s\u0131n\u0131r -%18",
     "ok"
    ],
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 57 dk \u00f6nce",
+    "evet: 12 dk \u00f6nce",
     "ok"
    ],
    [
     "kayma",
     "Son giri\u015flerde fiyat ne kadar kayd\u0131?",
-    "son 5 giri\u015fte ortalama %0.23",
+    "son 5 giri\u015fte ortalama %0.18",
     "ok"
    ],
    [
@@ -350,7 +350,7 @@
    [
     "hava",
     "Piyasa trend takibine uygun mu?",
-    "zay\u0131f: BTC g\u00fcnl\u00fck trend a\u015fa\u011f\u0131, 4 saatlik trend g\u00fcc\u00fc 12 (zay\u0131f (yatay)); yatay piyasada bot az i\u015flem a\u00e7ar, k\u00fc\u00e7\u00fck zararlar olabilir",
+    "zay\u0131f: BTC g\u00fcnl\u00fck trend a\u015fa\u011f\u0131, 4 saatlik trend g\u00fcc\u00fc 13 (zay\u0131f (yatay)); yatay piyasada bot az i\u015flem a\u00e7ar, k\u00fc\u00e7\u00fck zararlar olabilir",
     "bilgi"
    ]
   ]
@@ -570,7 +570,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 1.30 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.3041,
     "oi": 0.013767046656196325,
-    "bak_dk": 29954406
+    "bak_dk": 29954415
    }
   ],
   "ETHFI-USDT": [
@@ -1157,11 +1157,11 @@
    "n": "BTC 1 saat",
    "t": 1797264022439,
    "tepe": 0.324,
-   "dip": -0.224,
+   "dip": -0.324,
    "kov": 0.23,
    "hs": false,
    "badx": 11.8,
-   "son": 2.456
+   "son": 2.449
   }
  ],
  "u_golge_gor": {
@@ -1888,7 +1888,7 @@
    "y": 0.14601358981487078,
    "k": 0.21519572396428338,
    "t": 1797261338997,
-   "tepe": 1.02,
+   "tepe": 1.081,
    "dip": -0.045,
    "es": 0.7,
    "tur": "e15"
@@ -1912,7 +1912,7 @@
    "y": 0.14045721323721513,
    "k": 0.22807960082387027,
    "t": 1797264022439,
-   "tepe": 0.146,
+   "tepe": 0.174,
    "dip": -0.014,
    "es": 0.2,
    "tur": "kirilim"
@@ -1924,7 +1924,7 @@
    "y": 0.14045721323721513,
    "k": 0.22807960082387027,
    "t": 1797264022439,
-   "tepe": 0.146,
+   "tepe": 0.174,
    "dip": -0.014,
    "es": 0.35,
    "tur": "kirilim"
@@ -1936,7 +1936,7 @@
    "y": 0.14045721323721513,
    "k": 0.22807960082387027,
    "t": 1797264022439,
-   "tepe": 0.146,
+   "tepe": 0.174,
    "dip": -0.014,
    "es": 0.7,
    "tur": "kirilim"
@@ -2306,7 +2306,7 @@
   "bas": 39711.0343,
   "tepe": 6.61,
   "dur": null,
-  "son_ms": 1797264393279,
-  "pct": 1.59
+  "son_ms": 1797264895557,
+  "pct": 1.6
  }
 }
