@@ -522,3 +522,11 @@ Dec 14 20:28:33 ubuntu-1gb-fsn1-1 python[658772]: 2026-12-14 20:28:33 KAPANDI [U
 Dec 14 20:28:34 ubuntu-1gb-fsn1-1 python[658772]: 2026-12-14 20:28:34 KAPANDI [U] LINK-USDT SHORT | yaklasik +0.10R (+555.37 USDT) | bugun %+0.92
 Dec 14 20:28:35 ubuntu-1gb-fsn1-1 python[658772]: 2026-12-14 20:28:35 KAPANDI [U] TURBO-USDT SHORT | yaklasik +0.04R (+188.26 USDT) | bugun %+1.43
 Dec 14 20:33:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 14 20:33:15 ubuntu-1gb-fsn1-1 python[658772]: 2026-12-14 20:33:15 Bot durduruldu (guvenli kapanis)
+Dec 14 20:33:15 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 14 20:33:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 14 20:33:15 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 12.108s CPU time over 41min 4.053s wall clock time, 80.9M memory peak.
+Dec 14 20:33:15 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 14 20:33:17 ubuntu-1gb-fsn1-1 python[659755]: 2026-12-14 20:33:17 KAPAT_ONCESI: kullanicinin istegiyle kapatildi: acik islem yoktu
+Dec 14 20:33:18 ubuntu-1gb-fsn1-1 python[659755]: 2026-12-14 20:33:18 SIFIRLANDI (2026-12-14-2335): gunluk sayaclar sifir; botun kendi kasasi ve panel gecmisi bu andan, 37138.76 USDT'den sayiliyor
+Dec 14 20:33:18 ubuntu-1gb-fsn1-1 python[659755]: 2026-12-14 20:33:18 Bot basladi | DEMO (VST) | bakiye 37138.76 USDT | risk/islem: U her islem bakiyenin %33'i teminat, tek islem acil freni en cok %12 | ayni anda en cok acik islem: U 3
