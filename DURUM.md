@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-14 06:44 UTC
+# Bot durumu — 2026-12-14 06:55 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 39,217.81 USDT · kullanılabilir 39,217.81 USDT
