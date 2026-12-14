@@ -38,8 +38,8 @@
    "u_lev": 10,
    "sure_bas": 1797098400000,
    "u_fren_ok": true,
-   "u_net": -188.95,
-   "u_b5": 5990749,
+   "u_net": -174.5,
+   "u_b5": 5990750,
    "u_dip": -370.36,
    "u_ek6": -0.73,
    "u_ek45": null
@@ -85,11 +85,11 @@
    "u_badx": 10.9,
    "sure_bas": 1797206400000,
    "u_fren_ok": true,
-   "u_net": -145.54,
+   "u_net": -130.46,
    "u_dip": -201.73,
    "u_e5": 5990688,
    "u_ek45": -0.19,
-   "u_b5": 5990749,
+   "u_b5": 5990750,
    "u_ek6": -0.24
   },
   "cb1U97219034SOL": {
@@ -132,11 +132,11 @@
    "u_badx": 10.9,
    "sure_bas": 1797217200000,
    "u_fren_ok": true,
-   "u_net": -337.97,
+   "u_net": -332.92,
    "u_dip": -405.13,
    "u_e5": 5990730,
    "u_ek45": -0.36,
-   "u_b5": 5990749,
+   "u_b5": 5990750,
    "u_ek6": -0.44
   }
  },
@@ -378,7 +378,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797224136513,
+  "t": 1797225039781,
   "satirlar": [
    [
     "poz",
@@ -395,7 +395,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "3 i\u015flem, anl\u0131k toplam -598 USDT",
+    "3 i\u015flem, anl\u0131k toplam -519 USDT",
     "bilgi"
    ],
    [
@@ -407,7 +407,7 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 35,299 / hesap 39,499 USDT",
+    "evet: kullan\u0131labilir 35,299 / hesap 39,574 USDT",
     "ok"
    ],
    [
@@ -425,7 +425,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 55 dk \u00f6nce",
+    "evet: 10 dk \u00f6nce",
     "ok"
    ],
    [
@@ -988,25 +988,7 @@
   "2026-12-14",
   0.0
  ],
- "u_golge": [
-  {
-   "a": "ICNT-USDT|E15|124807",
-   "c": "ICNT-USDT",
-   "s": 1,
-   "e": 0.3386,
-   "y": 0.32735385232370773,
-   "k": 0.4061642780488134,
-   "tur": "e15",
-   "n": "fren dolu",
-   "t": 1797223541581,
-   "tepe": 0.347,
-   "dip": -0.702,
-   "kov": 0.13,
-   "hs": false,
-   "badx": 10.9,
-   "son": 0.3318
-  }
- ],
+ "u_golge": [],
  "u_golge_gor": {
   "SOL-USDT|-1|58.435": 1797147242998,
   "ZEC-USDT|-1|744.377": 1797147665007,
@@ -1386,6 +1368,23 @@
    0.14512,
    1797221901434,
    0.13409209698029562
+  ],
+  [
+   1797223541581,
+   "ICNT-USDT",
+   "LONG",
+   "e15",
+   "fren dolu",
+   -1.06,
+   0.347,
+   -1.014,
+   0.13,
+   false,
+   10.9,
+   0.3386,
+   0.3272,
+   1797225016868,
+   0.32735385232370773
   ]
  ],
  "u_btc_adx": 10.9,
