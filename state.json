@@ -224,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797289223104,
+  "t": 1797289741584,
   "karar": "BEKLE",
-  "sebep": "14 kurulum izleniyor: UNI SHORT 3.771 (seviye), LINK SHORT 6.89867 (seviye), ETC SHORT 4.67025 (Fibonacci), UNI SHORT 3.85483 (Fibonacci); fiyat seviyeye gelip 1 dakikal\u0131k mum d\u00f6n\u00fcnce girer",
+  "sebep": "SOL seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.47 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
   "sembol": "UNI-USDT"
  },
  "r_red": {},
@@ -414,10 +414,10 @@
     "son_ms": 1797296423104,
     "uc": 56.613,
     "kur_ms": 1797282857941,
-    "neden": "uzak giri\u015f: fiyat seviyeden 1.95 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.47 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 3.1356,
     "oi": -0.003556702190261274,
-    "bak_dk": 29954826
+    "bak_dk": 29954829
    },
    {
     "s": -1,
@@ -566,8 +566,8 @@
     "ls": 1.4184,
     "oi": -0.013552013298163246,
     "kur_ms": 1797289259818,
-    "uc": 3.758,
-    "bak_dk": 29954826
+    "uc": 3.761,
+    "bak_dk": 29954829
    },
    {
     "s": -1,
@@ -586,7 +586,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.88 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.4184,
     "oi": -0.013552013298163246,
-    "bak_dk": 29954826
+    "bak_dk": 29954829
    }
   ],
   "TURBO-USDT": [
@@ -624,7 +624,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.94 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.2482,
     "oi": -0.0521591896164022,
-    "bak_dk": 29954826
+    "bak_dk": 29954829
    }
   ],
   "INIT-USDT": [
@@ -2109,7 +2109,7 @@
   "bas": 39711.0343,
   "tepe": 6.61,
   "dur": "zarar",
-  "son_ms": 1797289624437,
+  "son_ms": 1797289791906,
   "pct": -6.48,
   "dip": -6.48
  },
