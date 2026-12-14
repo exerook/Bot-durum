@@ -40,10 +40,10 @@
    "u_badx": 11.0,
    "sure_bas": 1797242400000,
    "u_fren_ok": true,
-   "u_net": -205.73,
-   "u_dip": -205.73,
+   "u_net": -24.27,
+   "u_dip": -282.95,
    "u_e5": 5990809,
-   "u_b5": 5990809,
+   "u_b5": 5990810,
    "u_ek45": -0.22,
    "u_ek6": null
   },
@@ -61,7 +61,7 @@
    "risk_pct": 5.01845963675715,
    "opened_ms": 1797242591337,
    "be": false,
-   "best": 0.3078,
+   "best": 0.3081,
    "trail_bar": 499234,
    "stop_id": "2132416121767813120",
    "tp_id": "",
@@ -81,17 +81,18 @@
    "u_a4": 0.023205609872418438,
    "u_tur": "seviye",
    "u_R": 1701.3591030758387,
-   "u_tepe": 0.0,
+   "u_tepe": 23.5,
    "u_lev": 10,
    "u_adx": 30.2,
    "u_kov": 0.33,
    "u_badx": 11.0,
    "sure_bas": 1797242400000,
    "u_fren_ok": true,
-   "u_net": -293.63,
-   "u_dip": -293.63,
-   "u_e5": 5990809,
-   "u_b5": 5990809
+   "u_net": -354.61,
+   "u_dip": -439.99,
+   "u_e5": 5990810,
+   "u_b5": 5990810,
+   "u_ek6": null
   }
  },
  "last_bar": {
@@ -332,12 +333,12 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797242197518,
+  "t": 1797243101330,
   "satirlar": [
    [
     "poz",
     "Borsadaki pozisyonlar botun kayd\u0131yla ayn\u0131 m\u0131?",
-    "evet (0 bot i\u015flemi)",
+    "evet (2 bot i\u015flemi)",
     "ok"
    ],
    [
@@ -347,10 +348,28 @@
     "ok"
    ],
    [
+    "kz",
+    "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
+    "2 i\u015flem, anl\u0131k toplam -279 USDT",
+    "bilgi"
+   ],
+   [
+    "stop",
+    "Botun her a\u00e7\u0131k i\u015fleminin borsada zarar kesi var m\u0131?",
+    "evet, hepsinde",
+    "ok"
+   ],
+   [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 39,711 / hesap 39,711 USDT",
+    "evet: kullan\u0131labilir 33,503 / hesap 39,395 USDT",
     "ok"
+   ],
+   [
+    "risk",
+    "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
+    "~2,978 USDT (hesab\u0131n %7.6'i)",
+    "uyari"
    ],
    [
     "gun",
@@ -361,13 +380,13 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 56 dk \u00f6nce",
+    "evet: 11 dk \u00f6nce",
     "ok"
    ],
    [
     "kayma",
     "Son giri\u015flerde fiyat ne kadar kayd\u0131?",
-    "son 5 giri\u015fte ortalama %0.09",
+    "son 5 giri\u015fte ortalama %0.08",
     "ok"
    ],
    [
@@ -1620,8 +1639,8 @@
    "y": 0.036761573617750676,
    "k": 0.04627281899414176,
    "t": 1797242463863,
-   "tepe": 0.035,
-   "dip": -0.185,
+   "tepe": 0.071,
+   "dip": -0.411,
    "es": 0.2,
    "tur": "e15"
   },
@@ -1632,8 +1651,8 @@
    "y": 0.036761573617750676,
    "k": 0.04627281899414176,
    "t": 1797242463863,
-   "tepe": 0.035,
-   "dip": -0.185,
+   "tepe": 0.071,
+   "dip": -0.411,
    "es": 0.35,
    "tur": "e15"
   },
@@ -1644,8 +1663,8 @@
    "y": 0.036761573617750676,
    "k": 0.04627281899414176,
    "t": 1797242463863,
-   "tepe": 0.035,
-   "dip": -0.185,
+   "tepe": 0.071,
+   "dip": -0.411,
    "es": 0.7,
    "tur": "e15"
   },
@@ -1656,8 +1675,8 @@
    "y": 0.29356526419856205,
    "k": 0.33903999999999995,
    "t": 1797242591337,
-   "tepe": 0.037,
-   "dip": -0.132,
+   "tepe": 0.066,
+   "dip": -0.235,
    "es": 0.2,
    "tur": "seviye"
   },
@@ -1668,8 +1687,8 @@
    "y": 0.29356526419856205,
    "k": 0.33903999999999995,
    "t": 1797242591337,
-   "tepe": 0.037,
-   "dip": -0.132,
+   "tepe": 0.066,
+   "dip": -0.235,
    "es": 0.35,
    "tur": "seviye"
   },
@@ -1680,8 +1699,8 @@
    "y": 0.29356526419856205,
    "k": 0.33903999999999995,
    "t": 1797242591337,
-   "tepe": 0.037,
-   "dip": -0.132,
+   "tepe": 0.066,
+   "dip": -0.235,
    "es": 0.7,
    "tur": "seviye"
   }
@@ -1721,7 +1740,7 @@
   "bas": 39711.0343,
   "tepe": 0.0,
   "dur": null,
-  "son_ms": 1797242799216,
-  "pct": -0.77
+  "son_ms": 1797243224208,
+  "pct": -1.06
  }
 }
