@@ -41,10 +41,10 @@
    "u_badx": 12.7,
    "sure_bas": 1797267600000,
    "u_fren_ok": true,
-   "u_net": -1693.98,
+   "u_net": -2250.43,
    "u_dip": -2746.05,
    "u_e5": 5990903,
-   "u_b5": 5990924,
+   "u_b5": 5990926,
    "u_ek45": -0.09,
    "u_ek6": -0.23
   },
@@ -89,11 +89,11 @@
    "u_badx": 12.7,
    "sure_bas": 1797271200000,
    "u_fren_ok": true,
-   "u_net": -772.06,
+   "u_net": -664.51,
    "u_dip": -1435.26,
    "u_e5": 5990907,
    "u_ek45": -0.32,
-   "u_b5": 5990924,
+   "u_b5": 5990926,
    "u_ek6": null
   }
  },
@@ -321,9 +321,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797277091748,
+  "t": 1797277622799,
   "karar": "BEKLE",
-  "sebep": "NEAR seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 2.43 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+  "sebep": "NEAR seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 2.41 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
   "sembol": "ETHFI-USDT"
  },
  "r_red": {
@@ -335,7 +335,7 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797276519938,
+  "t": 1797277423889,
   "satirlar": [
    [
     "poz",
@@ -352,7 +352,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "2 i\u015flem, anl\u0131k toplam -1,686 USDT",
+    "2 i\u015flem, anl\u0131k toplam -2,561 USDT",
     "bilgi"
    ],
    [
@@ -364,13 +364,13 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 14,041 / hesap 38,600 USDT",
+    "evet: kullan\u0131labilir 14,041 / hesap 37,729 USDT",
     "ok"
    ],
    [
     "risk",
     "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
-    "~13,550 USDT (hesab\u0131n %35.1'i)",
+    "~13,550 USDT (hesab\u0131n %35.9'i)",
     "uyari"
    ],
    [
@@ -382,7 +382,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 28 dk \u00f6nce",
+    "evet: 43 dk \u00f6nce",
     "ok"
    ],
    [
@@ -618,10 +618,10 @@
     "son_ms": 1797282021040,
     "uc": 2.518,
     "kur_ms": 1797260574354,
-    "neden": "uzak giri\u015f: fiyat seviyeden 2.43 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 2.41 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.2614,
     "oi": 0.016803162214485523,
-    "bak_dk": 29954621
+    "bak_dk": 29954631
    }
   ],
   "ETHFI-USDT": [
@@ -642,7 +642,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 1.00 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 0.5466,
     "oi": -0.0051657534568452235,
-    "bak_dk": 29954621
+    "bak_dk": 29954631
    },
    {
     "s": -1,
@@ -1230,25 +1230,7 @@
   "2026-12-14",
   6.171
  ],
- "u_golge": [
-  {
-   "a": "ETHFI-USDT|-1|0.354072",
-   "c": "ETHFI-USDT",
-   "s": -1,
-   "e": 0.3479,
-   "y": 0.35647928929801487,
-   "k": 0.3432,
-   "tur": "fib",
-   "n": "uzak giri\u015f",
-   "t": 1797274142351,
-   "tepe": 0.536,
-   "dip": -0.058,
-   "kov": 0.64,
-   "hs": false,
-   "badx": 12.7,
-   "son": 0.3449
-  }
- ],
+ "u_golge": [],
  "u_golge_gor": {
   "SOL-USDT|-1|58.435": 1797147242998,
   "ZEC-USDT|-1|744.377": 1797147665007,
@@ -1880,10 +1862,27 @@
    0.1806,
    1797270064630,
    0.1547514749722488
+  ],
+  [
+   1797274142351,
+   "ETHFI-USDT",
+   "SHORT",
+   "fib",
+   "uzak giri\u015f",
+   0.26,
+   0.536,
+   -0.058,
+   0.64,
+   false,
+   12.7,
+   0.3479,
+   0.345,
+   1797277396661,
+   0.35647928929801487
   ]
  ],
  "u_btc_adx": 12.7,
- "u_y15": 1996974,
+ "u_y15": 1996975,
  "u_yon": {
   "SOL-USDT": [
    -1,
@@ -2044,18 +2043,6 @@
  "kapat_once": 1797228327524,
  "mola_kaldir": "2026-12-14-1130",
  "u_esik": [
-  {
-   "c": "BTW-USDT",
-   "s": 1,
-   "e": 4.0831,
-   "y": 3.7064799744860264,
-   "k": 5.4650909404135675,
-   "t": 1797248737372,
-   "tepe": 0.718,
-   "dip": -0.204,
-   "es": 0.7,
-   "tur": "e15"
-  },
   {
    "c": "OPENEDEN-USDT",
    "s": 1,
@@ -2531,6 +2518,13 @@
    0.2,
    0.1,
    "kirilim"
+  ],
+  [
+   1797248737372,
+   "BTW-USDT",
+   0.7,
+   0.44,
+   "e15"
   ]
  ],
  "gun_kilit": {
@@ -2538,7 +2532,7 @@
   "bas": 39711.0343,
   "tepe": 6.61,
   "dur": null,
-  "son_ms": 1797277316026,
-  "pct": -4.23
+  "son_ms": 1797277915553,
+  "pct": -4.97
  }
 }

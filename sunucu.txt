@@ -1,7 +1,7 @@
-Mon Dec 14 07:42:06 PM UTC 2026
- 19:42:06 up 16 days, 21:48,  0 users,  load average: 0.07, 0.12, 0.10
+Mon Dec 14 07:52:10 PM UTC 2026
+ 19:52:10 up 16 days, 21:58,  0 users,  load average: 0.04, 0.07, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         381         142           4         428         545
+Mem:             927         407         110           4         435         520
 Swap:           2047          56        1991
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Mon 2026-12-14 15:35:11 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-14T19:42:04+00:00
+heartbeat: 2026-12-14T19:52:03+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: aedc7b5 USTA: 15dk EMA girisi kapali, kar takibi 0.7R, her islemde bakiyenin 1/3'u teminat (en cok 3 islem) (kullanici)
+kod: 1c7f4df USTA: tek islem acil fren tavani %12, ayni yonde 15 dk icinde ikinci islem yok; gercekci net / 1.0R esik olcumu (kullanici)
 oto guncelleme: active
 2026-12-14 11:26:16 guncellendi 3a8bd31 USTA kar takibi esigi 0.35R -> 0.2R (kullanici) | yeniden baslatildi | degisen: ayarlar.env
 2026-12-14 11:47:16 guncellendi 9f5b900 Panel gecmisi 14 Aralik 06:15 UTC'den (kullanici: LINK ve oncesini kaldir) | yeniden baslatildi | degisen: ayarlar.env
