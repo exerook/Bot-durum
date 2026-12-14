@@ -1,11 +1,11 @@
-# Bot durumu — 2026-12-14 06:18 UTC
+# Bot durumu — 2026-12-14 06:24 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 39,217.81 USDT · kullanılabilir 39,217.81 USDT
 Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 39,217.81 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
-Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 56,502.57 USDT · sıfırlamadan (09.12 14:57 UTC, 56,730.36 USDT) beri -227.79 USDT
-Elle işlemlerin payı (bakiye - bot kasası): -17,284.76 USDT
-Botun işlemleri (net): OPENEDEN 12-09T15:00 -253; IOTX 12-10T06:00 +58; OPENEDEN 12-10T08:00 -382; OPENEDEN 12-10T09:00 +70; OPENEDEN 12-10T10:00 +56; BTW 12-11T00:33 +971; OPENEDEN 12-11T04:02 +290; BTC 12-11T00:02 +204; POWER 12-11T01:03 -141; BCH 12-11T07:01 +177; 1INCH 12-11T07:01 -381; SHELL 12-11T10:06 -250; SUI 12-11T10:17 +15; BTC 12-11T08:16 +76; ETH 12-11T14:08 +95; LINK 12-12T00:05 -109; DOGE 12-12T01:04 -67; LINK 12-12T00:12 +164; FIGHTID 12-12T14:50 +83; OPENEDEN 12-13T11:31 +97; BTW 12-12T16:56 +123; SEI 12-13T12:26 +77; INIT 12-13T19:13 +79; LINK 12-13T19:15 +29; ICNT 12-13T20:00 -361; BNB 12-13T14:40 +40; ZEC 12-13T10:20 +140; INIT 12-14T00:51 -255; SOL 12-14T03:30 -433; SUI 12-12T18:01 ~-228; LINK 12-14T00:01 ~-211
+Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 56,475.58 USDT · sıfırlamadan (09.12 14:57 UTC, 56,730.36 USDT) beri -254.78 USDT
+Elle işlemlerin payı (bakiye - bot kasası): -17,257.77 USDT
+Botun işlemleri (net): OPENEDEN 12-09T15:00 -253; IOTX 12-10T06:00 +58; OPENEDEN 12-10T08:00 -382; OPENEDEN 12-10T09:00 +70; OPENEDEN 12-10T10:00 +56; BTW 12-11T00:33 +971; OPENEDEN 12-11T04:02 +290; BTC 12-11T00:02 +204; POWER 12-11T01:03 -141; BCH 12-11T07:01 +177; 1INCH 12-11T07:01 -381; SHELL 12-11T10:06 -250; SUI 12-11T10:17 +15; BTC 12-11T08:16 +76; ETH 12-11T14:08 +95; LINK 12-12T00:05 -109; DOGE 12-12T01:04 -67; LINK 12-12T00:12 +164; FIGHTID 12-12T14:50 +83; OPENEDEN 12-13T11:31 +97; BTW 12-12T16:56 +123; SEI 12-13T12:26 +77; INIT 12-13T19:13 +79; LINK 12-13T19:15 +29; ICNT 12-13T20:00 -361; BNB 12-13T14:40 +40; ZEC 12-13T10:20 +140; INIT 12-14T00:51 -255; SOL 12-14T03:30 -433; SUI 12-12T18:01 -242; LINK 12-14T00:01 -224
 Çalışan sistem: U (long+short) · en çok 5 işlem · tek işlem en çok kasanın %18'i
 USTA: 30 coin (demo makası dar) · günlük + 4s yön aynı, fiyat destek / direnç / Fibonacci seviyesine gelip 1 dk mum hacimle dönünce girer · yapı bozulursa kayıp kasanın %6'i · acil fren %20 · kâr zirveden geri verince çıkar · en çok 30 işlem, aynı yönde 30
 USTA evren (30): BTC, ETH, SOL, ZEC, BTW, XRP, OPENEDEN, AVAX, INIT, BNB, STRK, RIVER, ENA, AT, DOGE, AAVE, ETC, LTC, UNI, SUI, POWER, JASMY, ICNT, LINK, FIGHTID, TAO, TRB, RUNE, ENS, ONDO
