@@ -466,3 +466,11 @@ Dec 14 14:18:03 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 14:18:03 KAPANDI [U
 Dec 14 14:24:28 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 14:24:28 [U] ETC-USDT SHORT kapatildi: hareket yavaşladı: zirve 470, şimdi 367 USDT (%20 geri verince çıkar)
 Dec 14 14:24:28 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 14:24:28 ntfy bildirimi gitti: Bot kapattı: ETC SHORT +367 USDT
 Dec 14 14:24:34 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 14:24:34 KAPANDI [U] ETC-USDT SHORT | yaklasik +0.09R (+490.63 USDT) | bugun %+6.17
+Dec 14 14:30:39 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 14:30:39 SEI-USDT: borsa tavani (100000 USDT) -> adet 4.21614e+06 yerine 3.25613e+06
+Dec 14 14:30:40 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 14:30:40 ntfy bildirimi gitti: Bot işlem açtı: SEI SHORT
+Dec 14 14:30:40 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 14:30:40 ACILDI [U] SEI-USDT SHORT | giris 0.02973 stop 0.03098 hedef yok, stop iz surer | 3.25613e+06 adet, 10x, risk 4070.16 USDT (%9.72)
+Dec 14 14:30:49 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 14:30:49 ENS-USDT: borsa tavani (100000 USDT) -> adet 36804.2 yerine 33680.5
+Dec 14 14:30:50 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 14:30:50 ntfy bildirimi gitti: Bot işlem açtı: ENS SHORT
+Dec 14 14:30:50 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 14:30:50 ACILDI [U] ENS-USDT SHORT | giris 2.867 stop 2.995 hedef yok, stop iz surer | 33680.5 adet, 10x, risk 4311.10 USDT (%10.38)
+Dec 14 14:30:57 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 14:30:57 SEI-USDT: acil fren yaklaştırıldı, stop -> 0.03092
+Dec 14 14:30:58 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 14:30:58 ENS-USDT: acil fren yaklaştırıldı, stop -> 2.982
