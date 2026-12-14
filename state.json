@@ -1,53 +1,5 @@
 {
  "trades": {
-  "cb1U97261187ZEC": {
-   "symbol": "ZEC-USDT",
-   "side": "SHORT",
-   "strat": "U",
-   "entry": 704.41,
-   "stop": 732.59,
-   "stop0": 734.38,
-   "target": null,
-   "dist": 29.970000000000027,
-   "qty": 137.368,
-   "risk_usdt": 4116.918960000004,
-   "risk_pct": 10.642632425596386,
-   "opened_ms": 1797261187116,
-   "be": false,
-   "best": 701.27,
-   "trail_bar": 499239,
-   "stop_id": "2132494141711015936",
-   "tp_id": "",
-   "reasons": [
-    "U: destek / diren\u00e7 709.413",
-    "guc 3"
-   ],
-   "unit_qty": 137.368,
-   "units": [
-    [
-     704.41,
-     137.368
-    ]
-   ],
-   "u_yapi": 715.146862477043,
-   "u_karsi": 683.5600000000001,
-   "u_a4": 21.827449908171776,
-   "u_tur": "seviye",
-   "u_R": 1571.6647176264455,
-   "u_tepe": 183.61,
-   "u_lev": 10,
-   "u_adx": 24.9,
-   "u_kov": 0.14,
-   "u_badx": 11.8,
-   "sure_bas": 1797260400000,
-   "u_fren_ok": true,
-   "u_net": -91.27,
-   "u_dip": -974.98,
-   "u_e5": 5990870,
-   "u_ek45": -0.27,
-   "u_b5": 5990873,
-   "u_ek6": -0.32
-  },
   "cb1U97261665LINK": {
    "symbol": "LINK-USDT",
    "side": "SHORT",
@@ -62,7 +14,7 @@
    "risk_pct": 10.441406399020972,
    "opened_ms": 1797261665995,
    "be": false,
-   "best": 7.239,
+   "best": 7.229,
    "trail_bar": 499239,
    "stop_id": "2132496156524634112",
    "tp_id": "",
@@ -89,11 +41,12 @@
    "u_badx": 11.8,
    "sure_bas": 1797260400000,
    "u_fren_ok": true,
-   "u_net": -179.08,
+   "u_net": -84.4,
    "u_dip": -368.43,
    "u_e5": 5990872,
    "u_ek45": -0.22,
-   "u_b5": 5990873
+   "u_b5": 5990875,
+   "u_ek6": null
   }
  },
  "last_bar": {
@@ -108,7 +61,7 @@
  },
  "day": "2026-12-14",
  "trades_today": 21,
- "pct_today": 0.747,
+ "pct_today": 1.489,
  "last_scan": "2026-12-14T15:00:23+00:00",
  "r3": {
   "w": 0.4,
@@ -334,12 +287,12 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797261164532,
+  "t": 1797262067882,
   "satirlar": [
    [
     "poz",
     "Borsadaki pozisyonlar botun kayd\u0131yla ayn\u0131 m\u0131?",
-    "evet (0 bot i\u015flemi)",
+    "evet (1 bot i\u015flemi)",
     "ok"
    ],
    [
@@ -349,27 +302,45 @@
     "ok"
    ],
    [
+    "kz",
+    "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
+    "1 i\u015flem, anl\u0131k toplam +176 USDT",
+    "bilgi"
+   ],
+   [
+    "stop",
+    "Botun her a\u00e7\u0131k i\u015fleminin borsada zarar kesi var m\u0131?",
+    "evet, hepsinde",
+    "ok"
+   ],
+   [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 38,683 / hesap 38,683 USDT",
+    "evet: kullan\u0131labilir 29,131 / hesap 39,073 USDT",
     "ok"
+   ],
+   [
+    "risk",
+    "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
+    "~4,069 USDT (hesab\u0131n %10.4'i)",
+    "uyari"
    ],
    [
     "gun",
     "Bug\u00fcnk\u00fc zarar s\u0131n\u0131r\u0131na ne kadar var?",
-    "bug\u00fcn %-0.10, s\u0131n\u0131r -%18",
+    "bug\u00fcn %+1.49, s\u0131n\u0131r -%18",
     "ok"
    ],
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 12 dk \u00f6nce",
+    "evet: 27 dk \u00f6nce",
     "ok"
    ],
    [
     "kayma",
     "Son giri\u015flerde fiyat ne kadar kayd\u0131?",
-    "son 5 giri\u015fte ortalama %0.24",
+    "son 5 giri\u015fte ortalama %0.23",
     "ok"
    ],
    [
@@ -549,7 +520,7 @@
     "oi": 0.0030868908093428793,
     "kur_ms": 1797260574354,
     "uc": 2.518,
-    "bak_dk": 29954364,
+    "bak_dk": 29954374,
     "neden": "a\u00e7\u0131k i\u015flemlerin acil fren toplam\u0131 zaten hesab\u0131n %20'i (%20.5)"
    },
    {
@@ -1084,51 +1055,31 @@
    11.8,
    null,
    -0.02
+  ],
+  [
+   1797262041793,
+   "seviye",
+   0.18,
+   287.1,
+   "ZEC-USDT",
+   24.9,
+   1.52,
+   340.29,
+   -974.98,
+   0.14,
+   11.8,
+   -0.32,
+   -0.27
   ]
  ],
  "u_kapali": [],
- "u_kum": 430.26,
+ "u_kum": 717.36,
  "u_kum_tepe": 2719.59,
  "u_gt": [
   "2026-12-14",
   6.171
  ],
- "u_golge": [
-  {
-   "a": "NEAR-USDT|-1|2.527",
-   "c": "NEAR-USDT",
-   "s": -1,
-   "e": 2.493,
-   "y": 2.5441972948429985,
-   "k": 2.463,
-   "tur": "seviye",
-   "n": "makas",
-   "t": 1797261240154,
-   "tepe": 0.234,
-   "dip": -0.273,
-   "kov": 0.49,
-   "hs": false,
-   "badx": 11.8,
-   "son": 2.482
-  },
-  {
-   "a": "NEAR-USDT|E15|124809",
-   "c": "NEAR-USDT",
-   "s": -1,
-   "e": 2.491,
-   "y": 2.5231124319822062,
-   "k": 2.284632461884021,
-   "tur": "e15",
-   "n": "makas",
-   "t": 1797261338997,
-   "tepe": 0.311,
-   "dip": -0.498,
-   "kov": 0.03,
-   "hs": false,
-   "badx": 11.8,
-   "son": 2.482
-  }
- ],
+ "u_golge": [],
  "u_golge_gor": {
   "SOL-USDT|-1|58.435": 1797147242998,
   "ZEC-USDT|-1|744.377": 1797147665007,
@@ -1635,10 +1586,44 @@
    0.0375,
    1797257340838,
    0.036246828568762636
+  ],
+  [
+   1797261240154,
+   "NEAR-USDT",
+   "SHORT",
+   "seviye",
+   "makas",
+   0.18,
+   0.43,
+   -0.273,
+   0.49,
+   false,
+   11.8,
+   2.493,
+   2.479,
+   1797262148091,
+   2.5441972948429985
+  ],
+  [
+   1797261338997,
+   "NEAR-USDT",
+   "SHORT",
+   "e15",
+   "makas",
+   0.22,
+   0.623,
+   -0.498,
+   0.03,
+   false,
+   11.8,
+   2.491,
+   2.479,
+   1797262148091,
+   2.5231124319822062
   ]
  ],
  "u_btc_adx": 11.8,
- "u_y15": 1996957,
+ "u_y15": 1996958,
  "u_yon": {
   "SOL-USDT": [
    -1,
@@ -1818,7 +1803,7 @@
    "y": 4.860889055493844,
    "k": 4.670252,
    "t": 1797253031034,
-   "tepe": 0.684,
+   "tepe": 0.779,
    "dip": -0.27,
    "es": 0.7,
    "tur": "seviye"
@@ -1830,34 +1815,10 @@
    "y": 715.146862477043,
    "k": 683.5600000000001,
    "t": 1797261187116,
-   "tepe": 0.279,
-   "dip": -0.482,
-   "es": 0.35,
-   "tur": "seviye"
-  },
-  {
-   "c": "ZEC-USDT",
-   "s": -1,
-   "e": 704.41,
-   "y": 715.146862477043,
-   "k": 683.5600000000001,
-   "t": 1797261187116,
-   "tepe": 0.279,
+   "tepe": 0.395,
    "dip": -0.482,
    "es": 0.7,
    "tur": "seviye"
-  },
-  {
-   "c": "OPENEDEN-USDT",
-   "s": 1,
-   "e": 0.1585,
-   "y": 0.14601358981487078,
-   "k": 0.21519572396428338,
-   "t": 1797261338997,
-   "tepe": 0.408,
-   "dip": -0.045,
-   "es": 0.35,
-   "tur": "e15"
   },
   {
    "c": "OPENEDEN-USDT",
@@ -1878,7 +1839,7 @@
    "y": 7.356952791020977,
    "k": 7.120333333333334,
    "t": 1797261665995,
-   "tepe": 0.044,
+   "tepe": 0.142,
    "dip": -0.097,
    "es": 0.2,
    "tur": "seviye"
@@ -1890,7 +1851,7 @@
    "y": 7.356952791020977,
    "k": 7.120333333333334,
    "t": 1797261665995,
-   "tepe": 0.044,
+   "tepe": 0.142,
    "dip": -0.097,
    "es": 0.35,
    "tur": "seviye"
@@ -1902,7 +1863,7 @@
    "y": 7.356952791020977,
    "k": 7.120333333333334,
    "t": 1797261665995,
-   "tepe": 0.044,
+   "tepe": 0.142,
    "dip": -0.097,
    "es": 0.7,
    "tur": "seviye"
@@ -2223,6 +2184,20 @@
    0.2,
    0.02,
    "seviye"
+  ],
+  [
+   1797261338997,
+   "OPENEDEN-USDT",
+   0.35,
+   0.18,
+   "e15"
+  ],
+  [
+   1797261187116,
+   "ZEC-USDT",
+   0.35,
+   0.05,
+   "seviye"
   ]
  ],
  "gun_kilit": {
@@ -2230,7 +2205,7 @@
   "bas": 39711.0343,
   "tepe": 6.61,
   "dur": null,
-  "son_ms": 1797261881226,
-  "pct": -1.8
+  "son_ms": 1797262480282,
+  "pct": -1.64
  }
 }
