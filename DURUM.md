@@ -1,10 +1,10 @@
-# Bot durumu — 2026-12-14 10:45 UTC
+# Bot durumu — 2026-12-14 10:55 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 39,188.33 USDT · kullanılabilir 33,503.20 USDT
-Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 39,188.33 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
-Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 56,522.53 USDT · sıfırlamadan (09.12 14:57 UTC, 56,730.36 USDT) beri -207.83 USDT
-Elle işlemlerin payı (bakiye - bot kasası): -17,334.20 USDT
+Bakiye (özsermaye): 40,490.95 USDT · kullanılabilir 30,320.87 USDT
+Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 40,490.95 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
+Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 57,817.02 USDT · sıfırlamadan (09.12 14:57 UTC, 56,730.36 USDT) beri +1,086.66 USDT
+Elle işlemlerin payı (bakiye - bot kasası): -17,326.07 USDT
 Botun işlemleri (net): OPENEDEN 12-09T15:00 -253; IOTX 12-10T06:00 +58; OPENEDEN 12-10T08:00 -382; OPENEDEN 12-10T09:00 +70; OPENEDEN 12-10T10:00 +56; BTW 12-11T00:33 +971; OPENEDEN 12-11T04:02 +290; BTC 12-11T00:02 +204; POWER 12-11T01:03 -141; BCH 12-11T07:01 +177; 1INCH 12-11T07:01 -381; SHELL 12-11T10:06 -250; SUI 12-11T10:17 +15; BTC 12-11T08:16 +76; ETH 12-11T14:08 +95; LINK 12-12T00:05 -109; DOGE 12-12T01:04 -67; LINK 12-12T00:12 +164; FIGHTID 12-12T14:50 +83; OPENEDEN 12-13T11:31 +97; BTW 12-12T16:56 +123; SEI 12-13T12:26 +77; INIT 12-13T19:13 +79; LINK 12-13T19:15 +29; ICNT 12-13T20:00 -361; BNB 12-13T14:40 +40; ZEC 12-13T10:20 +140; INIT 12-14T00:51 -255; SOL 12-14T03:30 -433; SUI 12-12T18:01 -242; LINK 12-14T00:01 -224; SOL 12-14T08:30 +34; BTW 12-14T09:29 +459
 Çalışan sistem: U (long+short) · en çok 5 işlem · tek işlem en çok kasanın %18'i
 USTA: 30 coin (demo makası dar) · günlük + 4s yön aynı, fiyat destek / direnç / Fibonacci seviyesine gelip 1 dk mum hacimle dönünce girer · yapı bozulursa kayıp kasanın %6'i · acil fren %20 · kâr zirveden geri verince çıkar · en çok 30 işlem, aynı yönde 30
@@ -28,14 +28,15 @@ USTA gölge (süzgece takılan girişler, sanal): 29 bitti -2.37R · fren dolu 9
   Gölge bitti: ONDO SHORT 14.12 11:00 giriş 0.2158 → çıkış 0.2153 (14.12 11:19) · +0.04R (zirve +0.45R) · günlük koruma
   Gölge bitti: SOL SHORT 14.12 10:30 giriş 57.713 → çıkış 57.586 (14.12 11:29) · +0.02R (zirve +0.40R) · günlük koruma
   Gölge bitti: ICNT LONG 14.12 11:15 giriş 0.3292 → çıkış 0.3113 (14.12 12:25) · -1.19R (zirve +0.24R) · günlük koruma
-Günlük kilit (bakiye, UTC gün 2026-12-14): bugün %-1.30 · en yüksek %+1.14
-USTA eşik ölçümü (gerçek işlemlerin sanal kopyası; takip şu eşikte başlasaydı): 0.2R: 3 işlem +0.16R · 0.35R: 3 işlem +0.47R · süren 2
+Günlük kilit (bakiye, UTC gün 2026-12-14): bugün %+0.61 · en yüksek %+1.14
+USTA eşik ölçümü (gerçek işlemlerin sanal kopyası; takip şu eşikte başlasaydı): 0.2R: 4 işlem +0.34R · 0.35R: 3 işlem +0.47R · süren 2
 USTA düz gün ölçümü: gerçek işlemler düz (BTC ADX<20) 12 -1.46R / trendli 0 +0.00R · gölge düz (BTC ADX<20) 26 -2.96R / trendli 0 +0.00R
-Bot işlemi (U): FIGHTID-USDT LONG giriş 0.037696 · acil fren 0.03616 · yapı 0.0367616 · şimdi kapatsa -298 USDT · zirve +19
-Bot işlemi (U): ICNT-USDT LONG giriş 0.3072 · acil fren 0.2909 · yapı 0.293565 · şimdi kapatsa -281 USDT · zirve +487
+Bot işlemi (U): FIGHTID-USDT LONG giriş 0.037696 · acil fren 0.03616 · yapı 0.0367616 · şimdi kapatsa -578 USDT · zirve +19
+Bot işlemi (U): ICNT-USDT LONG giriş 0.3072 · acil fren 0.2909 · yapı 0.293565 · şimdi kapatsa +1,219 USDT · zirve +1,255
+Bot işlemi (U): OPENEDEN-USDT LONG giriş 0.1381 · acil fren 0.12556 · yapı 0.127578 · şimdi kapatsa +90 USDT · zirve +527
 Günlük koruma: bugünkü sonuç %-1.00 · sınır -%18
 USTA koruma: kendi sonucu -169 USDT (tepe +246; tepeden hesabın %40'i kadar düşerse durur) · bugünün tepesi %0.00 (>= %100 olup yarısı geri giderse o gün yeni işlem yok)
-Son tarama kararı (14.12 10:03 UTC): LONG · ICNT LONG: destek / direnç 0.299367, 1 dakikalık mum hacimle döndü
+Son tarama kararı (14.12 10:45 UTC): LONG · OPENEDEN LONG: 15 dk EMA20 trend devamı
 ELLE AÇILANI TAKİP AÇIK (usta çıkışı: kâr zirveden geri verince alır): şu an devralınmış işlem yok
 Botun kendine sorduğu sorular (14.12 10:41 UTC):
   ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (2 bot işlemi)
@@ -55,12 +56,14 @@ Son tarama: 2026-12-14T10:00:22+00:00
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| FIGHTID-USDT | LONG | 643799.6 | 0.037696 | 0.037321 | -242.18 | U |
-| ICNT-USDT | LONG | 122031.77 | 0.3072 | 0.3059 | -176.30 | U |
+| FIGHTID-USDT | LONG | 643799.6 | 0.037696 | 0.036823 | -562.34 | U |
+| ICNT-USDT | LONG | 122031.77 | 0.3072 | 0.3179 | +1,289.99 | U |
+| OPENEDEN-USDT | LONG | 160732.05 | 0.13810 | 0.13887 | +121.93 | U |
 
-Toplam anlık K/Z: -418.48 USDT
+Toplam anlık K/Z: +849.58 USDT
 
 ## Açık emirler (özet)
 
+- OPENEDEN-USDT LONG: stop 0.12556
 - ICNT-USDT LONG: stop 0.2909
 - FIGHTID-USDT LONG: stop 0.036160
