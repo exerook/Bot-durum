@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-14 08:07 UTC
+# Bot durumu — 2026-12-14 08:08 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 39,217.81 USDT · kullanılabilir 39,217.81 USDT
@@ -13,8 +13,8 @@ USTA kurulumlar: SOL SHORT 58.5003 (seviye); SOL SHORT 60.012 (fib); ZEC SHORT 7
 USTA karne: 25 işlem · 16 kazanan · +563.44 USDT · seviye 12 işlem -0.34R · fib 10 işlem +1.92R · e15 2 işlem -0.59R · kirilim 1 işlem -1.21R
 USTA erken kesme ölçümü (12 işlem): 6 dk kuralı 6 işlemde tetiklenirdi, fark -1.22R · 45 dk kuralı 9 işlemde, fark +0.42R (artı = kural daha iyi)
 USTA gölge (süzgece takılan girişler, sanal): 26 bitti -1.24R · fren dolu 9 giriş -1.99R · yeni: 15dk EMA devam 8 giriş +2.75R · aynı yön 4 giriş +1.04R · gece saati 4 giriş -2.02R · fonlama 1 giriş -1.02R · izleniyor 2
-  Gölge açık: SOL SHORT 14.12 10:30 giriş 57.713 · şimdi 57.793 (-0.16R) · yapı 58.2039 · günlük koruma
-  Gölge açık: ONDO SHORT 14.12 11:00 giriş 0.2158 · şimdi 0.2157 (+0.06R) · yapı 0.217561 · günlük koruma
+  Gölge açık: SOL SHORT 14.12 10:30 giriş 57.713 · şimdi 57.875 (-0.33R) · yapı 58.2039 · günlük koruma
+  Gölge açık: ONDO SHORT 14.12 11:00 giriş 0.2158 · şimdi 0.216 (-0.11R) · yapı 0.217561 · günlük koruma
   Gölge bitti: BTW LONG 13.12 18:15 (fiyat kaydı yok) · +0.37R (zirve +0.74R) · yeni: 15dk EMA devam
   Gölge bitti: ONDO SHORT 13.12 18:15 (fiyat kaydı yok) · +0.49R (zirve +1.25R) · yeni: 15dk EMA devam
   Gölge bitti: BNB SHORT 13.12 16:05 (fiyat kaydı yok) · +0.24R (zirve +0.69R) · fren dolu
