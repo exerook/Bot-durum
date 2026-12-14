@@ -1,18 +1,18 @@
-Mon Dec 14 11:47:14 AM UTC 2026
- 11:47:14 up 16 days, 13:53,  0 users,  load average: 0.13, 0.08, 0.09
+Mon Dec 14 11:51:06 AM UTC 2026
+ 11:51:06 up 16 days, 13:57,  0 users,  load average: 0.18, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         325         139           4         488         602
+Mem:             927         327         136           4         489         599
 Swap:           2047          56        1991
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Mon 2026-12-14 11:26:16 UTC
+ActiveEnterTimestamp=Mon 2026-12-14 11:47:16 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-14T11:47:13+00:00
+heartbeat: 2026-12-14T11:51:04+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: 9f5b900 Panel gecmisi 14 Aralik 06:15 UTC'den (kullanici: LINK ve oncesini kaldir)
 oto guncelleme: active
-2026-12-14 08:29:16 guncellendi fcf0bbc Mola kaldir (kullanici): MOLA_KALDIR kimligi degisince ust uste zarar molasi bir kez silinir | yeniden baslatildi | degisen: ayarlar.env bot.py tests/test_bot.py
 2026-12-14 09:53:16 guncellendi 4aef5d7 Gunluk kilit: bakiye -%10 ya da +%10'a cikip altina inince o gun yeni islem yok (aciklara dokunmaz) | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_bot.py
 2026-12-14 11:26:16 guncellendi 3a8bd31 USTA kar takibi esigi 0.35R -> 0.2R (kullanici) | yeniden baslatildi | degisen: ayarlar.env
+2026-12-14 11:47:16 guncellendi 9f5b900 Panel gecmisi 14 Aralik 06:15 UTC'den (kullanici: LINK ve oncesini kaldir) | yeniden baslatildi | degisen: ayarlar.env
