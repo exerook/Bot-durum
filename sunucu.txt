@@ -1,18 +1,18 @@
-Mon Dec 14 05:42:35 AM UTC 2026
- 05:42:35 up 16 days,  7:49,  0 users,  load average: 0.06, 0.12, 0.09
+Mon Dec 14 05:47:00 AM UTC 2026
+ 05:47:00 up 16 days,  7:53,  0 users,  load average: 0.21, 0.21, 0.14
                total        used        free      shared  buff/cache   available
-Mem:             927         378         131           4         443         548
+Mem:             927         347         161           4         443         579
 Swap:           2047          32        2015
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
-ActiveState=deactivating
-ActiveEnterTimestamp=Mon 2026-12-14 05:11:05 UTC
+ActiveState=active
+ActiveEnterTimestamp=Mon 2026-12-14 05:42:35 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-14T05:42:35+00:00
+heartbeat: 2026-12-14T05:46:58+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: 7ebfb90 Golge: yapinin otesine tasan kayip gercek fiyatla (tam -1R'de kesilmiyor)
 oto guncelleme: active
-2026-12-13 15:33:53 guncellendi cdfc71a USTA: 15 dk EMA20 devam gercek giris (U_E15=1) | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/mt5.py sistem.py tests/test_bot.py
 2026-12-13 18:07:18 guncellendi 6d94c87 Golge kaydi: giris / cikis fiyati, raporda acik ve biten golgeler | yeniden baslatildi | degisen: bot.py deploy/durum.py tests/test_bot.py
 2026-12-14 05:11:05 guncellendi 476ee5a Bot kasasi: kapanis hareketi okunmayan islem kalici yazilmaz, yeniden sorulur (1INCH/SEI/ICNT ~640 fazla sayiliy | yeniden baslatildi | degisen: bot_net.py deploy/durum.py deploy/mt5.py tests/test_bot_net.py
+2026-12-14 05:42:35 guncellendi 7ebfb90 Golge: yapinin otesine tasan kayip gercek fiyatla (tam -1R'de kesilmiyor) | yeniden baslatildi | degisen: tests/test_usta.py usta.py

@@ -350,3 +350,8 @@ Dec 14 05:11:08 ubuntu-1gb-fsn1-1 python[639450]: 2026-12-14 05:11:08 Bot baslad
 Dec 14 05:30:47 ubuntu-1gb-fsn1-1 python[639450]: 2026-12-14 05:30:47 [U] FIGHTID-USDT LONG: 15 dk EMA20 devam ama girilmedi: açık işlemlerin acil fren toplamı zaten hesabın %5'i (%5.0)
 Dec 14 05:42:35 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 14 05:42:35 ubuntu-1gb-fsn1-1 python[639450]: 2026-12-14 05:42:35 Bot durduruldu (guvenli kapanis)
+Dec 14 05:42:35 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 14 05:42:35 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 14 05:42:35 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 8.378s CPU time over 31min 29.825s wall clock time, 87M memory peak.
+Dec 14 05:42:35 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 14 05:42:38 ubuntu-1gb-fsn1-1 python[639901]: 2026-12-14 05:42:38 Bot basladi | DEMO (VST) | bakiye 39680.55 USDT | risk/islem: U %1.5 | piramit acik (B, en fazla 4 birim) | ayni anda en cok acik islem: U 30
