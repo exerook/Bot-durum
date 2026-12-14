@@ -498,3 +498,11 @@ Dec 14 15:21:18 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:21:18 LINK-USDT:
 Dec 14 15:27:15 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:27:15 [U] ZEC-USDT SHORT kapatildi: kâr zirveden geri veriyordu: zirve 340, şimdi 190 USDT (%35 geri verince çıkar)
 Dec 14 15:27:16 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:27:16 ntfy bildirimi gitti: Bot kapattı: ZEC SHORT +190 USDT
 Dec 14 15:27:22 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:27:22 KAPANDI [U] ZEC-USDT SHORT | yaklasik +0.07R (+287.10 USDT) | bugun %+1.49
+Dec 14 15:35:10 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 14 15:35:10 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:35:10 Bot durduruldu (guvenli kapanis)
+Dec 14 15:35:11 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 14 15:35:11 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 14 15:35:11 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 57.579s CPU time over 3h 47min 54.851s wall clock time, 77M memory peak.
+Dec 14 15:35:11 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 14 15:35:14 ubuntu-1gb-fsn1-1 python[652395]: 2026-12-14 15:35:14 Bot basladi | DEMO (VST) | bakiye 39032.87 USDT | risk/islem: U %6.0 | piramit acik (B, en fazla 4 birim) | ayni anda en cok acik islem: U 3
+Dec 14 15:37:06 ubuntu-1gb-fsn1-1 python[652395]: 2026-12-14 15:37:06 [U] NEAR-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.08 ATR ötede (sınır 0.5)
