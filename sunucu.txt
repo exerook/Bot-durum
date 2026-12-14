@@ -1,18 +1,18 @@
-Mon Dec 14 08:55:02 PM UTC 2026
- 20:55:02 up 16 days, 23:01,  0 users,  load average: 0.03, 0.07, 0.08
+Mon Dec 14 08:59:14 PM UTC 2026
+ 20:59:14 up 16 days, 23:05,  0 users,  load average: 0.26, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         329         169           4         453         597
+Mem:             927         317         181           4         454         609
 Swap:           2047          56        1991
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  4.9G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Mon 2026-12-14 20:33:15 UTC
+ActiveEnterTimestamp=Mon 2026-12-14 20:55:05 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-14T20:54:57+00:00
+heartbeat: 2026-12-14T20:59:13+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 93ffc1a USTA: gercek sonuc (cikis dolumu + komisyon, karne/gunluk/koruma netle), acil fren giriste son haliyle, rapor yazilari, panel saglik sayaci; acik islemler kapanir + yeni donem (kullanici)
+kod: c340065 USTA: gunluk hedef %5'e ulasinca o gun yeni islem yok, gunluk zarar siniri %5 (kullanici: hedef gunde %5, kasayi katlamak)
 oto guncelleme: active
-2026-12-14 15:35:11 guncellendi aedc7b5 USTA: 15dk EMA girisi kapali, kar takibi 0.7R, her islemde bakiyenin 1/3'u teminat (en cok 3 islem) (kullanici) | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/mt5.py sistem.py tests/test_roket_bot.py tests/test_usta.py usta.py
 2026-12-14 19:52:11 guncellendi 1c7f4df USTA: tek islem acil fren tavani %12, ayni yonde 15 dk icinde ikinci islem yok; gercekci net / 1.0R esik olcumu  | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_bot.py tests/test_roket_bot.py tests/test_usta.py usta.py
 2026-12-14 20:33:15 guncellendi 93ffc1a USTA: gercek sonuc (cikis dolumu + komisyon, karne/gunluk/koruma netle), acil fren giriste son haliyle, rapor ya | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py tests/test_bot.py tests/test_mt5.py tests/test_roket_bot.py
+2026-12-14 20:55:05 guncellendi c340065 USTA: gunluk hedef %5'e ulasinca o gun yeni islem yok, gunluk zarar siniri %5 (kullanici: hedef gunde %5, kasayi | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_bot.py tests/test_roket_bot.py
