@@ -472,3 +472,12 @@ Dec 14 14:46:00 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 14:46:00 SOL-USDT: 
 Dec 14 15:00:53 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:00:53 [U] tarama: 28 coine bakildi, 7 kurulum (5 coin); 4s trendi zayif (ADX < 20.0): 16
 Dec 14 15:01:58 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:01:58 [U] ZEC-USDT SHORT: fiyat 703.17 seviyeye (709.413) geldi, 1 dk mum bekleniyor
 Dec 14 15:02:56 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:02:56 [U] NEAR-USDT SHORT: fiyat 2.509 seviyeye (2.527) geldi, 1 dk mum bekleniyor
+Dec 14 15:05:04 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:05:04 [U] SEI-USDT SHORT kapatildi: yapı bozuldu: 5 dakikalık mum 0.03014 seviyenin (0.0300877) ötesinde kapandı
+Dec 14 15:05:05 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:05:05 ntfy bildirimi gitti: Bot kapattı: SEI SHORT -1,530 USDT
+Dec 14 15:05:06 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:05:06 [U] ENS-USDT SHORT kapatildi: yapı bozuldu: 5 dakikalık mum 2.895 seviyenin (2.89267) ötesinde kapandı
+Dec 14 15:05:06 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:05:06 ntfy bildirimi gitti: Bot kapattı: ENS SHORT -1,175 USDT
+Dec 14 15:05:07 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:05:07 [U] SOL-USDT SHORT kapatildi: yapı bozuldu: 5 dakikalık mum 57.985 seviyenin (57.7642) ötesinde kapandı
+Dec 14 15:05:07 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:05:07 ntfy bildirimi gitti: Bot kapattı: SOL SHORT -113 USDT
+Dec 14 15:05:14 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:05:14 KAPANDI [U] SEI-USDT SHORT | yaklasik -0.35R (-1432.70 USDT) | bugun %+2.75
+Dec 14 15:05:15 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:05:15 KAPANDI [U] ENS-USDT SHORT | yaklasik -0.25R (-1077.78 USDT) | bugun %+0.15
+Dec 14 15:05:15 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:05:15 KAPANDI [U] SOL-USDT SHORT | yaklasik -0.31R (-104.93 USDT) | bugun %-0.10
