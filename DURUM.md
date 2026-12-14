@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-14 06:24 UTC
+# Bot durumu — 2026-12-14 06:34 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 39,217.81 USDT · kullanılabilir 39,217.81 USDT
@@ -33,18 +33,16 @@ Günlük koruma: bugünkü sonuç %-3.13 · sınır -%18
 USTA koruma: kendi sonucu -1,007 USDT (tepe +246; tepeden hesabın %40'i kadar düşerse durur) · bugünün tepesi %0.00 (>= %12 olup yarısı geri giderse o gün yeni işlem yok)
 Son tarama kararı (14.12 06:00 UTC): BEKLE · 15 kurulum izleniyor: BTW LONG 3.7279 (seviye), JASMY SHORT 0.00278319 (Fibonacci), ZEC SHORT 735.741 (seviye), POWER LONG 0.08816 (seviye); fiyat seviyeye gelip 1 dakikalık mum dönünce girer
 ELLE AÇILANI TAKİP AÇIK (usta çıkışı: kâr zirveden geri verince alır): şu an devralınmış işlem yok
-Botun kendine sorduğu sorular (14.12 06:10 UTC):
-  ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (2 bot işlemi)
+Botun kendine sorduğu sorular (14.12 06:26 UTC):
+  ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (0 bot işlemi)
   ✅ Elle açılmış pozisyon var mı? yok
-  ℹ️ Botun açık işlemleri şu an ne durumda? 2 işlem, anlık toplam -363 USDT
-  ✅ Botun her açık işleminin borsada zarar kesi var mı? evet, hepsinde
-  ✅ Bot yeni işleme girebilecek kadar boş teminat var mı? evet: kullanılabilir 37,774 / hesap 39,310 USDT
-  ✅ Açık işlemlerin hepsi zarar keste kapanırsa ne gider? ~1,031 USDT (hesabın %2.6'i)
-  ✅ Bugünkü zarar sınırına ne kadar var? bugün %-2.08, sınır -%4.5
-  ✅ Son tarama zamanında yapıldı mı? evet: 10 dk önce
+  ✅ Bot yeni işleme girebilecek kadar boş teminat var mı? evet: kullanılabilir 39,218 / hesap 39,218 USDT
+  ✅ Bugünkü zarar sınırına ne kadar var? bugün %-3.13, sınır -%18
+  ✅ Son tarama zamanında yapıldı mı? evet: 25 dk önce
   ✅ Son girişlerde fiyat ne kadar kaydı? son 5 girişte ortalama %0.10
   ✅ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? hayır
   ℹ️ Piyasa trend takibine uygun mu? zayıf: BTC günlük trend aşağı, 4 saatlik trend gücü 11 (zayıf (yatay)); yatay piyasada bot az işlem açar, küçük zararlar olabilir
+  ⚠️ Bot molada mı? evet: üst üste zarar molası
 Son tarama: 2026-12-14T06:00:23+00:00
 
 ## Borsadaki açık pozisyonlar
