@@ -1,10 +1,10 @@
-# Bot durumu — 2026-12-14 15:45 UTC
+# Bot durumu — 2026-12-14 15:55 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 39,127.50 USDT · kullanılabilir 29,131.02 USDT
-Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 39,127.50 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
-Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 56,380.07 USDT · sıfırlamadan (09.12 14:57 UTC, 56,730.36 USDT) beri -350.29 USDT
-Elle işlemlerin payı (bakiye - bot kasası): -17,252.57 USDT
+Bakiye (özsermaye): 39,668.24 USDT · kullanılabilir 29,131.02 USDT
+Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 39,668.24 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
+Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 56,926.01 USDT · sıfırlamadan (09.12 14:57 UTC, 56,730.36 USDT) beri +195.65 USDT
+Elle işlemlerin payı (bakiye - bot kasası): -17,257.77 USDT
 Botun işlemleri (net): OPENEDEN 12-09T15:00 -253; IOTX 12-10T06:00 +58; OPENEDEN 12-10T08:00 -382; OPENEDEN 12-10T09:00 +70; OPENEDEN 12-10T10:00 +56; BTW 12-11T00:33 +971; OPENEDEN 12-11T04:02 +290; BTC 12-11T00:02 +204; POWER 12-11T01:03 -141; BCH 12-11T07:01 +177; 1INCH 12-11T07:01 -381; SHELL 12-11T10:06 -250; SUI 12-11T10:17 +15; BTC 12-11T08:16 +76; ETH 12-11T14:08 +95; LINK 12-12T00:05 -109; DOGE 12-12T01:04 -67; LINK 12-12T00:12 +164; FIGHTID 12-12T14:50 +83; OPENEDEN 12-13T11:31 +97; BTW 12-12T16:56 +123; SEI 12-13T12:26 +77; INIT 12-13T19:13 +79; LINK 12-13T19:15 +29; ICNT 12-13T20:00 -361; BNB 12-13T14:40 +40; ZEC 12-13T10:20 +140; INIT 12-14T00:51 -255; SOL 12-14T03:30 -433; SUI 12-12T18:01 -242; LINK 12-14T00:01 -224; SOL 12-14T08:30 +34; BTW 12-14T09:29 +459; ICNT 12-14T10:03 +935; FIGHTID 12-14T10:01 -751; OPENEDEN 12-14T10:45 +85; BTW 12-14T11:45 +260; BTW 12-14T12:30 +411; INIT 12-14T12:30 +560; ICNT 12-14T12:15 +179; INIT 12-14T13:05 +220; NEAR 12-14T12:31 +109; ETC 12-14T12:57 +147; SEI 12-14T14:30 -1,604; ENS 12-14T14:30 -1,469; SOL 12-14T14:45 -110; OPENEDEN 12-14T15:15 +202; ZEC 12-14T15:13 +88
 Çalışan sistem: U (long+short) · en çok 5 işlem · tek işlem en çok kasanın %18'i
 USTA: 30 coin (demo makası dar) · günlük + 4s yön aynı, fiyat destek / direnç / Fibonacci seviyesine gelip 1 dk mum hacimle dönünce girer · yapı bozulursa kayıp kasanın %6'i · acil fren %42 · kâr zirveden geri verince çıkar · en çok 3 işlem, aynı yönde 30
@@ -28,10 +28,10 @@ USTA gölge (süzgece takılan girişler, sanal): 33 bitti -1.71R · fren dolu 1
   Gölge bitti: FIGHTID LONG 14.12 16:45 giriş 0.037179 → çıkış 0.0375 (14.12 17:09) · +0.26R (zirve +0.56R) · fren dolu
   Gölge bitti: NEAR SHORT 14.12 18:14 giriş 2.493 → çıkış 2.479 (14.12 18:29) · +0.18R (zirve +0.43R) · makas
   Gölge bitti: NEAR SHORT 14.12 18:15 giriş 2.491 → çıkış 2.479 (14.12 18:29) · +0.22R (zirve +0.62R) · makas
-Günlük kilit (bakiye, UTC gün 2026-12-14): bugün %-1.67 · en yüksek %+6.61
+Günlük kilit (bakiye, UTC gün 2026-12-14): bugün %+0.16 · en yüksek %+6.61
 USTA eşik ölçümü (gerçek işlemlerin sanal kopyası; takip şu eşikte başlasaydı): 0.2R: 18 işlem -3.72R · 0.35R: 17 işlem -2.82R · 0.7R: 13 işlem -0.46R · süren 2
 USTA düz gün ölçümü: gerçek işlemler düz (BTC ADX<20) 27 -3.61R / trendli 0 +0.00R · gölge düz (BTC ADX<20) 30 -2.30R / trendli 0 +0.00R
-Bot işlemi (U): LINK-USDT SHORT giriş 7.244 · acil fren 7.534 · yapı 7.35695 · şimdi kapatsa -3 USDT · zirve +173
+Bot işlemi (U): LINK-USDT SHORT giriş 7.244 · acil fren 7.534 · yapı 7.35695 · şimdi kapatsa +511 USDT · zirve +673
 Günlük koruma: bugünkü sonuç %+1.49 · sınır -%18
 USTA koruma: kendi sonucu +717 USDT (tepe +2,720; tepeden hesabın %40'i kadar düşerse durur) · bugünün tepesi %6.17 (>= %100 olup yarısı geri giderse o gün yeni işlem yok)
 Son tarama kararı (14.12 15:37 UTC): BEKLE · NEAR seviyede döndü ama girilmedi: uzak giriş: fiyat seviyeden 1.08 ATR ötede (sınır 0.5)
@@ -54,9 +54,9 @@ Son tarama: 2026-12-14T15:00:23+00:00
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| LINK-USDT | SHORT | 13518.5 | 7.244 | 7.229 | +203.61 | U |
+| LINK-USDT | SHORT | 13518.5 | 7.244 | 7.189 | +744.35 | U |
 
-Toplam anlık K/Z: +203.61 USDT
+Toplam anlık K/Z: +744.35 USDT
 
 ## Açık emirler (özet)
 
