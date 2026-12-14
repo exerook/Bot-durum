@@ -224,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797266046590,
+  "t": 1797266589688,
   "karar": "BEKLE",
-  "sebep": "NEAR seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.39 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+  "sebep": "NEAR seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.45 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
   "sembol": "INIT-USDT"
  },
  "r_red": {
@@ -238,12 +238,12 @@
   "kasa": 56730.36
  },
  "oz": {
-  "t": 1797265683023,
+  "t": 1797266583696,
   "satirlar": [
    [
     "poz",
     "Borsadaki pozisyonlar botun kayd\u0131yla ayn\u0131 m\u0131?",
-    "evet (1 bot i\u015flemi)",
+    "evet (0 bot i\u015flemi)",
     "ok"
    ],
    [
@@ -253,39 +253,21 @@
     "ok"
    ],
    [
-    "kz",
-    "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "1 i\u015flem, anl\u0131k toplam +679 USDT",
-    "bilgi"
-   ],
-   [
-    "stop",
-    "Botun her a\u00e7\u0131k i\u015fleminin borsada zarar kesi var m\u0131?",
-    "evet, hepsinde",
-    "ok"
-   ],
-   [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 26,275 / hesap 40,161 USDT",
+    "evet: kullan\u0131labilir 40,271 / hesap 40,271 USDT",
     "ok"
-   ],
-   [
-    "risk",
-    "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
-    "~9,488 USDT (hesab\u0131n %23.6'i)",
-    "uyari"
    ],
    [
     "gun",
     "Bug\u00fcnk\u00fc zarar s\u0131n\u0131r\u0131na ne kadar var?",
-    "bug\u00fcn %+3.36, s\u0131n\u0131r -%18",
+    "bug\u00fcn %+6.09, s\u0131n\u0131r -%18",
     "ok"
    ],
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 27 dk \u00f6nce",
+    "evet: 42 dk \u00f6nce",
     "ok"
    ],
    [
@@ -520,10 +502,10 @@
     "son_ms": 1797271222439,
     "uc": 2.518,
     "kur_ms": 1797260574354,
-    "neden": "uzak giri\u015f: fiyat seviyeden 1.39 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.45 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.3041,
     "oi": 0.013767046656196325,
-    "bak_dk": 29954436
+    "bak_dk": 29954447
    }
   ],
   "ETHFI-USDT": [
@@ -1124,12 +1106,12 @@
    "tur": "e15",
    "n": "yeni: 15dk EMA devam",
    "t": 1797265833609,
-   "tepe": 0.0,
+   "tepe": 0.475,
    "dip": -0.25,
    "kov": 0.17,
    "hs": false,
    "badx": 12.7,
-   "son": 4.762
+   "son": 4.742
   },
   {
    "a": "ZEC-USDT|E15|124810",
@@ -1141,12 +1123,12 @@
    "tur": "e15",
    "n": "yeni: 15dk EMA devam",
    "t": 1797265833609,
-   "tepe": 0.68,
+   "tepe": 1.262,
    "dip": -0.074,
    "kov": 0.09,
    "hs": false,
    "badx": 12.7,
-   "son": 696.24
+   "son": 691.58
   }
  ],
  "u_golge_gor": {
@@ -1712,7 +1694,7 @@
   ]
  ],
  "u_btc_adx": 12.7,
- "u_y15": 1996962,
+ "u_y15": 1996963,
  "u_yon": {
   "SOL-USDT": [
    -1,
@@ -1886,18 +1868,6 @@
    "tur": "e15"
   },
   {
-   "c": "LINK-USDT",
-   "s": -1,
-   "e": 7.244,
-   "y": 7.356952791020977,
-   "k": 7.120333333333334,
-   "t": 1797261665995,
-   "tepe": 0.912,
-   "dip": -0.097,
-   "es": 0.7,
-   "tur": "seviye"
-  },
-  {
    "c": "OPENEDEN-USDT",
    "s": 1,
    "e": 0.16732,
@@ -1905,7 +1875,7 @@
    "k": 0.22807960082387027,
    "t": 1797264022439,
    "tepe": 0.193,
-   "dip": -0.063,
+   "dip": -0.102,
    "es": 0.2,
    "tur": "kirilim"
   },
@@ -1917,7 +1887,7 @@
    "k": 0.22807960082387027,
    "t": 1797264022439,
    "tepe": 0.193,
-   "dip": -0.063,
+   "dip": -0.102,
    "es": 0.35,
    "tur": "kirilim"
   },
@@ -1929,7 +1899,7 @@
    "k": 0.22807960082387027,
    "t": 1797264022439,
    "tepe": 0.193,
-   "dip": -0.063,
+   "dip": -0.102,
    "es": 0.7,
    "tur": "kirilim"
   }
@@ -2298,6 +2268,13 @@
    0.7,
    0.75,
    "e15"
+  ],
+  [
+   1797261665995,
+   "LINK-USDT",
+   0.7,
+   1.0,
+   "seviye"
   ]
  ],
  "gun_kilit": {
@@ -2305,7 +2282,7 @@
   "bas": 39711.0343,
   "tepe": 6.61,
   "dur": null,
-  "son_ms": 1797266196875,
+  "son_ms": 1797266796560,
   "pct": 1.41
  }
 }
