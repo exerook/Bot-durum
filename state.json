@@ -224,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797316443398,
+  "t": 1797316623088,
   "karar": "BEKLE",
-  "sebep": "SOL seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.43 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+  "sebep": "SOL seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.39 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
   "sembol": "JTO-USDT"
  },
  "r_red": {},
@@ -414,10 +414,10 @@
     "son_ms": 1797321620501,
     "uc": 56.613,
     "kur_ms": 1797282857941,
-    "neden": "uzak giri\u015f: fiyat seviyeden 1.43 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.39 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 3.09,
     "oi": 0.01696556123898696,
-    "bak_dk": 29955275
+    "bak_dk": 29955281
    },
    {
     "s": -1,
@@ -677,7 +677,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 1.13 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.3657,
     "oi": -0.00904050315236804,
-    "bak_dk": 29955275
+    "bak_dk": 29955281
    },
    {
     "s": -1,
@@ -773,7 +773,10 @@
     "anah": "JTO-USDT|-1|0.1509",
     "son_ms": 1797321620501,
     "ls": 1.0475,
-    "oi": -0.0009809276635218689
+    "oi": -0.0009809276635218689,
+    "kur_ms": 1797316578917,
+    "uc": 0.1495,
+    "bak_dk": 29955281
    },
    {
     "s": -1,
@@ -2203,7 +2206,7 @@
    "y": 3.627905482416143,
    "k": 4.7542,
    "t": 1797302107804,
-   "tepe": 0.716,
+   "tepe": 0.746,
    "dip": -0.148,
    "es": 1.0,
    "tur": "seviye"
@@ -2714,7 +2717,7 @@
   "tepe": 5.35,
   "dip": -1.88,
   "dur": "hedef",
-  "son_ms": 1797316539899,
+  "son_ms": 1797316914157,
   "pct": 3.23
  },
  "u_son_ac": {

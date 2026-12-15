@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-15 06:36 UTC
+# Bot durumu — 2026-12-15 06:42 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 38,337.83 USDT · kullanılabilir 38,337.83 USDT
@@ -8,7 +8,7 @@ Botun işlemleri (net): LINK 12-15T02:10 -232; BTW 12-15T02:35 +1,431
 Çalışan sistem: U (long+short) · en çok 3 işlem · her işlemde teminat bakiyenin %33 kadarı (kaldıraç en çok 10) · tek işlemin acil fren kaybı en çok hesabın %12 kadarı
 USTA: 30 coin (demo makası dar) · günlük + 4s yön aynı, fiyat destek / direnç / Fibonacci seviyesine gelip 1 dk mum hacimle dönünce girer · her işlemde teminat bakiyenin %33 kadarı · açık işlemlerin acil fren kaybı toplam en çok %42 · kâr zirveden geri verince çıkar · en çok 3 işlem
 USTA evren (30): BTC, ETH, SOL, ZEC, HYPE, STX, LINK, XRP, PEOPLE, OPENEDEN, TRX, 1INCH, PENDLE, BNB, STRK, AAVE, KAS, NOT, JASMY, SEI, LTC, TAO, AVAX, UNI, TURBO, ENS, BOME, BTW, SUI, JTO
-USTA kurulumlar: SOL SHORT 56.8245 (seviye, seviyede, girilmedi: uzak giriş: fiyat seviyeden 1.43 ATR ötede (sınır 0.5)); SOL SHORT 58.44 (seviye); ZEC SHORT 675.647 (seviye); ZEC SHORT 683.56 (seviye); OPENEDEN LONG 0.07439 (seviye); OPENEDEN LONG 0.0541327 (seviye); 1INCH SHORT 0.04698 (seviye); 1INCH SHORT 0.0481364 (fib); PENDLE SHORT 0.91955 (seviye); PENDLE SHORT 0.94588 (fib); AAVE SHORT 87.58 (seviye); AAVE SHORT 89.1767 (seviye); JASMY SHORT 0.00265 (seviye); JASMY SHORT 0.00272067 (seviye); SEI SHORT 0.028895 (seviye); SEI SHORT 0.0299767 (seviye); UNI SHORT 3.85483 (fib, seviyede, girilmedi: uzak giriş: fiyat seviyeden 1.13 ATR ötede (sınır 0.5)); UNI SHORT 4.012 (seviye); ENS SHORT 2.78125 (seviye); ENS SHORT 2.82161 (fib); SUI SHORT 0.57562 (seviye); SUI SHORT 0.581675 (fib); JTO SHORT 0.1509 (seviye); JTO SHORT 0.158767 (seviye)
+USTA kurulumlar: SOL SHORT 56.8245 (seviye, seviyede, girilmedi: uzak giriş: fiyat seviyeden 1.39 ATR ötede (sınır 0.5)); SOL SHORT 58.44 (seviye); ZEC SHORT 675.647 (seviye); ZEC SHORT 683.56 (seviye); OPENEDEN LONG 0.07439 (seviye); OPENEDEN LONG 0.0541327 (seviye); 1INCH SHORT 0.04698 (seviye); 1INCH SHORT 0.0481364 (fib); PENDLE SHORT 0.91955 (seviye); PENDLE SHORT 0.94588 (fib); AAVE SHORT 87.58 (seviye); AAVE SHORT 89.1767 (seviye); JASMY SHORT 0.00265 (seviye); JASMY SHORT 0.00272067 (seviye); SEI SHORT 0.028895 (seviye); SEI SHORT 0.0299767 (seviye); UNI SHORT 3.85483 (fib, seviyede, girilmedi: uzak giriş: fiyat seviyeden 1.13 ATR ötede (sınır 0.5)); UNI SHORT 4.012 (seviye); ENS SHORT 2.78125 (seviye); ENS SHORT 2.82161 (fib); SUI SHORT 0.57562 (seviye); SUI SHORT 0.581675 (fib); JTO SHORT 0.1509 (seviye, seviyede); JTO SHORT 0.158767 (seviye)
 USTA karne: 2 işlem · 1 kazanan · +1,369.71 USDT · seviye 2 işlem +0.42R
 USTA erken kesme ölçümü (2 işlem): 6 dk kuralı 0 işlemde tetiklenirdi, fark +0.00R · 45 dk kuralı 2 işlemde, fark -0.85R (artı = kural daha iyi)
 USTA gölge (süzgece takılan girişler, sanal): 66 bitti +1.89R · yeni: 15dk EMA devam 24 giriş +3.04R · fren dolu 10 giriş -1.73R · gece saati 8 giriş -0.46R · BTC 1 saat 6 giriş +1.42R · aynı yön 4 giriş +1.04R · günlük hedef 4 giriş -0.40R · günlük koruma 3 giriş -1.13R · makas 3 giriş +0.40R · fonlama 1 giriş -1.02R · uzak giriş 1 giriş +0.26R · BTC 4 saat 1 giriş +0.27R · yeni: 15dk sıkışma 1 giriş +0.20R · izleniyor 0
@@ -34,7 +34,7 @@ USTA gerçekçi net (orta fiyattan, komisyon + %0,02 makas): 2 işlem +1,635 USD
 USTA düz gün ölçümü: gerçek işlemler düz (BTC ADX<20) 2 +0.42R / trendli 0 +0.00R · gölge düz (BTC ADX<20) 63 +1.30R / trendli 0 +0.00R
 Günlük koruma: bugünkü sonuç %+3.71 · sınır -%18
 USTA koruma: kendi sonucu +1,370 USDT (tepe +1,370; tepeden hesabın %40'i kadar düşerse durur)
-Son tarama kararı (15.12 06:34 UTC): BEKLE · SOL seviyede döndü ama girilmedi: uzak giriş: fiyat seviyeden 1.43 ATR ötede (sınır 0.5)
+Son tarama kararı (15.12 06:37 UTC): BEKLE · SOL seviyede döndü ama girilmedi: uzak giriş: fiyat seviyeden 1.39 ATR ötede (sınır 0.5)
 ELLE AÇILANI TAKİP AÇIK (usta çıkışı: kâr zirveden geri verince alır): şu an devralınmış işlem yok
 Botun kendine sorduğu sorular (15.12 06:31 UTC):
   ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (0 bot işlemi)

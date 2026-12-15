@@ -669,3 +669,8 @@ Dec 15 06:32:04 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 14.548s
 Dec 15 06:32:04 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 15 06:32:06 ubuntu-1gb-fsn1-1 python[669709]: 2026-12-15 06:32:06 Bot basladi | DEMO (VST) | bakiye 38337.83 USDT | risk/islem: U her islem bakiyenin %33'i teminat, tek islem acil freni en cok %12 | ayni anda en cok acik islem: U 3
 Dec 15 06:34:04 ubuntu-1gb-fsn1-1 python[669709]: 2026-12-15 06:34:04 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.43 ATR ötede (sınır 0.5)
+Dec 15 06:36:19 ubuntu-1gb-fsn1-1 python[669709]: 2026-12-15 06:36:19 [U] JTO-USDT SHORT: fiyat 0.1495 seviyeye (0.1509) geldi, 1 dk mum bekleniyor
+Dec 15 06:37:04 ubuntu-1gb-fsn1-1 python[669709]: 2026-12-15 06:37:04 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.39 ATR ötede (sınır 0.5)
+Dec 15 06:42:11 ubuntu-1gb-fsn1-1 python[669709]: 2026-12-15 06:42:11 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.74 ATR ötede (sınır 0.5)
+Dec 15 06:42:12 ubuntu-1gb-fsn1-1 python[669709]: 2026-12-15 06:42:12 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.22 ATR ötede (sınır 0.5)
+Dec 15 06:42:12 ubuntu-1gb-fsn1-1 python[669709]: 2026-12-15 06:42:12 [U] JTO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.56 ATR ötede (sınır 0.5)
