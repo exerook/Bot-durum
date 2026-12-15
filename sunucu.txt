@@ -1,7 +1,7 @@
-Tue Dec 15 05:54:32 PM UTC 2026
- 17:54:32 up 17 days, 20:01,  0 users,  load average: 0.11, 0.13, 0.11
+Tue Dec 15 06:04:59 PM UTC 2026
+ 18:04:59 up 17 days, 20:11,  0 users,  load average: 0.27, 0.16, 0.11
                total        used        free      shared  buff/cache   available
-Mem:             927         338         130           4         484         589
+Mem:             927         352         122           4         477         574
 Swap:           2047          58        1989
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Tue 2026-12-15 17:44:16 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-15T17:54:29+00:00
+heartbeat: 2026-12-15T18:04:59+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 84a0c15 Grafik: TradingView gibi sağda boş yer, ileri / geri serbest kaydırma, son muma dön düğmesi, kapanışa kalan süre, TV renkleri ve soluk hacim
+kod: 49b9b92 Not: test sonucu boru hattında gizlenmesin
 oto guncelleme: active
 2026-12-15 17:03:54 guncellendi 9d27141 Panel grafik: TradingView gibi pozisyon kutusu (kırmızı çıkış / yeşil hedef), botun beklediği seviyeler | yeniden baslatildi | degisen: deploy/mt5.py tests/test_mt5.py
 2026-12-15 17:23:58 guncellendi 8782a83 Panel: baştan sona modern, sade görünüm (kartlar, büyük varlık, sade alt menü, LONG/SHORT etiketleri, ö | yeniden baslatildi | degisen: deploy/mt5.py
