@@ -1,18 +1,18 @@
-Tue Dec 15 05:03:52 PM UTC 2026
- 17:03:52 up 17 days, 19:10,  0 users,  load average: 0.13, 0.16, 0.11
+Tue Dec 15 05:07:05 PM UTC 2026
+ 17:07:05 up 17 days, 19:13,  0 users,  load average: 0.13, 0.15, 0.11
                total        used        free      shared  buff/cache   available
-Mem:             927         345         128           4         478         581
+Mem:             927         327         146           4         479         600
 Swap:           2047          58        1989
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Tue 2026-12-15 16:43:04 UTC
+ActiveEnterTimestamp=Tue 2026-12-15 17:03:54 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-15T17:03:48+00:00
+heartbeat: 2026-12-15T17:06:58+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 1361960 Olcum: hedefin yarisini gecince kar koruma kopyasi (0.702); kural degismedi
+kod: 9d27141 Panel grafik: TradingView gibi pozisyon kutusu (kırmızı çıkış / yeşil hedef), botun beklediği seviyeler, kapanan işlem işaretleri; eski Fibonacci 'bot giriş' çizgisi kaldırıldı; sade alış/satış
 oto guncelleme: active
-2026-12-15 13:22:56 guncellendi 97a798b Bugun ikinci kez islem acik (kullanici: acsin islem): taban yok, -%5 gunluk zarar siniri ayni | yeniden baslatildi | degisen: ayarlar.env bot.py tests/test_bot.py
 2026-12-15 15:19:04 guncellendi 3c65d58 Uzak giris siniri 0,5 -> 0,35 ATR (kullanici: Evet; SEI ve PEOPLE destege yakin acilmisti) | yeniden baslatildi | degisen: ayarlar.env
 2026-12-15 16:43:04 guncellendi 1361960 Olcum: hedefin yarisini gecince kar koruma kopyasi (0.702); kural degismedi | yeniden baslatildi | degisen: bot.py deploy/durum.py tests/test_bot.py tests/test_usta.py usta.py
+2026-12-15 17:03:54 guncellendi 9d27141 Panel grafik: TradingView gibi pozisyon kutusu (kırmızı çıkış / yeşil hedef), botun beklediği seviyeler | yeniden baslatildi | degisen: deploy/mt5.py tests/test_mt5.py
