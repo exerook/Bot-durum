@@ -1,9 +1,9 @@
 # Bot durumu — 2026-12-15 04:07 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 38,517.64 USDT · kullanılabilir 30,677.96 USDT
-Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 38,517.64 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
-Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 38,523.42 USDT · sıfırlamadan (14.12 20:33 UTC, 37,138.76 USDT) beri +1,384.66 USDT
+Bakiye (özsermaye): 38,698.80 USDT · kullanılabilir 30,677.96 USDT
+Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 38,698.80 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
+Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 38,694.30 USDT · sıfırlamadan (14.12 20:33 UTC, 37,138.76 USDT) beri +1,555.54 USDT
 Botun işlemleri (net): LINK 12-15T02:10 -232
 Çalışan sistem: U (long+short) · en çok 3 işlem · her işlemde teminat bakiyenin %33 kadarı (kaldıraç en çok 10) · tek işlemin acil fren kaybı en çok hesabın %12 kadarı
 USTA: 30 coin (demo makası dar) · günlük + 4s yön aynı, fiyat destek / direnç / Fibonacci seviyesine gelip 1 dk mum hacimle dönünce girer · her işlemde teminat bakiyenin %33 kadarı · açık işlemlerin acil fren kaybı toplam en çok %42 · kâr zirveden geri verince çıkar · en çok 3 işlem
@@ -12,9 +12,9 @@ USTA kurulumlar: SOL SHORT 56.8245 (seviye, seviyede, girilmedi: uzak giriş: fi
 USTA karne: 1 işlem · 0 kazanan · -62.58 USDT · seviye 1 işlem -0.05R
 USTA erken kesme ölçümü (1 işlem): 6 dk kuralı 0 işlemde tetiklenirdi, fark +0.00R · 45 dk kuralı 1 işlemde, fark -0.28R (artı = kural daha iyi)
 USTA gölge (süzgece takılan girişler, sanal): 55 bitti +5.35R · yeni: 15dk EMA devam 17 giriş +6.10R · fren dolu 10 giriş -1.73R · gece saati 8 giriş -0.46R · BTC 1 saat 6 giriş +1.42R · aynı yön 4 giriş +1.04R · günlük koruma 3 giriş -1.13R · makas 3 giriş +0.40R · fonlama 1 giriş -1.02R · uzak giriş 1 giriş +0.26R · BTC 4 saat 1 giriş +0.27R · yeni: 15dk sıkışma 1 giriş +0.20R · izleniyor 3
-  Gölge açık: AAVE SHORT 15.12 07:00 giriş 85 · şimdi 85.08 (-0.06R) · yapı 86.2396 · günlük hedef
-  Gölge açık: TURBO SHORT 15.12 07:00 giriş 0.0004463 · şimdi 0.0004452 (+0.24R) · yapı 0.000450811 · günlük hedef
-  Gölge açık: SUI SHORT 15.12 07:00 giriş 0.5412 · şimdi 0.5399 (+0.17R) · yapı 0.548911 · günlük hedef
+  Gölge açık: AAVE SHORT 15.12 07:00 giriş 85 · şimdi 84.97 (+0.02R) · yapı 86.2396 · günlük hedef
+  Gölge açık: TURBO SHORT 15.12 07:00 giriş 0.0004463 · şimdi 0.0004447 (+0.35R) · yapı 0.000450811 · günlük hedef
+  Gölge açık: SUI SHORT 15.12 07:00 giriş 0.5412 · şimdi 0.539 (+0.29R) · yapı 0.548911 · günlük hedef
   Gölge bitti: ETC SHORT 14.12 23:15 giriş 4.696 → çıkış 4.62 (15.12 00:01) · +1.14R (zirve +1.80R) · yeni: 15dk EMA devam
   Gölge bitti: SOL SHORT 15.12 00:34 giriş 56.517 → çıkış 56.49 (15.12 00:45) · -0.15R (zirve +0.37R) · gece saati
   Gölge bitti: POWER LONG 15.12 00:30 giriş 0.12667 → çıkış 0.12782 (15.12 00:52) · +0.42R (zirve +0.94R) · yeni: 15dk EMA devam
@@ -30,12 +30,12 @@ USTA gölge (süzgece takılan girişler, sanal): 55 bitti +5.35R · yeni: 15dk 
   Gölge bitti: SUI SHORT 15.12 03:00 giriş 0.553 → çıkış 0.544 (15.12 06:07) · +0.65R (zirve +1.01R) · BTC 1 saat
   Gölge bitti: POWER LONG 15.12 06:00 giriş 0.12826 → çıkış 0.12945 (15.12 06:15) · +0.19R (zirve +0.41R) · yeni: 15dk EMA devam
   Gölge bitti: ICNT LONG 15.12 05:15 giriş 0.4436 → çıkış 0.4463 (15.12 06:16) · +0.20R (zirve +0.48R) · yeni: 15dk sıkışma
-Günlük kilit (bakiye, UTC gün 2026-12-15): bugün %+3.33 · en yüksek %+5.35 · DURDU: günlük hedefe ulaştı
+Günlük kilit (bakiye, UTC gün 2026-12-15): bugün %+4.04 · en yüksek %+5.35 · DURDU: günlük hedefe ulaştı
 Gün özeti (bakiye, UTC gün): 12-14 %-6.5 (tepe %+6.6, dip %-6.5, zarar)
 USTA eşik ölçümü (gerçek işlemlerin sanal kopyası; takip şu eşikte başlasaydı): 0.2R: 23 işlem -3.15R · 0.35R: 23 işlem -1.04R · 0.7R: 22 işlem +5.39R · 1R: 1 işlem +0.62R · süren 3
 USTA gerçekçi net (orta fiyattan, komisyon + %0,02 makas): 1 işlem +77 USDT · aynı işlemlerin bot hesabı -63 USDT
 USTA düz gün ölçümü: gerçek işlemler düz (BTC ADX<20) 1 -0.05R / trendli 0 +0.00R · gölge düz (BTC ADX<20) 52 +4.76R / trendli 0 +0.00R
-Bot işlemi (U): BTW-USDT LONG giriş 3.8629 · acil fren 3.5809 · yapı 3.62791 · şimdi kapatsa +1,540 USDT · zirve +2,115
+Bot işlemi (U): BTW-USDT LONG giriş 3.8629 · acil fren 3.5809 · yapı 3.62791 · şimdi kapatsa +1,715 USDT · zirve +2,115
 Günlük koruma: bugünkü sonuç %-0.17 · sınır -%18
 USTA koruma: kendi sonucu -63 USDT (tepe +0; tepeden hesabın %40'i kadar düşerse durur)
 Son tarama kararı (15.12 04:05 UTC): BEKLE · UNI seviyede döndü ama girilmedi: uzak giriş: fiyat seviyeden 0.90 ATR ötede (sınır 0.5)
@@ -58,9 +58,9 @@ Son tarama: 2026-12-15T04:00:23+00:00
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| BTW-USDT | LONG | 12848 | 3.8629 | 3.9905 | +1,638.41 | U |
+| BTW-USDT | LONG | 12848 | 3.8629 | 4.0049 | +1,823.24 | U |
 
-Toplam anlık K/Z: +1,638.41 USDT
+Toplam anlık K/Z: +1,823.24 USDT
 
 ## Açık emirler (özet)
 
