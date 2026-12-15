@@ -1,10 +1,3 @@
-Dec 13 10:40:05 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 13 10:40:07 ubuntu-1gb-fsn1-1 python[617616]: 2026-12-13 10:40:07 Bot durduruldu (guvenli kapanis)
-Dec 13 10:40:07 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 13 10:40:07 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 13 10:40:07 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 2.952s CPU time over 10min 50.556s wall clock time, 73M memory peak.
-Dec 13 10:40:07 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 13 10:40:09 ubuntu-1gb-fsn1-1 python[617847]: 2026-12-13 10:40:09 Bot basladi | DEMO (VST) | bakiye 39951.53 USDT | risk/islem: U %1.5 | piramit acik (B, en fazla 4 birim) | ayni anda en cok acik islem: U 30
 Dec 13 11:00:37 ubuntu-1gb-fsn1-1 python[617847]: 2026-12-13 11:00:37 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, BTW, XRP, RIVER, UNI, AAVE, AVAX, STRK, SUI, ENA, AT, POWER, LINK, AUCTION, TAO, ETC, DOGE, SEI, BNB, RUNE, TRB, OPENEDEN, STX, TRX, PONS, PEOPLE, MEW, NOT | makasi genis / demoda yok: ZEC, HYPE, NEAR, 1000PEPE, DYM, EVAA, LTC, FLOKI, ADA, CFX, OP, JTO, ARB, ATH, INJ, DOT, DYDX, APT, WIF
 Dec 13 11:01:04 ubuntu-1gb-fsn1-1 python[617847]: 2026-12-13 11:01:04 [U] tarama: 28 coine bakildi, 12 kurulum (7 coin); 4s trendi zayif (ADX < 20.0): 15
 Dec 13 11:20:53 ubuntu-1gb-fsn1-1 python[617847]: 2026-12-13 11:20:53 [U] OPENEDEN-USDT LONG: fiyat 0.09383 seviyeye (0.0887554) geldi, 1 dk mum bekleniyor
@@ -747,3 +740,6 @@ Dec 15 10:18:07 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 10:18:07 [U] UNI-US
 Dec 15 10:23:08 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 10:23:08 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.63 ATR ötede (sınır 0.5)
 Dec 15 10:28:37 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 10:28:37 [U] OPENEDEN-USDT LONG: fiyat 0.06128 seviyeye (0.0541327) geldi, 1 dk mum bekleniyor
 Dec 15 10:30:02 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 10:30:02 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.12 ATR ötede (sınır 0.5)
+Dec 15 10:31:12 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 10:31:12 [U] OPENEDEN-USDT LONG: tetik geldi ama girilmedi: bugün tabana indi (%0.7, taban %2)
+Dec 15 10:33:04 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 10:33:04 [U] OPENEDEN-USDT LONG: tetik geldi ama girilmedi: bugün tabana indi (%0.8, taban %2)
+Dec 15 10:40:12 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 10:40:12 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: bugün tabana indi (%1.3, taban %2)
