@@ -53,3 +53,10 @@ Dec 15 06:32:04 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 57.276s 
 Dec 15 06:32:04 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
 Dec 15 06:32:06 ubuntu-1gb-fsn1-1 python[669713]: positionHistory BTW-USDT: {"positionHistory": []}
 Dec 15 06:32:09 ubuntu-1gb-fsn1-1 python[669713]: gecmis teshis: borsa yolu: 24 satir
+Dec 15 06:52:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
+Dec 15 06:52:16 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
+Dec 15 06:52:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 15 06:52:16 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 14.134s CPU time over 20min 11.863s wall clock time, 75.7M memory peak.
+Dec 15 06:52:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 15 06:52:18 ubuntu-1gb-fsn1-1 python[670042]: positionHistory BTW-USDT: {"positionHistory": []}
+Dec 15 06:52:21 ubuntu-1gb-fsn1-1 python[670042]: gecmis teshis: borsa yolu: 24 satir
