@@ -1,11 +1,3 @@
-Dec 13 12:35:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 13 12:35:16 ubuntu-1gb-fsn1-1 python[619869]: 2026-12-13 12:35:16 Bot durduruldu (guvenli kapanis)
-Dec 13 12:35:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 13 12:35:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 13 12:35:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 3.319s CPU time over 10min 33.139s wall clock time, 74M memory peak.
-Dec 13 12:35:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 13 12:35:18 ubuntu-1gb-fsn1-1 python[620124]: 2026-12-13 12:35:18 Bot basladi | DEMO (VST) | bakiye 40036.31 USDT | risk/islem: U %1.5 | piramit acik (B, en fazla 4 birim) | ayni anda en cok acik islem: U 30
-Dec 13 12:36:48 ubuntu-1gb-fsn1-1 python[620124]: 2026-12-13 12:36:48 [U] BNB-USDT SHORT: fiyat 450.64 seviyeye (452.831) geldi, 1 dk mum bekleniyor
 Dec 13 12:45:55 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 13 12:45:55 ubuntu-1gb-fsn1-1 python[620124]: 2026-12-13 12:45:55 Bot durduruldu (guvenli kapanis)
 Dec 13 12:45:56 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
@@ -767,3 +759,9 @@ Dec 15 12:30:02 ubuntu-1gb-fsn1-1 python[679354]: 2026-12-15 12:30:02 [U] SEI-US
 Dec 15 12:30:02 ubuntu-1gb-fsn1-1 python[679354]: 2026-12-15 12:30:02 ntfy bildirimi gitti: Bot kapattı: SEI SHORT -1,896 USDT
 Dec 15 12:30:11 ubuntu-1gb-fsn1-1 python[679354]: 2026-12-15 12:30:11 KAPANDI [U] SEI-USDT SHORT | net -0.52R (-1997.78 USDT, komisyon dahil, tahmin) | bugun %-1.50
 Dec 15 12:31:10 ubuntu-1gb-fsn1-1 python[679354]: 2026-12-15 12:31:10 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.77 ATR ötede (sınır 0.5)
+Dec 15 12:32:53 ubuntu-1gb-fsn1-1 python[679354]: 2026-12-15 12:32:53 [U] ATH-USDT SHORT: fiyat 0.002541 seviyeye (0.0025655) geldi, 1 dk mum bekleniyor
+Dec 15 12:33:28 ubuntu-1gb-fsn1-1 python[679354]: 2026-12-15 12:33:28 [U] ETH-USDT SHORT: fiyat 1402.02 seviyeye (1406.26) geldi, 1 dk mum bekleniyor
+Dec 15 12:33:28 ubuntu-1gb-fsn1-1 python[679354]: 2026-12-15 12:33:28 [U] PEOPLE-USDT SHORT: fiyat 0.003917 seviyeye (0.00394075) geldi, 1 dk mum bekleniyor
+Dec 15 12:33:28 ubuntu-1gb-fsn1-1 python[679354]: 2026-12-15 12:33:28 [U] AAVE-USDT SHORT: fiyat 88.54 seviyeye (89.1767) geldi, 1 dk mum bekleniyor
+Dec 15 12:35:08 ubuntu-1gb-fsn1-1 python[679354]: 2026-12-15 12:35:08 [U] ETH-USDT SHORT: tetik geldi ama girilmedi: bugün tabana indi (%-2.1, taban %2)
+Dec 15 12:35:09 ubuntu-1gb-fsn1-1 python[679354]: 2026-12-15 12:35:09 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: bugün tabana indi (%-2.1, taban %2)
