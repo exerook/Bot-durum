@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-15 07:07 UTC
+# Bot durumu — 2026-12-15 07:12 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 38,337.83 USDT · kullanılabilir 38,337.83 USDT
@@ -12,8 +12,8 @@ USTA kurulumlar: SOL SHORT 56.8245 (seviye, seviyede, girilmedi: uzak giriş: fi
 USTA karne: 2 işlem · 1 kazanan · +1,369.71 USDT · seviye 2 işlem +0.42R
 USTA erken kesme ölçümü (2 işlem): 6 dk kuralı 0 işlemde tetiklenirdi, fark +0.00R · 45 dk kuralı 2 işlemde, fark -0.85R (artı = kural daha iyi)
 USTA gölge (süzgece takılan girişler, sanal): 66 bitti +1.89R · yeni: 15dk EMA devam 24 giriş +3.04R · fren dolu 10 giriş -1.73R · gece saati 8 giriş -0.46R · BTC 1 saat 6 giriş +1.42R · aynı yön 4 giriş +1.04R · günlük hedef 4 giriş -0.40R · günlük koruma 3 giriş -1.13R · makas 3 giriş +0.40R · fonlama 1 giriş -1.02R · uzak giriş 1 giriş +0.26R · BTC 4 saat 1 giriş +0.27R · yeni: 15dk sıkışma 1 giriş +0.20R · izleniyor 2
-  Gölge açık: JTO SHORT 15.12 09:42 giriş 0.1481 · şimdi 0.1477 (+0.10R) · yapı 0.152159 · uzak giriş
-  Gölge açık: UNI SHORT 15.12 10:05 giriş 3.754 · şimdi 3.756 (-0.05R) · yapı 3.79572 · günlük hedef
+  Gölge açık: JTO SHORT 15.12 09:42 giriş 0.1481 · şimdi 0.1495 (-0.34R) · yapı 0.152159 · uzak giriş
+  Gölge açık: UNI SHORT 15.12 10:05 giriş 3.754 · şimdi 3.775 (-0.50R) · yapı 3.79572 · günlük hedef
   Gölge bitti: BTW LONG 15.12 05:28 giriş 3.8621 → çıkış 3.9332 (15.12 05:49) · +0.27R (zirve +0.49R) · BTC 4 saat
   Gölge bitti: SUI SHORT 15.12 03:00 giriş 0.553 → çıkış 0.544 (15.12 06:07) · +0.65R (zirve +1.01R) · BTC 1 saat
   Gölge bitti: POWER LONG 15.12 06:00 giriş 0.12826 → çıkış 0.12945 (15.12 06:15) · +0.19R (zirve +0.41R) · yeni: 15dk EMA devam
