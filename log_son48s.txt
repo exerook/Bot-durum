@@ -1,12 +1,3 @@
-Dec 14 14:17:56 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 14:17:56 ntfy bildirimi gitti: Bot kapattı: NEAR SHORT +109 USDT
-Dec 14 14:18:03 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 14:18:03 KAPANDI [U] NEAR-USDT SHORT | yaklasik +0.08R (+158.85 USDT) | bugun %+4.99
-Dec 14 14:24:28 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 14:24:28 [U] ETC-USDT SHORT kapatildi: hareket yavaşladı: zirve 470, şimdi 367 USDT (%20 geri verince çıkar)
-Dec 14 14:24:28 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 14:24:28 ntfy bildirimi gitti: Bot kapattı: ETC SHORT +367 USDT
-Dec 14 14:24:34 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 14:24:34 KAPANDI [U] ETC-USDT SHORT | yaklasik +0.09R (+490.63 USDT) | bugun %+6.17
-Dec 14 14:30:39 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 14:30:39 SEI-USDT: borsa tavani (100000 USDT) -> adet 4.21614e+06 yerine 3.25613e+06
-Dec 14 14:30:40 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 14:30:40 ntfy bildirimi gitti: Bot işlem açtı: SEI SHORT
-Dec 14 14:30:40 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 14:30:40 ACILDI [U] SEI-USDT SHORT | giris 0.02973 stop 0.03098 hedef yok, stop iz surer | 3.25613e+06 adet, 10x, risk 4070.16 USDT (%9.72)
-Dec 14 14:30:49 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 14:30:49 ENS-USDT: borsa tavani (100000 USDT) -> adet 36804.2 yerine 33680.5
 Dec 14 14:30:50 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 14:30:50 ntfy bildirimi gitti: Bot işlem açtı: ENS SHORT
 Dec 14 14:30:50 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 14:30:50 ACILDI [U] ENS-USDT SHORT | giris 2.867 stop 2.995 hedef yok, stop iz surer | 33680.5 adet, 10x, risk 4311.10 USDT (%10.38)
 Dec 14 14:30:57 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 14:30:57 SEI-USDT: acil fren yaklaştırıldı, stop -> 0.03092
@@ -798,3 +789,12 @@ Dec 15 19:51:03 ubuntu-1gb-fsn1-1 python[689689]: 2026-12-15 19:51:03 [U] 1INCH-
 Dec 15 20:00:36 ubuntu-1gb-fsn1-1 python[689689]: 2026-12-15 20:00:36 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, HYPE, STX, XRP, STRK, PEOPLE, OPENEDEN, PENDLE, AVAX, LINK, TRX, JASMY, 1INCH, BNB, TAO, SUI, ATH, MEW, JTO, SEI, KAS, NOT, ENS, AAVE, DOGE, ZRO, LTC | makasi genis / demoda yok: NEAR, ADA, 1000PEPE, APT, INJ, ORDI, ICP, JUP, ARB, CFX, COMP
 Dec 15 20:01:32 ubuntu-1gb-fsn1-1 python[689689]: 2026-12-15 20:01:32 [U] tarama: 40 coine bakildi, 34 kurulum (23 coin); 4s trendi zayif (ADX < 20.0): 12; evren disi 10 coinde 7 golge kurulum
 Dec 15 20:02:11 ubuntu-1gb-fsn1-1 python[689689]: 2026-12-15 20:02:11 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.55 ATR ötede (sınır 0.35)
+Dec 15 20:09:50 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 15 20:09:51 ubuntu-1gb-fsn1-1 python[689689]: 2026-12-15 20:09:51 Bot durduruldu (guvenli kapanis)
+Dec 15 20:09:51 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 15 20:09:51 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 15 20:09:51 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 12.872s CPU time over 42min 33.663s wall clock time, 77.3M memory peak.
+Dec 15 20:09:51 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 15 20:09:53 ubuntu-1gb-fsn1-1 python[690432]: 2026-12-15 20:09:53 SIFIRLANDI (2026-12-15-2300): gunluk sayaclar sifir; botun kendi kasasi ve panel gecmisi bu andan, 28696.55 USDT'den sayiliyor
+Dec 15 20:09:53 ubuntu-1gb-fsn1-1 python[690432]: 2026-12-15 20:09:53 Bot basladi | DEMO (VST) | bakiye 28696.55 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
+Dec 15 20:13:08 ubuntu-1gb-fsn1-1 python[690432]: 2026-12-15 20:13:08 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.59 ATR ötede (sınır 0.35)

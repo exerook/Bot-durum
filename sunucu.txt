@@ -1,18 +1,18 @@
-Tue Dec 15 08:09:48 PM UTC 2026
- 20:09:48 up 17 days, 22:16,  0 users,  load average: 0.03, 0.08, 0.08
+Tue Dec 15 08:13:50 PM UTC 2026
+ 20:13:50 up 17 days, 22:20,  0 users,  load average: 0.19, 0.12, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         377         130           4         456         549
+Mem:             927         362         114           4         486         564
 Swap:           2047          58        1989
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Tue 2026-12-15 19:27:17 UTC
+ActiveEnterTimestamp=Tue 2026-12-15 20:09:51 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-15T20:09:47+00:00
+heartbeat: 2026-12-15T20:13:48+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: e9bffe8 USTA: girişte net kazanç / risk şartı (U_KR_MIN=1), yanlış seans / yön notu düzeltildi
+kod: 3f23760 Planlı sistem: risk boyu + masraf, defter derinliği, canlı türler, yön tahmini ölçümü; sade panel; yeni dönem
 oto guncelleme: active
-2026-12-15 18:25:23 guncellendi 9d9251d Bot kendi denediği yeni giriş türünü eşiği geçince kendisi canlıya alır (karne tutmayanı kapatır) | yeniden baslatildi | degisen: ayarlar.env bot.py sistem.py tests/test_bot.py usta.py
 2026-12-15 19:17:16 guncellendi eb058e8 Proje hafızası kısaltıldı (135 KB -> ~8 KB; eski hâli TARIHCE.md'de), fikir defterine 5 fikir | yeniden baslatildi | degisen: bot.py tests/test_bot.py
 2026-12-15 19:27:17 guncellendi e9bffe8 USTA: girişte net kazanç / risk şartı (U_KR_MIN=1), yanlış seans / yön notu düzeltildi | yeniden baslatildi | degisen: ayarlar.env bot.py sistem.py tests/test_bot.py usta.py
+2026-12-15 20:09:51 guncellendi 3f23760 Planlı sistem: risk boyu + masraf, defter derinliği, canlı türler, yön tahmini ölçümü; sade panel; yeni | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_bot.py tests/test_mt5.py tests/test_roket_bot.py usta.py
