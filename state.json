@@ -53,11 +53,11 @@
     "d_ms": null
    },
    "sure_bas": 1797343200000,
-   "u_net": -1366.27,
+   "u_net": -1310.36,
    "u_dip": -1869.43,
    "u_e5": 5991149,
    "u_ek45": -0.38,
-   "u_b5": 5991193,
+   "u_b5": 5991195,
    "u_ek6": null
   }
  },
@@ -285,9 +285,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797358140874,
+  "t": 1797358266944,
   "karar": "BEKLE",
-  "sebep": "SOL seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.44 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+  "sebep": "ATH seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.39 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
   "sembol": "PENDLE-USDT"
  },
  "r_red": {},
@@ -517,7 +517,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.48 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 2.1756,
     "oi": -0.003457934167584331,
-    "bak_dk": 29955969
+    "bak_dk": 29955974
    },
    {
     "s": -1,
@@ -550,10 +550,10 @@
     "son_ms": 1797364825709,
     "uc": 56.65,
     "kur_ms": 1797282857941,
-    "neden": "uzak giri\u015f: fiyat seviyeden 0.44 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 0.45 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 3.1563,
     "oi": 0.00918794031029635,
-    "bak_dk": 29955969
+    "bak_dk": 29955974
    },
    {
     "s": -1,
@@ -648,12 +648,12 @@
     "adx": 27.4,
     "anah": "PENDLE-USDT|-1|0.87095",
     "son_ms": 1797364825709,
-    "uc": 0.8782,
+    "uc": 0.8789,
     "kur_ms": 1797350795990,
     "neden": "bug\u00fcn g\u00fcnl\u00fck zarar s\u0131n\u0131r\u0131na geldi",
     "ls": 0.8262,
     "oi": -0.0020831952513369334,
-    "bak_dk": 29955969
+    "bak_dk": 29955974
    },
    {
     "s": -1,
@@ -803,7 +803,8 @@
     "oi": 0.0003536459132520431,
     "kur_ms": 1797358041362,
     "uc": 0.002553,
-    "bak_dk": 29955969
+    "bak_dk": 29955974,
+    "neden": "uzak giri\u015f: fiyat seviyeden 0.39 ATR \u00f6tede (s\u0131n\u0131r 0.35)"
    },
    {
     "s": -1,
@@ -922,7 +923,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.40 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 1.0674,
     "oi": -0.0021529446311111533,
-    "bak_dk": 29955969
+    "bak_dk": 29955974
    },
    {
     "s": -1,
@@ -956,7 +957,7 @@
     "son_ms": 1797364825709,
     "uc": 0.3861,
     "kur_ms": 1797339622096,
-    "bak_dk": 29955969
+    "bak_dk": 29955974
    },
    {
     "s": -1,
@@ -1137,7 +1138,7 @@
    "hs": false,
    "badx": 23.5,
    "gg": null,
-   "son": 0.15446
+   "son": 0.15502
   },
   {
    "a": "BLUR-USDT|K|1797336000000",
@@ -1150,12 +1151,12 @@
    "n": "g\u00fcnl\u00fck zarar",
    "t": 1797350421232,
    "tepe": 0.276,
-   "dip": -0.306,
+   "dip": -0.38,
    "kov": 0.99,
    "hs": false,
    "badx": 23.5,
    "gg": 1.54,
-   "son": 0.00295
+   "son": 0.002966
   },
   {
    "a": "FIGHTID-USDT|E15|124816",
@@ -1173,7 +1174,7 @@
    "hs": false,
    "badx": 24.4,
    "gg": null,
-   "son": 0.041887
+   "son": 0.041789
   }
  ],
  "u_golge_gor": {
@@ -4900,8 +4901,8 @@
   "tepe": -2.99,
   "dip": -6.75,
   "dur": null,
-  "son_ms": 1797358134819,
-  "pct": -5.24,
+  "son_ms": 1797358482408,
+  "pct": -5.4,
   "hedef_ms": null,
   "acildi": "2026-12-15-3",
   "tepe_once": 1.27,
