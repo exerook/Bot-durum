@@ -224,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797292864283,
+  "t": 1797293281301,
   "karar": "BEKLE",
-  "sebep": "ETC seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.74 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+  "sebep": "ETC seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.72 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
   "sembol": "BTW-USDT"
  },
  "r_red": {},
@@ -420,7 +420,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 1.03 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 3.1356,
     "oi": -0.004617590225723278,
-    "bak_dk": 29954886
+    "bak_dk": 29954890
    },
    {
     "s": -1,
@@ -569,7 +569,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.69 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.412,
     "oi": -0.0048026086029315795,
-    "bak_dk": 29954886
+    "bak_dk": 29954890
    },
    {
     "s": -1,
@@ -651,10 +651,10 @@
     "son_ms": 1797300023581,
     "uc": 4.637,
     "kur_ms": 1797285665681,
-    "neden": "uzak giri\u015f: fiyat seviyeden 0.74 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 0.72 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.2487,
     "oi": -0.05579326304886334,
-    "bak_dk": 29954886
+    "bak_dk": 29954890
    }
   ],
   "INIT-USDT": [
@@ -707,11 +707,11 @@
    "n": "BTC 1 saat",
    "t": 1797292823581,
    "tepe": 0.062,
-   "dip": -0.155,
+   "dip": -0.228,
    "kov": 0.11,
    "hs": false,
    "badx": 13.7,
-   "son": 55.894
+   "son": 55.884
   },
   {
    "a": "LINK-USDT|K|1797278400000",
@@ -724,11 +724,11 @@
    "n": "BTC 1 saat",
    "t": 1797292823581,
    "tepe": 0.014,
-   "dip": -0.138,
+   "dip": -0.193,
    "kov": 0.11,
    "hs": false,
    "badx": 13.7,
-   "son": 6.89
+   "son": 6.891
   },
   {
    "a": "TURBO-USDT|K|1797278400000",
@@ -741,11 +741,11 @@
    "n": "BTC 1 saat",
    "t": 1797292823581,
    "tepe": 0.03,
-   "dip": -0.098,
+   "dip": -0.136,
    "kov": 1.08,
    "hs": false,
    "badx": 13.7,
-   "son": 0.000453
+   "son": 0.0004528
   },
   {
    "a": "SUI-USDT|K|1797278400000",
@@ -758,11 +758,11 @@
    "n": "BTC 1 saat",
    "t": 1797292823581,
    "tepe": 0.05,
-   "dip": -0.025,
+   "dip": -0.033,
    "kov": 0.66,
    "hs": false,
    "badx": 13.7,
-   "son": 0.5532
+   "son": 0.5529
   }
  ],
  "u_golge_gor": {
@@ -2246,7 +2246,7 @@
   "tepe": 0.0,
   "dip": 0.0,
   "dur": null,
-  "son_ms": 1797293197812,
+  "son_ms": 1797293433607,
   "pct": 0.0
  },
  "u_son_ac": {
