@@ -52,7 +52,7 @@
     "d_ms": null
    },
    "sure_bas": 1797325200000,
-   "u_net": -1013.38,
+   "u_net": -1047.32,
    "u_dip": -1556.5,
    "u_e5": 5991094,
    "u_ek45": -0.22,
@@ -284,9 +284,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797328989010,
+  "t": 1797329290739,
   "karar": "BEKLE",
-  "sebep": "UNI seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.73 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+  "sebep": "OPENEDEN seviyede d\u00f6nd\u00fc ama girilmedi: bug\u00fcn tabana indi (%1.2, taban %2)",
   "sembol": "OPENEDEN-USDT"
  },
  "r_red": {},
@@ -567,7 +567,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 1.23 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 3.0933,
     "oi": -0.02124622608205018,
-    "bak_dk": 29955486
+    "bak_dk": 29955488
    },
    {
     "s": -1,
@@ -662,12 +662,12 @@
     "adx": 39.5,
     "anah": "OPENEDEN-USDT|1|0.07439",
     "son_ms": 1797336020359,
-    "uc": 0.0765,
+    "uc": 0.07635,
     "kur_ms": 1797328116409,
     "ls": null,
     "oi": null,
-    "bak_dk": 29955486,
-    "neden": "bug\u00fcn tabana indi (%1.9, taban %2)"
+    "bak_dk": 29955488,
+    "neden": "bug\u00fcn tabana indi (%1.2, taban %2)"
    },
    {
     "s": 1,
@@ -946,7 +946,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.73 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.3635,
     "oi": 0.03455206431042224,
-    "bak_dk": 29955486
+    "bak_dk": 29955488
    },
    {
     "s": -1,
@@ -1030,7 +1030,7 @@
    "kov": 0.0,
    "hs": false,
    "badx": 18.4,
-   "son": 0.11678
+   "son": 0.11674
   },
   {
    "a": "ICNT-USDT|E15|124813",
@@ -1047,7 +1047,7 @@
    "kov": 0.43,
    "hs": false,
    "badx": 18.4,
-   "son": 0.4491
+   "son": 0.4499
   },
   {
    "a": "BTC-USDT|K|1797307200000",
@@ -1064,7 +1064,7 @@
    "kov": 0.98,
    "hs": false,
    "badx": 18.4,
-   "son": 44991.1
+   "son": 45003.4
   },
   {
    "a": "BNB-USDT|K|1797307200000",
@@ -1081,7 +1081,7 @@
    "kov": 1.26,
    "hs": false,
    "badx": 18.4,
-   "son": 426.38
+   "son": 426.65
   },
   {
    "a": "JASMY-USDT|K|1797307200000",
@@ -1098,7 +1098,7 @@
    "kov": 0.61,
    "hs": false,
    "badx": 18.4,
-   "son": 0.002533
+   "son": 0.00253
   },
   {
    "a": "SUI-USDT|K|1797307200000",
@@ -1149,7 +1149,7 @@
    "kov": 0.43,
    "hs": false,
    "badx": 21.4,
-   "son": 0.07792
+   "son": 0.08187
   }
  ],
  "u_golge_gor": {
@@ -3459,8 +3459,8 @@
   "tepe": 3.23,
   "dip": -1.88,
   "dur": "taban",
-  "son_ms": 1797329194506,
-  "pct": 0.7,
+  "son_ms": 1797329333690,
+  "pct": 0.89,
   "hedef_ms": null,
   "acildi": "2026-12-15",
   "tepe_once": 5.35,
