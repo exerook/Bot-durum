@@ -53,3 +53,11 @@ Dec 15 06:52:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot pane
 Dec 15 06:52:18 ubuntu-1gb-fsn1-1 python[670042]: positionHistory BTW-USDT: {"positionHistory": []}
 Dec 15 06:52:21 ubuntu-1gb-fsn1-1 python[670042]: gecmis teshis: borsa yolu: 24 satir
 Dec 15 07:09:04 ubuntu-1gb-fsn1-1 python[670042]: analiz: 330 coin, 0 hata, 0 haber
+Dec 15 08:03:56 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
+Dec 15 08:03:56 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
+Dec 15 08:03:56 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 15 08:03:56 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 58.490s CPU time over 1h 11min 40.267s wall clock time, 114.5M memory peak.
+Dec 15 08:03:56 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 15 08:03:58 ubuntu-1gb-fsn1-1 python[671197]: positionHistory BTW-USDT: {"positionHistory": []}
+Dec 15 08:04:05 ubuntu-1gb-fsn1-1 python[671197]: gecmis teshis: borsa yolu: 24 satir
+Dec 15 08:05:24 ubuntu-1gb-fsn1-1 python[671197]: gecmis teshis eski yol LINK-USDT 2026-12-15T02:10:03.239+00:00 pencere 1797300543239-1797301317877 kalem {} onbellek hayir

@@ -1,18 +1,18 @@
-Tue Dec 15 08:03:54 AM UTC 2026
- 08:03:54 up 17 days, 10:10,  0 users,  load average: 0.16, 0.11, 0.09
+Tue Dec 15 08:07:14 AM UTC 2026
+ 08:07:14 up 17 days, 10:13,  0 users,  load average: 0.17, 0.12, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         363         122           4         467         563
+Mem:             927         329         148           4         475         598
 Swap:           2047          58        1989
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Tue 2026-12-15 06:52:16 UTC
+ActiveEnterTimestamp=Tue 2026-12-15 08:03:56 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-15T08:03:53+00:00
+heartbeat: 2026-12-15T08:07:10+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: f0d15f6 CLAUDE.md en ust kural (kullanici); FIKIRLER: kendi stratejisini secen bot
+kod: f48c0e8 Not: trader usulu olcum
 oto guncelleme: active
-2026-12-15 05:19:16 guncellendi 2e0cbd0 Gunluk hedef dolunca acik U isleminde kar takibi hemen baslar (%0,3 esik, %25 geri verme) (kullanici: Ekle) | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_bot.py
 2026-12-15 06:32:04 guncellendi c7fb1f2 Olcum: limit emirle giris kopyasi (5 dk, en iyi fiyat ve %0,2 daha iyi; dolar miydi, sonuc farki) (kullanici: Ek | yeniden baslatildi | degisen: bot.py deploy/durum.py tests/test_bot.py usta.py
 2026-12-15 06:52:16 guncellendi 13e715b Gunluk sinir: %5'i gecince isleme devam, %5'in altina inince dur (dusunce kipi); hizli kar takibi %5'e degdigi a | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/mt5.py tests/test_bot.py tests/test_roket_bot.py
+2026-12-15 08:03:56 guncellendi f48c0e8 Not: trader usulu olcum | yeniden baslatildi | degisen: bot.py deploy/durum.py tests/test_bot.py
