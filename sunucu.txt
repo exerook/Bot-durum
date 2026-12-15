@@ -1,18 +1,18 @@
-Tue Dec 15 07:27:16 PM UTC 2026
- 19:27:16 up 17 days, 21:33,  0 users,  load average: 0.14, 0.14, 0.10
+Tue Dec 15 07:31:15 PM UTC 2026
+ 19:31:15 up 17 days, 21:37,  0 users,  load average: 0.12, 0.18, 0.12
                total        used        free      shared  buff/cache   available
-Mem:             927         358         113           4         480         568
+Mem:             927         326         145           4         480         601
 Swap:           2047          58        1989
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-ActiveState=deactivating
-ActiveEnterTimestamp=Tue 2026-12-15 19:17:15 UTC
+ActiveState=active
+ActiveEnterTimestamp=Tue 2026-12-15 19:27:17 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-15T19:27:16+00:00
+heartbeat: 2026-12-15T19:31:13+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: e9bffe8 USTA: girişte net kazanç / risk şartı (U_KR_MIN=1), yanlış seans / yön notu düzeltildi
 oto guncelleme: active
-2026-12-15 18:05:02 guncellendi 49b9b92 Not: test sonucu boru hattında gizlenmesin | yeniden baslatildi | degisen: ayarlar.env bot.py sistem.py tests/test_bot.py tests/test_roket_bot.py
 2026-12-15 18:25:23 guncellendi 9d9251d Bot kendi denediği yeni giriş türünü eşiği geçince kendisi canlıya alır (karne tutmayanı kapatır) | yeniden baslatildi | degisen: ayarlar.env bot.py sistem.py tests/test_bot.py usta.py
 2026-12-15 19:17:16 guncellendi eb058e8 Proje hafızası kısaltıldı (135 KB -> ~8 KB; eski hâli TARIHCE.md'de), fikir defterine 5 fikir | yeniden baslatildi | degisen: bot.py tests/test_bot.py
+2026-12-15 19:27:17 guncellendi e9bffe8 USTA: girişte net kazanç / risk şartı (U_KR_MIN=1), yanlış seans / yön notu düzeltildi | yeniden baslatildi | degisen: ayarlar.env bot.py sistem.py tests/test_bot.py usta.py
