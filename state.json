@@ -224,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797372424517,
+  "t": 1797372660989,
   "karar": "BEKLE",
-  "sebep": "SOL seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.12 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+  "sebep": "LINK seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.61 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
   "sembol": "ETH-USDT"
  },
  "r_red": {},
@@ -437,8 +437,8 @@
     "ls": 2.2321,
     "oi": -0.0016392777341202036,
     "kur_ms": 1797372090675,
-    "uc": 1400.38,
-    "bak_dk": 29956207,
+    "uc": 1400.44,
+    "bak_dk": 29956212,
     "neden": "\u00f6l\u00fc saat (00:00-03:00)"
    },
    {
@@ -475,7 +475,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 1.12 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 3.1271,
     "oi": 0.02081816423214522,
-    "bak_dk": 29956207
+    "bak_dk": 29956212
    },
    {
     "s": -1,
@@ -638,10 +638,10 @@
     "son_ms": 1797379221871,
     "uc": 7.088,
     "kur_ms": 1797368498096,
-    "neden": "uzak giri\u015f: fiyat seviyeden 0.66 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 0.61 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 1.3697,
     "oi": -0.004280153811631604,
-    "bak_dk": 29956207
+    "bak_dk": 29956212
    },
    {
     "s": -1,
@@ -709,7 +709,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.72 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 1.7473,
     "oi": 0.007377877010472211,
-    "bak_dk": 29956207
+    "bak_dk": 29956212
    },
    {
     "s": -1,
@@ -940,7 +940,7 @@
     "son_ms": 1797379221871,
     "uc": 0.3832,
     "kur_ms": 1797369871233,
-    "bak_dk": 29956207
+    "bak_dk": 29956212
    },
    {
     "s": -1,
@@ -973,7 +973,7 @@
     "son_ms": 1797379221871,
     "uc": 1.883,
     "kur_ms": 1797362529759,
-    "bak_dk": 29956207
+    "bak_dk": 29956212
    },
    {
     "s": -1,
@@ -1045,7 +1045,7 @@
    "hs": false,
    "badx": 23.5,
    "gg": 1.54,
-   "son": 0.002947
+   "son": 0.002944
   }
  ],
  "u_golge_gor": {
@@ -5308,7 +5308,7 @@
   "tepe": 0.0,
   "dip": 0.0,
   "dur": null,
-  "son_ms": 1797372397158,
+  "son_ms": 1797372735371,
   "pct": 0.0
  },
  "u_son_ac": {
