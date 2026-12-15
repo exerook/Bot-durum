@@ -224,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797344102551,
+  "t": 1797344641074,
   "karar": "BEKLE",
-  "sebep": "AAVE seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.76 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+  "sebep": "SOL seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.84 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
   "sembol": "ETH-USDT"
  },
  "r_red": {},
@@ -236,7 +236,7 @@
   "kasa": 37138.76
  },
  "oz": {
-  "t": 1797343346764,
+  "t": 1797344248898,
   "satirlar": [
    [
     "poz",
@@ -265,7 +265,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 2 dk \u00f6nce",
+    "evet: 17 dk \u00f6nce",
     "ok"
    ],
    [
@@ -445,7 +445,7 @@
     "oi": -0.0010986151564145175,
     "kur_ms": 1797343651415,
     "uc": 1397.22,
-    "bak_dk": 29955735,
+    "bak_dk": 29955746,
     "neden": "uzak giri\u015f: fiyat seviyeden 0.60 ATR \u00f6tede (s\u0131n\u0131r 0.5)"
    },
    {
@@ -479,10 +479,10 @@
     "son_ms": 1797350424694,
     "uc": 56.65,
     "kur_ms": 1797282857941,
-    "neden": "uzak giri\u015f: fiyat seviyeden 0.83 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 0.84 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 3.2571,
     "oi": -0.01710049277685588,
-    "bak_dk": 29955735
+    "bak_dk": 29955746
    },
    {
     "s": -1,
@@ -550,7 +550,7 @@
     "neden": "BTC son 4 saatte ters y\u00f6nde (%+1.96)",
     "ls": 1.4938,
     "oi": -0.008660686315613453,
-    "bak_dk": 29955735
+    "bak_dk": 29955746
    },
    {
     "s": -1,
@@ -748,7 +748,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.76 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.1645,
     "oi": -0.006189312495563204,
-    "bak_dk": 29955735
+    "bak_dk": 29955746
    },
    {
     "s": -1,
@@ -1037,7 +1037,7 @@
     "son_ms": 1797350424694,
     "uc": 0.3861,
     "kur_ms": 1797339622096,
-    "bak_dk": 29955735
+    "bak_dk": 29955746
    },
    {
     "s": -1,
@@ -1127,24 +1127,6 @@
  ],
  "u_golge": [
   {
-   "a": "FIGHTID-USDT|E15|124815",
-   "c": "FIGHTID-USDT",
-   "s": 1,
-   "e": 0.041702,
-   "y": 0.04069959590528073,
-   "k": 0.05039181899414176,
-   "tur": "e15",
-   "n": "yeni: 15dk EMA devam",
-   "t": 1797343283245,
-   "tepe": 0.332,
-   "dip": -0.049,
-   "kov": 0.06,
-   "hs": false,
-   "badx": 23.5,
-   "gg": null,
-   "son": 0.041819
-  },
-  {
    "a": "ONDO-USDT|E15|124815",
    "c": "ONDO-USDT",
    "s": -1,
@@ -1154,12 +1136,13 @@
    "tur": "e15",
    "n": "yeni: 15dk EMA devam",
    "t": 1797344136604,
-   "tepe": 0.0,
-   "dip": 0.0,
+   "tepe": 0.155,
+   "dip": -0.116,
    "kov": 0.01,
    "hs": false,
    "badx": 23.5,
-   "gg": null
+   "gg": null,
+   "son": 0.2032
   },
   {
    "a": "INIT-USDT|E15|124815",
@@ -1172,11 +1155,12 @@
    "n": "yeni: 15dk EMA devam",
    "t": 1797344136604,
    "tepe": 0.0,
-   "dip": 0.0,
+   "dip": -0.391,
    "kov": 0.25,
    "hs": false,
    "badx": 23.5,
-   "gg": null
+   "gg": null,
+   "son": 0.15136
   },
   {
    "a": "NEAR-USDT|E15|124815",
@@ -1188,16 +1172,16 @@
    "tur": "e15",
    "n": "yeni: 15dk EMA devam",
    "t": 1797344136604,
-   "tepe": 0.0,
-   "dip": 0.0,
+   "tepe": 0.075,
+   "dip": -0.199,
    "kov": -0.05,
    "hs": false,
    "badx": 23.5,
-   "gg": null
+   "gg": null,
+   "son": 2.317
   }
  ],
  "u_golge_gor": {
-  "UNI-USDT|E15|124803": 1797171344853,
   "ONDO-USDT|E15|124803": 1797174930405,
   "BTW-USDT|E15|124803": 1797174930405,
   "POWER-USDT|E15|124804": 1797181258075,
@@ -3169,6 +3153,24 @@
    1797344125139,
    0.38856219484392807,
    2.66
+  ],
+  [
+   1797343283245,
+   "FIGHTID-USDT",
+   "LONG",
+   "e15",
+   "yeni: 15dk EMA devam",
+   0.09,
+   0.528,
+   -0.049,
+   0.06,
+   false,
+   23.5,
+   0.041702,
+   0.041999,
+   1797344630143,
+   0.04069959590528073,
+   null
   ]
  ],
  "u_btc_adx": 23.5,
@@ -4012,7 +4014,7 @@
   "tepe": -2.07,
   "dip": -2.07,
   "dur": null,
-  "son_ms": 1797344131097,
+  "son_ms": 1797344735522,
   "pct": -2.07,
   "hedef_ms": null,
   "acildi": "2026-12-15-2",
