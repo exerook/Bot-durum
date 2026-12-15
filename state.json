@@ -45,10 +45,10 @@
    "u_orta0": 3.85765,
    "u_ayni": 0,
    "sure_bas": 1797300000000,
-   "u_net": 1202.42,
+   "u_net": 1229.39,
    "u_dip": -484.96,
    "u_e5": 5991008,
-   "u_b5": 5991031,
+   "u_b5": 5991033,
    "u_ek45": -0.1,
    "u_ek6": null
   }
@@ -289,7 +289,7 @@
   "kasa": 37138.76
  },
  "oz": {
-  "t": 1797309014502,
+  "t": 1797309917746,
   "satirlar": [
    [
     "poz",
@@ -306,7 +306,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "1 i\u015flem, anl\u0131k toplam +1,394 USDT",
+    "1 i\u015flem, anl\u0131k toplam +1,477 USDT",
     "bilgi"
    ],
    [
@@ -318,13 +318,13 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 30,678 / hesap 38,272 USDT",
+    "evet: kullan\u0131labilir 30,678 / hesap 38,357 USDT",
     "ok"
    ],
    [
     "risk",
     "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
-    "~3,623 USDT (hesab\u0131n %9.5'i)",
+    "~3,623 USDT (hesab\u0131n %9.4'i)",
     "uyari"
    ],
    [
@@ -336,7 +336,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 29 dk \u00f6nce",
+    "evet: 44 dk \u00f6nce",
     "ok"
    ],
    [
@@ -491,7 +491,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 1.68 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 3.075,
     "oi": 0.00872616300770912,
-    "bak_dk": 29955158
+    "bak_dk": 29955168
    },
    {
     "s": -1,
@@ -655,7 +655,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.80 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.3602,
     "oi": -0.003969290628337285,
-    "bak_dk": 29955158
+    "bak_dk": 29955168
    },
    {
     "s": -1,
@@ -740,7 +740,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.65 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.2104,
     "oi": 0.00787933890592174,
-    "bak_dk": 29955158
+    "bak_dk": 29955168
    }
   ],
   "DOGE-USDT": [
@@ -849,11 +849,11 @@
    "n": "yeni: 15dk EMA devam",
    "t": 1797308138421,
    "tepe": 0.057,
-   "dip": -0.456,
+   "dip": -0.684,
    "kov": 0.3,
    "hs": false,
    "badx": 18.4,
-   "son": 0.2006
+   "son": 0.2011
   },
   {
    "a": "FIGHTID-USDT|E15|124813",
@@ -870,7 +870,7 @@
    "kov": 0.11,
    "hs": false,
    "badx": 18.4,
-   "son": 0.041229
+   "son": 0.041119
   },
   {
    "a": "INIT-USDT|E15|124813",
@@ -887,7 +887,7 @@
    "kov": 0.03,
    "hs": false,
    "badx": 18.4,
-   "son": 0.16257
+   "son": 0.16327
   }
  ],
  "u_golge_gor": {
@@ -1886,7 +1886,7 @@
   ]
  ],
  "u_btc_adx": 18.4,
- "u_y15": 1997010,
+ "u_y15": 1997011,
  "u_yon": {
   "SOL-USDT": [
    -1,
@@ -2621,8 +2621,8 @@
   "tepe": 5.35,
   "dip": -1.88,
   "dur": "hedef",
-  "son_ms": 1797309502939,
-  "pct": 2.64
+  "son_ms": 1797310116432,
+  "pct": 2.62
  },
  "u_son_ac": {
   "SHORT": 1797300603239,
