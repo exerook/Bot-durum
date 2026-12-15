@@ -1,18 +1,18 @@
-Tue Dec 15 08:25:02 AM UTC 2026
- 08:25:02 up 17 days, 10:31,  0 users,  load average: 0.24, 0.13, 0.10
+Tue Dec 15 08:29:14 AM UTC 2026
+ 08:29:14 up 17 days, 10:35,  0 users,  load average: 0.21, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         351         123           4         477         575
+Mem:             927         313         160           4         478         613
 Swap:           2047          58        1989
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Tue 2026-12-15 08:03:56 UTC
+ActiveEnterTimestamp=Tue 2026-12-15 08:25:04 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-15T08:25:01+00:00
+heartbeat: 2026-12-15T08:29:12+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: c7bb8f2 Fikir: yatay piyasa icin ortalamaya donus adayi
+kod: 7be4bd2 Golge: yatay piyasada ortalamaya donus + dunku tepe/dip tuzagi (islem acmaz)
 oto guncelleme: active
-2026-12-15 06:32:04 guncellendi c7fb1f2 Olcum: limit emirle giris kopyasi (5 dk, en iyi fiyat ve %0,2 daha iyi; dolar miydi, sonuc farki) (kullanici: Ek | yeniden baslatildi | degisen: bot.py deploy/durum.py tests/test_bot.py usta.py
 2026-12-15 06:52:16 guncellendi 13e715b Gunluk sinir: %5'i gecince isleme devam, %5'in altina inince dur (dusunce kipi); hizli kar takibi %5'e degdigi a | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/mt5.py tests/test_bot.py tests/test_roket_bot.py
 2026-12-15 08:03:56 guncellendi f48c0e8 Not: trader usulu olcum | yeniden baslatildi | degisen: bot.py deploy/durum.py tests/test_bot.py
+2026-12-15 08:25:04 guncellendi 7be4bd2 Golge: yatay piyasada ortalamaya donus + dunku tepe/dip tuzagi (islem acmaz) | yeniden baslatildi | degisen: bot.py tests/test_bot.py tests/test_usta.py usta.py

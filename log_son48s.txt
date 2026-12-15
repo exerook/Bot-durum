@@ -710,3 +710,10 @@ Dec 15 08:21:06 ubuntu-1gb-fsn1-1 python[671193]: 2026-12-15 08:21:06 [U] SOL-US
 Dec 15 08:23:10 ubuntu-1gb-fsn1-1 python[671193]: 2026-12-15 08:23:10 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.74 ATR ötede (sınır 0.5)
 Dec 15 08:23:11 ubuntu-1gb-fsn1-1 python[671193]: 2026-12-15 08:23:11 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.38 ATR ötede (sınır 0.5)
 Dec 15 08:24:05 ubuntu-1gb-fsn1-1 python[671193]: 2026-12-15 08:24:05 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.78 ATR ötede (sınır 0.5)
+Dec 15 08:25:03 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 15 08:25:03 ubuntu-1gb-fsn1-1 python[671193]: 2026-12-15 08:25:03 Bot durduruldu (guvenli kapanis)
+Dec 15 08:25:04 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 15 08:25:04 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 15 08:25:04 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 4.316s CPU time over 21min 7.754s wall clock time, 81.8M memory peak.
+Dec 15 08:25:04 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 15 08:25:06 ubuntu-1gb-fsn1-1 python[671605]: 2026-12-15 08:25:06 Bot basladi | DEMO (VST) | bakiye 38337.83 USDT | risk/islem: U her islem bakiyenin %33'i teminat, tek islem acil freni en cok %12 | ayni anda en cok acik islem: U 3
