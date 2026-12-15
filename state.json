@@ -224,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797339622096,
+  "t": 1797339781826,
   "karar": "BEKLE",
-  "sebep": "34 kurulum izleniyor: PEOPLE SHORT 0.00394075 (seviye), SOL SHORT 56.8245 (seviye), AAVE SHORT 89.1767 (seviye), 1INCH SHORT 0.04698 (seviye); fiyat seviyeye gelip 1 dakikal\u0131k mum d\u00f6n\u00fcnce girer",
+  "sebep": "AAVE seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.53 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
   "sembol": "PEOPLE-USDT"
  },
  "r_red": {},
@@ -480,7 +480,7 @@
     "neden": "bug\u00fcn tabana indi (%-2.1, taban %2)",
     "ls": 3.1789,
     "oi": -0.01710049277685588,
-    "bak_dk": 29955662
+    "bak_dk": 29955666
    },
    {
     "s": -1,
@@ -548,7 +548,7 @@
     "neden": "bug\u00fcn tabana indi (%-2.1, taban %2)",
     "ls": 1.4938,
     "oi": -0.005497315520539114,
-    "bak_dk": 29955662
+    "bak_dk": 29955666
    },
    {
     "s": -1,
@@ -775,10 +775,10 @@
     "son_ms": 1797346822096,
     "uc": 89.13,
     "kur_ms": 1797338007217,
-    "neden": "bug\u00fcn tabana indi (%-2.1, taban %2)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 0.53 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.1959,
     "oi": -0.007283884834853205,
-    "bak_dk": 29955662
+    "bak_dk": 29955666
    },
    {
     "s": -1,
@@ -1032,7 +1032,7 @@
     "son_ms": 1797346822096,
     "kur_ms": 1797339622096,
     "uc": 0.3837,
-    "bak_dk": 29955662
+    "bak_dk": 29955666
    },
    {
     "s": -1,
@@ -1167,7 +1167,7 @@
    "hs": false,
    "badx": 23.5,
    "gg": null,
-   "son": 0.002552
+   "son": 0.002551
   },
   {
    "a": "PEOPLE-USDT|-1|0.00394075",
@@ -1179,13 +1179,13 @@
    "tur": "seviye",
    "n": "g\u00fcnl\u00fck taban",
    "t": 1797339065651,
-   "tepe": 0.201,
+   "tepe": 0.382,
    "dip": -0.1,
    "kov": 0.34,
    "hs": false,
    "badx": 23.5,
    "gg": null,
-   "son": 0.003902
+   "son": 0.003895
   },
   {
    "a": "AAVE-USDT|-1|89.1767",
@@ -1197,13 +1197,13 @@
    "tur": "seviye",
    "n": "g\u00fcnl\u00fck taban",
    "t": 1797339309657,
-   "tepe": 0.448,
+   "tepe": 0.575,
    "dip": 0.0,
    "kov": 0.28,
    "hs": false,
    "badx": 23.5,
    "gg": null,
-   "son": 88.13
+   "son": 87.95
   },
   {
    "a": "ICNT-USDT|E15|124815",
@@ -1216,12 +1216,12 @@
    "n": "yeni: 15dk EMA devam",
    "t": 1797339683361,
    "tepe": 0.038,
-   "dip": 0.0,
+   "dip": -0.104,
    "kov": 0.59,
    "hs": false,
    "badx": 23.5,
    "gg": null,
-   "son": 0.466
+   "son": 0.4633
   },
   {
    "a": "ICNT-USDT|SK|124815",
@@ -1234,12 +1234,12 @@
    "n": "yeni: 15dk s\u0131k\u0131\u015fma",
    "t": 1797339683361,
    "tepe": 0.048,
-   "dip": 0.0,
+   "dip": -0.132,
    "kov": 0.35,
    "hs": false,
    "badx": 23.5,
    "gg": null,
-   "son": 0.466
+   "son": 0.4633
   },
   {
    "a": "STRK-USDT|OD|124815",
@@ -1251,13 +1251,13 @@
    "tur": "od",
    "n": "yeni: yatay ortalamaya d\u00f6n\u00fc\u015f",
    "t": 1797339683361,
-   "tepe": 0.019,
-   "dip": -0.019,
+   "tepe": 0.032,
+   "dip": -0.097,
    "kov": 0.5,
    "hs": false,
    "badx": 23.5,
    "gg": -14.13,
-   "son": 0.04628
+   "son": 0.04636
   },
   {
    "a": "NOT-USDT|OD|124815",
@@ -1269,13 +1269,13 @@
    "tur": "od",
    "n": "yeni: yatay ortalamaya d\u00f6n\u00fc\u015f",
    "t": 1797339683361,
-   "tepe": 0.148,
-   "dip": 0.0,
+   "tepe": 0.516,
+   "dip": -0.037,
    "kov": -0.01,
    "hs": false,
    "badx": 23.5,
    "gg": null,
-   "son": 0.0002254
+   "son": 0.0002244
   },
   {
    "a": "AVAX-USDT|OD|124815",
@@ -1287,13 +1287,13 @@
    "tur": "od",
    "n": "yeni: yatay ortalamaya d\u00f6n\u00fc\u015f",
    "t": 1797339683361,
-   "tepe": 0.103,
+   "tepe": 0.267,
    "dip": 0.0,
    "kov": 0.08,
    "hs": false,
    "badx": 23.5,
    "gg": -0.23,
-   "son": 5.582
+   "son": 5.572
   },
   {
    "a": "FIL-USDT|-1|0.38595",
@@ -1305,13 +1305,13 @@
    "tur": "seviye",
    "n": "yeni: evren d\u0131\u015f\u0131 coin",
    "t": 1797339683361,
-   "tepe": 0.018,
-   "dip": -0.073,
+   "tepe": 0.11,
+   "dip": -0.092,
    "kov": 0.27,
    "hs": false,
    "badx": 23.5,
    "gg": 2.66,
-   "son": 0.3831
+   "son": 0.3829
   }
  ],
  "u_golge_gor": {
@@ -3866,7 +3866,7 @@
   "tepe": 3.23,
   "dip": -2.07,
   "dur": "taban",
-  "son_ms": 1797339748588,
+  "son_ms": 1797339984880,
   "pct": -2.07,
   "hedef_ms": null,
   "acildi": "2026-12-15",

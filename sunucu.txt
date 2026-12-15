@@ -1,7 +1,7 @@
-Tue Dec 15 01:02:47 PM UTC 2026
- 13:02:47 up 17 days, 15:09,  0 users,  load average: 0.08, 0.12, 0.09
+Tue Dec 15 01:07:01 PM UTC 2026
+ 13:07:01 up 17 days, 15:13,  0 users,  load average: 0.19, 0.18, 0.11
                total        used        free      shared  buff/cache   available
-Mem:             927         334         132           4         485         592
+Mem:             927         350         116           4         486         577
 Swap:           2047          58        1989
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Tue 2026-12-15 12:52:47 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-15T13:02:45+00:00
+heartbeat: 2026-12-15T13:06:58+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: a6704a3 Fikir: destegin ustunde short / coin cikarma (olculdu, kurulmadi) + yer olcum araci
+kod: c6ebb50 Not: kisa ve sade cevap tercihi
 oto guncelleme: active
 2026-12-15 12:01:31 guncellendi 9eb6498 Fikir turu: gercekci golge masrafi, zaman duragi kopyasi, evren disi 20 coin golgede (islem acmaz) | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py sistem.py tests/test_bot.py usta.py
 2026-12-15 12:21:28 guncellendi e2d4550 Yeni yontemler yalniz golgede: gunluk VWAP geri cekilme, kapitulasyon ignesi, Asya araligi kirilimi; goreceli gu | yeniden baslatildi | degisen: bot.py deploy/durum.py tests/test_bot.py tests/test_usta.py usta.py
