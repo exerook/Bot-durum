@@ -1,18 +1,18 @@
-Tue Dec 15 06:25:21 PM UTC 2026
- 18:25:21 up 17 days, 20:32,  0 users,  load average: 0.10, 0.16, 0.11
+Tue Dec 15 06:29:14 PM UTC 2026
+ 18:29:14 up 17 days, 20:35,  0 users,  load average: 0.05, 0.12, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         367         127           4         458         559
+Mem:             927         320         156           4         476         607
 Swap:           2047          58        1989
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Tue 2026-12-15 18:05:02 UTC
+ActiveEnterTimestamp=Tue 2026-12-15 18:25:23 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-15T18:25:21+00:00
+heartbeat: 2026-12-15T18:29:09+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 49b9b92 Not: test sonucu boru hattında gizlenmesin
+kod: 9d9251d Bot kendi denediği yeni giriş türünü eşiği geçince kendisi canlıya alır (karne tutmayanı kapatır)
 oto guncelleme: active
-2026-12-15 17:23:58 guncellendi 8782a83 Panel: baştan sona modern, sade görünüm (kartlar, büyük varlık, sade alt menü, LONG/SHORT etiketleri, ö | yeniden baslatildi | degisen: deploy/mt5.py
 2026-12-15 17:44:16 guncellendi 84a0c15 Grafik: TradingView gibi sağda boş yer, ileri / geri serbest kaydırma, son muma dön düğmesi, kapanışa ka | yeniden baslatildi | degisen: deploy/mt5.py
 2026-12-15 18:05:02 guncellendi 49b9b92 Not: test sonucu boru hattında gizlenmesin | yeniden baslatildi | degisen: ayarlar.env bot.py sistem.py tests/test_bot.py tests/test_roket_bot.py
+2026-12-15 18:25:23 guncellendi 9d9251d Bot kendi denediği yeni giriş türünü eşiği geçince kendisi canlıya alır (karne tutmayanı kapatır) | yeniden baslatildi | degisen: ayarlar.env bot.py sistem.py tests/test_bot.py usta.py
