@@ -1,18 +1,18 @@
-Tue Dec 15 06:32:01 AM UTC 2026
- 06:32:01 up 17 days,  8:38,  0 users,  load average: 0.10, 0.10, 0.09
+Tue Dec 15 06:36:07 AM UTC 2026
+ 06:36:07 up 17 days,  8:42,  0 users,  load average: 0.13, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         357         147           4         448         569
+Mem:             927         323         164           4         464         603
 Swap:           2047          58        1989
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Tue 2026-12-15 05:19:16 UTC
+ActiveEnterTimestamp=Tue 2026-12-15 06:32:04 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-15T06:31:59+00:00
+heartbeat: 2026-12-15T06:36:02+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 2e0cbd0 Gunluk hedef dolunca acik U isleminde kar takibi hemen baslar (%0,3 esik, %25 geri verme) (kullanici: Ekle)
+kod: c7fb1f2 Olcum: limit emirle giris kopyasi (5 dk, en iyi fiyat ve %0,2 daha iyi; dolar miydi, sonuc farki) (kullanici: Ekle)
 oto guncelleme: active
-2026-12-14 20:55:05 guncellendi c340065 USTA: gunluk hedef %5'e ulasinca o gun yeni islem yok, gunluk zarar siniri %5 (kullanici: hedef gunde %5, kasayi | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_bot.py tests/test_roket_bot.py
 2026-12-14 21:05:16 guncellendi 72cc1cf Olcum: 1 aylik analiz icin gun ozeti, karnede gun % ve BTC yonu, daha uzun saklama, gunluk hedef golge kategoris | yeniden baslatildi | degisen: bot.py deploy/durum.py tests/test_bot.py usta.py
 2026-12-15 05:19:16 guncellendi 2e0cbd0 Gunluk hedef dolunca acik U isleminde kar takibi hemen baslar (%0,3 esik, %25 geri verme) (kullanici: Ekle) | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_bot.py
+2026-12-15 06:32:04 guncellendi c7fb1f2 Olcum: limit emirle giris kopyasi (5 dk, en iyi fiyat ve %0,2 daha iyi; dolar miydi, sonuc farki) (kullanici: Ek | yeniden baslatildi | degisen: bot.py deploy/durum.py tests/test_bot.py usta.py
