@@ -1,9 +1,9 @@
-# Bot durumu — 2026-12-15 03:06 UTC
+# Bot durumu — 2026-12-15 03:07 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 38,354.47 USDT · kullanılabilir 30,677.96 USDT
-Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 38,354.47 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
-Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 38,312.07 USDT · sıfırlamadan (14.12 20:33 UTC, 37,138.76 USDT) beri +1,173.31 USDT
+Bakiye (özsermaye): 38,188.74 USDT · kullanılabilir 30,677.96 USDT
+Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 38,188.74 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
+Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 38,190.65 USDT · sıfırlamadan (14.12 20:33 UTC, 37,138.76 USDT) beri +1,051.89 USDT
 Botun işlemleri (net): LINK 12-15T02:10 -232
 Çalışan sistem: U (long+short) · en çok 3 işlem · her işlemde teminat bakiyenin %33 kadarı (kaldıraç en çok 10) · tek işlemin acil fren kaybı en çok hesabın %12 kadarı
 USTA: 30 coin (demo makası dar) · günlük + 4s yön aynı, fiyat destek / direnç / Fibonacci seviyesine gelip 1 dk mum hacimle dönünce girer · her işlemde teminat bakiyenin %33 kadarı · açık işlemlerin acil fren kaybı toplam en çok %42 · kâr zirveden geri verince çıkar · en çok 3 işlem
@@ -35,7 +35,7 @@ Gün özeti (bakiye, UTC gün): 12-14 %-6.5 (tepe %+6.6, dip %-6.5, zarar)
 USTA eşik ölçümü (gerçek işlemlerin sanal kopyası; takip şu eşikte başlasaydı): 0.2R: 23 işlem -3.15R · 0.35R: 23 işlem -1.04R · 0.7R: 21 işlem +4.97R · 1R: 1 işlem +0.62R · süren 3
 USTA gerçekçi net (orta fiyattan, komisyon + %0,02 makas): 1 işlem +77 USDT · aynı işlemlerin bot hesabı -63 USDT
 USTA düz gün ölçümü: gerçek işlemler düz (BTC ADX<20) 1 -0.05R / trendli 0 +0.00R · gölge düz (BTC ADX<20) 49 +3.72R / trendli 0 +0.00R
-Bot işlemi (U): BTW-USDT LONG giriş 3.8629 · acil fren 3.5809 · yapı 3.62791 · şimdi kapatsa +1,409 USDT · zirve +1,414
+Bot işlemi (U): BTW-USDT LONG giriş 3.8629 · acil fren 3.5809 · yapı 3.62791 · şimdi kapatsa +1,250 USDT · zirve +1,414
 Günlük koruma: bugünkü sonuç %-0.17 · sınır -%18
 USTA koruma: kendi sonucu -63 USDT (tepe +0; tepeden hesabın %40'i kadar düşerse durur)
 Son tarama kararı (15.12 03:05 UTC): BEKLE · SOL seviyede döndü ama girilmedi: uzak giriş: fiyat seviyeden 1.29 ATR ötede (sınır 0.5)
@@ -58,9 +58,9 @@ Son tarama: 2026-12-15T03:00:21+00:00
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| BTW-USDT | LONG | 12848 | 3.8629 | 3.9725 | +1,407.04 | U |
+| BTW-USDT | LONG | 12848 | 3.8629 | 3.9664 | +1,328.16 | U |
 
-Toplam anlık K/Z: +1,407.04 USDT
+Toplam anlık K/Z: +1,328.16 USDT
 
 ## Açık emirler (özet)
 
