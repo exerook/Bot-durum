@@ -224,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797298743931,
+  "t": 1797299163632,
   "karar": "BEKLE",
-  "sebep": "UNI seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.77 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+  "sebep": "UNI seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.84 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
   "sembol": "BTW-USDT"
  },
  "r_red": {},
@@ -236,7 +236,7 @@
   "kasa": 37138.76
  },
  "oz": {
-  "t": 1797298181842,
+  "t": 1797299082722,
   "satirlar": [
    [
     "poz",
@@ -265,7 +265,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 29 dk \u00f6nce",
+    "evet: 44 dk \u00f6nce",
     "ok"
    ],
    [
@@ -418,7 +418,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 1.12 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 3.1356,
     "oi": -0.004617590225723278,
-    "bak_dk": 29954983
+    "bak_dk": 29954994
    },
    {
     "s": -1,
@@ -564,10 +564,10 @@
     "son_ms": 1797303621028,
     "uc": 3.844,
     "kur_ms": 1797285665681,
-    "neden": "uzak giri\u015f: fiyat seviyeden 0.77 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 0.84 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.412,
     "oi": -0.0048026086029315795,
-    "bak_dk": 29954983
+    "bak_dk": 29954994
    },
    {
     "s": -1,
@@ -652,7 +652,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.73 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.2487,
     "oi": -0.05579326304886334,
-    "bak_dk": 29954983
+    "bak_dk": 29954994
    }
   ],
   "INIT-USDT": [
@@ -704,12 +704,12 @@
    "tur": "kirilim",
    "n": "BTC 1 saat",
    "t": 1797292823581,
-   "tepe": 0.604,
+   "tepe": 0.662,
    "dip": -0.033,
    "kov": 0.66,
    "hs": false,
    "badx": 13.7,
-   "son": 0.5457
+   "son": 0.546
   }
  ],
  "u_golge_gor": {
@@ -1580,7 +1580,7 @@
   ]
  ],
  "u_btc_adx": 16.1,
- "u_y15": 1996998,
+ "u_y15": 1996999,
  "u_yon": {
   "SOL-USDT": [
    -1,
@@ -2244,7 +2244,7 @@
   "tepe": 0.0,
   "dip": 0.0,
   "dur": null,
-  "son_ms": 1797299042678,
+  "son_ms": 1797299652532,
   "pct": 0.0
  },
  "u_son_ac": {
