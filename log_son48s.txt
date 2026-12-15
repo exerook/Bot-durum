@@ -1,12 +1,3 @@
-Dec 13 06:00:57 ubuntu-1gb-fsn1-1 python[611371]: 2026-12-13 06:00:57 [U] tarama: 28 coine bakildi, 11 kurulum (7 coin); 4s trendi zayif (ADX < 20.0): 16
-Dec 13 06:01:18 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 13 06:01:18 ubuntu-1gb-fsn1-1 python[611371]: 2026-12-13 06:01:18 Bot durduruldu (guvenli kapanis)
-Dec 13 06:01:19 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 13 06:01:19 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 13 06:01:19 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 21.564s CPU time over 1h 37min 1.368s wall clock time, 77.6M memory peak, 5.2M memory swap peak.
-Dec 13 06:01:19 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 13 06:01:21 ubuntu-1gb-fsn1-1 python[613562]: 2026-12-13 06:01:21 Bot basladi | DEMO (VST) | bakiye 39840.28 USDT | risk/islem: U %1.5 | piramit acik (B, en fazla 4 birim) | ayni anda en cok acik islem: U 4
-Dec 13 06:05:57 ubuntu-1gb-fsn1-1 python[613562]: 2026-12-13 06:05:57 ntfy bildirimi gitti: Bot kendini kontrol etti: dikkat
 Dec 13 07:00:34 ubuntu-1gb-fsn1-1 python[613562]: 2026-12-13 07:00:34 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, BTW, RIVER, XRP, AVAX, AAVE, STRK, SUI, ENA, LINK, ETC, TAO, SEI, BNB, AT, DOT, DOGE, RUNE, TRB, STX, OPENEDEN, TRX, MEW, NOT, PEOPLE, FIL, TURBO | makasi genis / demoda yok: HYPE, NEAR, 1000PEPE, UNI, DYM, EVAA, ARB, AUCTION, OP, CFX, INJ, ADA, FLOKI, LTC, JTO, ATH, POWER, DYDX, APT, ICP
 Dec 13 07:01:02 ubuntu-1gb-fsn1-1 python[613562]: 2026-12-13 07:01:02 [U] tarama: 28 coine bakildi, 12 kurulum (7 coin); 4s trendi zayif (ADX < 20.0): 18
 Dec 13 07:30:45 ubuntu-1gb-fsn1-1 python[613562]: 2026-12-13 07:30:45 [U] FIL-USDT SHORT: fiyat 0.4005 seviyeye (0.403682) geldi, 1 dk mum bekleniyor
@@ -662,3 +653,6 @@ Dec 15 05:50:01 ubuntu-1gb-fsn1-1 python[668558]: 2026-12-15 05:50:01 [U] SOL-US
 Dec 15 05:55:54 ubuntu-1gb-fsn1-1 python[668558]: 2026-12-15 05:55:54 [U] OPENEDEN-USDT LONG: fiyat 0.14304 seviyeye (0.136497) geldi, 1 dk mum bekleniyor
 Dec 15 05:57:12 ubuntu-1gb-fsn1-1 python[668558]: 2026-12-15 05:57:12 [U] OPENEDEN-USDT LONG: tetik geldi ama girilmedi: bugünkü hedefe ulaşıldı, kâr korunuyor (%5.3)
 Dec 15 05:59:03 ubuntu-1gb-fsn1-1 python[668558]: 2026-12-15 05:59:03 [U] ETC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.20 ATR ötede (sınır 0.5)
+Dec 15 06:00:30 ubuntu-1gb-fsn1-1 python[668558]: 2026-12-15 06:00:30 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, HYPE, STX, LINK, XRP, PEOPLE, OPENEDEN, TRX, 1INCH, PENDLE, BNB, STRK, AAVE, KAS, NOT, JASMY, SEI, LTC, TAO, AVAX, UNI, TURBO, ENS, BOME, BTW, SUI, JTO | makasi genis / demoda yok: NEAR, 1000PEPE, ADA, JUP, DYDX, ATOM, ORDI, INJ, CFX, ICP, APT, TIA, RENDER, OP, DOT, WLD, ETHFI
+Dec 15 06:01:04 ubuntu-1gb-fsn1-1 python[668558]: 2026-12-15 06:01:04 [U] tarama: 30 coine bakildi, 24 kurulum (12 coin); 4s trendi zayif (ADX < 20.0): 14
+Dec 15 06:04:05 ubuntu-1gb-fsn1-1 python[668558]: 2026-12-15 06:04:05 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.54 ATR ötede (sınır 0.5)
