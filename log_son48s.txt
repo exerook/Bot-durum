@@ -1,11 +1,3 @@
-Dec 14 12:30:49 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:30:49 ntfy bildirimi gitti: Bot işlem açtı: BTW LONG
-Dec 14 12:30:49 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:30:49 ACILDI [U] BTW-USDT LONG | giris 4.1269 stop 3.9296 hedef yok, stop iz surer | 10204 adet, 10x, risk 2013.25 USDT (%5.00)
-Dec 14 12:30:54 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:30:54 ntfy bildirimi gitti: Bot işlem açtı: INIT LONG
-Dec 14 12:30:54 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:30:54 ACILDI [U] INIT-USDT LONG | giris 0.15696 stop 0.13549 hedef yok, stop iz surer | 93139.7 adet, 4x, risk 1999.71 USDT (%4.98)
-Dec 14 12:31:10 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:31:10 ntfy bildirimi gitti: Bot işlem açtı: NEAR SHORT
-Dec 14 12:31:10 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:31:10 ACILDI [U] NEAR-USDT SHORT | giris 2.493 stop 2.596 hedef yok, stop iz surer | 19856 adet, 10x, risk 2045.17 USDT (%5.12)
-Dec 14 12:31:18 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:31:18 NEAR-USDT: acil fren yaklaştırıldı, stop -> 2.593
-Dec 14 12:35:30 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:35:30 [U] BTW-USDT LONG kapatildi: kâr zirveden geri veriyordu: zirve 744, şimdi 457 USDT (%35 geri verince çıkar)
 Dec 14 12:35:31 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:35:31 ntfy bildirimi gitti: Bot kapattı: BTW LONG +457 USDT
 Dec 14 12:35:38 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:35:38 KAPANDI [U] BTW-USDT LONG | yaklasik +0.25R (+498.98 USDT) | bugun %+2.12
 Dec 14 12:38:29 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 12:38:29 [U] INIT-USDT LONG kapatildi: hareket yavaşladı: zirve 650, şimdi 514 USDT (%20 geri verince çıkar)
@@ -798,3 +790,11 @@ Dec 15 19:09:12 ubuntu-1gb-fsn1-1 python[688381]: 2026-12-15 19:09:12 [U] SOL-US
 Dec 15 19:16:07 ubuntu-1gb-fsn1-1 python[688381]: 2026-12-15 19:16:07 [U] LINK-USDT SHORT: tetik geldi ama girilmedi: aynı yön 15 dk: son 9 dakikada SHORT açıldı (coinler birlikte döner)
 Dec 15 19:16:35 ubuntu-1gb-fsn1-1 python[688381]: 2026-12-15 19:16:35 [U] günlük zarar sınırı: bugün %-10.4 (sınır -%10) -> bugun yeni islem yok, acik islemlere dokunulmaz
 Dec 15 19:16:36 ubuntu-1gb-fsn1-1 python[688381]: 2026-12-15 19:16:36 ntfy bildirimi gitti: Bot bugün yeni işlem açmayacak
+Dec 15 19:17:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 15 19:17:15 ubuntu-1gb-fsn1-1 python[688381]: 2026-12-15 19:17:15 Bot durduruldu (guvenli kapanis)
+Dec 15 19:17:15 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 15 19:17:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 15 19:17:15 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 18.994s CPU time over 51min 52.351s wall clock time, 88.5M memory peak.
+Dec 15 19:17:15 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 15 19:17:18 ubuntu-1gb-fsn1-1 python[689288]: 2026-12-15 19:17:18 Bot basladi | DEMO (VST) | bakiye 32603.42 USDT | risk/islem: U her islem bakiyenin %33'i teminat, tek islem acil freni en cok %12 | ayni anda en cok acik islem: U 3
+Dec 15 19:20:17 ubuntu-1gb-fsn1-1 python[689288]: 2026-12-15 19:20:17 [U] 1INCH-USDT SHORT: fiyat 0.04674 seviyeye (0.04698) geldi, 1 dk mum bekleniyor
