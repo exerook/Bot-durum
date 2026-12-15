@@ -1,5 +1,3 @@
-Dec 14 11:47:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 14 11:47:15 ubuntu-1gb-fsn1-1 python[646235]: 2026-12-14 11:47:15 Bot durduruldu (guvenli kapanis)
 Dec 14 11:47:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
 Dec 14 11:47:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
 Dec 14 11:47:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 3.789s CPU time over 20min 59.554s wall clock time, 87M memory peak.
@@ -798,3 +796,5 @@ Dec 15 18:42:07 ubuntu-1gb-fsn1-1 python[688381]: 2026-12-15 18:42:07 [U] SOL-US
 Dec 15 18:42:10 ubuntu-1gb-fsn1-1 python[688381]: 2026-12-15 18:42:10 LDO-USDT: acil fren hesabin %12'ini gecmesin diye islem kucultuldu (108257 USDT)
 Dec 15 18:42:12 ubuntu-1gb-fsn1-1 python[688381]: 2026-12-15 18:42:12 ntfy bildirimi gitti: Bot işlem açtı: LDO SHORT
 Dec 15 18:42:12 ubuntu-1gb-fsn1-1 python[688381]: 2026-12-15 18:42:12 ACILDI [U] LDO-USDT SHORT | giris 0.1831 stop 0.1904 hedef yok, stop iz surer | 589632 adet, 10x, risk 4304.31 USDT (%11.93)
+Dec 15 18:54:15 ubuntu-1gb-fsn1-1 python[688381]: 2026-12-15 18:54:15 [U] PENDLE-USDT SHORT: tetik geldi ama girilmedi: aynı yön 15 dk: son 12 dakikada SHORT açıldı (coinler birlikte döner)
+Dec 15 18:56:04 ubuntu-1gb-fsn1-1 python[688381]: 2026-12-15 18:56:04 [U] ETH-USDT SHORT: tetik geldi ama girilmedi: aynı yön 15 dk: son 14 dakikada SHORT açıldı (coinler birlikte döner)
