@@ -224,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797342244793,
+  "t": 1797342781291,
   "karar": "BEKLE",
-  "sebep": "PEOPLE seviyede d\u00f6nd\u00fc ama girilmedi: b\u00fcy\u00fck ABD verisi saati (Core PPI m/m)",
+  "sebep": "AAVE seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.56 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
   "sembol": "PEOPLE-USDT"
  },
  "r_red": {},
@@ -236,7 +236,7 @@
   "kasa": 37138.76
  },
  "oz": {
-  "t": 1797341542207,
+  "t": 1797342446010,
   "satirlar": [
    [
     "poz",
@@ -265,7 +265,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 32 dk \u00f6nce",
+    "evet: 47 dk \u00f6nce",
     "ok"
    ],
    [
@@ -477,10 +477,10 @@
     "son_ms": 1797346822096,
     "uc": 56.65,
     "kur_ms": 1797282857941,
-    "neden": "uzak giri\u015f: fiyat seviyeden 0.51 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "BTC son 4 saatte ters y\u00f6nde (%+2.49)",
     "ls": 3.1789,
     "oi": -0.01710049277685588,
-    "bak_dk": 29955704
+    "bak_dk": 29955714
    },
    {
     "s": -1,
@@ -545,10 +545,10 @@
     "son_ms": 1797346822096,
     "uc": 0.003937,
     "kur_ms": 1797338007217,
-    "neden": "b\u00fcy\u00fck ABD verisi saati (Core PPI m/m)",
+    "neden": "BTC son 4 saatte ters y\u00f6nde (%+2.50)",
     "ls": 1.4938,
     "oi": -0.005497315520539114,
-    "bak_dk": 29955704
+    "bak_dk": 29955714
    },
    {
     "s": -1,
@@ -775,10 +775,10 @@
     "son_ms": 1797346822096,
     "uc": 89.13,
     "kur_ms": 1797338007217,
-    "neden": "uzak giri\u015f: fiyat seviyeden 0.65 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 0.56 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.1959,
     "oi": -0.007283884834853205,
-    "bak_dk": 29955704
+    "bak_dk": 29955714
    },
    {
     "s": -1,
@@ -1032,7 +1032,7 @@
     "son_ms": 1797346822096,
     "kur_ms": 1797339622096,
     "uc": 0.3861,
-    "bak_dk": 29955704
+    "bak_dk": 29955714
    },
    {
     "s": -1,
@@ -1167,7 +1167,7 @@
    "hs": false,
    "badx": 23.5,
    "gg": 2.66,
-   "son": 0.3838
+   "son": 0.3839
   },
   {
    "a": "STX-USDT|OD|124815",
@@ -1185,7 +1185,7 @@
    "hs": false,
    "badx": 23.5,
    "gg": 2.03,
-   "son": 0.187
+   "son": 0.1869
   },
   {
    "a": "BOME-USDT|OD|124815",
@@ -1197,13 +1197,13 @@
    "tur": "od",
    "n": "yeni: yatay ortalamaya d\u00f6n\u00fc\u015f",
    "t": 1797340532876,
-   "tepe": 0.229,
+   "tepe": 0.483,
    "dip": -0.102,
    "kov": 0.31,
    "hs": false,
    "badx": 23.5,
    "gg": 0.81,
-   "son": 0.000398
+   "son": 0.0003967
   }
  ],
  "u_golge_gor": {
@@ -1306,7 +1306,8 @@
   "PENDLE-USDT|VW|124815": 1797340532876,
   "STX-USDT|OD|124815": 1797340532876,
   "BOME-USDT|OD|124815": 1797340532876,
-  "ICNT-USDT|VW|124815": 1797341436708
+  "ICNT-USDT|VW|124815": 1797341436708,
+  "FIGHTID-USDT|VW|124815": 1797342335258
  },
  "u_golge_bitti": [
   [
@@ -3102,10 +3103,28 @@
    1797341729535,
    0.8923803635211411,
    4.58
+  ],
+  [
+   1797342335258,
+   "FIGHTID-USDT",
+   "LONG",
+   "vw",
+   "yeni: g\u00fcnl\u00fck VWAP geri \u00e7ekilme",
+   -2.87,
+   0.0,
+   -1.917,
+   0.02,
+   false,
+   23.5,
+   0.041403,
+   0.040988,
+   1797342558504,
+   0.04118647507056495,
+   null
   ]
  ],
  "u_btc_adx": 23.5,
- "u_y15": 1997046,
+ "u_y15": 1997047,
  "u_yon": {
   "SOL-USDT": [
    -1,
@@ -3940,7 +3959,7 @@
   "tepe": -2.07,
   "dip": -2.07,
   "dur": null,
-  "son_ms": 1797342228277,
+  "son_ms": 1797342865992,
   "pct": -2.07,
   "hedef_ms": null,
   "acildi": "2026-12-15-2",
