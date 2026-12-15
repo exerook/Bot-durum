@@ -638,3 +638,14 @@ Dec 15 05:10:12 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 05:10:12 [U] ETC-US
 Dec 15 05:11:13 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 05:11:13 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.60 ATR ötede (sınır 0.5)
 Dec 15 05:11:13 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 05:11:13 [U] ETC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.60 ATR ötede (sınır 0.5)
 Dec 15 05:15:04 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 05:15:04 [U] ETC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.62 ATR ötede (sınır 0.5)
+Dec 15 05:19:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 15 05:19:16 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 05:19:16 Bot durduruldu (guvenli kapanis)
+Dec 15 05:19:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 15 05:19:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 15 05:19:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 1min 39.543s CPU time over 8h 14min 422ms wall clock time, 78.7M memory peak, 8K memory swap peak.
+Dec 15 05:19:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 15 05:19:18 ubuntu-1gb-fsn1-1 python[668558]: 2026-12-15 05:19:18 Bot basladi | DEMO (VST) | bakiye 38444.41 USDT | risk/islem: U her islem bakiyenin %33'i teminat, tek islem acil freni en cok %12 | ayni anda en cok acik islem: U 3
+Dec 15 05:19:20 ubuntu-1gb-fsn1-1 python[668558]: 2026-12-15 05:19:20 [U] BTW-USDT LONG kapatildi: günlük hedef doldu, kâr korunuyor · hareket yavaşladı: zirve 2,115, şimdi 1,509 USDT (%20 geri verince çıkar)
+Dec 15 05:19:20 ubuntu-1gb-fsn1-1 python[668558]: 2026-12-15 05:19:20 ntfy bildirimi gitti: Bot kapattı: BTW LONG +1,509 USDT
+Dec 15 05:19:27 ubuntu-1gb-fsn1-1 python[668558]: 2026-12-15 05:19:27 KAPANDI [U] BTW-USDT LONG | net +0.40R (+1432.29 USDT, komisyon dahil, tahmin) | bugun %+3.71
+Dec 15 05:22:07 ubuntu-1gb-fsn1-1 python[668558]: 2026-12-15 05:22:07 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.79 ATR ötede (sınır 0.5)

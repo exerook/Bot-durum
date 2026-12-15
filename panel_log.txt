@@ -39,3 +39,10 @@ Dec 15 02:07:14 ubuntu-1gb-fsn1-1 python[660365]: analiz: 334 coin, 0 hata, 0 ha
 Dec 15 03:06:48 ubuntu-1gb-fsn1-1 python[660365]: analiz: 334 coin, 0 hata, 0 haber
 Dec 15 04:08:34 ubuntu-1gb-fsn1-1 python[660365]: analiz: 335 coin, 0 hata, 0 haber
 Dec 15 05:06:47 ubuntu-1gb-fsn1-1 python[660365]: analiz: 334 coin, 0 hata, 0 haber
+Dec 15 05:19:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
+Dec 15 05:19:16 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
+Dec 15 05:19:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 15 05:19:16 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 6min 36.932s CPU time over 8h 14min 429ms wall clock time, 113.9M memory peak.
+Dec 15 05:19:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 15 05:19:18 ubuntu-1gb-fsn1-1 python[668562]: positionHistory LINK-USDT: {"positionHistory": []}
+Dec 15 05:19:22 ubuntu-1gb-fsn1-1 python[668562]: gecmis teshis: borsa yolu: 23 satir

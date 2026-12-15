@@ -1,58 +1,5 @@
 {
- "trades": {
-  "cb1U97302107BTW": {
-   "symbol": "BTW-USDT",
-   "side": "LONG",
-   "strat": "U",
-   "entry": 3.8629,
-   "stop": 3.5809,
-   "stop0": 3.5809,
-   "target": null,
-   "dist": 0.2819999999999996,
-   "qty": 12848.0,
-   "risk_usdt": 3623.1359999999945,
-   "risk_pct": 9.817006806997343,
-   "opened_ms": 1797302107804,
-   "be": false,
-   "best": 4.0346,
-   "trail_bar": 499250,
-   "stop_id": "2132665747406151680",
-   "tp_id": "",
-   "reasons": [
-    "U: destek / diren\u00e7 3.73203",
-    "guc 3"
-   ],
-   "unit_qty": 12848.0,
-   "units": [
-    [
-     3.8629,
-     12848.0
-    ]
-   ],
-   "u_yapi": 3.627905482416143,
-   "u_karsi": 4.7542,
-   "u_a4": 0.41651140366876027,
-   "u_tur": "seviye",
-   "u_R": 3068.840101117389,
-   "u_tepe": 2115.46,
-   "u_lev": 8,
-   "u_adx": 20.0,
-   "u_kov": 0.31,
-   "u_badx": 16.1,
-   "u_fren_ok": true,
-   "u_gun_pct": -0.62,
-   "u_btc_yon": null,
-   "u_orta0": 3.85765,
-   "u_ayni": 0,
-   "sure_bas": 1797300000000,
-   "u_net": 1504.2,
-   "u_dip": -484.96,
-   "u_e5": 5991008,
-   "u_b5": 5991039,
-   "u_ek45": -0.1,
-   "u_ek6": null
-  }
- },
+ "trades": {},
  "last_bar": {
   "A": 498765,
   "B": 124787,
@@ -65,7 +12,7 @@
  },
  "day": "2026-12-15",
  "trades_today": 2,
- "pct_today": -0.169,
+ "pct_today": 3.712,
  "last_scan": "2026-12-15T05:00:20+00:00",
  "r3": {
   "w": 0.4,
@@ -173,7 +120,7 @@
    "ZRO-USDT": 1.0635
   }
  },
- "streak": 1,
+ "streak": 0,
  "pause_until": 0,
  "t_son": {
   "BNB-USDT": 1795802053726,
@@ -277,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797311701410,
+  "t": 1797312126697,
   "karar": "BEKLE",
-  "sebep": "ETC seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.62 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+  "sebep": "UNI seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.79 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
   "sembol": "ETC-USDT"
  },
  "r_red": {},
@@ -489,7 +436,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 1.15 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 3.075,
     "oi": 0.00872616300770912,
-    "bak_dk": 29955199
+    "bak_dk": 29955203
    },
    {
     "s": -1,
@@ -635,10 +582,10 @@
     "son_ms": 1797318020369,
     "uc": 3.844,
     "kur_ms": 1797285665681,
-    "neden": "uzak giri\u015f: fiyat seviyeden 0.60 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 0.79 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.3602,
     "oi": -0.003969290628337285,
-    "bak_dk": 29955199
+    "bak_dk": 29955203
    },
    {
     "s": -1,
@@ -706,7 +653,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.62 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.2104,
     "oi": 0.00787933890592174,
-    "bak_dk": 29955199
+    "bak_dk": 29955203
    }
   ],
   "DOGE-USDT": [
@@ -794,14 +741,34 @@
    0,
    0.0,
    null
+  ],
+  [
+   1797311966034,
+   "seviye",
+   0.47,
+   1432.29,
+   "BTW-USDT",
+   20.0,
+   6.08,
+   2115.46,
+   -484.96,
+   0.31,
+   16.1,
+   null,
+   -0.1,
+   1558.09,
+   49563.09,
+   0,
+   -0.62,
+   null
   ]
  ],
  "u_kapali": [],
- "u_kum": -62.58,
- "u_kum_tepe": 0.0,
+ "u_kum": 1369.71,
+ "u_kum_tepe": 1369.71,
  "u_gt": [
   "2026-12-15",
-  0.0
+  3.712
  ],
  "u_golge": [
   {
@@ -819,7 +786,7 @@
    "kov": 0.11,
    "hs": false,
    "badx": 18.4,
-   "son": 0.040935
+   "son": 0.041074
   },
   {
    "a": "INIT-USDT|E15|124813",
@@ -831,12 +798,12 @@
    "tur": "e15",
    "n": "yeni: 15dk EMA devam",
    "t": 1797309038776,
-   "tepe": 0.069,
+   "tepe": 0.111,
    "dip": -0.937,
    "kov": 0.03,
    "hs": false,
    "badx": 18.4,
-   "son": 0.16339
+   "son": 0.16375
   },
   {
    "a": "SOL-USDT|E15|124813",
@@ -848,29 +815,12 @@
    "tur": "e15",
    "n": "yeni: 15dk EMA devam",
    "t": 1797311738525,
-   "tepe": 0.409,
+   "tepe": 0.547,
    "dip": 0.0,
    "kov": 0.09,
    "hs": false,
    "badx": 18.4,
-   "son": 55.221
-  },
-  {
-   "a": "SEI-USDT|E15|124813",
-   "c": "SEI-USDT",
-   "s": -1,
-   "e": 0.02864,
-   "y": 0.028846301973117223,
-   "k": 0.02665869174124984,
-   "tur": "e15",
-   "n": "yeni: 15dk EMA devam",
-   "t": 1797311738525,
-   "tepe": 0.0,
-   "dip": -0.436,
-   "kov": 0.13,
-   "hs": false,
-   "badx": 18.4,
-   "son": 0.02871
+   "son": 55.212
   }
  ],
  "u_golge_gor": {
@@ -1885,6 +1835,23 @@
    0.2022,
    1797310613407,
    0.20215413894778844
+  ],
+  [
+   1797311738525,
+   "SEI-USDT",
+   "SHORT",
+   "e15",
+   "yeni: 15dk EMA devam",
+   -0.04,
+   0.436,
+   -0.485,
+   0.13,
+   false,
+   18.4,
+   0.02864,
+   0.02859,
+   1797312159652,
+   0.028846301973117223
   ]
  ],
  "u_btc_adx": 18.4,
@@ -2623,8 +2590,8 @@
   "tepe": 5.35,
   "dip": -1.88,
   "dur": "hedef",
-  "son_ms": 1797311940843,
-  "pct": 3.55
+  "son_ms": 1797312170561,
+  "pct": 3.23
  },
  "u_son_ac": {
   "SHORT": 1797300603239,
