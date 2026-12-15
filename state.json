@@ -224,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797374285869,
+  "t": 1797375003296,
   "karar": "BEKLE",
-  "sebep": "LINK seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.67 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+  "sebep": "SOL seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.90 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
   "sembol": "ETH-USDT"
  },
  "r_red": {},
@@ -236,7 +236,7 @@
   "kasa": 28696.55
  },
  "oz": {
-  "t": 1797374051609,
+  "t": 1797374953346,
   "satirlar": [
    [
     "poz",
@@ -265,7 +265,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 33 dk \u00f6nce",
+    "evet: 48 dk \u00f6nce",
     "ok"
    ],
    [
@@ -438,7 +438,7 @@
     "oi": -0.0016392777341202036,
     "kur_ms": 1797372090675,
     "uc": 1406.42,
-    "bak_dk": 29956244,
+    "bak_dk": 29956254,
     "neden": "\u00f6l\u00fc saat (00:00-03:00)"
    },
    {
@@ -472,10 +472,10 @@
     "son_ms": 1797379221871,
     "uc": 56.65,
     "kur_ms": 1797282857941,
-    "neden": "uzak giri\u015f: fiyat seviyeden 0.89 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 0.90 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 3.1271,
     "oi": 0.02081816423214522,
-    "bak_dk": 29956244
+    "bak_dk": 29956254
    },
    {
     "s": -1,
@@ -641,7 +641,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.67 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 1.3697,
     "oi": -0.004280153811631604,
-    "bak_dk": 29956244
+    "bak_dk": 29956254
    },
    {
     "s": -1,
@@ -706,10 +706,10 @@
     "son_ms": 1797379221871,
     "uc": 0.04697,
     "kur_ms": 1797362414608,
-    "neden": "uzak giri\u015f: fiyat seviyeden 0.67 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 0.79 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 1.7473,
     "oi": 0.007377877010472211,
-    "bak_dk": 29956244
+    "bak_dk": 29956254
    },
    {
     "s": -1,
@@ -940,7 +940,7 @@
     "son_ms": 1797379221871,
     "uc": 0.3835,
     "kur_ms": 1797369871233,
-    "bak_dk": 29956244
+    "bak_dk": 29956254
    },
    {
     "s": -1,
@@ -973,7 +973,7 @@
     "son_ms": 1797379221871,
     "uc": 1.883,
     "kur_ms": 1797362529759,
-    "bak_dk": 29956244
+    "bak_dk": 29956254
    },
    {
     "s": -1,
@@ -1045,7 +1045,25 @@
    "hs": false,
    "badx": 23.5,
    "gg": 1.54,
-   "son": 0.002933
+   "son": 0.002934
+  },
+  {
+   "a": "BTC-USDT|E15|124817",
+   "c": "BTC-USDT",
+   "s": -1,
+   "e": 44926.6,
+   "y": 45450.62007562711,
+   "k": 41794.03756208944,
+   "tur": "e15",
+   "n": "yeni: 15dk EMA devam",
+   "t": 1797374734048,
+   "tepe": 0.094,
+   "dip": -0.274,
+   "kov": 0.33,
+   "hs": false,
+   "badx": 25.2,
+   "gg": -0.0,
+   "son": 45041.5
   }
  ],
  "u_golge_gor": {
@@ -1218,7 +1236,8 @@
   "MEW-USDT|OD|124817": 1797364899675,
   "SUI-USDT|E15|124817": 1797368482337,
   "PENDLE-USDT|E15|124817": 1797369334510,
-  "DOGE-USDT|E15|124817": 1797370230567
+  "DOGE-USDT|E15|124817": 1797370230567,
+  "BTC-USDT|E15|124817": 1797374734048
  },
  "u_golge_bitti": [
   [
@@ -4421,7 +4440,7 @@
   ]
  ],
  "u_btc_adx": 25.2,
- "u_y15": 1997082,
+ "u_y15": 1997083,
  "u_yon": {
   "SOL-USDT": [
    -1,
@@ -5307,7 +5326,7 @@
   "tepe": 0.0,
   "dip": 0.0,
   "dur": null,
-  "son_ms": 1797374622532,
+  "son_ms": 1797375291720,
   "pct": 0.0
  },
  "u_son_ac": {
@@ -6179,7 +6198,7 @@
   "TURBO-USDT": -0.86,
   "XAUT-USDT": 4.28
  },
- "u_terfi_t": 1797373836646,
+ "u_terfi_t": 1797374734048,
  "u_terfi": {},
  "u_tahmin_oz": {},
  "u_tahmin": [
