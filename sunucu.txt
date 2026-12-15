@@ -1,18 +1,18 @@
-Tue Dec 15 03:19:02 PM UTC 2026
- 15:19:02 up 17 days, 17:25,  0 users,  load average: 0.13, 0.11, 0.09
+Tue Dec 15 03:23:14 PM UTC 2026
+ 15:23:14 up 17 days, 17:29,  0 users,  load average: 0.22, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         372         122           4         457         554
+Mem:             927         316         162           4         474         610
 Swap:           2047          58        1989
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Tue 2026-12-15 13:22:56 UTC
+ActiveEnterTimestamp=Tue 2026-12-15 15:19:04 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-15T15:19:00+00:00
+heartbeat: 2026-12-15T15:23:11+00:00
 bgercek: ActiveState=inactive NRestarts=0 
 kod: 3c65d58 Uzak giris siniri 0,5 -> 0,35 ATR (kullanici: Evet; SEI ve PEOPLE destege yakin acilmisti)
 oto guncelleme: active
-2026-12-15 12:21:28 guncellendi e2d4550 Yeni yontemler yalniz golgede: gunluk VWAP geri cekilme, kapitulasyon ignesi, Asya araligi kirilimi; goreceli gu | yeniden baslatildi | degisen: bot.py deploy/durum.py tests/test_bot.py tests/test_usta.py usta.py
 2026-12-15 12:52:48 guncellendi a6704a3 Fikir: destegin ustunde short / coin cikarma (olculdu, kurulmadi) + yer olcum araci | yeniden baslatildi | degisen: araclar/yer_olc.py
 2026-12-15 13:22:56 guncellendi 97a798b Bugun ikinci kez islem acik (kullanici: acsin islem): taban yok, -%5 gunluk zarar siniri ayni | yeniden baslatildi | degisen: ayarlar.env bot.py tests/test_bot.py
+2026-12-15 15:19:04 guncellendi 3c65d58 Uzak giris siniri 0,5 -> 0,35 ATR (kullanici: Evet; SEI ve PEOPLE destege yakin acilmisti) | yeniden baslatildi | degisen: ayarlar.env
