@@ -1,11 +1,3 @@
-Dec 14 06:05:03 ubuntu-1gb-fsn1-1 python[640328]: 2026-12-14 06:05:03 [U] SOL-USDT SHORT kapatildi: yapı bozuldu: 5 dakikalık mum 58.117 seviyenin (58.008) ötesinde kapandı
-Dec 14 06:05:03 ubuntu-1gb-fsn1-1 python[640328]: 2026-12-14 06:05:03 ntfy bildirimi gitti: Bot kapattı: SOL SHORT -438 USDT
-Dec 14 06:05:11 ubuntu-1gb-fsn1-1 python[640328]: 2026-12-14 06:05:11 KAPANDI [U] SOL-USDT SHORT | yaklasik -0.35R (-409.30 USDT) | bugun %-2.08
-Dec 14 06:14:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 14 06:14:16 ubuntu-1gb-fsn1-1 python[640328]: 2026-12-14 06:14:16 Bot durduruldu (guvenli kapanis)
-Dec 14 06:14:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 14 06:14:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 14 06:14:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 2.672s CPU time over 10min 13.705s wall clock time, 74.3M memory peak.
 Dec 14 06:14:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 14 06:14:20 ubuntu-1gb-fsn1-1 python[640747]: 2026-12-14 06:14:20 KAPAT_ONCESI: kullanicinin istegiyle kapatildi: SUI-USDT SHORT, LINK-USDT SHORT
 Dec 14 06:14:20 ubuntu-1gb-fsn1-1 python[640747]: 2026-12-14 06:14:20 ntfy bildirimi gitti: Bot açık işlemleri kapattı (senin isteğinle)
@@ -798,3 +790,11 @@ Dec 15 17:03:56 ubuntu-1gb-fsn1-1 python[685746]: 2026-12-15 17:03:56 Bot baslad
 Dec 15 17:09:12 ubuntu-1gb-fsn1-1 python[685746]: 2026-12-15 17:09:12 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.17 ATR ötede (sınır 0.35)
 Dec 15 17:10:03 ubuntu-1gb-fsn1-1 python[685746]: 2026-12-15 17:10:03 [U] PENDLE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.54 ATR ötede (sınır 0.35)
 Dec 15 17:11:06 ubuntu-1gb-fsn1-1 python[685746]: 2026-12-15 17:11:06 [U] ENS-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.40 ATR ötede (sınır 0.35)
+Dec 15 17:14:12 ubuntu-1gb-fsn1-1 python[685746]: 2026-12-15 17:14:12 [U] PENDLE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.49 ATR ötede (sınır 0.35)
+Dec 15 17:16:03 ubuntu-1gb-fsn1-1 python[685746]: 2026-12-15 17:16:03 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.11 ATR ötede (sınır 0.35)
+Dec 15 17:17:04 ubuntu-1gb-fsn1-1 python[685746]: 2026-12-15 17:17:04 [U] PENDLE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.53 ATR ötede (sınır 0.35)
+Dec 15 17:18:07 ubuntu-1gb-fsn1-1 python[685746]: 2026-12-15 17:18:07 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.17 ATR ötede (sınır 0.35)
+Dec 15 17:18:07 ubuntu-1gb-fsn1-1 python[685746]: 2026-12-15 17:18:07 [U] PENDLE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.61 ATR ötede (sınır 0.35)
+Dec 15 17:20:13 ubuntu-1gb-fsn1-1 python[685746]: 2026-12-15 17:20:13 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.25 ATR ötede (sınır 0.35)
+Dec 15 17:21:04 ubuntu-1gb-fsn1-1 python[685746]: 2026-12-15 17:21:04 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.27 ATR ötede (sınır 0.35)
+Dec 15 17:21:04 ubuntu-1gb-fsn1-1 python[685746]: 2026-12-15 17:21:04 [U] PENDLE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.71 ATR ötede (sınır 0.35)
