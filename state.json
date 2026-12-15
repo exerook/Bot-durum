@@ -224,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797365702320,
+  "t": 1797366488917,
   "karar": "BEKLE",
-  "sebep": "1INCH seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.50 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+  "sebep": "SOL seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.71 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
   "sembol": "1INCH-USDT"
  },
  "r_red": {},
@@ -468,10 +468,10 @@
     "son_ms": 1797372023705,
     "uc": 56.65,
     "kur_ms": 1797282857941,
-    "neden": "uzak giri\u015f: fiyat seviyeden 0.62 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 0.71 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 3.1754,
     "oi": 0.020438723731954767,
-    "bak_dk": 29956103
+    "bak_dk": 29956110
    },
    {
     "s": -1,
@@ -731,7 +731,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.50 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 1.7533,
     "oi": 0.007377877010472211,
-    "bak_dk": 29956103
+    "bak_dk": 29956110
    },
    {
     "s": -1,
@@ -1021,7 +1021,7 @@
     "son_ms": 1797372023705,
     "uc": 1.883,
     "kur_ms": 1797362529759,
-    "bak_dk": 29956103
+    "bak_dk": 29956110
    },
    {
     "s": -1,
@@ -1077,25 +1077,7 @@
    "hs": false,
    "badx": 23.5,
    "gg": 1.54,
-   "son": 0.002949
-  },
-  {
-   "a": "FIGHTID-USDT|E15|124816",
-   "c": "FIGHTID-USDT",
-   "s": 1,
-   "e": 0.041466,
-   "y": 0.039113758956882266,
-   "k": 0.05015581899414176,
-   "tur": "e15",
-   "n": "yeni: 15dk EMA devam",
-   "t": 1797352234529,
-   "tepe": 0.312,
-   "dip": -0.068,
-   "kov": 0.03,
-   "hs": false,
-   "badx": 24.4,
-   "gg": null,
-   "son": 0.042124
+   "son": 0.002951
   }
  ],
  "u_golge_gor": {
@@ -4395,6 +4377,24 @@
    1797365811537,
    0.0002514268438933305,
    -1.73
+  ],
+  [
+   1797352234529,
+   "FIGHTID-USDT",
+   "LONG",
+   "e15",
+   "yeni: 15dk EMA devam",
+   0.23,
+   0.606,
+   -0.068,
+   0.03,
+   false,
+   24.4,
+   0.041466,
+   0.04216,
+   1797366309258,
+   0.039113758956882266,
+   null
   ]
  ],
  "u_btc_adx": 25.2,
@@ -5321,7 +5321,7 @@
   "tepe": -2.05,
   "dip": -22.73,
   "dur": "zarar",
-  "son_ms": 1797366193748,
+  "son_ms": 1797366594777,
   "pct": -22.73,
   "hedef_ms": null,
   "acildi": "2026-12-15-3",
