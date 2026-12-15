@@ -598,3 +598,10 @@ Dec 15 02:10:08 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:10:08 [U] UNI-US
 Dec 15 02:14:47 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:14:47 ntfy bildirimi gitti: Bot kendini kontrol etti: dikkat
 Dec 15 02:15:06 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:15:06 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.11 ATR ötede (sınır 0.5)
 Dec 15 02:15:07 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:15:07 [U] ETC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.01 ATR ötede (sınır 0.5)
+Dec 15 02:20:51 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:20:51 LINK-USDT: stop konamadi (BingX 109501: network issue, please retry later), pozisyon kapatildi
+Dec 15 02:20:51 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:20:51 ntfy bildirimi gitti: Bot işlemi kapattı: LINK SHORT
+Dec 15 02:20:57 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:20:57 LINK-USDT artik emir iptali hatasi: BingX 109400: order not exist
+Dec 15 02:20:58 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:20:58 KAPANDI [U] LINK-USDT SHORT | net -0.01R (-62.58 USDT, komisyon dahil, tahmin) | bugun %-0.17
+Dec 15 02:21:54 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:21:54 [U] BTW-USDT LONG: fiyat 3.8407 seviyeye (3.73203) geldi, 1 dk mum bekleniyor
+Dec 15 02:22:05 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:22:05 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.08 ATR ötede (sınır 0.5)
+Dec 15 02:23:01 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:23:01 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.16 ATR ötede (sınır 0.5)
