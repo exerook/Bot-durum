@@ -1,18 +1,18 @@
-Tue Dec 15 05:44:14 PM UTC 2026
- 17:44:14 up 17 days, 19:50,  0 users,  load average: 0.09, 0.10, 0.09
+Tue Dec 15 05:48:14 PM UTC 2026
+ 17:48:14 up 17 days, 19:54,  0 users,  load average: 0.13, 0.17, 0.12
                total        used        free      shared  buff/cache   available
-Mem:             927         333         130           4         488         593
+Mem:             927         326         137           4         488         600
 Swap:           2047          58        1989
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Tue 2026-12-15 17:23:58 UTC
+ActiveEnterTimestamp=Tue 2026-12-15 17:44:16 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-15T17:44:07+00:00
+heartbeat: 2026-12-15T17:48:10+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 8782a83 Panel: baştan sona modern, sade görünüm (kartlar, büyük varlık, sade alt menü, LONG/SHORT etiketleri, öz denetim ayrı kart)
+kod: 84a0c15 Grafik: TradingView gibi sağda boş yer, ileri / geri serbest kaydırma, son muma dön düğmesi, kapanışa kalan süre, TV renkleri ve soluk hacim
 oto guncelleme: active
-2026-12-15 16:43:04 guncellendi 1361960 Olcum: hedefin yarisini gecince kar koruma kopyasi (0.702); kural degismedi | yeniden baslatildi | degisen: bot.py deploy/durum.py tests/test_bot.py tests/test_usta.py usta.py
 2026-12-15 17:03:54 guncellendi 9d27141 Panel grafik: TradingView gibi pozisyon kutusu (kırmızı çıkış / yeşil hedef), botun beklediği seviyeler | yeniden baslatildi | degisen: deploy/mt5.py tests/test_mt5.py
 2026-12-15 17:23:58 guncellendi 8782a83 Panel: baştan sona modern, sade görünüm (kartlar, büyük varlık, sade alt menü, LONG/SHORT etiketleri, ö | yeniden baslatildi | degisen: deploy/mt5.py
+2026-12-15 17:44:16 guncellendi 84a0c15 Grafik: TradingView gibi sağda boş yer, ileri / geri serbest kaydırma, son muma dön düğmesi, kapanışa ka | yeniden baslatildi | degisen: deploy/mt5.py
