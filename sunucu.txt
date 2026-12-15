@@ -1,7 +1,7 @@
-Tue Dec 15 12:07:14 PM UTC 2026
- 12:07:14 up 17 days, 14:13,  0 users,  load average: 0.10, 0.13, 0.09
+Tue Dec 15 12:11:22 PM UTC 2026
+ 12:11:22 up 17 days, 14:18,  0 users,  load average: 0.16, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         345         118           4         488         581
+Mem:             927         387          95           4         469         539
 Swap:           2047          58        1989
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Tue 2026-12-15 12:01:31 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-15T12:07:11+00:00
+heartbeat: 2026-12-15T12:11:21+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 9eb6498 Fikir turu: gercekci golge masrafi, zaman duragi kopyasi, evren disi 20 coin golgede (islem acmaz)
+kod: 8085fd8 Not: golge masrafi gecis saati
 oto guncelleme: active
 2026-12-15 08:25:04 guncellendi 7be4bd2 Golge: yatay piyasada ortalamaya donus + dunku tepe/dip tuzagi (islem acmaz) | yeniden baslatildi | degisen: bot.py tests/test_bot.py tests/test_usta.py usta.py
 2026-12-15 09:06:16 guncellendi 46d7756 Bugun (15 Aralik) islem yeniden acik: %5 sayimi bastan, %5'e cikamadan +%2'ye inerse dur | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py sistem.py tests/test_bot.py usta.py
