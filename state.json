@@ -53,11 +53,11 @@
     "d_ms": null
    },
    "sure_bas": 1797343200000,
-   "u_net": -807.19,
+   "u_net": -891.05,
    "u_dip": -1338.31,
    "u_e5": 5991149,
    "u_ek45": -0.38,
-   "u_b5": 5991181,
+   "u_b5": 5991182,
    "u_ek6": null
   }
  },
@@ -285,9 +285,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797354120328,
+  "t": 1797354663961,
   "karar": "BEKLE",
-  "sebep": "ETH seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.66 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+  "sebep": "ENS seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.40 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
   "sembol": "ENS-USDT"
  },
  "r_red": {},
@@ -518,7 +518,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.66 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 2.1626,
     "oi": -0.003457934167584331,
-    "bak_dk": 29955907
+    "bak_dk": 29955913
    },
    {
     "s": -1,
@@ -551,10 +551,10 @@
     "son_ms": 1797361223906,
     "uc": 56.65,
     "kur_ms": 1797282857941,
-    "neden": "uzak giri\u015f: fiyat seviyeden 1.08 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.17 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 3.1911,
     "oi": 0.0007887136806272732,
-    "bak_dk": 29955907
+    "bak_dk": 29955913
    },
    {
     "s": -1,
@@ -651,10 +651,10 @@
     "son_ms": 1797361223906,
     "uc": 0.8658,
     "kur_ms": 1797350795990,
-    "neden": "uzak giri\u015f: fiyat seviyeden 0.46 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 0.54 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 0.8315,
     "oi": -0.0020831952513369334,
-    "bak_dk": 29955907
+    "bak_dk": 29955913
    },
    {
     "s": -1,
@@ -868,10 +868,10 @@
     "son_ms": 1797361223906,
     "uc": 2.771,
     "kur_ms": 1797346862781,
-    "neden": "bug\u00fcn g\u00fcnl\u00fck zarar s\u0131n\u0131r\u0131na geldi",
+    "neden": "uzak giri\u015f: fiyat seviyeden 0.40 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 1.1422,
     "oi": -0.023376575478698536,
-    "bak_dk": 29955907
+    "bak_dk": 29955913
    },
    {
     "s": -1,
@@ -940,7 +940,7 @@
     "uc": 0.1841,
     "kur_ms": 1797346862781,
     "neden": "bug\u00fcn g\u00fcnl\u00fck zarar s\u0131n\u0131r\u0131na geldi",
-    "bak_dk": 29955907
+    "bak_dk": 29955913
    },
    {
     "s": -1,
@@ -989,7 +989,7 @@
     "son_ms": 1797361223906,
     "uc": 0.3861,
     "kur_ms": 1797339622096,
-    "bak_dk": 29955907
+    "bak_dk": 29955913
    },
    {
     "s": -1,
@@ -1052,7 +1052,7 @@
     "son_ms": 1797361223906,
     "uc": 3.846,
     "kur_ms": 1797350491417,
-    "bak_dk": 29955907
+    "bak_dk": 29955913
    },
    {
     "s": -1,
@@ -1157,7 +1157,7 @@
    "hs": false,
    "badx": 23.5,
    "gg": null,
-   "son": 0.14937
+   "son": 0.14883
   },
   {
    "a": "LINK-USDT|E15|124815",
@@ -1175,7 +1175,7 @@
    "hs": false,
    "badx": 23.5,
    "gg": 0.28,
-   "son": 6.941
+   "son": 6.972
   },
   {
    "a": "BNB-USDT|E15|124815",
@@ -1193,7 +1193,7 @@
    "hs": false,
    "badx": 23.5,
    "gg": 0.46,
-   "son": 431.03
+   "son": 432.57
   },
   {
    "a": "ATH-USDT|E15|124815",
@@ -1211,7 +1211,7 @@
    "hs": false,
    "badx": 23.5,
    "gg": 0.86,
-   "son": 0.002491
+   "son": 0.00249
   },
   {
    "a": "SUI-USDT|E15|124815",
@@ -1229,7 +1229,7 @@
    "hs": false,
    "badx": 23.5,
    "gg": 2.5,
-   "son": 0.5356
+   "son": 0.5373
   },
   {
    "a": "1INCH-USDT|E15|124815",
@@ -1247,7 +1247,7 @@
    "hs": false,
    "badx": 23.5,
    "gg": 0.87,
-   "son": 0.0459
+   "son": 0.04595
   },
   {
    "a": "ADA-USDT|E15|124815",
@@ -1265,7 +1265,7 @@
    "hs": false,
    "badx": 23.5,
    "gg": null,
-   "son": 0.1203
+   "son": 0.1207
   },
   {
    "a": "AAVE-USDT|SA|2026-12-15|1",
@@ -1283,7 +1283,7 @@
    "hs": false,
    "badx": 23.5,
    "gg": -0.34,
-   "son": 86.22
+   "son": 86.37
   },
   {
    "a": "BLUR-USDT|K|1797336000000",
@@ -1301,7 +1301,7 @@
    "hs": false,
    "badx": 23.5,
    "gg": 1.54,
-   "son": 0.002882
+   "son": 0.002893
   },
   {
    "a": "BTC-USDT|VW|124816",
@@ -1319,7 +1319,7 @@
    "hs": false,
    "badx": 24.4,
    "gg": -0.0,
-   "son": 44870.1
+   "son": 45015.5
   },
   {
    "a": "STX-USDT|VW|124816",
@@ -1337,7 +1337,7 @@
    "hs": false,
    "badx": 24.4,
    "gg": 0.88,
-   "son": 0.1827
+   "son": 0.1829
   },
   {
    "a": "PENDLE-USDT|-1|0.87095",
@@ -1355,7 +1355,7 @@
    "hs": false,
    "badx": 24.4,
    "gg": 5.91,
-   "son": 0.8571
+   "son": 0.8575
   },
   {
    "a": "SOL-USDT|VW|124816",
@@ -1373,7 +1373,7 @@
    "hs": false,
    "badx": 24.4,
    "gg": -0.17,
-   "son": 55.429
+   "son": 55.55
   },
   {
    "a": "FIGHTID-USDT|E15|124816",
@@ -1391,7 +1391,7 @@
    "hs": false,
    "badx": 24.4,
    "gg": null,
-   "son": 0.041617
+   "son": 0.041731
   },
   {
    "a": "NOT-USDT|VW|124816",
@@ -1403,13 +1403,13 @@
    "tur": "vw",
    "n": "yeni: g\u00fcnl\u00fck VWAP geri \u00e7ekilme",
    "t": 1797353138283,
-   "tepe": 0.177,
+   "tepe": 0.248,
    "dip": -0.495,
    "kov": 0.14,
    "hs": false,
    "badx": 24.4,
    "gg": 0.92,
-   "son": 0.0002192
+   "son": 0.0002199
   },
   {
    "a": "ETC-USDT|VW|124816",
@@ -1421,49 +1421,13 @@
    "tur": "vw",
    "n": "yeni: g\u00fcnl\u00fck VWAP geri \u00e7ekilme",
    "t": 1797354086960,
-   "tepe": 0.236,
-   "dip": -0.168,
+   "tepe": 0.303,
+   "dip": -0.236,
    "kov": 0.15,
    "hs": false,
    "badx": 24.4,
    "gg": null,
-   "son": 4.511
-  },
-  {
-   "a": "SUI-USDT|VW|124816",
-   "c": "SUI-USDT",
-   "s": -1,
-   "e": 0.5379,
-   "y": 0.5430432667390213,
-   "k": 0.5317,
-   "tur": "vw",
-   "n": "yeni: g\u00fcnl\u00fck VWAP geri \u00e7ekilme",
-   "t": 1797354086960,
-   "tepe": 0.447,
-   "dip": -0.019,
-   "kov": 0.32,
-   "hs": false,
-   "badx": 24.4,
-   "gg": 2.7,
-   "son": 0.5356
-  },
-  {
-   "a": "XRP-USDT|VW|124816",
-   "c": "XRP-USDT",
-   "s": -1,
-   "e": 0.7445,
-   "y": 0.7483412648718343,
-   "k": 0.7315,
-   "tur": "vw",
-   "n": "yeni: g\u00fcnl\u00fck VWAP geri \u00e7ekilme",
-   "t": 1797354086960,
-   "tepe": 0.625,
-   "dip": 0.0,
-   "kov": 0.04,
-   "hs": false,
-   "badx": 24.4,
-   "gg": -0.17,
-   "son": 0.7423
+   "son": 4.521
   }
  ],
  "u_golge_gor": {
@@ -3962,6 +3926,42 @@
    1797353073102,
    2.3121124607573322,
    null
+  ],
+  [
+   1797354086960,
+   "XRP-USDT",
+   "SHORT",
+   "vw",
+   "yeni: g\u00fcnl\u00fck VWAP geri \u00e7ekilme",
+   -0.58,
+   0.625,
+   0.0,
+   0.04,
+   false,
+   24.4,
+   0.7445,
+   0.743,
+   1797354537841,
+   0.7483412648718343,
+   -0.17
+  ],
+  [
+   1797354086960,
+   "SUI-USDT",
+   "SHORT",
+   "vw",
+   "yeni: g\u00fcnl\u00fck VWAP geri \u00e7ekilme",
+   -0.27,
+   0.447,
+   -0.019,
+   0.32,
+   false,
+   24.4,
+   0.5379,
+   0.5366,
+   1797354600878,
+   0.5430432667390213,
+   2.7
   ]
  ],
  "u_btc_adx": 24.4,
@@ -4863,8 +4863,8 @@
   "tepe": 1.27,
   "dip": -5.2,
   "dur": "zarar",
-  "son_ms": 1797354469232,
-  "pct": -3.97,
+  "son_ms": 1797354813647,
+  "pct": -4.12,
   "hedef_ms": null,
   "acildi": "2026-12-15-2",
   "tepe_once": 3.23,
