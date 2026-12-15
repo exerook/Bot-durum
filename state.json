@@ -10,7 +10,7 @@
   "S": 124787,
   "U": 499247
  },
- "day": "2026-12-14",
+ "day": "2026-12-15",
  "trades_today": 0,
  "pct_today": 0.0,
  "last_scan": "2026-12-14T23:00:23+00:00",
@@ -224,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797290646452,
+  "t": 1797292569348,
   "karar": "BEKLE",
-  "sebep": "UNI seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.69 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+  "sebep": "SOL seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.03 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
   "sembol": "UNI-USDT"
  },
  "r_red": {},
@@ -236,7 +236,7 @@
   "kasa": 37138.76
  },
  "oz": {
-  "t": 1797291857134,
+  "t": 1797292761087,
   "satirlar": [
    [
     "poz",
@@ -265,7 +265,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 43 dk \u00f6nce",
+    "evet: 58 dk \u00f6nce",
     "ok"
    ],
    [
@@ -414,10 +414,10 @@
     "son_ms": 1797296423104,
     "uc": 56.613,
     "kur_ms": 1797282857941,
-    "neden": "uzak giri\u015f: fiyat seviyeden 1.15 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.03 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 3.1356,
     "oi": -0.003556702190261274,
-    "bak_dk": 29954870
+    "bak_dk": 29954880
    },
    {
     "s": -1,
@@ -484,7 +484,7 @@
     "oi": -0.0006024153007966326,
     "kur_ms": 1797289907558,
     "uc": 6.898,
-    "bak_dk": 29954870,
+    "bak_dk": 29954880,
     "neden": "\u00f6l\u00fc saat (00:00-03:00)"
    }
   ],
@@ -570,8 +570,8 @@
     "ls": 1.4184,
     "oi": -0.013552013298163246,
     "kur_ms": 1797289259818,
-    "uc": 3.798,
-    "bak_dk": 29954870
+    "uc": 3.802,
+    "bak_dk": 29954880
    },
    {
     "s": -1,
@@ -590,7 +590,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.69 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.4184,
     "oi": -0.013552013298163246,
-    "bak_dk": 29954870
+    "bak_dk": 29954880
    }
   ],
   "TURBO-USDT": [
@@ -628,7 +628,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.80 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.2482,
     "oi": -0.0521591896164022,
-    "bak_dk": 29954870
+    "bak_dk": 29954880
    }
   ],
   "INIT-USDT": [
@@ -2127,13 +2127,13 @@
   ]
  ],
  "gun_kilit": {
-  "gun": "2026-12-14",
-  "bas": 39711.0343,
-  "tepe": 6.61,
-  "dur": "zarar",
-  "son_ms": 1797292214042,
-  "pct": -6.48,
-  "dip": -6.48
+  "gun": "2026-12-15",
+  "bas": 37138.7646,
+  "tepe": 0.0,
+  "dip": 0.0,
+  "dur": null,
+  "son_ms": 1797292817558,
+  "pct": 0.0
  },
  "u_son_ac": {
   "SHORT": 1797278422729
@@ -2755,5 +2755,15 @@
    97203.51,
    1
   ]
+ ],
+ "gun_ozet": [
+  {
+   "gun": "2026-12-14",
+   "bas": 39711.03,
+   "son": -6.48,
+   "tepe": 6.61,
+   "dip": -6.48,
+   "dur": "zarar"
+  }
  ]
 }
