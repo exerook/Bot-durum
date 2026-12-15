@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-15 08:08 UTC
+# Bot durumu — 2026-12-15 08:14 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 38,337.83 USDT · kullanılabilir 38,337.83 USDT
@@ -13,20 +13,20 @@ USTA karne: 2 işlem · 1 kazanan · +1,369.71 USDT · seviye 2 işlem +0.42R
 USTA erken kesme ölçümü (2 işlem): 6 dk kuralı 0 işlemde tetiklenirdi, fark +0.00R · 45 dk kuralı 2 işlemde, fark -0.85R (artı = kural daha iyi)
 USTA gölge (süzgece takılan girişler, sanal): 66 bitti +1.89R · yeni: 15dk EMA devam 24 giriş +3.04R · fren dolu 10 giriş -1.73R · gece saati 8 giriş -0.46R · BTC 1 saat 6 giriş +1.42R · aynı yön 4 giriş +1.04R · günlük hedef 4 giriş -0.40R · günlük koruma 3 giriş -1.13R · makas 3 giriş +0.40R · fonlama 1 giriş -1.02R · uzak giriş 1 giriş +0.26R · BTC 4 saat 1 giriş +0.27R · yeni: 15dk sıkışma 1 giriş +0.20R · izleniyor 15
   Gölge açık: JTO SHORT 15.12 09:42 giriş 0.1481 · şimdi 0.1478 (+0.07R) · yapı 0.152159 · uzak giriş
-  Gölge açık: UNI SHORT 15.12 10:05 giriş 3.754 · şimdi 3.749 (+0.12R) · yapı 3.79572 · günlük hedef
-  Gölge açık: POWER LONG 15.12 10:45 giriş 0.11757 · şimdi 0.11315 (-0.55R) · yapı 0.109602 · yeni: 15dk EMA devam
-  Gölge açık: ICNT LONG 15.12 10:45 giriş 0.4495 · şimdi 0.4458 (-0.16R) · yapı 0.426158 · yeni: 15dk EMA devam
-  Gölge açık: BTC SHORT 15.12 11:00 giriş 44108.8 · şimdi 44050.6 (+0.05R) · yapı 45363.4 · günlük hedef
-  Gölge açık: ETH SHORT 15.12 11:00 giriş 1363.68 · şimdi 1362.59 (+0.09R) · yapı 1376.37 · günlük hedef
-  Gölge açık: XRP SHORT 15.12 11:00 giriş 0.736 · şimdi 0.7354 (+0.08R) · yapı 0.743819 · günlük hedef
-  Gölge açık: 1INCH SHORT 15.12 11:00 giriş 0.04514 · şimdi 0.04514 (-0.00R) · yapı 0.0457617 · günlük hedef
-  Gölge açık: PENDLE SHORT 15.12 11:00 giriş 0.8714 · şimdi 0.8714 (-0.00R) · yapı 0.887747 · günlük hedef
-  Gölge açık: BNB SHORT 15.12 11:00 giriş 420.46 · şimdi 420.24 (+0.02R) · yapı 432.208 · günlük hedef
-  Gölge açık: JASMY SHORT 15.12 11:00 giriş 0.002521 · şimdi 0.002519 (+0.04R) · yapı 0.00256984 · günlük hedef
-  Gölge açık: SEI SHORT 15.12 11:00 giriş 0.02826 · şimdi 0.02826 (-0.00R) · yapı 0.0287354 · günlük hedef
-  Gölge açık: TURBO SHORT 15.12 11:00 giriş 0.0004408 · şimdi 0.000441 (-0.03R) · yapı 0.000448527 · günlük hedef
-  Gölge açık: ENS SHORT 15.12 11:00 giriş 2.681 · şimdi 2.677 (+0.07R) · yapı 2.73819 · günlük hedef
-  Gölge açık: SUI SHORT 15.12 11:00 giriş 0.5349 · şimdi 0.5341 (+0.08R) · yapı 0.54489 · günlük hedef
+  Gölge açık: UNI SHORT 15.12 10:05 giriş 3.754 · şimdi 3.75 (+0.10R) · yapı 3.79572 · günlük hedef
+  Gölge açık: POWER LONG 15.12 10:45 giriş 0.11757 · şimdi 0.11526 (-0.29R) · yapı 0.109602 · yeni: 15dk EMA devam
+  Gölge açık: ICNT LONG 15.12 10:45 giriş 0.4495 · şimdi 0.4464 (-0.13R) · yapı 0.426158 · yeni: 15dk EMA devam
+  Gölge açık: BTC SHORT 15.12 11:00 giriş 44108.8 · şimdi 44065.3 (+0.03R) · yapı 45363.4 · günlük hedef
+  Gölge açık: ETH SHORT 15.12 11:00 giriş 1363.68 · şimdi 1364.66 (-0.08R) · yapı 1376.37 · günlük hedef
+  Gölge açık: XRP SHORT 15.12 11:00 giriş 0.736 · şimdi 0.7347 (+0.17R) · yapı 0.743819 · günlük hedef
+  Gölge açık: 1INCH SHORT 15.12 11:00 giriş 0.04514 · şimdi 0.04512 (+0.03R) · yapı 0.0457617 · günlük hedef
+  Gölge açık: PENDLE SHORT 15.12 11:00 giriş 0.8714 · şimdi 0.8716 (-0.01R) · yapı 0.887747 · günlük hedef
+  Gölge açık: BNB SHORT 15.12 11:00 giriş 420.46 · şimdi 420.31 (+0.01R) · yapı 432.208 · günlük hedef
+  Gölge açık: JASMY SHORT 15.12 11:00 giriş 0.002521 · şimdi 0.002528 (-0.14R) · yapı 0.00256984 · günlük hedef
+  Gölge açık: SEI SHORT 15.12 11:00 giriş 0.02826 · şimdi 0.02828 (-0.04R) · yapı 0.0287354 · günlük hedef
+  Gölge açık: TURBO SHORT 15.12 11:00 giriş 0.0004408 · şimdi 0.0004412 (-0.05R) · yapı 0.000448527 · günlük hedef
+  Gölge açık: ENS SHORT 15.12 11:00 giriş 2.681 · şimdi 2.679 (+0.03R) · yapı 2.73819 · günlük hedef
+  Gölge açık: SUI SHORT 15.12 11:00 giriş 0.5349 · şimdi 0.5348 (+0.01R) · yapı 0.54489 · günlük hedef
   Gölge bitti: BTW LONG 15.12 05:28 giriş 3.8621 → çıkış 3.9332 (15.12 05:49) · +0.27R (zirve +0.49R) · BTC 4 saat
   Gölge bitti: SUI SHORT 15.12 03:00 giriş 0.553 → çıkış 0.544 (15.12 06:07) · +0.65R (zirve +1.01R) · BTC 1 saat
   Gölge bitti: POWER LONG 15.12 06:00 giriş 0.12826 → çıkış 0.12945 (15.12 06:15) · +0.19R (zirve +0.41R) · yeni: 15dk EMA devam
