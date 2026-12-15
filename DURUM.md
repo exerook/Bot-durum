@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-15 14:05 UTC
+# Bot durumu — 2026-12-15 14:07 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 36,368.20 USDT · kullanılabilir 36,368.20 USDT
@@ -13,9 +13,9 @@ USTA kurulumlar: BTC SHORT 47799.6 (fib); BTC SHORT 48201.3 (seviye); ETH SHORT 
 USTA karne: 3 işlem · 1 kazanan · -628.07 USDT · seviye 3 işlem -0.70R
 USTA erken kesme ölçümü (3 işlem): 6 dk kuralı 0 işlemde tetiklenirdi, fark +0.00R · 45 dk kuralı 3 işlemde, fark +0.05R (artı = kural daha iyi)
 USTA gölge (süzgece takılan girişler, sanal): 110 bitti -17.69R · yeni: 15dk EMA devam 30 giriş -1.64R · günlük hedef 17 giriş -9.92R · fren dolu 10 giriş -1.73R · yeni: yatay ortalamaya dönüş 9 giriş +0.37R · gece saati 8 giriş -0.46R · BTC 1 saat 7 giriş +1.53R · günlük taban 6 giriş -0.88R · aynı yön 4 giriş +1.04R · günlük koruma 3 giriş -1.13R · makas 3 giriş +0.40R · yeni: dünkü tepe/dip tuzağı · trende ters 3 giriş +1.40R · yeni: günlük VWAP geri çekilme 3 giriş -4.52R · uzak giriş 2 giriş -0.82R · yeni: 15dk sıkışma 2 giriş -0.99R · fonlama 1 giriş -1.02R · BTC 4 saat 1 giriş +0.27R · yeni: dünkü tepe/dip tuzağı · trend yönünde 1 giriş +0.41R · izleniyor 3
-  Gölge açık: FIL SHORT 15.12 16:01 giriş 0.3831 · şimdi 0.3826 (+0.09R) · yapı 0.388562 · yeni: evren dışı coin
-  Gölge açık: STX SHORT 15.12 16:15 giriş 0.1866 · şimdi 0.1866 (-0.00R) · yapı 0.189612 · yeni: yatay ortalamaya dönüş
-  Gölge açık: FIGHTID LONG 15.12 17:01 giriş 0.041702 · şimdi 0.041796 (+0.09R) · yapı 0.0406996 · yeni: 15dk EMA devam
+  Gölge açık: FIL SHORT 15.12 16:01 giriş 0.3831 · şimdi 0.3827 (+0.07R) · yapı 0.388562 · yeni: evren dışı coin
+  Gölge açık: STX SHORT 15.12 16:15 giriş 0.1866 · şimdi 0.1867 (-0.03R) · yapı 0.189612 · yeni: yatay ortalamaya dönüş
+  Gölge açık: FIGHTID LONG 15.12 17:01 giriş 0.041702 · şimdi 0.041761 (+0.06R) · yapı 0.0406996 · yeni: 15dk EMA devam
   Gölge bitti: JASMY SHORT 15.12 11:00 giriş 0.002521 → çıkış 0.002572 (15.12 15:30) · -1.30R (zirve +0.20R) · günlük hedef
   Gölge bitti: ETH SHORT 15.12 15:35 giriş 1404.76 → çıkış 1401.57 (15.12 15:40) · -0.27R (zirve +0.47R) · günlük taban
   Gölge bitti: ICNT LONG 15.12 10:45 giriş 0.4495 → çıkış 0.4562 (15.12 15:56) · +0.19R (zirve +0.79R) · yeni: 15dk EMA devam
