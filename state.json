@@ -224,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797315430506,
+  "t": 1797316026493,
   "karar": "BEKLE",
-  "sebep": "SOL seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.50 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+  "sebep": "UNI seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.13 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
   "sembol": "JTO-USDT"
  },
  "r_red": {},
@@ -236,7 +236,7 @@
   "kasa": 37138.76
  },
  "oz": {
-  "t": 1797315370507,
+  "t": 1797316274273,
   "satirlar": [
    [
     "poz",
@@ -265,7 +265,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 15 dk \u00f6nce",
+    "evet: 30 dk \u00f6nce",
     "ok"
    ],
    [
@@ -414,10 +414,10 @@
     "son_ms": 1797321620501,
     "uc": 56.613,
     "kur_ms": 1797282857941,
-    "neden": "uzak giri\u015f: fiyat seviyeden 1.50 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.62 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 3.09,
     "oi": 0.01696556123898696,
-    "bak_dk": 29955261
+    "bak_dk": 29955271
    },
    {
     "s": -1,
@@ -674,10 +674,10 @@
     "son_ms": 1797321620501,
     "uc": 3.844,
     "kur_ms": 1797285665681,
-    "neden": "uzak giri\u015f: fiyat seviyeden 0.76 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.13 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.3657,
     "oi": -0.00904050315236804,
-    "bak_dk": 29955261
+    "bak_dk": 29955271
    },
    {
     "s": -1,
@@ -1979,7 +1979,7 @@
   ]
  ],
  "u_btc_adx": 18.4,
- "u_y15": 1997017,
+ "u_y15": 1997018,
  "u_yon": {
   "SOL-USDT": [
    -1,
@@ -2195,18 +2195,6 @@
    "dip": -0.891,
    "es": 0.7,
    "tur": "tuzak"
-  },
-  {
-   "c": "LINK-USDT",
-   "s": -1,
-   "e": 6.86,
-   "y": 6.9383000292299695,
-   "k": 6.763,
-   "t": 1797300603239,
-   "tepe": 0.932,
-   "dip": -0.166,
-   "es": 1.0,
-   "tur": "seviye"
   },
   {
    "c": "BTW-USDT",
@@ -2711,6 +2699,13 @@
    0.7,
    0.43,
    "seviye"
+  ],
+  [
+   1797300603239,
+   "LINK-USDT",
+   1.0,
+   0.57,
+   "seviye"
   ]
  ],
  "gun_kilit": {
@@ -2719,7 +2714,7 @@
   "tepe": 5.35,
   "dip": -1.88,
   "dur": "hedef",
-  "son_ms": 1797315635167,
+  "son_ms": 1797316302083,
   "pct": 3.23
  },
  "u_son_ac": {
