@@ -1,5 +1,3 @@
-Dec 14 10:03:16 ubuntu-1gb-fsn1-1 python[644164]: 2026-12-14 10:03:16 ntfy bildirimi gitti: Bot işlem açtı: ICNT LONG
-Dec 14 10:03:16 ubuntu-1gb-fsn1-1 python[644164]: 2026-12-14 10:03:16 ACILDI [U] ICNT-USDT LONG | giris 0.3072 stop 0.2909 hedef yok, stop iz surer | 122032 adet, 10x, risk 1989.12 USDT (%5.02)
 Dec 14 10:45:47 ubuntu-1gb-fsn1-1 python[644164]: 2026-12-14 10:45:47 ntfy bildirimi gitti: Bot işlem açtı: OPENEDEN LONG
 Dec 14 10:45:47 ubuntu-1gb-fsn1-1 python[644164]: 2026-12-14 10:45:47 ACILDI [U] OPENEDEN-USDT LONG | giris 0.1381 stop 0.12556 hedef yok, stop iz surer | 160732 adet, 7x, risk 2015.58 USDT (%5.14)
 Dec 14 10:57:04 ubuntu-1gb-fsn1-1 python[644164]: 2026-12-14 10:57:04 [U] ICNT-USDT LONG kapatildi: hareket yavaşladı: zirve 1,487, şimdi 1,024 USDT (%20 geri verince çıkar)
@@ -798,3 +796,5 @@ Dec 15 18:05:02 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 8.323s 
 Dec 15 18:05:02 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 15 18:05:04 ubuntu-1gb-fsn1-1 python[687732]: 2026-12-15 18:05:04 Bot basladi | DEMO (VST) | bakiye 36197.27 USDT | risk/islem: U her islem bakiyenin %33'i teminat, tek islem acil freni en cok %12 | ayni anda en cok acik islem: U 3
 Dec 15 18:05:18 ubuntu-1gb-fsn1-1 python[687732]: 2026-12-15 18:05:18 [U] gun yeniden acildi (2026-12-15-3): bugun %-3.74, taban %None
+Dec 15 18:07:23 ubuntu-1gb-fsn1-1 python[687732]: 2026-12-15 18:07:23 [U] ATH-USDT SHORT: fiyat 0.002549 seviyeye (0.0025655) geldi, 1 dk mum bekleniyor
+Dec 15 18:09:02 ubuntu-1gb-fsn1-1 python[687732]: 2026-12-15 18:09:02 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.44 ATR ötede (sınır 0.35)
