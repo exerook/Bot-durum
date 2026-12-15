@@ -14,7 +14,7 @@
    "risk_pct": 9.817006806997343,
    "opened_ms": 1797302107804,
    "be": false,
-   "best": 3.8629,
+   "best": 3.8708,
    "trail_bar": 499250,
    "stop_id": "2132665747406151680",
    "tp_id": "",
@@ -34,7 +34,7 @@
    "u_a4": 0.41651140366876027,
    "u_tur": "seviye",
    "u_R": 3068.840101117389,
-   "u_tepe": 0.0,
+   "u_tepe": 42.83,
    "u_lev": 8,
    "u_adx": 20.0,
    "u_kov": 0.31,
@@ -45,10 +45,12 @@
    "u_orta0": 3.85765,
    "u_ayni": 0,
    "sure_bas": 1797300000000,
-   "u_net": -197.31,
-   "u_dip": -222.99,
-   "u_e5": 5991007,
-   "u_b5": 5991007
+   "u_net": 42.83,
+   "u_dip": -484.96,
+   "u_e5": 5991008,
+   "u_b5": 5991009,
+   "u_ek45": -0.1,
+   "u_ek6": null
   }
  },
  "last_bar": {
@@ -275,9 +277,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797302107804,
-  "karar": "LONG",
-  "sebep": "BTW LONG: destek / diren\u00e7 3.73203, 1 dakikal\u0131k mum hacimle d\u00f6nd\u00fc",
+  "t": 1797302400829,
+  "karar": "BEKLE",
+  "sebep": "SOL seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.21 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
   "sembol": "BTW-USDT"
  },
  "r_red": {},
@@ -287,12 +289,12 @@
   "kasa": 37138.76
  },
  "oz": {
-  "t": 1797301786231,
+  "t": 1797302689555,
   "satirlar": [
    [
     "poz",
     "Borsadaki pozisyonlar botun kayd\u0131yla ayn\u0131 m\u0131?",
-    "evet (0 bot i\u015flemi)",
+    "evet (1 bot i\u015flemi)",
     "ok"
    ],
    [
@@ -302,10 +304,28 @@
     "ok"
    ],
    [
+    "kz",
+    "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
+    "1 i\u015flem, anl\u0131k toplam +43 USDT",
+    "bilgi"
+   ],
+   [
+    "stop",
+    "Botun her a\u00e7\u0131k i\u015fleminin borsada zarar kesi var m\u0131?",
+    "evet, hepsinde",
+    "ok"
+   ],
+   [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 36,907 / hesap 36,907 USDT",
+    "evet: kullan\u0131labilir 30,678 / hesap 36,926 USDT",
     "ok"
+   ],
+   [
+    "risk",
+    "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
+    "~3,623 USDT (hesab\u0131n %9.8'i)",
+    "uyari"
    ],
    [
     "gun",
@@ -316,13 +336,13 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 29 dk \u00f6nce",
+    "evet: 44 dk \u00f6nce",
     "ok"
    ],
    [
     "kayma",
     "Son giri\u015flerde fiyat ne kadar kayd\u0131?",
-    "son 5 giri\u015fte ortalama %0.31",
+    "son 5 giri\u015fte ortalama %0.30",
     "ok"
    ],
    [
@@ -467,10 +487,10 @@
     "son_ms": 1797307222628,
     "uc": 56.613,
     "kur_ms": 1797282857941,
-    "neden": "uzak giri\u015f: fiyat seviyeden 1.16 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.21 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 3.0601,
     "oi": 0.003852885238760706,
-    "bak_dk": 29955036
+    "bak_dk": 29955046
    },
    {
     "s": -1,
@@ -570,7 +590,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.76 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.3618,
     "oi": 0.009894520931514439,
-    "bak_dk": 29955036
+    "bak_dk": 29955046
    },
    {
     "s": -1,
@@ -652,10 +672,10 @@
     "son_ms": 1797307222628,
     "uc": 4.637,
     "kur_ms": 1797285665681,
-    "neden": "uzak giri\u015f: fiyat seviyeden 1.01 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.03 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.2178,
     "oi": -0.002455459772926938,
-    "bak_dk": 29955036
+    "bak_dk": 29955046
    }
   ],
   "INIT-USDT": [
@@ -736,7 +756,7 @@
    "kov": 0.66,
    "hs": false,
    "badx": 13.7,
-   "son": 0.544
+   "son": 0.5434
   },
   {
    "a": "ICNT-USDT|SK|124812",
@@ -749,11 +769,11 @@
    "n": "yeni: 15dk s\u0131k\u0131\u015fma",
    "t": 1797300941728,
    "tepe": 0.26,
-   "dip": -0.39,
+   "dip": -0.4,
    "kov": 0.09,
    "hs": false,
    "badx": 16.1,
-   "son": 0.4403
+   "son": 0.4448
   },
   {
    "a": "BTW-USDT|1|3.73203",
@@ -766,11 +786,11 @@
    "n": "BTC 4 saat",
    "t": 1797301680925,
    "tepe": 0.029,
-   "dip": -0.119,
+   "dip": -0.145,
    "kov": 0.31,
    "hs": false,
    "badx": 16.1,
-   "son": 3.8501
+   "son": 3.8631
   }
  ],
  "u_golge_gor": {
@@ -1643,7 +1663,7 @@
   ]
  ],
  "u_btc_adx": 16.1,
- "u_y15": 1997002,
+ "u_y15": 1997003,
  "u_yon": {
   "SOL-USDT": [
    -1,
@@ -1857,7 +1877,7 @@
    "y": 6.9383000292299695,
    "k": 6.763,
    "t": 1797300603239,
-   "tepe": 0.217,
+   "tepe": 0.294,
    "dip": -0.14,
    "es": 0.2,
    "tur": "seviye"
@@ -1869,7 +1889,7 @@
    "y": 6.9383000292299695,
    "k": 6.763,
    "t": 1797300603239,
-   "tepe": 0.217,
+   "tepe": 0.294,
    "dip": -0.14,
    "es": 0.35,
    "tur": "seviye"
@@ -1881,7 +1901,7 @@
    "y": 6.9383000292299695,
    "k": 6.763,
    "t": 1797300603239,
-   "tepe": 0.217,
+   "tepe": 0.294,
    "dip": -0.14,
    "es": 0.7,
    "tur": "seviye"
@@ -1893,7 +1913,7 @@
    "y": 6.9383000292299695,
    "k": 6.763,
    "t": 1797300603239,
-   "tepe": 0.217,
+   "tepe": 0.294,
    "dip": -0.14,
    "es": 1.0,
    "tur": "seviye"
@@ -1905,8 +1925,8 @@
    "y": 3.627905482416143,
    "k": 4.7542,
    "t": 1797302107804,
-   "tepe": 0.0,
-   "dip": -0.054,
+   "tepe": 0.023,
+   "dip": -0.148,
    "es": 0.2,
    "tur": "seviye"
   },
@@ -1917,8 +1937,8 @@
    "y": 3.627905482416143,
    "k": 4.7542,
    "t": 1797302107804,
-   "tepe": 0.0,
-   "dip": -0.054,
+   "tepe": 0.023,
+   "dip": -0.148,
    "es": 0.35,
    "tur": "seviye"
   },
@@ -1929,8 +1949,8 @@
    "y": 3.627905482416143,
    "k": 4.7542,
    "t": 1797302107804,
-   "tepe": 0.0,
-   "dip": -0.054,
+   "tepe": 0.023,
+   "dip": -0.148,
    "es": 0.7,
    "tur": "seviye"
   },
@@ -1941,8 +1961,8 @@
    "y": 3.627905482416143,
    "k": 4.7542,
    "t": 1797302107804,
-   "tepe": 0.0,
-   "dip": -0.054,
+   "tepe": 0.023,
+   "dip": -0.148,
    "es": 1.0,
    "tur": "seviye"
   }
@@ -2401,10 +2421,10 @@
   "gun": "2026-12-15",
   "bas": 37138.7646,
   "tepe": 0.19,
-  "dip": -1.13,
+  "dip": -1.88,
   "dur": null,
-  "son_ms": 1797302160109,
-  "pct": -1.13
+  "son_ms": 1797302775429,
+  "pct": -0.66
  },
  "u_son_ac": {
   "SHORT": 1797300603239,
