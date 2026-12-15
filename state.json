@@ -224,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797327364912,
+  "t": 1797328082558,
   "karar": "BEKLE",
-  "sebep": "SOL seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.07 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+  "sebep": "SOL seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.02 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
   "sembol": "AAVE-USDT"
  },
  "r_red": {},
@@ -236,7 +236,7 @@
   "kasa": 37138.76
  },
  "oz": {
-  "t": 1797327103408,
+  "t": 1797328004627,
   "satirlar": [
    [
     "poz",
@@ -265,7 +265,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 31 dk \u00f6nce",
+    "evet: 46 dk \u00f6nce",
     "ok"
    ],
    [
@@ -486,10 +486,10 @@
     "son_ms": 1797332422481,
     "uc": 56.613,
     "kur_ms": 1797282857941,
-    "neden": "uzak giri\u015f: fiyat seviyeden 1.07 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.02 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 3.0766,
     "oi": -0.019421579180696313,
-    "bak_dk": 29955458
+    "bak_dk": 29955468
    },
    {
     "s": -1,
@@ -617,7 +617,10 @@
     "anah": "OPENEDEN-USDT|1|0.07439",
     "son_ms": 1797332422481,
     "ls": null,
-    "oi": null
+    "oi": null,
+    "kur_ms": 1797328116409,
+    "uc": 0.08045,
+    "bak_dk": 29955468
    },
    {
     "s": 1,
@@ -732,8 +735,8 @@
     "ls": 1.1487,
     "oi": -0.002622727577619721,
     "kur_ms": 1797325423491,
-    "uc": 87.65,
-    "bak_dk": 29955458,
+    "uc": 87.71,
+    "bak_dk": 29955468,
     "neden": "BTC son 1 saatte ters y\u00f6nde (%+1.18)"
    },
    {
@@ -802,7 +805,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.59 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.3635,
     "oi": 0.007073256384527049,
-    "bak_dk": 29955458
+    "bak_dk": 29955468
    },
    {
     "s": -1,
@@ -837,7 +840,7 @@
     "oi": 0.010105064938407793,
     "kur_ms": 1797327166155,
     "uc": 0.02876,
-    "bak_dk": 29955458
+    "bak_dk": 29955468
    },
    {
     "s": -1,
@@ -985,7 +988,7 @@
    "kov": 0.0,
    "hs": false,
    "badx": 18.4,
-   "son": 0.11411
+   "son": 0.11591
   },
   {
    "a": "ICNT-USDT|E15|124813",
@@ -1002,7 +1005,7 @@
    "kov": 0.43,
    "hs": false,
    "badx": 18.4,
-   "son": 0.4537
+   "son": 0.4489
   },
   {
    "a": "BTC-USDT|K|1797307200000",
@@ -1015,11 +1018,11 @@
    "n": "g\u00fcnl\u00fck hedef",
    "t": 1797321622117,
    "tepe": 0.264,
-   "dip": -0.545,
+   "dip": -0.647,
    "kov": 0.98,
    "hs": false,
    "badx": 18.4,
-   "son": 44693.7
+   "son": 44789.3
   },
   {
    "a": "BNB-USDT|K|1797307200000",
@@ -1036,7 +1039,7 @@
    "kov": 1.26,
    "hs": false,
    "badx": 18.4,
-   "son": 424.13
+   "son": 424.57
   },
   {
    "a": "JASMY-USDT|K|1797307200000",
@@ -1049,11 +1052,11 @@
    "n": "g\u00fcnl\u00fck hedef",
    "t": 1797321622117,
    "tepe": 0.205,
-   "dip": -0.819,
+   "dip": -0.84,
    "kov": 0.61,
    "hs": false,
    "badx": 18.4,
-   "son": 0.002558
+   "son": 0.002537
   },
   {
    "a": "SUI-USDT|K|1797307200000",
@@ -1070,7 +1073,7 @@
    "kov": 0.48,
    "hs": false,
    "badx": 18.4,
-   "son": 0.5407
+   "son": 0.541
   },
   {
    "a": "AAVE-USDT|-1|87.58",
@@ -1083,11 +1086,28 @@
    "n": "BTC 1 saat",
    "t": 1797326284266,
    "tepe": 0.096,
-   "dip": -0.342,
+   "dip": -0.427,
    "kov": 0.14,
    "hs": false,
    "badx": 21.4,
    "son": 87.55
+  },
+  {
+   "a": "BOME-USDT|OD|124814",
+   "c": "BOME-USDT",
+   "s": -1,
+   "e": 0.0003927,
+   "y": 0.0003965739470042383,
+   "k": 0.00038777,
+   "tur": "od",
+   "n": "yeni: yatay ortalamaya d\u00f6n\u00fc\u015f",
+   "t": 1797327931407,
+   "tepe": 0.077,
+   "dip": -0.181,
+   "kov": 0.1,
+   "hs": false,
+   "badx": 21.4,
+   "son": 0.0003924
   }
  ],
  "u_golge_gor": {
@@ -1174,7 +1194,8 @@
   "FIGHTID-USDT|E15|124814": 1797323430428,
   "OPENEDEN-USDT|1|0.139555": 1797323461600,
   "AAVE-USDT|-1|87.58": 1797326284266,
-  "JASMY-USDT|DT|2026-12-15|1": 1797327036242
+  "JASMY-USDT|DT|2026-12-15|1": 1797327036242,
+  "BOME-USDT|OD|124814": 1797327931407
  },
  "u_golge_bitti": [
   [
@@ -2500,7 +2521,7 @@
   ]
  ],
  "u_btc_adx": 21.4,
- "u_y15": 1997030,
+ "u_y15": 1997031,
  "u_yon": {
   "SOL-USDT": [
    -1,
@@ -3290,7 +3311,7 @@
   "tepe": 3.23,
   "dip": -1.88,
   "dur": null,
-  "son_ms": 1797327464302,
+  "son_ms": 1797328099940,
   "pct": 3.23,
   "hedef_ms": null,
   "acildi": "2026-12-15",
