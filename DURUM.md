@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-15 23:05 UTC
+# Bot durumu — 2026-12-15 23:07 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 28,696.55 USDT · kullanılabilir 28,696.55 USDT
@@ -12,7 +12,7 @@ USTA kurulumlar: BTC SHORT 47799.6 (fib); BTC SHORT 48201.3 (seviye); ETH SHORT 
 USTA karne: henüz kapanan işlem yok
 USTA gölge (süzgece takılan girişler, sanal): 186 bitti -48.20R · yeni: 15dk EMA devam 56 giriş -11.61R · yeni: günlük VWAP geri çekilme 24 giriş -18.32R · yeni: yatay ortalamaya dönüş 19 giriş -2.83R · günlük hedef 17 giriş -9.92R · fren dolu 10 giriş -1.73R · yeni: dünkü tepe/dip tuzağı · trende ters 9 giriş -0.83R · gece saati 8 giriş -0.46R · BTC 1 saat 7 giriş +1.53R · günlük taban 6 giriş -0.88R · aynı yön 4 giriş +1.04R · günlük koruma 3 giriş -1.13R · makas 3 giriş +0.40R · uzak giriş 3 giriş -0.76R · yeni: 15dk sıkışma 3 giriş -0.77R · günlük zarar 3 giriş -0.14R · yeni: evren dışı coin 2 giriş -0.07R · yeni: dünkü tepe/dip tuzağı · trend yok 2 giriş -0.28R · yeni: Asya aralığı kırılımı · trende ters 2 giriş -0.18R · fonlama 1 giriş -1.02R · BTC 4 saat 1 giriş +0.27R · yeni: dünkü tepe/dip tuzağı · trend yönünde 1 giriş +0.41R · yeni: Asya aralığı kırılımı · trend yönünde 1 giriş +0.50R · aynı yön 15 dk 1 giriş -1.42R · izleniyor 2
   Gölge açık: BLUR SHORT 15.12 19:00 giriş 0.002915 · şimdi 0.002935 (-0.15R) · yapı 0.00304917 · günlük zarar
-  Gölge açık: BTC SHORT 16.12 01:45 giriş 44926.6 · şimdi 44912.7 (+0.03R) · yapı 45450.6 · yeni: 15dk EMA devam
+  Gölge açık: BTC SHORT 16.12 01:45 giriş 44926.6 · şimdi 44907.6 (+0.04R) · yapı 45450.6 · yeni: 15dk EMA devam
   Gölge bitti: INIT LONG 15.12 22:15 giriş 0.1545 → çıkış 0.15495 (15.12 22:35) · -0.10R (zirve +0.55R) · yeni: 15dk EMA devam
   Gölge bitti: KAS LONG 15.12 22:45 giriş 0.02204 → çıkış 0.02186 (15.12 22:50) · -1.72R (zirve +0.06R) · yeni: dünkü tepe/dip tuzağı · trende ters
   Gölge bitti: STX SHORT 15.12 22:45 giriş 0.1856 → çıkış 0.1853 (15.12 22:50) · -0.32R (zirve +0.51R) · yeni: yatay ortalamaya dönüş
