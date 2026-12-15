@@ -1,12 +1,3 @@
-Dec 13 07:30:45 ubuntu-1gb-fsn1-1 python[613562]: 2026-12-13 07:30:45 [U] FIL-USDT SHORT: fiyat 0.4005 seviyeye (0.403682) geldi, 1 dk mum bekleniyor
-Dec 13 07:32:07 ubuntu-1gb-fsn1-1 python[613562]: 2026-12-13 07:32:07 [U] FIL-USDT SHORT: tetik geldi ama girilmedi: aynı yönde zaten 1 işlem var (coinler birlikte hareket eder; hafta sonu en çok 1)
-Dec 13 07:32:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 13 07:32:16 ubuntu-1gb-fsn1-1 python[613562]: 2026-12-13 07:32:16 Bot durduruldu (guvenli kapanis)
-Dec 13 07:32:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 13 07:32:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 13 07:32:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 19.459s CPU time over 1h 30min 57.129s wall clock time, 75.2M memory peak.
-Dec 13 07:32:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 13 07:32:18 ubuntu-1gb-fsn1-1 python[615215]: 2026-12-13 07:32:18 Bot basladi | DEMO (VST) | bakiye 39834.75 USDT | risk/islem: U %1.5 | piramit acik (B, en fazla 4 birim) | ayni anda en cok acik islem: U 4
 Dec 13 07:40:13 ubuntu-1gb-fsn1-1 python[615215]: 2026-12-13 07:40:13 [U] ZEC-USDT SHORT: fiyat 736.59 seviyeye (744.377) geldi, 1 dk mum bekleniyor
 Dec 13 07:41:08 ubuntu-1gb-fsn1-1 python[615215]: 2026-12-13 07:41:08 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: aynı yönde zaten 1 işlem var (coinler birlikte hareket eder; hafta sonu en çok 1)
 Dec 13 08:00:37 ubuntu-1gb-fsn1-1 python[615215]: 2026-12-13 08:00:37 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, BTW, RIVER, XRP, AVAX, AAVE, STRK, SUI, ENA, LINK, AUCTION, ETC, BNB, SEI, POWER, TAO, DOGE, DOT, RUNE, TRB, OPENEDEN, STX, TRX, MEW, PEOPLE, NOT, TURBO | makasi genis / demoda yok: HYPE, NEAR, 1000PEPE, UNI, DYM, EVAA, ARB, OP, LTC, FLOKI, CFX, JTO, INJ, ADA, ATH, AT, DYDX, APT, PONS, ICP
@@ -689,3 +680,5 @@ Dec 15 07:02:02 ubuntu-1gb-fsn1-1 python[670038]: 2026-12-15 07:02:02 [U] UNI-US
 Dec 15 07:05:03 ubuntu-1gb-fsn1-1 python[670038]: 2026-12-15 07:05:03 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: bugünkü hedefe ulaşıldı, kâr korunuyor (%5.3)
 Dec 15 07:05:03 ubuntu-1gb-fsn1-1 python[670038]: 2026-12-15 07:05:03 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.02 ATR ötede (sınır 0.5)
 Dec 15 07:23:04 ubuntu-1gb-fsn1-1 python[670038]: 2026-12-15 07:23:04 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.39 ATR ötede (sınır 0.5)
+Dec 15 07:28:06 ubuntu-1gb-fsn1-1 python[670038]: 2026-12-15 07:28:06 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.46 ATR ötede (sınır 0.5)
+Dec 15 07:29:02 ubuntu-1gb-fsn1-1 python[670038]: 2026-12-15 07:29:02 [U] JTO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.70 ATR ötede (sınır 0.5)
