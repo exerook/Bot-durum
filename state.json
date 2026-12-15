@@ -224,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797321906190,
+  "t": 1797322085235,
   "karar": "BEKLE",
-  "sebep": "UNI seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.07 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+  "sebep": "SOL seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.56 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
   "sembol": "OPENEDEN-USDT"
  },
  "r_red": {},
@@ -473,10 +473,10 @@
     "son_ms": 1797328822117,
     "uc": 56.613,
     "kur_ms": 1797282857941,
-    "neden": "uzak giri\u015f: fiyat seviyeden 1.58 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.56 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 3.09,
     "oi": 0.015073403096990345,
-    "bak_dk": 29955366
+    "bak_dk": 29955368
    },
    {
     "s": -1,
@@ -559,8 +559,8 @@
     "ls": null,
     "oi": null,
     "kur_ms": 1797322006279,
-    "uc": 0.14628,
-    "bak_dk": 29955366
+    "uc": 0.14305,
+    "bak_dk": 29955368
    },
    {
     "s": 1,
@@ -773,7 +773,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 1.07 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.3463,
     "oi": -0.010900986058781759,
-    "bak_dk": 29955366
+    "bak_dk": 29955368
    },
    {
     "s": -1,
@@ -906,7 +906,7 @@
    "kov": 0.56,
    "hs": false,
    "badx": 18.4,
-   "son": 0.1477
+   "son": 0.1478
   },
   {
    "a": "UNI-USDT|-1|3.771",
@@ -923,7 +923,7 @@
    "kov": 0.17,
    "hs": false,
    "badx": 18.4,
-   "son": 3.75
+   "son": 3.749
   },
   {
    "a": "POWER-USDT|E15|124813",
@@ -940,7 +940,7 @@
    "kov": 0.0,
    "hs": false,
    "badx": 18.4,
-   "son": 0.11282
+   "son": 0.11315
   },
   {
    "a": "ICNT-USDT|E15|124813",
@@ -957,7 +957,7 @@
    "kov": 0.43,
    "hs": false,
    "badx": 18.4,
-   "son": 0.446
+   "son": 0.4458
   },
   {
    "a": "BTC-USDT|K|1797307200000",
@@ -969,12 +969,12 @@
    "tur": "kirilim",
    "n": "g\u00fcnl\u00fck hedef",
    "t": 1797321622117,
-   "tepe": 0.033,
+   "tepe": 0.046,
    "dip": -0.036,
    "kov": 0.98,
    "hs": false,
    "badx": 18.4,
-   "son": 44110.5
+   "son": 44050.6
   },
   {
    "a": "ETH-USDT|K|1797307200000",
@@ -986,12 +986,12 @@
    "tur": "kirilim",
    "n": "g\u00fcnl\u00fck hedef",
    "t": 1797321622117,
-   "tepe": 0.046,
+   "tepe": 0.086,
    "dip": -0.083,
    "kov": 0.06,
    "hs": false,
    "badx": 18.4,
-   "son": 1363.78
+   "son": 1362.59
   },
   {
    "a": "XRP-USDT|K|1797307200000",
@@ -1008,7 +1008,7 @@
    "kov": 0.26,
    "hs": false,
    "badx": 18.4,
-   "son": 0.7355
+   "son": 0.7354
   },
   {
    "a": "1INCH-USDT|K|1797307200000",
@@ -1037,7 +1037,7 @@
    "tur": "kirilim",
    "n": "g\u00fcnl\u00fck hedef",
    "t": 1797321622117,
-   "tepe": 0.0,
+   "tepe": 0.018,
    "dip": -0.08,
    "kov": 0.29,
    "hs": false,
@@ -1059,7 +1059,7 @@
    "kov": 1.26,
    "hs": false,
    "badx": 18.4,
-   "son": 420.52
+   "son": 420.24
   },
   {
    "a": "JASMY-USDT|K|1797307200000",
@@ -1071,12 +1071,12 @@
    "tur": "kirilim",
    "n": "g\u00fcnl\u00fck hedef",
    "t": 1797321622117,
-   "tepe": 0.0,
+   "tepe": 0.041,
    "dip": -0.061,
    "kov": 0.61,
    "hs": false,
    "badx": 18.4,
-   "son": 0.002524
+   "son": 0.002519
   },
   {
    "a": "SEI-USDT|K|1797307200000",
@@ -1089,11 +1089,11 @@
    "n": "g\u00fcnl\u00fck hedef",
    "t": 1797321622117,
    "tepe": 0.063,
-   "dip": -0.021,
+   "dip": -0.042,
    "kov": 0.42,
    "hs": false,
    "badx": 18.4,
-   "son": 0.02825
+   "son": 0.02826
   },
   {
    "a": "TURBO-USDT|K|1797307200000",
@@ -1110,7 +1110,7 @@
    "kov": 0.51,
    "hs": false,
    "badx": 18.4,
-   "son": 0.0004411
+   "son": 0.000441
   },
   {
    "a": "ENS-USDT|K|1797307200000",
@@ -1127,7 +1127,7 @@
    "kov": 0.36,
    "hs": false,
    "badx": 18.4,
-   "son": 2.678
+   "son": 2.677
   },
   {
    "a": "SUI-USDT|K|1797307200000",
@@ -1144,7 +1144,7 @@
    "kov": 0.48,
    "hs": false,
    "badx": 18.4,
-   "son": 0.5345
+   "son": 0.5341
   }
  ],
  "u_golge_gor": {
@@ -3046,7 +3046,7 @@
   "tepe": 5.35,
   "dip": -1.88,
   "dur": "hedef",
-  "son_ms": 1797322000774,
+  "son_ms": 1797322068824,
   "pct": 3.23,
   "hedef_ms": 1797317560597
  },
