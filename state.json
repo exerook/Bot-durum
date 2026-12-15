@@ -224,15 +224,15 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797366488917,
+  "t": 1797367221459,
   "karar": "BEKLE",
-  "sebep": "SOL seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.71 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+  "sebep": "s\u0131f\u0131rland\u0131: bot yeniden ba\u015flad\u0131; s\u0131radaki saat ba\u015f\u0131nda bak\u0131p girer",
   "sembol": "1INCH-USDT"
  },
  "r_red": {},
  "sifir": {
-  "id": "2026-12-15-2300",
-  "t": 1797365393364,
+  "id": "2026-12-15-2340",
+  "t": 1797367221459,
   "kasa": 28696.55
  },
  "oz": {
@@ -471,7 +471,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.71 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 3.1754,
     "oi": 0.020438723731954767,
-    "bak_dk": 29956119
+    "bak_dk": 29956123
    },
    {
     "s": -1,
@@ -731,7 +731,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.50 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 1.7533,
     "oi": 0.007377877010472211,
-    "bak_dk": 29956119
+    "bak_dk": 29956123
    },
    {
     "s": -1,
@@ -1021,7 +1021,7 @@
     "son_ms": 1797372023705,
     "uc": 1.883,
     "kur_ms": 1797362529759,
-    "bak_dk": 29956119
+    "bak_dk": 29956123
    },
    {
     "s": -1,
@@ -5317,17 +5317,12 @@
  ],
  "gun_kilit": {
   "gun": "2026-12-15",
-  "bas": 37138.7646,
-  "tepe": -2.05,
-  "dip": -22.73,
-  "dur": "zarar",
-  "son_ms": 1797367199401,
-  "pct": -22.73,
-  "hedef_ms": null,
-  "acildi": "2026-12-15-3",
-  "tepe_once": 1.27,
-  "acilis": -3.74,
-  "taban": null
+  "bas": 28696.5486,
+  "tepe": 0.0,
+  "dip": 0.0,
+  "dur": null,
+  "son_ms": 1797367424981,
+  "pct": 0.0
  },
  "u_son_ac": {
   "SHORT": 1797361620632,
@@ -6083,6 +6078,15 @@
    "tepe": 6.61,
    "dip": -6.48,
    "dur": "zarar"
+  },
+  {
+   "gun": "2026-12-15",
+   "bas": 37138.76,
+   "son": -22.73,
+   "tepe": -2.05,
+   "dip": -22.73,
+   "dur": "zarar",
+   "sifir": "2026-12-15-2340"
   }
  ],
  "u_limit_bitti": [

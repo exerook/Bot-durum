@@ -1,8 +1,8 @@
-# Bot durumu — 2026-12-15 20:40 UTC
+# Bot durumu — 2026-12-15 20:44 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 28,696.55 USDT · kullanılabilir 28,696.55 USDT
-Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 28,696.55 USDT · sıfırlamadan (15.12 20:09 UTC, 28,696.55 USDT) beri +0.00 USDT
+Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 28,696.55 USDT · sıfırlamadan (15.12 20:40 UTC, 28,696.55 USDT) beri +0.00 USDT
 Botun işlemleri (net): 
 Çalışan sistem: U (long+short) · en çok 3 işlem · çıkış seviyesi bozulursa kayıp (masraf dahil) hesabın %1.5 kadarı · tek işlem en çok bakiyenin 1.5 katı (kaldıraç en çok 10) · acil fren: tek işlemde en çok %3, toplam %9 · canlı giriş türleri: seviye, fib
 USTA: 30 coin (demo makası dar) · günlük + 4s yön aynı, fiyat destek / direnç / Fibonacci seviyesine gelip 1 dk mum hacimle dönünce girer · yapı bozulursa kayıp kasanın %1.5'i · acil fren %9 · kâr zirveden geri verince çıkar · en çok 3 işlem
@@ -27,15 +27,15 @@ USTA gölge (süzgece takılan girişler, sanal): 183 bitti -48.33R · yeni: 15d
   Gölge bitti: BOME SHORT 15.12 22:45 giriş 0.0003935 → çıkış 0.0003917 (15.12 23:16) · +0.09R (zirve +0.61R) · yeni: yatay ortalamaya dönüş
   Gölge bitti: MEW SHORT 15.12 23:01 giriş 0.0002492 → çıkış 0.0002486 (15.12 23:16) · -0.12R (zirve +0.45R) · yeni: yatay ortalamaya dönüş
   Gölge bitti: FIGHTID LONG 15.12 19:30 giriş 0.041466 → çıkış 0.04216 (15.12 23:25) · +0.23R (zirve +0.61R) · yeni: 15dk EMA devam
-Günlük kilit (bakiye, UTC gün 2026-12-15): bugün %-22.73 · en yüksek %-2.05 · DURDU: zarar sınırı
-Gün özeti (bakiye, UTC gün): 12-14 %-6.5 (tepe %+6.6, dip %-6.5, zarar)
+Günlük kilit (bakiye, UTC gün 2026-12-15): bugün %+0.00 · en yüksek %+0.00
+Gün özeti (bakiye, UTC gün): 12-14 %-6.5 (tepe %+6.6, dip %-6.5, zarar) · 12-15 %-22.7 (tepe %-2.0, dip %-22.7, zarar)
 USTA eşik ölçümü (gerçek işlemlerin sanal kopyası; takip şu eşikte başlasaydı): 0.2R: 27 işlem -6.84R · 0.35R: 27 işlem -4.54R · 0.7R: 26 işlem +2.22R · 0.7R + 4 saatte +0,2R görmezse çık: 1 işlem -1.26R · 0.7R + hedefin yarısını geçince koru: 1 işlem -1.26R · 1R: 5 işlem -2.52R · trader usulü (SL yapıda, TP karşı seviyede, bekle): 2 işlem -2.57R · süren 2
 USTA limit giriş ölçümü (gerçek işlemlerin kopyası; 5 dk bekleyen limit emir): 4 işlem · en iyi fiyattan: 1/4 dolardı, fark +7,067 USDT · %0,2 daha iyiden: 0/4 dolardı, fark +8,150 USDT
 USTA düz gün ölçümü: gerçek işlemler düz (BTC ADX<20) 0 +0.00R / trendli 0 +0.00R · gölge düz (BTC ADX<20) 78 -9.13R / trendli 102 -39.79R
 USTA göreceli güç ölçümü (girişte coin son 24 saatte BTC'ye göre işlem yönünde): gerçek güçlü 0 +0.00R / zayıf 0 +0.00R · gölge güçlü 31 -10.62R / zayıf 20 -12.36R
-Günlük koruma: bugünkü sonuç %+0.00 · sınır -%4.5
+Kapanan işlemler bugün: %+0.00 · günlük zarar sınırı yok (kullanıcı kararı)
 USTA koruma: kendi sonucu +0 USDT (tepe +0; tepeden hesabın %10'i kadar düşerse durur)
-Son tarama kararı (15.12 20:28 UTC): BEKLE · SOL seviyede döndü ama girilmedi: uzak giriş: fiyat seviyeden 0.71 ATR ötede (sınır 0.35)
+Son tarama kararı (15.12 20:40 UTC): BEKLE · sıfırlandı: bot yeniden başladı; sıradaki saat başında bakıp girer
 ELLE AÇILANI TAKİP AÇIK (usta çıkışı: kâr zirveden geri verince alır): şu an devralınmış işlem yok
 Botun kendine sorduğu sorular (15.12 20:33 UTC):
   ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (0 bot işlemi)

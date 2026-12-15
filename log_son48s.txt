@@ -1,11 +1,3 @@
-Dec 14 15:05:04 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:05:04 [U] SEI-USDT SHORT kapatildi: yapı bozuldu: 5 dakikalık mum 0.03014 seviyenin (0.0300877) ötesinde kapandı
-Dec 14 15:05:05 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:05:05 ntfy bildirimi gitti: Bot kapattı: SEI SHORT -1,530 USDT
-Dec 14 15:05:06 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:05:06 [U] ENS-USDT SHORT kapatildi: yapı bozuldu: 5 dakikalık mum 2.895 seviyenin (2.89267) ötesinde kapandı
-Dec 14 15:05:06 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:05:06 ntfy bildirimi gitti: Bot kapattı: ENS SHORT -1,175 USDT
-Dec 14 15:05:07 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:05:07 [U] SOL-USDT SHORT kapatildi: yapı bozuldu: 5 dakikalık mum 57.985 seviyenin (57.7642) ötesinde kapandı
-Dec 14 15:05:07 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:05:07 ntfy bildirimi gitti: Bot kapattı: SOL SHORT -113 USDT
-Dec 14 15:05:14 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:05:14 KAPANDI [U] SEI-USDT SHORT | yaklasik -0.35R (-1432.70 USDT) | bugun %+2.75
-Dec 14 15:05:15 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:05:15 KAPANDI [U] ENS-USDT SHORT | yaklasik -0.25R (-1077.78 USDT) | bugun %+0.15
 Dec 14 15:05:15 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:05:15 KAPANDI [U] SOL-USDT SHORT | yaklasik -0.31R (-104.93 USDT) | bugun %-0.10
 Dec 14 15:13:10 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:13:10 ZEC-USDT: borsa tavani (100000 USDT) -> adet 164.346 yerine 137.368
 Dec 14 15:13:11 ubuntu-1gb-fsn1-1 python[646627]: 2026-12-14 15:13:11 ntfy bildirimi gitti: Bot işlem açtı: ZEC SHORT
@@ -798,3 +790,11 @@ Dec 15 20:19:56 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piram
 Dec 15 20:19:59 ubuntu-1gb-fsn1-1 python[690722]: 2026-12-15 20:19:59 Bot basladi | DEMO (VST) | bakiye 28696.55 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
 Dec 15 20:27:02 ubuntu-1gb-fsn1-1 python[690722]: 2026-12-15 20:27:02 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.65 ATR ötede (sınır 0.35)
 Dec 15 20:28:09 ubuntu-1gb-fsn1-1 python[690722]: 2026-12-15 20:28:09 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.71 ATR ötede (sınır 0.35)
+Dec 15 20:40:18 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 15 20:40:18 ubuntu-1gb-fsn1-1 python[690722]: 2026-12-15 20:40:18 Bot durduruldu (guvenli kapanis)
+Dec 15 20:40:19 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 15 20:40:19 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 15 20:40:19 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 5.231s CPU time over 20min 22.264s wall clock time, 87.8M memory peak.
+Dec 15 20:40:19 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 15 20:40:21 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-15 20:40:21 SIFIRLANDI (2026-12-15-2340): gunluk sayaclar ve gunun sonucu sifir; botun kendi kasasi ve panel gecmisi bu andan, 28696.55 USDT'den sayiliyor
+Dec 15 20:40:21 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-15 20:40:21 Bot basladi | DEMO (VST) | bakiye 28696.55 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
