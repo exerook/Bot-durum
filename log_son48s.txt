@@ -1,7 +1,3 @@
-Dec 14 05:11:05 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 14 05:11:08 ubuntu-1gb-fsn1-1 python[639450]: 2026-12-14 05:11:08 Bot basladi | DEMO (VST) | bakiye 39585.92 USDT | risk/islem: U %1.5 | piramit acik (B, en fazla 4 birim) | ayni anda en cok acik islem: U 30
-Dec 14 05:30:47 ubuntu-1gb-fsn1-1 python[639450]: 2026-12-14 05:30:47 [U] FIGHTID-USDT LONG: 15 dk EMA20 devam ama girilmedi: açık işlemlerin acil fren toplamı zaten hesabın %5'i (%5.0)
-Dec 14 05:42:35 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 14 05:42:35 ubuntu-1gb-fsn1-1 python[639450]: 2026-12-14 05:42:35 Bot durduruldu (guvenli kapanis)
 Dec 14 05:42:35 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
 Dec 14 05:42:35 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
@@ -798,3 +794,7 @@ Dec 15 16:43:04 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piram
 Dec 15 16:43:04 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 26.004s CPU time over 1h 24min 576ms wall clock time, 86.7M memory peak.
 Dec 15 16:43:04 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 15 16:43:07 ubuntu-1gb-fsn1-1 python[685354]: 2026-12-15 16:43:07 Bot basladi | DEMO (VST) | bakiye 36616.36 USDT | risk/islem: U her islem bakiyenin %33'i teminat, tek islem acil freni en cok %12 | ayni anda en cok acik islem: U 3
+Dec 15 16:52:12 ubuntu-1gb-fsn1-1 python[685354]: 2026-12-15 16:52:12 [U] ETH-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.57 ATR ötede (sınır 0.35)
+Dec 15 16:52:13 ubuntu-1gb-fsn1-1 python[685354]: 2026-12-15 16:52:13 [U] LDO-USDT SHORT: tetik geldi ama girilmedi: bugün günlük zarar sınırına geldi
+Dec 15 16:53:03 ubuntu-1gb-fsn1-1 python[685354]: 2026-12-15 16:53:03 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.06 ATR ötede (sınır 0.35)
+Dec 15 16:53:03 ubuntu-1gb-fsn1-1 python[685354]: 2026-12-15 16:53:03 [U] PENDLE-USDT SHORT: tetik geldi ama girilmedi: bugün günlük zarar sınırına geldi
