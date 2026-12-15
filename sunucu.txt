@@ -1,18 +1,18 @@
-Tue Dec 15 12:52:45 PM UTC 2026
- 12:52:45 up 17 days, 14:59,  0 users,  load average: 0.30, 0.18, 0.12
+Tue Dec 15 12:56:44 PM UTC 2026
+ 12:56:44 up 17 days, 15:03,  0 users,  load average: 0.16, 0.15, 0.11
                total        used        free      shared  buff/cache   available
-Mem:             927         332         139           4         481         595
+Mem:             927         328         142           4         481         599
 Swap:           2047          58        1989
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Tue 2026-12-15 12:21:28 UTC
+ActiveEnterTimestamp=Tue 2026-12-15 12:52:47 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-15T12:52:43+00:00
+heartbeat: 2026-12-15T12:56:43+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: e2d4550 Yeni yontemler yalniz golgede: gunluk VWAP geri cekilme, kapitulasyon ignesi, Asya araligi kirilimi; goreceli guc olcumu (islem acmaz)
+kod: a6704a3 Fikir: destegin ustunde short / coin cikarma (olculdu, kurulmadi) + yer olcum araci
 oto guncelleme: active
-2026-12-15 09:06:16 guncellendi 46d7756 Bugun (15 Aralik) islem yeniden acik: %5 sayimi bastan, %5'e cikamadan +%2'ye inerse dur | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py sistem.py tests/test_bot.py usta.py
 2026-12-15 12:01:31 guncellendi 9eb6498 Fikir turu: gercekci golge masrafi, zaman duragi kopyasi, evren disi 20 coin golgede (islem acmaz) | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py sistem.py tests/test_bot.py usta.py
 2026-12-15 12:21:28 guncellendi e2d4550 Yeni yontemler yalniz golgede: gunluk VWAP geri cekilme, kapitulasyon ignesi, Asya araligi kirilimi; goreceli gu | yeniden baslatildi | degisen: bot.py deploy/durum.py tests/test_bot.py tests/test_usta.py usta.py
+2026-12-15 12:52:48 guncellendi a6704a3 Fikir: destegin ustunde short / coin cikarma (olculdu, kurulmadi) + yer olcum araci | yeniden baslatildi | degisen: araclar/yer_olc.py
