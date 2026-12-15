@@ -45,10 +45,10 @@
    "u_orta0": 3.85765,
    "u_ayni": 0,
    "sure_bas": 1797300000000,
-   "u_net": 1315.43,
+   "u_net": 1712.23,
    "u_dip": -484.96,
    "u_e5": 5991008,
-   "u_b5": 5991021,
+   "u_b5": 5991023,
    "u_ek45": -0.1,
    "u_ek6": null
   }
@@ -277,9 +277,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797306361385,
+  "t": 1797306969777,
   "karar": "BEKLE",
-  "sebep": "SOL seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.36 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+  "sebep": "UNI seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.80 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
   "sembol": "INIT-USDT"
  },
  "r_red": {},
@@ -487,10 +487,10 @@
     "son_ms": 1797310821560,
     "uc": 56.613,
     "kur_ms": 1797282857941,
-    "neden": "uzak giri\u015f: fiyat seviyeden 1.36 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.38 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 3.0601,
     "oi": 0.003852885238760706,
-    "bak_dk": 29955107
+    "bak_dk": 29955117
    },
    {
     "s": -1,
@@ -587,10 +587,10 @@
     "son_ms": 1797310821560,
     "uc": 3.844,
     "kur_ms": 1797285665681,
-    "neden": "uzak giri\u015f: fiyat seviyeden 0.87 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 0.80 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.3618,
     "oi": 0.009894520931514439,
-    "bak_dk": 29955107
+    "bak_dk": 29955117
    },
    {
     "s": -1,
@@ -675,7 +675,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.82 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.2178,
     "oi": -0.002455459772926938,
-    "bak_dk": 29955107
+    "bak_dk": 29955117
    }
   ],
   "INIT-USDT": [
@@ -2415,8 +2415,8 @@
   "tepe": 5.35,
   "dip": -1.88,
   "dur": "hedef",
-  "son_ms": 1797306417415,
-  "pct": 2.72
+  "son_ms": 1797307030492,
+  "pct": 4.17
  },
  "u_son_ac": {
   "SHORT": 1797300603239,
