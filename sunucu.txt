@@ -1,7 +1,7 @@
-Tue Dec 15 07:13:00 AM UTC 2026
- 07:13:00 up 17 days,  9:19,  0 users,  load average: 0.08, 0.12, 0.09
+Tue Dec 15 07:23:06 AM UTC 2026
+ 07:23:06 up 17 days,  9:29,  0 users,  load average: 0.03, 0.08, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         357         136           4         458         569
+Mem:             927         354         135           4         462         572
 Swap:           2047          58        1989
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Tue 2026-12-15 06:52:16 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-15T07:12:59+00:00
+heartbeat: 2026-12-15T07:23:05+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 13e715b Gunluk sinir: %5'i gecince isleme devam, %5'in altina inince dur (dusunce kipi); hizli kar takibi %5'e degdigi an acik olanlara (kullanici)
+kod: f05275f CLAUDE.md: zamanlanmis rapor gorevi kapali (not)
 oto guncelleme: active
 2026-12-15 05:19:16 guncellendi 2e0cbd0 Gunluk hedef dolunca acik U isleminde kar takibi hemen baslar (%0,3 esik, %25 geri verme) (kullanici: Ekle) | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_bot.py
 2026-12-15 06:32:04 guncellendi c7fb1f2 Olcum: limit emirle giris kopyasi (5 dk, en iyi fiyat ve %0,2 daha iyi; dolar miydi, sonuc farki) (kullanici: Ek | yeniden baslatildi | degisen: bot.py deploy/durum.py tests/test_bot.py usta.py

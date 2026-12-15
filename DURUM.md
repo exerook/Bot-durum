@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-15 07:12 UTC
+# Bot durumu — 2026-12-15 07:23 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 38,337.83 USDT · kullanılabilir 38,337.83 USDT
@@ -12,8 +12,8 @@ USTA kurulumlar: SOL SHORT 56.8245 (seviye, seviyede, girilmedi: uzak giriş: fi
 USTA karne: 2 işlem · 1 kazanan · +1,369.71 USDT · seviye 2 işlem +0.42R
 USTA erken kesme ölçümü (2 işlem): 6 dk kuralı 0 işlemde tetiklenirdi, fark +0.00R · 45 dk kuralı 2 işlemde, fark -0.85R (artı = kural daha iyi)
 USTA gölge (süzgece takılan girişler, sanal): 66 bitti +1.89R · yeni: 15dk EMA devam 24 giriş +3.04R · fren dolu 10 giriş -1.73R · gece saati 8 giriş -0.46R · BTC 1 saat 6 giriş +1.42R · aynı yön 4 giriş +1.04R · günlük hedef 4 giriş -0.40R · günlük koruma 3 giriş -1.13R · makas 3 giriş +0.40R · fonlama 1 giriş -1.02R · uzak giriş 1 giriş +0.26R · BTC 4 saat 1 giriş +0.27R · yeni: 15dk sıkışma 1 giriş +0.20R · izleniyor 2
-  Gölge açık: JTO SHORT 15.12 09:42 giriş 0.1481 · şimdi 0.1495 (-0.34R) · yapı 0.152159 · uzak giriş
-  Gölge açık: UNI SHORT 15.12 10:05 giriş 3.754 · şimdi 3.775 (-0.50R) · yapı 3.79572 · günlük hedef
+  Gölge açık: JTO SHORT 15.12 09:42 giriş 0.1481 · şimdi 0.1488 (-0.17R) · yapı 0.152159 · uzak giriş
+  Gölge açık: UNI SHORT 15.12 10:05 giriş 3.754 · şimdi 3.757 (-0.07R) · yapı 3.79572 · günlük hedef
   Gölge bitti: BTW LONG 15.12 05:28 giriş 3.8621 → çıkış 3.9332 (15.12 05:49) · +0.27R (zirve +0.49R) · BTC 4 saat
   Gölge bitti: SUI SHORT 15.12 03:00 giriş 0.553 → çıkış 0.544 (15.12 06:07) · +0.65R (zirve +1.01R) · BTC 1 saat
   Gölge bitti: POWER LONG 15.12 06:00 giriş 0.12826 → çıkış 0.12945 (15.12 06:15) · +0.19R (zirve +0.41R) · yeni: 15dk EMA devam
@@ -38,12 +38,12 @@ Günlük koruma: bugünkü sonuç %+3.71 · sınır -%18
 USTA koruma: kendi sonucu +1,370 USDT (tepe +1,370; tepeden hesabın %40'i kadar düşerse durur)
 Son tarama kararı (15.12 07:05 UTC): BEKLE · UNI seviyede döndü ama girilmedi: uzak giriş: fiyat seviyeden 1.02 ATR ötede (sınır 0.5)
 ELLE AÇILANI TAKİP AÇIK (usta çıkışı: kâr zirveden geri verince alır): şu an devralınmış işlem yok
-Botun kendine sorduğu sorular (15.12 07:01 UTC):
+Botun kendine sorduğu sorular (15.12 07:16 UTC):
   ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (0 bot işlemi)
   ✅ Elle açılmış pozisyon var mı? yok
   ✅ Bot yeni işleme girebilecek kadar boş teminat var mı? evet: kullanılabilir 38,338 / hesap 38,338 USDT
   ✅ Bugünkü zarar sınırına ne kadar var? bugün %+3.71, sınır -%18
-  ✅ Son tarama zamanında yapıldı mı? evet: 0 dk önce
+  ✅ Son tarama zamanında yapıldı mı? evet: 16 dk önce
   ✅ Son girişlerde fiyat ne kadar kaydı? son 5 girişte ortalama %0.30
   ✅ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? hayır
   ℹ️ Piyasa trend takibine uygun mu? zayıf: BTC günlük trend aşağı, 4 saatlik trend gücü 18 (zayıf (yatay)); yatay piyasada bot az işlem açar, küçük zararlar olabilir
