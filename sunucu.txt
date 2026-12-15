@@ -1,18 +1,18 @@
-Tue Dec 15 05:23:56 PM UTC 2026
- 17:23:56 up 17 days, 19:30,  0 users,  load average: 0.04, 0.08, 0.08
+Tue Dec 15 05:27:52 PM UTC 2026
+ 17:27:52 up 17 days, 19:34,  0 users,  load average: 0.10, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         367         129           4         456         559
+Mem:             927         327         151           4         474         600
 Swap:           2047          58        1989
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Tue 2026-12-15 17:03:54 UTC
+ActiveEnterTimestamp=Tue 2026-12-15 17:23:58 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-15T17:23:51+00:00
+heartbeat: 2026-12-15T17:27:47+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 9d27141 Panel grafik: TradingView gibi pozisyon kutusu (kırmızı çıkış / yeşil hedef), botun beklediği seviyeler, kapanan işlem işaretleri; eski Fibonacci 'bot giriş' çizgisi kaldırıldı; sade alış/satış
+kod: 8782a83 Panel: baştan sona modern, sade görünüm (kartlar, büyük varlık, sade alt menü, LONG/SHORT etiketleri, öz denetim ayrı kart)
 oto guncelleme: active
-2026-12-15 15:19:04 guncellendi 3c65d58 Uzak giris siniri 0,5 -> 0,35 ATR (kullanici: Evet; SEI ve PEOPLE destege yakin acilmisti) | yeniden baslatildi | degisen: ayarlar.env
 2026-12-15 16:43:04 guncellendi 1361960 Olcum: hedefin yarisini gecince kar koruma kopyasi (0.702); kural degismedi | yeniden baslatildi | degisen: bot.py deploy/durum.py tests/test_bot.py tests/test_usta.py usta.py
 2026-12-15 17:03:54 guncellendi 9d27141 Panel grafik: TradingView gibi pozisyon kutusu (kırmızı çıkış / yeşil hedef), botun beklediği seviyeler | yeniden baslatildi | degisen: deploy/mt5.py tests/test_mt5.py
+2026-12-15 17:23:58 guncellendi 8782a83 Panel: baştan sona modern, sade görünüm (kartlar, büyük varlık, sade alt menü, LONG/SHORT etiketleri, ö | yeniden baslatildi | degisen: deploy/mt5.py
