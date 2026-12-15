@@ -1,7 +1,3 @@
-Dec 14 00:40:10 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-14 00:40:10 icra ICNT-USDT v1 stop: hedef 0.3401 -> dolum 0.3395 | kayma +17.6 bp
-Dec 14 00:40:10 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-14 00:40:10 KAPANDI [U] ICNT-USDT LONG | yaklasik -1.04R (-354.94 USDT) | bugun %-0.88
-Dec 14 00:51:21 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-14 00:51:21 ntfy bildirimi gitti: Bot işlem açtı: INIT LONG
-Dec 14 00:51:21 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-14 00:51:21 ACILDI [U] INIT-USDT LONG | giris 0.15247 stop 0.13978 hedef yok, stop iz surer | 25631.8 adet, 7x, risk 325.27 USDT (%0.81)
 Dec 14 01:00:52 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-14 01:00:52 [U] tarama: 25 coine bakildi, 16 kurulum (8 coin); 4s trendi zayif (ADX < 20.0): 12
 Dec 14 01:45:41 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-14 01:45:41 [U] OPENEDEN-USDT LONG: 15 dk EMA20 devam ama girilmedi: açık işlemlerin acil fren toplamı zaten hesabın %5'i (%5.0)
 Dec 14 01:52:04 ubuntu-1gb-fsn1-1 python[627197]: 2026-12-14 01:52:04 [U] BNB-USDT SHORT kapatildi: hareket yavaşladı: zirve 54, şimdi 38 USDT (%20 geri verince çıkar)
@@ -798,3 +794,7 @@ Dec 15 15:39:13 ubuntu-1gb-fsn1-1 python[684218]: 2026-12-15 15:39:13 [U] AAVE-U
 Dec 15 15:43:09 ubuntu-1gb-fsn1-1 python[684218]: 2026-12-15 15:43:09 [U] ENS-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.43 ATR ötede (sınır 0.35)
 Dec 15 15:43:09 ubuntu-1gb-fsn1-1 python[684218]: 2026-12-15 15:43:09 [U] LDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.61 ATR ötede (sınır 0.35)
 Dec 15 15:50:12 ubuntu-1gb-fsn1-1 python[684218]: 2026-12-15 15:50:12 [U] AAVE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.03 ATR ötede (sınır 0.35)
+Dec 15 15:54:07 ubuntu-1gb-fsn1-1 python[684218]: 2026-12-15 15:54:07 [U] ETH-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.60 ATR ötede (sınır 0.35)
+Dec 15 15:54:07 ubuntu-1gb-fsn1-1 python[684218]: 2026-12-15 15:54:07 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.16 ATR ötede (sınır 0.35)
+Dec 15 15:55:09 ubuntu-1gb-fsn1-1 python[684218]: 2026-12-15 15:55:09 [U] ETH-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.63 ATR ötede (sınır 0.35)
+Dec 15 16:00:10 ubuntu-1gb-fsn1-1 python[684218]: 2026-12-15 16:00:10 [U] ENS-USDT SHORT: tetik geldi ama girilmedi: bugün günlük zarar sınırına geldi
