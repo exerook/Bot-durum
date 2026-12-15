@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-15 02:04 UTC
+# Bot durumu — 2026-12-15 02:07 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 37,138.76 USDT · kullanılabilir 37,138.76 USDT
@@ -11,7 +11,7 @@ USTA evren (30): BTC, ETH, SOL, ZEC, LINK, OPENEDEN, XRP, STRK, AAVE, DYDX, BNB,
 USTA kurulumlar: SOL SHORT 56.8245 (seviye, seviyede, girilmedi: uzak giriş: fiyat seviyeden 1.06 ATR ötede (sınır 0.5)); SOL SHORT 58.44 (seviye); ZEC SHORT 675.647 (seviye); ZEC SHORT 683.56 (seviye); LINK SHORT 6.89867 (seviye, seviyede); OPENEDEN LONG 0.132948 (fib); OPENEDEN LONG 0.07439 (seviye); BTW LONG 3.73203 (seviye); BTW LONG 3.10703 (fib); UNI SHORT 3.85483 (fib, seviyede, girilmedi: uzak giriş: fiyat seviyeden 0.84 ATR ötede (sınır 0.5)); UNI SHORT 4.012 (seviye); TURBO SHORT 0.000482533 (seviye); SUI SHORT 0.57562 (seviye); SUI SHORT 0.583439 (fib); ETC SHORT 4.67025 (fib, seviyede, girilmedi: uzak giriş: fiyat seviyeden 0.73 ATR ötede (sınır 0.5)); INIT LONG 0.14729 (seviye); INIT LONG 0.115142 (seviye)
 USTA karne: henüz kapanan işlem yok
 USTA gölge (süzgece takılan girişler, sanal): 51 bitti +4.04R · yeni: 15dk EMA devam 16 giriş +5.91R · fren dolu 10 giriş -1.73R · gece saati 8 giriş -0.46R · BTC 1 saat 5 giriş +0.77R · aynı yön 4 giriş +1.04R · günlük koruma 3 giriş -1.13R · makas 3 giriş +0.40R · fonlama 1 giriş -1.02R · uzak giriş 1 giriş +0.26R · izleniyor 1
-  Gölge açık: SUI SHORT 15.12 03:00 giriş 0.553 · şimdi 0.5446 (+0.69R) · yapı 0.56509 · BTC 1 saat
+  Gölge açık: SUI SHORT 15.12 03:00 giriş 0.553 · şimdi 0.545 (+0.66R) · yapı 0.56509 · BTC 1 saat
   Gölge bitti: POWER LONG 14.12 20:15 giriş 0.12048 → çıkış 0.12102 (14.12 20:19) · +0.19R (zirve +0.59R) · yeni: 15dk EMA devam
   Gölge bitti: INIT LONG 14.12 20:30 giriş 0.17538 → çıkış 0.1806 (14.12 20:41) · +0.24R (zirve +0.40R) · BTC 1 saat
   Gölge bitti: ETHFI SHORT 14.12 21:49 giriş 0.3479 → çıkış 0.345 (14.12 22:43) · +0.26R (zirve +0.54R) · uzak giriş
