@@ -1,7 +1,7 @@
-Tue Dec 15 04:59:00 AM UTC 2026
- 04:59:00 up 17 days,  7:05,  0 users,  load average: 0.22, 0.13, 0.10
+Tue Dec 15 05:07:03 AM UTC 2026
+ 05:07:03 up 17 days,  7:13,  0 users,  load average: 0.21, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         366         132           4         454         561
+Mem:             927         362         127           4         462         564
 Swap:           2047          59        1988
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Mon 2026-12-14 21:05:16 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-15T04:58:56+00:00
+heartbeat: 2026-12-15T05:06:59+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 72cc1cf Olcum: 1 aylik analiz icin gun ozeti, karnede gun % ve BTC yonu, daha uzun saklama, gunluk hedef golge kategorisi; FIKIRLER.md (kullanici)
+kod: 1d30e42 FIKIRLER: gunluk hedefte acik islemin kar takibi (BTW 15.12 gozlemi, olculuyor)
 oto guncelleme: active
 2026-12-14 20:33:15 guncellendi 93ffc1a USTA: gercek sonuc (cikis dolumu + komisyon, karne/gunluk/koruma netle), acil fren giriste son haliyle, rapor ya | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py tests/test_bot.py tests/test_mt5.py tests/test_roket_bot.py
 2026-12-14 20:55:05 guncellendi c340065 USTA: gunluk hedef %5'e ulasinca o gun yeni islem yok, gunluk zarar siniri %5 (kullanici: hedef gunde %5, kasayi | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_bot.py tests/test_roket_bot.py
