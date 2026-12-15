@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-15 09:06 UTC
+# Bot durumu — 2026-12-15 09:07 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 38,337.83 USDT · kullanılabilir 38,337.83 USDT
@@ -12,17 +12,17 @@ USTA kurulumlar: BTC SHORT 47799.6 (fib); BTC SHORT 48201.3 (seviye); ETH SHORT 
 USTA karne: 2 işlem · 1 kazanan · +1,369.71 USDT · seviye 2 işlem +0.42R
 USTA erken kesme ölçümü (2 işlem): 6 dk kuralı 0 işlemde tetiklenirdi, fark +0.00R · 45 dk kuralı 2 işlemde, fark -0.85R (artı = kural daha iyi)
 USTA gölge (süzgece takılan girişler, sanal): 75 bitti +1.25R · yeni: 15dk EMA devam 26 giriş +1.77R · fren dolu 10 giriş -1.73R · günlük hedef 9 giriş -0.50R · gece saati 8 giriş -0.46R · BTC 1 saat 6 giriş +1.42R · aynı yön 4 giriş +1.04R · günlük koruma 3 giriş -1.13R · makas 3 giriş +0.40R · yeni: dünkü tepe/dip tuzağı · trende ters 2 giriş +0.73R · fonlama 1 giriş -1.02R · uzak giriş 1 giriş +0.26R · BTC 4 saat 1 giriş +0.27R · yeni: 15dk sıkışma 1 giriş +0.20R · izleniyor 11
-  Gölge açık: JTO SHORT 15.12 09:42 giriş 0.1481 · şimdi 0.1512 (-0.76R) · yapı 0.152159 · uzak giriş
-  Gölge açık: POWER LONG 15.12 10:45 giriş 0.11757 · şimdi 0.11469 (-0.36R) · yapı 0.109602 · yeni: 15dk EMA devam
-  Gölge açık: ICNT LONG 15.12 10:45 giriş 0.4495 · şimdi 0.4452 (-0.18R) · yapı 0.426158 · yeni: 15dk EMA devam
-  Gölge açık: BTC SHORT 15.12 11:00 giriş 44108.8 · şimdi 44660 (-0.44R) · yapı 45363.4 · günlük hedef
+  Gölge açık: JTO SHORT 15.12 09:42 giriş 0.1481 · şimdi 0.1514 (-0.81R) · yapı 0.152159 · uzak giriş
+  Gölge açık: POWER LONG 15.12 10:45 giriş 0.11757 · şimdi 0.11433 (-0.41R) · yapı 0.109602 · yeni: 15dk EMA devam
+  Gölge açık: ICNT LONG 15.12 10:45 giriş 0.4495 · şimdi 0.4459 (-0.15R) · yapı 0.426158 · yeni: 15dk EMA devam
+  Gölge açık: BTC SHORT 15.12 11:00 giriş 44108.8 · şimdi 44614.6 (-0.40R) · yapı 45363.4 · günlük hedef
   Gölge açık: 1INCH SHORT 15.12 11:00 giriş 0.04514 · şimdi 0.04548 (-0.55R) · yapı 0.0457617 · günlük hedef
-  Gölge açık: BNB SHORT 15.12 11:00 giriş 420.46 · şimdi 424.22 (-0.32R) · yapı 432.208 · günlük hedef
-  Gölge açık: JASMY SHORT 15.12 11:00 giriş 0.002521 · şimdi 0.002539 (-0.37R) · yapı 0.00256984 · günlük hedef
+  Gölge açık: BNB SHORT 15.12 11:00 giriş 420.46 · şimdi 424.1 (-0.31R) · yapı 432.208 · günlük hedef
+  Gölge açık: JASMY SHORT 15.12 11:00 giriş 0.002521 · şimdi 0.002542 (-0.43R) · yapı 0.00256984 · günlük hedef
   Gölge açık: SEI SHORT 15.12 11:00 giriş 0.02826 · şimdi 0.02853 (-0.57R) · yapı 0.0287354 · günlük hedef
-  Gölge açık: TURBO SHORT 15.12 11:00 giriş 0.0004408 · şimdi 0.0004444 (-0.47R) · yapı 0.000448527 · günlük hedef
-  Gölge açık: ENS SHORT 15.12 11:00 giriş 2.681 · şimdi 2.721 (-0.70R) · yapı 2.73819 · günlük hedef
-  Gölge açık: SUI SHORT 15.12 11:00 giriş 0.5349 · şimdi 0.5395 (-0.46R) · yapı 0.54489 · günlük hedef
+  Gölge açık: TURBO SHORT 15.12 11:00 giriş 0.0004408 · şimdi 0.000445 (-0.54R) · yapı 0.000448527 · günlük hedef
+  Gölge açık: ENS SHORT 15.12 11:00 giriş 2.681 · şimdi 2.722 (-0.72R) · yapı 2.73819 · günlük hedef
+  Gölge açık: SUI SHORT 15.12 11:00 giriş 0.5349 · şimdi 0.5399 (-0.50R) · yapı 0.54489 · günlük hedef
   Gölge bitti: SOL SHORT 15.12 08:15 giriş 55.343 → çıkış 55.183 (15.12 08:27) · +0.17R (zirve +0.88R) · yeni: 15dk EMA devam
   Gölge bitti: ZEC SHORT 15.12 08:30 giriş 633.1 → çıkış 631.65 (15.12 08:36) · +0.03R (zirve +0.43R) · yeni: 15dk EMA devam
   Gölge bitti: INIT LONG 15.12 07:30 giriş 0.16414 → çıkış 0.15966 (15.12 08:55) · -1.18R (zirve +0.11R) · yeni: 15dk EMA devam
@@ -38,7 +38,7 @@ USTA gölge (süzgece takılan girişler, sanal): 75 bitti +1.25R · yeni: 15dk 
   Gölge bitti: FIGHTID LONG 15.12 11:30 giriş 0.041211 → çıkış 0.041302 (15.12 11:39) · +0.02R (zirve +0.41R) · yeni: 15dk EMA devam
   Gölge bitti: SOL SHORT 15.12 11:30 giriş 54.901 → çıkış 55.313 (15.12 11:47) · -1.29R (zirve +0.00R) · yeni: 15dk EMA devam
   Gölge bitti: OPENEDEN LONG 15.12 11:31 giriş 0.14144 → çıkış 0.11808 (15.12 11:51) · -1.06R (zirve +0.10R) · günlük hedef
-Günlük kilit (bakiye, UTC gün 2026-12-15): bugün %+3.23 · en yüksek %+5.35 · DURDU: günlük hedefe ulaştı (açık işlemde kâr takibi başladı, %25 geri verince çıkar)
+Günlük kilit (bakiye, UTC gün 2026-12-15): bugün %+3.23 · en yüksek %+3.23 · bugün yeniden açıldı (%+3.23'ten, taban %+2)
 Gün özeti (bakiye, UTC gün): 12-14 %-6.5 (tepe %+6.6, dip %-6.5, zarar)
 USTA eşik ölçümü (gerçek işlemlerin sanal kopyası; takip şu eşikte başlasaydı): 0.2R: 23 işlem -3.15R · 0.35R: 23 işlem -1.04R · 0.7R: 23 işlem +5.82R · 1R: 2 işlem +1.19R · süren 2
 USTA gerçekçi net (orta fiyattan, komisyon + %0,02 makas): 2 işlem +1,635 USDT · aynı işlemlerin bot hesabı +1,370 USDT
