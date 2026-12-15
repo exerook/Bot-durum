@@ -14,7 +14,7 @@
    "risk_pct": 9.817006806997343,
    "opened_ms": 1797302107804,
    "be": false,
-   "best": 3.9809,
+   "best": 4.004,
    "trail_bar": 499250,
    "stop_id": "2132665747406151680",
    "tp_id": "",
@@ -34,7 +34,7 @@
    "u_a4": 0.41651140366876027,
    "u_tur": "seviye",
    "u_R": 3068.840101117389,
-   "u_tepe": 1442.56,
+   "u_tepe": 1784.15,
    "u_lev": 8,
    "u_adx": 20.0,
    "u_kov": 0.31,
@@ -45,10 +45,10 @@
    "u_orta0": 3.85765,
    "u_ayni": 0,
    "sure_bas": 1797300000000,
-   "u_net": 1296.17,
+   "u_net": 1365.51,
    "u_dip": -484.96,
    "u_e5": 5991008,
-   "u_b5": 5991015,
+   "u_b5": 5991017,
    "u_ek45": -0.1,
    "u_ek6": null
   }
@@ -277,9 +277,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797304560673,
+  "t": 1797305169914,
   "karar": "BEKLE",
-  "sebep": "ETC seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.91 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+  "sebep": "SOL seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.19 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
   "sembol": "INIT-USDT"
  },
  "r_red": {},
@@ -487,10 +487,10 @@
     "son_ms": 1797310821560,
     "uc": 56.613,
     "kur_ms": 1797282857941,
-    "neden": "uzak giri\u015f: fiyat seviyeden 1.20 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.19 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 3.0601,
     "oi": 0.003852885238760706,
-    "bak_dk": 29955076
+    "bak_dk": 29955086
    },
    {
     "s": -1,
@@ -590,7 +590,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.83 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.3618,
     "oi": 0.009894520931514439,
-    "bak_dk": 29955076
+    "bak_dk": 29955086
    },
    {
     "s": -1,
@@ -672,10 +672,10 @@
     "son_ms": 1797310821560,
     "uc": 4.637,
     "kur_ms": 1797285665681,
-    "neden": "uzak giri\u015f: fiyat seviyeden 0.91 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 0.95 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.2178,
     "oi": -0.002455459772926938,
-    "bak_dk": 29955076
+    "bak_dk": 29955086
    }
   ],
   "INIT-USDT": [
@@ -1918,7 +1918,7 @@
    "y": 3.627905482416143,
    "k": 4.7542,
    "t": 1797302107804,
-   "tepe": 0.498,
+   "tepe": 0.583,
    "dip": -0.148,
    "es": 0.7,
    "tur": "seviye"
@@ -1930,7 +1930,7 @@
    "y": 3.627905482416143,
    "k": 4.7542,
    "t": 1797302107804,
-   "tepe": 0.498,
+   "tepe": 0.583,
    "dip": -0.148,
    "es": 1.0,
    "tur": "seviye"
@@ -2417,11 +2417,11 @@
  "gun_kilit": {
   "gun": "2026-12-15",
   "bas": 37138.7646,
-  "tepe": 3.34,
+  "tepe": 3.93,
   "dip": -1.88,
   "dur": null,
-  "son_ms": 1797304604755,
-  "pct": 3.08
+  "son_ms": 1797305194104,
+  "pct": 3.33
  },
  "u_son_ac": {
   "SHORT": 1797300603239,
