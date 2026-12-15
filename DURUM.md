@@ -1,9 +1,9 @@
-# Bot durumu — 2026-12-15 16:43 UTC
+# Bot durumu — 2026-12-15 16:47 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 36,616.36 USDT · kullanılabilir 25,477.82 USDT
-Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 36,616.36 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
-Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 36,616.35 USDT · sıfırlamadan (14.12 20:33 UTC, 37,138.76 USDT) beri -522.41 USDT
+Bakiye (özsermaye): 35,945.81 USDT · kullanılabilir 25,477.82 USDT
+Kâr kilidi AÇIK: kilitli 0.00 USDT · işlemde 35,945.81 USDT · sıradaki kilit işlemdeki kasa 200,046.88 olunca
+Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 36,082.68 USDT · sıfırlamadan (14.12 20:33 UTC, 37,138.76 USDT) beri -1,056.08 USDT
 Botun işlemleri (net): LINK 12-15T02:10 -232; BTW 12-15T02:35 +1,431; SEI 12-15T09:50 -1,970
 Çalışan sistem: U (long+short) · en çok 3 işlem · her işlemde teminat bakiyenin %33 kadarı (kaldıraç en çok 10) · tek işlemin acil fren kaybı en çok hesabın %12 kadarı
 USTA: 30 coin (demo makası dar) · günlük + 4s yön aynı, fiyat destek / direnç / Fibonacci seviyesine gelip 1 dk mum hacimle dönünce girer · her işlemde teminat bakiyenin %33 kadarı · açık işlemlerin acil fren kaybı toplam en çok %42 · kâr zirveden geri verince çıkar · en çok 3 işlem
@@ -12,25 +12,22 @@ USTA evren dışı (yalnız gölge, 8): AUCTION, TURBO, UNI, TRB, FIL, DOT, ENA,
 USTA kurulumlar: BTC SHORT 47799.6 (fib); BTC SHORT 48201.3 (seviye); ETH SHORT 1406.26 (seviye, seviyede, girilmedi: uzak giriş: fiyat seviyeden 0.77 ATR ötede (sınır 0.35)); ETH SHORT 1456.87 (fib); SOL SHORT 56.8245 (seviye, seviyede, girilmedi: uzak giriş: fiyat seviyeden 1.07 ATR ötede (sınır 0.35)); SOL SHORT 58.44 (seviye); ZEC SHORT 675.647 (seviye); ZEC SHORT 683.56 (seviye); XRP SHORT 0.7773 (seviye); XRP SHORT 0.790412 (seviye); PENDLE SHORT 0.87095 (seviye, seviyede, girilmedi: uzak giriş: fiyat seviyeden 0.54 ATR ötede (sınır 0.35)); PENDLE SHORT 0.91955 (seviye); LINK SHORT 7.29736 (seviye); JASMY SHORT 0.00265 (seviye); JASMY SHORT 0.00272222 (seviye); 1INCH SHORT 0.04698 (seviye); 1INCH SHORT 0.0479071 (fib); BNB SHORT 445.049 (fib); SUI SHORT 0.576216 (seviye); ATH SHORT 0.0025655 (seviye); ATH SHORT 0.00269112 (fib); KAS SHORT 0.0243525 (fib); ENS SHORT 2.78125 (seviye, seviyede, girilmedi: bugün günlük zarar sınırına geldi); ENS SHORT 2.88098 (fib); SEI SHORT 0.0300371 (seviye); DOGE SHORT 0.0478952 (seviye); LDO SHORT 0.184533 (seviye, seviyede, girilmedi: uzak giriş: fiyat seviyeden 0.47 ATR ötede (sınır 0.35)); LDO SHORT 0.190504 (seviye)
 USTA karne: 3 işlem · 1 kazanan · -628.07 USDT · seviye 3 işlem -0.70R
 USTA erken kesme ölçümü (3 işlem): 6 dk kuralı 0 işlemde tetiklenirdi, fark +0.00R · 45 dk kuralı 3 işlemde, fark +0.05R (artı = kural daha iyi)
-USTA gölge (süzgece takılan girişler, sanal): 137 bitti -21.17R · yeni: 15dk EMA devam 39 giriş -1.01R · günlük hedef 17 giriş -9.92R · yeni: yatay ortalamaya dönüş 12 giriş +0.10R · fren dolu 10 giriş -1.73R · yeni: günlük VWAP geri çekilme 9 giriş -9.09R · gece saati 8 giriş -0.46R · BTC 1 saat 7 giriş +1.53R · günlük taban 6 giriş -0.88R · yeni: dünkü tepe/dip tuzağı · trende ters 5 giriş +1.25R · aynı yön 4 giriş +1.04R · günlük koruma 3 giriş -1.13R · makas 3 giriş +0.40R · yeni: 15dk sıkışma 3 giriş -0.77R · uzak giriş 2 giriş -0.82R · günlük zarar 2 giriş +0.10R · fonlama 1 giriş -1.02R · BTC 4 saat 1 giriş +0.27R · yeni: dünkü tepe/dip tuzağı · trend yönünde 1 giriş +0.41R · yeni: evren dışı coin 1 giriş +0.07R · yeni: dünkü tepe/dip tuzağı · trend yok 1 giriş +0.05R · yeni: Asya aralığı kırılımı · trend yönünde 1 giriş +0.50R · yeni: Asya aralığı kırılımı · trende ters 1 giriş -0.06R · izleniyor 16
-  Gölge açık: INIT LONG 15.12 17:15 giriş 0.15528 · şimdi 0.14722 (-0.62R) · yapı 0.142315 · yeni: 15dk EMA devam
-  Gölge açık: LINK SHORT 15.12 18:15 giriş 6.865 · şimdi 6.913 (-0.30R) · yapı 7.0247 · yeni: 15dk EMA devam
-  Gölge açık: BNB SHORT 15.12 18:15 giriş 427.77 · şimdi 430.2 (-0.34R) · yapı 434.922 · yeni: 15dk EMA devam
-  Gölge açık: ATH SHORT 15.12 18:15 giriş 0.002482 · şimdi 0.002488 (-0.10R) · yapı 0.0025449 · yeni: 15dk EMA devam
-  Gölge açık: SUI SHORT 15.12 18:15 giriş 0.5328 · şimdi 0.5381 (-0.35R) · yapı 0.547845 · yeni: 15dk EMA devam
-  Gölge açık: 1INCH SHORT 15.12 18:15 giriş 0.0456 · şimdi 0.04586 (-0.32R) · yapı 0.0464169 · yeni: 15dk EMA devam
+USTA gölge (süzgece takılan girişler, sanal): 139 bitti -21.21R · yeni: 15dk EMA devam 40 giriş -1.03R · günlük hedef 17 giriş -9.92R · yeni: yatay ortalamaya dönüş 12 giriş +0.10R · fren dolu 10 giriş -1.73R · yeni: günlük VWAP geri çekilme 10 giriş -9.11R · gece saati 8 giriş -0.46R · BTC 1 saat 7 giriş +1.53R · günlük taban 6 giriş -0.88R · yeni: dünkü tepe/dip tuzağı · trende ters 5 giriş +1.25R · aynı yön 4 giriş +1.04R · günlük koruma 3 giriş -1.13R · makas 3 giriş +0.40R · yeni: 15dk sıkışma 3 giriş -0.77R · uzak giriş 2 giriş -0.82R · günlük zarar 2 giriş +0.10R · fonlama 1 giriş -1.02R · BTC 4 saat 1 giriş +0.27R · yeni: dünkü tepe/dip tuzağı · trend yönünde 1 giriş +0.41R · yeni: evren dışı coin 1 giriş +0.07R · yeni: dünkü tepe/dip tuzağı · trend yok 1 giriş +0.05R · yeni: Asya aralığı kırılımı · trend yönünde 1 giriş +0.50R · yeni: Asya aralığı kırılımı · trende ters 1 giriş -0.06R · izleniyor 15
+  Gölge açık: INIT LONG 15.12 17:15 giriş 0.15528 · şimdi 0.14743 (-0.61R) · yapı 0.142315 · yeni: 15dk EMA devam
+  Gölge açık: LINK SHORT 15.12 18:15 giriş 6.865 · şimdi 6.938 (-0.46R) · yapı 7.0247 · yeni: 15dk EMA devam
+  Gölge açık: BNB SHORT 15.12 18:15 giriş 427.77 · şimdi 431.04 (-0.46R) · yapı 434.922 · yeni: 15dk EMA devam
+  Gölge açık: ATH SHORT 15.12 18:15 giriş 0.002482 · şimdi 0.002497 (-0.24R) · yapı 0.0025449 · yeni: 15dk EMA devam
+  Gölge açık: SUI SHORT 15.12 18:15 giriş 0.5328 · şimdi 0.5393 (-0.43R) · yapı 0.547845 · yeni: 15dk EMA devam
+  Gölge açık: 1INCH SHORT 15.12 18:15 giriş 0.0456 · şimdi 0.04599 (-0.48R) · yapı 0.0464169 · yeni: 15dk EMA devam
   Gölge açık: ADA SHORT 15.12 18:15 giriş 0.1192 · şimdi 0.1203 (-0.41R) · yapı 0.121867 · yeni: 15dk EMA devam
-  Gölge açık: AAVE LONG 15.12 18:30 giriş 87 · şimdi 86.32 (-0.49R) · yapı 85.605 · yeni: Asya aralığı kırılımı · trende ters
-  Gölge açık: BLUR SHORT 15.12 19:00 giriş 0.002915 · şimdi 0.002895 (+0.15R) · yapı 0.00304917 · günlük zarar
-  Gölge açık: BTC SHORT 15.12 19:15 giriş 44909.7 · şimdi 44798.4 (+0.25R) · yapı 45363.7 · yeni: günlük VWAP geri çekilme
-  Gölge açık: STX SHORT 15.12 19:15 giriş 0.183 · şimdi 0.1823 (+0.26R) · yapı 0.185675 · yeni: günlük VWAP geri çekilme
-  Gölge açık: PENDLE SHORT 15.12 19:16 giriş 0.8572 · şimdi 0.8552 (+0.10R) · yapı 0.877673 · uzak giriş
-  Gölge açık: SOL SHORT 15.12 19:30 giriş 55.307 · şimdi 55.185 (+0.25R) · yapı 55.7945 · yeni: günlük VWAP geri çekilme
-  Gölge açık: FIGHTID LONG 15.12 19:30 giriş 0.041466 · şimdi 0.041724 (+0.11R) · yapı 0.0391138 · yeni: 15dk EMA devam
-  Gölge açık: NEAR SHORT 15.12 19:30 giriş 2.291 · şimdi 2.274 (+0.80R) · yapı 2.31212 · yeni: günlük VWAP geri çekilme
-  Gölge açık: NEAR SHORT 15.12 19:30 giriş 2.291 · şimdi 2.274 (+0.81R) · yapı 2.31211 · yeni: 15dk EMA devam
-  Gölge bitti: LDO SHORT 15.12 18:04 giriş 0.1825 → çıkış 0.1817 (15.12 18:07) · -0.04R (zirve +0.42R) · günlük zarar
-  Gölge bitti: ZEC SHORT 15.12 18:01 giriş 619.3 → çıkış 606 (15.12 18:07) · +0.79R (zirve +1.49R) · yeni: 15dk EMA devam
+  Gölge açık: AAVE LONG 15.12 18:30 giriş 87 · şimdi 86.43 (-0.41R) · yapı 85.605 · yeni: Asya aralığı kırılımı · trende ters
+  Gölge açık: BLUR SHORT 15.12 19:00 giriş 0.002915 · şimdi 0.002887 (+0.21R) · yapı 0.00304917 · günlük zarar
+  Gölge açık: BTC SHORT 15.12 19:15 giriş 44909.7 · şimdi 44914.7 (-0.01R) · yapı 45363.7 · yeni: günlük VWAP geri çekilme
+  Gölge açık: STX SHORT 15.12 19:15 giriş 0.183 · şimdi 0.1834 (-0.15R) · yapı 0.185675 · yeni: günlük VWAP geri çekilme
+  Gölge açık: PENDLE SHORT 15.12 19:16 giriş 0.8572 · şimdi 0.8564 (+0.04R) · yapı 0.877673 · uzak giriş
+  Gölge açık: SOL SHORT 15.12 19:30 giriş 55.307 · şimdi 55.502 (-0.40R) · yapı 55.7945 · yeni: günlük VWAP geri çekilme
+  Gölge açık: FIGHTID LONG 15.12 19:30 giriş 0.041466 · şimdi 0.041585 (+0.05R) · yapı 0.0391138 · yeni: 15dk EMA devam
+  Gölge açık: NOT SHORT 15.12 19:45 giriş 0.0002197 · şimdi 0.0002197 (-0.00R) · yapı 0.000222528 · yeni: günlük VWAP geri çekilme
   Gölge bitti: TURBO SHORT 15.12 17:45 giriş 0.0004462 → çıkış 0.0004443 (15.12 18:08) · -0.06R (zirve +0.57R) · yeni: 15dk EMA devam
   Gölge bitti: ENS SHORT 15.12 18:02 giriş 2.764 → çıkış 2.745 (15.12 18:08) · +0.14R (zirve +0.88R) · günlük zarar
   Gölge bitti: ETC SHORT 15.12 17:45 giriş 4.53 → çıkış 4.488 (15.12 18:16) · +0.36R (zirve +1.04R) · yeni: 15dk EMA devam
@@ -44,14 +41,16 @@ USTA gölge (süzgece takılan girişler, sanal): 137 bitti -21.17R · yeni: 15d
   Gölge bitti: JTO SHORT 15.12 19:30 giriş 0.15 → çıkış 0.1496 (15.12 19:36) · -0.26R (zirve +0.53R) · yeni: günlük VWAP geri çekilme
   Gölge bitti: ICNT LONG 15.12 19:30 giriş 0.4486 → çıkış 0.4441 (15.12 19:38) · -1.59R (zirve +0.00R) · yeni: günlük VWAP geri çekilme
   Gölge bitti: TURBO SHORT 15.12 19:15 giriş 0.0004436 → çıkış 0.0004428 (15.12 19:39) · -0.43R (zirve +0.45R) · yeni: günlük VWAP geri çekilme
-Günlük kilit (bakiye, UTC gün 2026-12-15): bugün %-1.41 · en yüksek %+1.27 · DURDU: zarar sınırı
+  Gölge bitti: NEAR SHORT 15.12 19:30 giriş 2.291 → çıkış 2.28 (15.12 19:44) · -0.02R (zirve +0.90R) · yeni: günlük VWAP geri çekilme
+  Gölge bitti: NEAR SHORT 15.12 19:30 giriş 2.291 → çıkış 2.28 (15.12 19:44) · -0.02R (zirve +0.90R) · yeni: 15dk EMA devam
+Günlük kilit (bakiye, UTC gün 2026-12-15): bugün %-2.76 · en yüksek %+1.27 · DURDU: zarar sınırı
 Gün özeti (bakiye, UTC gün): 12-14 %-6.5 (tepe %+6.6, dip %-6.5, zarar)
 USTA eşik ölçümü (gerçek işlemlerin sanal kopyası; takip şu eşikte başlasaydı): 0.2R: 26 işlem -5.58R · 0.35R: 26 işlem -3.28R · 0.7R: 25 işlem +3.48R · 1R: 4 işlem -1.26R · trader usulü (SL yapıda, TP karşı seviyede, bekle): 1 işlem -1.31R · süren 1
 USTA limit giriş ölçümü (gerçek işlemlerin kopyası; 5 dk bekleyen limit emir): 1 işlem · en iyi fiyattan: 0/1 dolardı, fark +1,998 USDT · %0,2 daha iyiden: 0/1 dolardı, fark +1,998 USDT
 USTA gerçekçi net (orta fiyattan, komisyon + %0,02 makas): 3 işlem -93 USDT · aynı işlemlerin bot hesabı -628 USDT
-USTA düz gün ölçümü: gerçek işlemler düz (BTC ADX<20) 2 +0.42R / trendli 1 -1.12R · gölge düz (BTC ADX<20) 78 -9.13R / trendli 56 -12.63R
+USTA düz gün ölçümü: gerçek işlemler düz (BTC ADX<20) 2 +0.42R / trendli 1 -1.12R · gölge düz (BTC ADX<20) 78 -9.13R / trendli 58 -12.67R
 USTA göreceli güç ölçümü (girişte coin son 24 saatte BTC'ye göre işlem yönünde): gerçek güçlü 0 +0.00R / zayıf 0 +0.00R · gölge güçlü 11 +1.27R / zayıf 9 -3.41R
-Bot işlemi (U): PEOPLE-USDT SHORT giriş 0.003878 · acil fren 0.004033 · yapı 0.00396177 · şimdi kapatsa +115 USDT · zirve +1,205
+Bot işlemi (U): PEOPLE-USDT SHORT giriş 0.003878 · acil fren 0.004033 · yapı 0.00396177 · şimdi kapatsa -500 USDT · zirve +1,205
 Günlük koruma: bugünkü sonuç %-1.50 · sınır -%18
 USTA koruma: kendi sonucu -628 USDT (tepe +1,370; tepeden hesabın %40'i kadar düşerse durur)
 Son tarama kararı (15.12 16:42 UTC): BEKLE · PENDLE seviyede döndü ama girilmedi: uzak giriş: fiyat seviyeden 0.54 ATR ötede (sınır 0.35)
@@ -74,9 +73,9 @@ Son tarama: 2026-12-15T16:00:21+00:00
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| PEOPLE-USDT | SHORT | 27939718 | 0.003878 | 0.003868 | +291.49 | U |
+| PEOPLE-USDT | SHORT | 27939718 | 0.003878 | 0.003887 | -242.18 | U |
 
-Toplam anlık K/Z: +291.49 USDT
+Toplam anlık K/Z: -242.18 USDT
 
 ## Açık emirler (özet)
 
