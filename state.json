@@ -224,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797314644185,
+  "t": 1797314944372,
   "karar": "BEKLE",
-  "sebep": "SOL seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.54 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+  "sebep": "SOL seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.62 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
   "sembol": "JTO-USDT"
  },
  "r_red": {},
@@ -414,10 +414,10 @@
     "son_ms": 1797321620501,
     "uc": 56.613,
     "kur_ms": 1797282857941,
-    "neden": "uzak giri\u015f: fiyat seviyeden 1.54 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.62 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 3.09,
     "oi": 0.01696556123898696,
-    "bak_dk": 29955246
+    "bak_dk": 29955250
    },
    {
     "s": -1,
@@ -677,7 +677,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.76 ATR \u00f6tede (s\u0131n\u0131r 0.5)",
     "ls": 1.3657,
     "oi": -0.00904050315236804,
-    "bak_dk": 29955246
+    "bak_dk": 29955250
    },
    {
     "s": -1,
@@ -852,29 +852,12 @@
    "tur": "e15",
    "n": "yeni: 15dk EMA devam",
    "t": 1797312633683,
-   "tepe": 0.667,
+   "tepe": 0.95,
    "dip": -0.081,
    "kov": 0.16,
    "hs": false,
    "badx": 18.4,
-   "son": 6.806
-  },
-  {
-   "a": "OPENEDEN-USDT|1|0.136497",
-   "c": "OPENEDEN-USDT",
-   "s": 1,
-   "e": 0.14635,
-   "y": 0.1304873033147847,
-   "k": 0.2262,
-   "tur": "fib",
-   "n": "g\u00fcnl\u00fck hedef",
-   "t": 1797314230981,
-   "tepe": 0.214,
-   "dip": -0.758,
-   "kov": 0.41,
-   "hs": false,
-   "badx": 18.4,
-   "son": 0.13664
+   "son": 6.791
   }
  ],
  "u_golge_gor": {
@@ -1977,6 +1960,23 @@
    0.040617,
    1797314164835,
    0.04062564743438038
+  ],
+  [
+   1797314230981,
+   "OPENEDEN-USDT",
+   "LONG",
+   "fib",
+   "g\u00fcnl\u00fck hedef",
+   -1.07,
+   0.214,
+   -1.052,
+   0.41,
+   false,
+   18.4,
+   0.14635,
+   0.12966,
+   1797314999834,
+   0.1304873033147847
   ]
  ],
  "u_btc_adx": 18.4,
@@ -2720,7 +2720,7 @@
   "tepe": 5.35,
   "dip": -1.88,
   "dur": "hedef",
-  "son_ms": 1797314806231,
+  "son_ms": 1797315039016,
   "pct": 3.23
  },
  "u_son_ac": {
