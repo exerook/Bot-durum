@@ -744,3 +744,12 @@ Dec 15 09:39:03 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 09:39:03 [U] SOL-US
 Dec 15 09:40:10 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 09:40:10 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.08 ATR ötede (sınır 0.5)
 Dec 15 09:48:03 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 09:48:03 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.02 ATR ötede (sınır 0.5)
 Dec 15 09:48:36 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 09:48:36 [U] OPENEDEN-USDT LONG: fiyat 0.08045 seviyeye (0.07439) geldi, 1 dk mum bekleniyor
+Dec 15 09:50:06 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 09:50:06 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.11 ATR ötede (sınır 0.5)
+Dec 15 09:50:07 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 09:50:07 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.68 ATR ötede (sınır 0.5)
+Dec 15 09:50:09 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 09:50:09 SEI-USDT: acil fren hesabin %12'ini gecmesin diye islem kucultuldu (115013 USDT)
+Dec 15 09:50:10 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 09:50:10 SEI-USDT: borsa tavani (100000 USDT) -> adet 4.02286e+06 yerine 3.39279e+06
+Dec 15 09:50:11 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 09:50:11 ntfy bildirimi gitti: Bot işlem açtı: SEI SHORT
+Dec 15 09:50:11 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 09:50:11 ACILDI [U] SEI-USDT SHORT | giris 0.02855 stop 0.02969 hedef yok, stop iz surer | 3.39279e+06 adet, 10x, risk 3867.79 USDT (%10.09)
+Dec 15 09:58:11 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 09:58:11 [U] AAVE-USDT SHORT: tetik geldi ama girilmedi: aynı yön 15 dk: son 8 dakikada SHORT açıldı (coinler birlikte döner)
+Dec 15 09:59:05 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 09:59:05 [U] günlük taban: bugün %+2.0'e indi (taban %+2) -> bugun yeni islem yok, acik islemlere dokunulmaz
+Dec 15 09:59:05 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 09:59:05 ntfy bildirimi gitti: Bot bugün yeni işlem açmayacak
