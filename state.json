@@ -236,7 +236,7 @@
   "kasa": 28696.55
  },
  "oz": {
-  "t": 1797426425596,
+  "t": 1797427330840,
   "satirlar": [
    [
     "poz",
@@ -265,7 +265,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 6 dk \u00f6nce",
+    "evet: 21 dk \u00f6nce",
     "ok"
    ],
    [
@@ -826,7 +826,7 @@
     "uc": 0.9159,
     "kur_ms": 1797415292178,
     "neden": "uzak giri\u015f: fiyat seviyeden 1.18 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
-    "bak_dk": 29957119
+    "bak_dk": 29957130
    },
    {
     "s": 1,
@@ -996,7 +996,7 @@
    "hs": false,
    "badx": 23.5,
    "gg": 1.54,
-   "son": 0.002901
+   "son": 0.002907
   },
   {
    "a": "SOL-USDT|E15|124820",
@@ -1008,13 +1008,13 @@
    "tur": "e15",
    "n": "yeni: 15dk EMA devam",
    "t": 1797413431331,
-   "tepe": 0.27,
+   "tepe": 0.31,
    "dip": -0.701,
    "kov": 0.29,
    "hs": false,
    "badx": 28.1,
    "gg": -0.11,
-   "son": 55.067
+   "son": 55.076
   },
   {
    "a": "ZEC-USDT|SA|2026-12-16|-1",
@@ -1032,7 +1032,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": 2.09,
-   "son": 619.05
+   "son": 619.69
   },
   {
    "a": "DOGE-USDT|K|1797408000000",
@@ -1050,7 +1050,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": 0.88,
-   "son": 0.04362
+   "son": 0.0437
   },
   {
    "a": "SUI-USDT|K|1797408000000",
@@ -1068,7 +1068,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": 1.47,
-   "son": 0.5204
+   "son": 0.5224
   },
   {
    "a": "POWER-USDT|PU|20803",
@@ -1086,7 +1086,7 @@
    "hs": false,
    "badx": 29.1,
    "gg": -52.39,
-   "son": 0.16492
+   "son": 0.16444
   },
   {
    "a": "BCH-USDT|SA|2026-12-16|-1",
@@ -1104,7 +1104,7 @@
    "hs": false,
    "badx": 29.1,
    "gg": -2.57,
-   "son": 177.69
+   "son": 177.77
   },
   {
    "a": "UNI-USDT|VW|124821",
@@ -1116,13 +1116,13 @@
    "tur": "vw",
    "n": "yeni: g\u00fcnl\u00fck VWAP geri \u00e7ekilme",
    "t": 1797425134554,
-   "tepe": 0.103,
+   "tepe": 0.342,
    "dip": -0.616,
    "kov": 0.17,
    "hs": false,
    "badx": 29.1,
    "gg": -1.96,
-   "son": 3.802
+   "son": 3.797
   },
   {
    "a": "BCH-USDT|OD|124821",
@@ -1135,12 +1135,12 @@
    "n": "yeni: yatay ortalamaya d\u00f6n\u00fc\u015f",
    "t": 1797425134554,
    "tepe": 0.134,
-   "dip": -0.547,
+   "dip": -0.566,
    "kov": 0.14,
    "hs": false,
    "badx": 29.1,
    "gg": 2.57,
-   "son": 177.69
+   "son": 177.77
   },
   {
    "a": "CLO-USDT|YM|20803",
@@ -1153,30 +1153,12 @@
    "n": "yeni: y\u00fckselen devam long",
    "t": 1797426082512,
    "tepe": 0.02,
-   "dip": -0.108,
+   "dip": -0.206,
    "kov": 0.0,
    "hs": false,
    "badx": 29.1,
    "gg": null,
-   "son": 0.0613
-  },
-  {
-   "a": "ARK-USDT|YM|20803",
-   "c": "ARK-USDT",
-   "s": 1,
-   "e": 0.1408,
-   "y": 0.1275444,
-   "k": 0.16731120000000002,
-   "tur": "ym",
-   "n": "yeni: y\u00fckselen devam long",
-   "t": 1797426082512,
-   "tepe": 0.083,
-   "dip": -0.309,
-   "kov": 0.0,
-   "hs": false,
-   "badx": 29.1,
-   "gg": null,
-   "son": 0.1389
+   "son": 0.05937
   },
   {
    "a": "BR-USDT|DM|20803",
@@ -1188,13 +1170,13 @@
    "tur": "dm",
    "n": "yeni: d\u00fc\u015fen devam short",
    "t": 1797426082512,
-   "tepe": 0.038,
+   "tepe": 0.221,
    "dip": -0.202,
    "kov": -0.0,
    "hs": false,
    "badx": 29.1,
    "gg": null,
-   "son": 0.2965
+   "son": 0.2934
   },
   {
    "a": "BROK-USDT|DM|20803",
@@ -1206,13 +1188,13 @@
    "tur": "dm",
    "n": "yeni: d\u00fc\u015fen devam short",
    "t": 1797426082512,
-   "tepe": 0.347,
+   "tepe": 0.348,
    "dip": -0.038,
    "kov": -0.0,
    "hs": false,
    "badx": 29.1,
    "gg": null,
-   "son": 0.000361
+   "son": 0.000502
   }
  ],
  "u_golge_gor": {
@@ -6351,6 +6333,24 @@
    1797427153604,
    0.4258217298562499,
    -2.59
+  ],
+  [
+   1797426082512,
+   "ARK-USDT",
+   "LONG",
+   "ym",
+   "yeni: y\u00fckselen devam long",
+   0.19,
+   0.362,
+   -0.309,
+   0.0,
+   false,
+   29.1,
+   0.1408,
+   0.1438,
+   1797427484954,
+   0.1275444,
+   null
   ]
  ],
  "u_btc_adx": 29.1,
@@ -7479,7 +7479,7 @@
   "tepe": 2.65,
   "dip": -2.0,
   "dur": null,
-  "son_ms": 1797427187481,
+  "son_ms": 1797427782094,
   "pct": 2.65
  },
  "u_son_ac": {
