@@ -1,18 +1,18 @@
-Wed Dec 16 12:06:14 PM UTC 2026
- 12:06:14 up 18 days, 14:12,  0 users,  load average: 0.10, 0.14, 0.10
+Wed Dec 16 12:07:01 PM UTC 2026
+ 12:07:01 up 18 days, 14:13,  0 users,  load average: 0.18, 0.16, 0.11
                total        used        free      shared  buff/cache   available
-Mem:             927         380         113           4         459         547
+Mem:             927         408          84           4         460         518
 Swap:           2047          33        2014
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Wed 2026-12-16 11:45:42 UTC
+ActiveEnterTimestamp=Wed 2026-12-16 12:06:16 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-16T12:06:10+00:00
+heartbeat: 2026-12-16T12:06:58+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 312589c Merge pull request #1 from exerook/claude/project-thread-tntlsk
+kod: 89d69db Merge pull request #2 from exerook/claude/project-thread-2rgsh7
 oto guncelleme: active
-2026-12-16 10:22:04 guncellendi 1c2d91a Gölge: sert artış sonrası short ölçümü (bütün borsa, 24s >= %40; işlem açmaz) | yeniden baslatildi | degisen: ayarlar.env bot.py sistem.py tests/test_bot.py usta.py
 2026-12-16 10:32:16 guncellendi 841b1a3 Fikir defteri: vurkaç (hızlı gir-çık) sınaması | yeniden baslatildi | degisen: ayarlar.env bot.py sistem.py tests/test_bot.py usta.py
 2026-12-16 11:45:42 guncellendi 312589c Merge pull request #1 from exerook/claude/project-thread-tntlsk | yeniden baslatildi | degisen: ayarlar.env bot.py sistem.py tests/test_bot.py tests/test_usta.py usta.py
+2026-12-16 12:06:16 guncellendi 89d69db Merge pull request #2 from exerook/claude/project-thread-2rgsh7 | yeniden baslatildi | degisen: deploy/durum.py tests/test_usta.py usta.py

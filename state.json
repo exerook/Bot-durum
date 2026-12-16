@@ -236,7 +236,7 @@
   "kasa": 28696.55
  },
  "oz": {
-  "t": 1797421915940,
+  "t": 1797422817737,
   "satirlar": [
    [
     "poz",
@@ -265,7 +265,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 51 dk \u00f6nce",
+    "evet: 6 dk \u00f6nce",
     "ok"
    ],
    [
@@ -283,7 +283,7 @@
    [
     "hava",
     "Piyasa trend takibine uygun mu?",
-    "evet: BTC g\u00fcnl\u00fck trend a\u015fa\u011f\u0131, 4 saatlik trend g\u00fcc\u00fc 28 (g\u00fc\u00e7l\u00fc)",
+    "evet: BTC g\u00fcnl\u00fck trend a\u015fa\u011f\u0131, 4 saatlik trend g\u00fcc\u00fc 29 (g\u00fc\u00e7l\u00fc)",
     "ok"
    ]
   ]
@@ -827,7 +827,7 @@
     "uc": 0.9159,
     "kur_ms": 1797415292178,
     "neden": "uzak giri\u015f: fiyat seviyeden 1.18 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
-    "bak_dk": 29957045
+    "bak_dk": 29957046
    },
    {
     "s": 1,
@@ -1031,7 +1031,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": -0.11,
-   "son": 55.252
+   "son": 55.241
   },
   {
    "a": "ZEC-USDT|SA|2026-12-16|-1",
@@ -1049,7 +1049,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": 2.09,
-   "son": 614.72
+   "son": 614.54
   },
   {
    "a": "XRP-USDT|SA|2026-12-16|-1",
@@ -1067,7 +1067,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": -0.14,
-   "son": 0.7358
+   "son": 0.7361
   },
   {
    "a": "ICNT-USDT|E15|124820",
@@ -1085,7 +1085,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": -2.81,
-   "son": 0.43
+   "son": 0.4316
   },
   {
    "a": "TWO-USDT|DU|20803",
@@ -1103,7 +1103,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": null,
-   "son": 0.003989
+   "son": 0.003982
   },
   {
    "a": "DOGE-USDT|K|1797408000000",
@@ -1115,13 +1115,13 @@
    "tur": "kirilim",
    "n": "yeni: 4s k\u0131r\u0131l\u0131m",
    "t": 1797422422129,
-   "tepe": 0.02,
+   "tepe": 0.04,
    "dip": -0.079,
    "kov": 0.12,
    "hs": false,
    "badx": 28.1,
    "gg": 0.88,
-   "son": 0.04352
+   "son": 0.04353
   },
   {
    "a": "SUI-USDT|K|1797408000000",
@@ -1133,7 +1133,7 @@
    "tur": "kirilim",
    "n": "yeni: 4s k\u0131r\u0131l\u0131m",
    "t": 1797422422129,
-   "tepe": 0.043,
+   "tepe": 0.065,
    "dip": -0.054,
    "kov": 0.34,
    "hs": false,
@@ -1151,13 +1151,13 @@
    "tur": "vw",
    "n": "yeni: g\u00fcnl\u00fck VWAP geri \u00e7ekilme",
    "t": 1797422483841,
-   "tepe": 0.056,
+   "tepe": 0.081,
    "dip": -0.15,
    "kov": 0.13,
    "hs": false,
    "badx": 29.1,
    "gg": -2.41,
-   "son": 55.252
+   "son": 55.241
   },
   {
    "a": "AAVE-USDT|VW|124821",
@@ -1169,13 +1169,13 @@
    "tur": "vw",
    "n": "yeni: g\u00fcnl\u00fck VWAP geri \u00e7ekilme",
    "t": 1797422483841,
-   "tepe": 0.177,
+   "tepe": 0.219,
    "dip": -0.01,
    "kov": 0.22,
    "hs": false,
    "badx": 29.1,
    "gg": -2.63,
-   "son": 85.68
+   "son": 85.63
   },
   {
    "a": "ONDO-USDT|E15|124821",
@@ -1193,7 +1193,7 @@
    "hs": false,
    "badx": 29.1,
    "gg": -0.71,
-   "son": 0.1976
+   "son": 0.1975
   },
   {
    "a": "POWER-USDT|PU|20803",
@@ -1211,7 +1211,7 @@
    "hs": false,
    "badx": 29.1,
    "gg": -52.39,
-   "son": 0.17288
+   "son": 0.17176
   },
   {
    "a": "BROK-USDT|PU|20803",
@@ -1229,7 +1229,7 @@
    "hs": false,
    "badx": 29.1,
    "gg": null,
-   "son": 0.002713
+   "son": 0.002715
   }
  ],
  "u_golge_gor": {
@@ -7212,7 +7212,7 @@
   "tepe": 2.65,
   "dip": -2.0,
   "dur": null,
-  "son_ms": 1797422746771,
+  "son_ms": 1797422811480,
   "pct": 2.65
  },
  "u_son_ac": {
