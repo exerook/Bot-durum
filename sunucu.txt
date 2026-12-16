@@ -1,18 +1,18 @@
-Wed Dec 16 07:31:47 PM UTC 2026
- 19:31:47 up 18 days, 21:38,  0 users,  load average: 0.05, 0.11, 0.09
+Wed Dec 16 07:36:14 PM UTC 2026
+ 19:36:14 up 18 days, 21:42,  0 users,  load average: 0.11, 0.12, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         380          66           4         505         547
+Mem:             927         371          70           4         510         555
 Swap:           2047          33        2014
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
 ActiveState=active
-ActiveEnterTimestamp=Wed 2026-12-16 18:29:21 UTC
+ActiveEnterTimestamp=Wed 2026-12-16 19:31:49 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-16T19:31:42+00:00
+heartbeat: 2026-12-16T19:36:10+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 28d9458 Merge pull request #11 from exerook/claude/project-thread-bje0go
+kod: 3709268 Merge pull request #12 from exerook/claude/project-thread-0hmkxh
 oto guncelleme: active
-2026-12-16 15:56:08 guncellendi c990156 Merge pull request #9 from exerook/claude/project-thread-t1sec5 | yeniden baslatildi | degisen: araclar/akis_olc.py ayarlar.env bingx.py bot.py deploy/durum.py sistem.py tests/test_usta.py usta.py
 2026-12-16 17:59:08 guncellendi 28da306 Merge pull request #10 from exerook/claude/project-thread-x3adi3 | yeniden baslatildi | degisen: araclar/hal_olc.py araclar/son_veri.py araclar/trend_olc.py ayarlar.env bot.py deploy/durum.py firsat.py sistem.py tests/test_firsat.py usta.py
 2026-12-16 18:29:21 guncellendi 28d9458 Merge pull request #11 from exerook/claude/project-thread-bje0go | yeniden baslatildi | degisen: araclar/kacan_olc.py ayarlar.env bot.py deploy/durum.py sistem.py tests/test_bot.py tests/test_usta.py usta.py
+2026-12-16 19:31:50 guncellendi 3709268 Merge pull request #12 from exerook/claude/project-thread-0hmkxh | yeniden baslatildi | degisen: araclar/cikis_olc.py ayarlar.env bot.py deploy/durum.py sistem.py tests/test_bot.py usta.py
