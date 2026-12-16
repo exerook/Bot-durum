@@ -1,4 +1,3 @@
-Dec 16 17:23:29 ubuntu-1gb-fsn1-1 python[710276]: ----------------------------------------
 Dec 16 17:24:23 ubuntu-1gb-fsn1-1 python[710276]: ----------------------------------------
 Dec 16 17:24:23 ubuntu-1gb-fsn1-1 python[710276]: Exception occurred during processing of request from ('74.82.62.136', 43442)
 Dec 16 17:24:23 ubuntu-1gb-fsn1-1 python[710276]: Traceback (most recent call last):
@@ -298,3 +297,4 @@ Dec 16 21:44:34 ubuntu-1gb-fsn1-1 python[716395]:     return self._sock.recv_int
 Dec 16 21:44:34 ubuntu-1gb-fsn1-1 python[716395]:            ~~~~~~~~~~~~~~~~~~~~^^^
 Dec 16 21:44:34 ubuntu-1gb-fsn1-1 python[716395]: ConnectionResetError: [Errno 104] Connection reset by peer
 Dec 16 21:44:34 ubuntu-1gb-fsn1-1 python[716395]: ----------------------------------------
+Dec 16 22:06:50 ubuntu-1gb-fsn1-1 python[716395]: analiz: 322 coin, 0 hata, 0 haber
