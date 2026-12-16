@@ -1,18 +1,18 @@
-Wed Dec 16 09:03:05 PM UTC 2026
- 21:03:05 up 18 days, 23:09,  0 users,  load average: 0.09, 0.11, 0.09
+Wed Dec 16 09:07:16 PM UTC 2026
+ 21:07:16 up 18 days, 23:13,  0 users,  load average: 0.25, 0.16, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         430          88           4         434         497
+Mem:             927         444         124           4         383         482
 Swap:           2047          33        2014
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-ActiveState=deactivating
-ActiveEnterTimestamp=Wed 2026-12-16 20:43:00 UTC
+ActiveState=active
+ActiveEnterTimestamp=Wed 2026-12-16 21:03:06 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-16T21:03:03+00:00
+heartbeat: 2026-12-16T21:07:14+00:00
 bgercek: ActiveState=active NRestarts=0 
 kod: 7387301 Merge pull request #15 from exerook/claude/project-thread-9usu7l
 oto guncelleme: active
-2026-12-16 20:32:48 guncellendi e32b65c Merge pull request #13 from exerook/claude/project-thread-fgtjk0 | yeniden baslatildi | degisen: araclar/buyuk_olc.py tests/test_usta.py usta.py
 2026-12-16 20:43:00 guncellendi eb14cb8 Merge pull request #14 from exerook/claude/project-thread-9usu7l | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/gercek_kur.sh deploy/oto_guncelle.sh gercek.py sistem.py tests/test_bot.py tests/test_gercek.py
 2026-12-16 20:53:02 gercek hesap: yeni islem acik=true (ayarlar.env GERCEK_ISLEM=1)
+2026-12-16 21:03:06 guncellendi 7387301 Merge pull request #15 from exerook/claude/project-thread-9usu7l | yeniden baslatildi | degisen: deploy/gercek_kur.sh deploy/mt5.py deploy/panel.py tests/test_mt5.py
