@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-16 20:57 UTC
+# Bot durumu — 2026-12-16 21:03 UTC
 
 Mod: GERCEK HESAP
 Bakiye (özsermaye): 3.48 USDT · kullanılabilir 3.48 USDT
@@ -6,12 +6,17 @@ Bot kasası hesaplanamadı: yalnız demo hesapta
 Çalışan sistem: U (long+short) · en çok 3 işlem · çıkış seviyesi bozulursa kayıp (masraf dahil) hesabın %1.5 kadarı · tek işlem en çok bakiyenin 1.5 katı (kaldıraç en çok 10) · acil fren: tek işlemde en çok %3, toplam %9 · canlı giriş türleri: seviye, fib
 USTA: 30 coin (demo makası dar) · günlük + 4s yön aynı, fiyat destek / direnç / Fibonacci seviyesine gelip 1 dk mum hacimle dönünce girer · yapı bozulursa kayıp kasanın %1.5'i · acil fren %9 · kâr zirveden geri verince çıkar · en çok 3 işlem
 USTA evren (30): BTC, ETH, SOL, ZEC, HYPE, XRP, 1000PEPE, LTC, STRK, FRAX, NEAR, WLD, LINK, TAO, DOGE, POWER, XAUT, ENA, ARB, BNB, AAVE, SUI, CLO, BTW, OPENEDEN, AVAX, INJ, ADA, APT, ZRO
-USTA kurulumlar: BTC SHORT 46155 (seviye); BTC SHORT 48201.3 (seviye); ETH SHORT 1411.53 (seviye); ETH SHORT 1476.67 (seviye); SOL SHORT 56.7663 (seviye); SOL SHORT 57.5382 (fib); ZEC SHORT 675.647 (seviye); ZEC SHORT 683.56 (seviye); XRP SHORT 0.76065 (seviye); XRP SHORT 0.772689 (fib); NEAR SHORT 2.51696 (seviye); WLD SHORT 0.198229 (seviye); WLD SHORT 0.20395 (seviye); LINK SHORT 7.14468 (seviye); LINK SHORT 7.316 (seviye); DOGE SHORT 0.0460913 (seviye); DOGE SHORT 0.04779 (seviye); POWER LONG 0.103565 (seviye); POWER LONG 0.08816 (seviye); BNB SHORT 439.36 (seviye); SUI SHORT 0.565281 (fib); SUI SHORT 0.57562 (seviye); INJ SHORT 4.786 (seviye); INJ SHORT 4.9486 (seviye); ADA SHORT 0.12295 (seviye); ADA SHORT 0.124841 (fib)
+USTA kurulumlar: BTC SHORT 46155 (seviye); BTC SHORT 48201.3 (seviye); ETH SHORT 1411.53 (seviye); ETH SHORT 1476.67 (seviye); SOL SHORT 56.7663 (seviye); SOL SHORT 57.5382 (fib); ZEC SHORT 675.647 (seviye); ZEC SHORT 683.56 (seviye); XRP SHORT 0.76065 (seviye); XRP SHORT 0.772689 (fib); NEAR SHORT 2.51696 (seviye); WLD SHORT 0.198229 (seviye); WLD SHORT 0.20395 (seviye); LINK SHORT 6.89867 (seviye, seviyede, girilmedi: ölü saat (00:00-03:00)); LINK SHORT 7.14468 (seviye); DOGE SHORT 0.0460913 (seviye); DOGE SHORT 0.04779 (seviye); POWER LONG 0.103565 (seviye); POWER LONG 0.08816 (seviye); BNB SHORT 439.36 (seviye); SUI SHORT 0.565281 (fib); SUI SHORT 0.57562 (seviye); INJ SHORT 4.786 (seviye); INJ SHORT 4.9486 (seviye); ADA SHORT 0.12295 (seviye); ADA SHORT 0.124841 (fib)
 USTA karne: henüz kapanan işlem yok
+USTA gölge (süzgece takılan girişler, sanal): 0 bitti +0.00R ·  · izleniyor 1
+  Gölge açık: LINK SHORT 17.12 00:01 giriş 6.855 · şimdi 6.87 (-0.17R) · yapı 6.94271 · gece saati
+USTA KAÇAN FIRSAT DENETİMİ (bot kendi kaçırdığını kendisi listeler; kural değil, işlem açmaz):
+  Engeller (girseydi sanal sonuç, son 7 gün, masraf dahil; ARTI = engel kazanç kaçırdı, EKSİ = zarardan korudu): biten yok · izlenen 1 (gece saati 1)
+  En zayıf nokta: henüz belirgin değil (veri birikiyor)
 Günlük kilit (bakiye, UTC gün 2026-12-16): bugün %+0.00 · en yüksek %+0.00
 Kapanan işlemler bugün: %+0.00 · günlük zarar sınırı yok (kullanıcı kararı)
 USTA koruma: kendi sonucu +0 USDT (tepe +0; tepeden hesabın %10'i kadar düşerse durur)
-Son tarama kararı (16.12 20:54 UTC): BEKLE · 26 kurulum izleniyor: INJ SHORT 4.786 (seviye), POWER LONG 0.103565 (seviye), WLD SHORT 0.198229 (seviye), ADA SHORT 0.12295 (seviye); fiyat seviyeye gelip 1 dakikalık mum dönünce girer
+Son tarama kararı (16.12 21:01 UTC): BEKLE · LINK seviyede döndü ama girilmedi: ölü saat (00:00-03:00)
 Botun kendine sorduğu sorular (16.12 20:55 UTC):
   ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (0 bot işlemi)
   ✅ Elle açılmış pozisyon var mı? yok
@@ -20,7 +25,7 @@ Botun kendine sorduğu sorular (16.12 20:55 UTC):
   ✅ Son tarama zamanında yapıldı mı? evet: 0 dk önce
   ✅ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? hayır
   ✅ Piyasa trend takibine uygun mu? evet: BTC günlük trend aşağı, 4 saatlik trend gücü 32 (güçlü)
-Son tarama: 2026-12-16T20:54:48+00:00
+Son tarama: 2026-12-16T21:00:24+00:00
 
 ## Borsadaki açık pozisyonlar
 
