@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-16 03:05 UTC
+# Bot durumu — 2026-12-16 03:07 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 28,508.14 USDT · kullanılabilir 28,508.14 USDT
@@ -12,9 +12,9 @@ USTA kurulumlar: BTC SHORT 47799.6 (fib); BTC SHORT 48201.3 (seviye); ETH SHORT 
 USTA karne: 1 işlem · 0 kazanan · -190.21 USDT · seviye 1 işlem -1.18R
 USTA erken kesme ölçümü (1 işlem): 6 dk kuralı 0 işlemde tetiklenirdi, fark +0.00R · 45 dk kuralı 1 işlemde, fark +0.93R (artı = kural daha iyi)
 USTA gölge (süzgece takılan girişler, sanal): 197 bitti -58.85R · yeni: 15dk EMA devam 61 giriş -15.33R · yeni: günlük VWAP geri çekilme 24 giriş -18.32R · yeni: yatay ortalamaya dönüş 20 giriş -4.01R · günlük hedef 17 giriş -9.92R · fren dolu 10 giriş -1.73R · yeni: dünkü tepe/dip tuzağı · trende ters 9 giriş -0.83R · gece saati 8 giriş -0.46R · BTC 1 saat 7 giriş +1.53R · günlük taban 6 giriş -0.88R · aynı yön 4 giriş +1.04R · yeni: 15dk sıkışma 4 giriş -0.63R · günlük koruma 3 giriş -1.13R · makas 3 giriş +0.40R · uzak giriş 3 giriş -0.76R · yeni: dünkü tepe/dip tuzağı · trend yok 3 giriş -4.91R · günlük zarar 3 giriş -0.14R · yeni: 4s kırılım 3 giriş -1.26R · yeni: evren dışı coin 2 giriş -0.07R · yeni: Asya aralığı kırılımı · trende ters 2 giriş -0.18R · fonlama 1 giriş -1.02R · BTC 4 saat 1 giriş +0.27R · yeni: dünkü tepe/dip tuzağı · trend yönünde 1 giriş +0.41R · yeni: Asya aralığı kırılımı · trend yönünde 1 giriş +0.50R · aynı yön 15 dk 1 giriş -1.42R · izleniyor 3
-  Gölge açık: BLUR SHORT 15.12 19:00 giriş 0.002915 · şimdi 0.002906 (+0.07R) · yapı 0.00304917 · günlük zarar
-  Gölge açık: JASMY SHORT 16.12 05:45 giriş 0.002629 · şimdi 0.002629 (-0.00R) · yapı 0.00266341 · uzak giriş
-  Gölge açık: NOT SHORT 16.12 06:01 giriş 0.0002239 · şimdi 0.0002243 (-0.26R) · yapı 0.000225458 · yeni: yatay ortalamaya dönüş
+  Gölge açık: BLUR SHORT 15.12 19:00 giriş 0.002915 · şimdi 0.002909 (+0.04R) · yapı 0.00304917 · günlük zarar
+  Gölge açık: JASMY SHORT 16.12 05:45 giriş 0.002629 · şimdi 0.00263 (-0.03R) · yapı 0.00266341 · uzak giriş
+  Gölge açık: NOT SHORT 16.12 06:01 giriş 0.0002239 · şimdi 0.0002242 (-0.19R) · yapı 0.000225458 · yeni: yatay ortalamaya dönüş
   Gölge bitti: FIGHTID LONG 15.12 19:30 giriş 0.041466 → çıkış 0.04216 (15.12 23:25) · +0.23R (zirve +0.61R) · yeni: 15dk EMA devam
   Gölge bitti: SUI SHORT 16.12 00:01 giriş 0.5408 → çıkış 0.5388 (16.12 00:35) · +0.02R (zirve +0.48R) · yeni: 15dk EMA devam
   Gölge bitti: PENDLE SHORT 16.12 00:15 giriş 0.855 → çıkış 0.8478 (16.12 01:01) · +0.21R (zirve +0.59R) · yeni: 15dk EMA devam
