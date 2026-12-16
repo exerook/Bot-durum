@@ -224,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797386765828,
+  "t": 1797387010401,
   "karar": "BEKLE",
-  "sebep": "LINK seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.80 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+  "sebep": "SOL seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.29 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
   "sembol": "ETH-USDT"
  },
  "r_red": {},
@@ -468,10 +468,10 @@
     "son_ms": 1797393622062,
     "uc": 56.65,
     "kur_ms": 1797282857941,
-    "neden": "uzak giri\u015f: fiyat seviyeden 1.40 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.29 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 3.207,
     "oi": -0.006481237945866858,
-    "bak_dk": 29956446
+    "bak_dk": 29956452
    },
    {
     "s": -1,
@@ -637,7 +637,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.80 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 1.4155,
     "oi": 0.0003489330827994852,
-    "bak_dk": 29956446
+    "bak_dk": 29956452
    },
    {
     "s": -1,
@@ -705,7 +705,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.86 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 1.7071,
     "oi": -0.004176120946535078,
-    "bak_dk": 29956446
+    "bak_dk": 29956452
    },
    {
     "s": -1,
@@ -933,7 +933,7 @@
     "son_ms": 1797393622062,
     "uc": 3.83,
     "kur_ms": 1797381028918,
-    "bak_dk": 29956446
+    "bak_dk": 29956452
    },
    {
     "s": -1,
@@ -1015,7 +1015,7 @@
    "hs": false,
    "badx": 23.5,
    "gg": 1.54,
-   "son": 0.002886
+   "son": 0.002891
   }
  ],
  "u_golge_gor": {
@@ -5512,7 +5512,7 @@
   "tepe": 0.25,
   "dip": -0.66,
   "dur": null,
-  "son_ms": 1797386805360,
+  "son_ms": 1797387172061,
   "pct": -0.66
  },
  "u_son_ac": {
