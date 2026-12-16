@@ -1,18 +1,18 @@
-Wed Dec 16 03:46:03 PM UTC 2026
- 15:46:03 up 18 days, 17:52,  0 users,  load average: 0.06, 0.08, 0.09
+Wed Dec 16 03:50:08 PM UTC 2026
+ 15:50:08 up 18 days, 17:56,  0 users,  load average: 0.04, 0.07, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         417          34           4         501         509
+Mem:             927         376          68           4         508         551
 Swap:           2047          33        2014
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Wed 2026-12-16 15:03:16 UTC
+ActiveEnterTimestamp=Wed 2026-12-16 15:46:05 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-16T15:46:00+00:00
+heartbeat: 2026-12-16T15:50:06+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 8219faf Merge pull request #7 from exerook/claude/project-thread-llcbi1
+kod: 8001843 Merge pull request #8 from exerook/claude/project-thread-ebjfgr
 oto guncelleme: active
-2026-12-16 14:11:16 guncellendi 624cf18 Merge pull request #4 from exerook/claude/project-thread-8nmmhc | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py sistem.py tests/test_bot.py tests/test_roket_bot.py tests/test_usta.py usta.py
 2026-12-16 14:52:49 guncellendi 0bcabe4 Merge pull request #6 from exerook/claude/project-thread-t66ljk | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py sistem.py tests/test_bot.py tests/test_usta.py usta.py
 2026-12-16 15:03:16 guncellendi 8219faf Merge pull request #7 from exerook/claude/project-thread-llcbi1 | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py sistem.py tests/test_bot.py
+2026-12-16 15:46:05 guncellendi 8001843 Merge pull request #8 from exerook/claude/project-thread-ebjfgr | yeniden baslatildi | degisen: araclar/rejim_olc.py ayarlar.env bot.py deploy/durum.py rejim.py sistem.py tests/test_rejim.py
