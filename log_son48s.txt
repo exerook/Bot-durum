@@ -1,10 +1,3 @@
-Dec 15 09:22:09 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 09:22:09 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.03 ATR ötede (sınır 0.5)
-Dec 15 09:30:03 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 09:30:03 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.01 ATR ötede (sınır 0.5)
-Dec 15 09:32:47 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 09:32:47 [U] SEI-USDT SHORT: fiyat 0.02874 seviyeye (0.028895) geldi, 1 dk mum bekleniyor
-Dec 15 09:36:06 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 09:36:06 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.07 ATR ötede (sınır 0.5)
-Dec 15 09:39:03 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 09:39:03 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.09 ATR ötede (sınır 0.5)
-Dec 15 09:40:10 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 09:40:10 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.08 ATR ötede (sınır 0.5)
-Dec 15 09:48:03 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 09:48:03 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.02 ATR ötede (sınır 0.5)
 Dec 15 09:48:36 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 09:48:36 [U] OPENEDEN-USDT LONG: fiyat 0.08045 seviyeye (0.07439) geldi, 1 dk mum bekleniyor
 Dec 15 09:50:06 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 09:50:06 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.11 ATR ötede (sınır 0.5)
 Dec 15 09:50:07 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 09:50:07 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.68 ATR ötede (sınır 0.5)
@@ -798,3 +791,10 @@ Dec 16 20:32:48 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piram
 Dec 16 20:32:48 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 23.233s CPU time over 1h 58.597s wall clock time, 82.9M memory peak.
 Dec 16 20:32:48 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 16 20:32:50 ubuntu-1gb-fsn1-1 python[714784]: 2026-12-16 20:32:50 Bot basladi | DEMO (VST) | bakiye 29455.98 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
+Dec 16 20:42:59 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 16 20:42:59 ubuntu-1gb-fsn1-1 python[714784]: 2026-12-16 20:42:59 Bot durduruldu (guvenli kapanis)
+Dec 16 20:43:00 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 16 20:43:00 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 16 20:43:00 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 3.665s CPU time over 10min 11.510s wall clock time, 80.4M memory peak.
+Dec 16 20:43:00 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 16 20:43:02 ubuntu-1gb-fsn1-1 python[715126]: 2026-12-16 20:43:02 Bot basladi | DEMO (VST) | bakiye 29455.98 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3

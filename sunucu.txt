@@ -1,18 +1,18 @@
-Wed Dec 16 08:42:57 PM UTC 2026
- 20:42:57 up 18 days, 22:49,  0 users,  load average: 0.16, 0.16, 0.11
+Wed Dec 16 08:53:04 PM UTC 2026
+ 20:53:04 up 18 days, 22:59,  1 user,  load average: 0.07, 0.12, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         382          86           4         483         544
+Mem:             927         379          37           4         536         547
 Swap:           2047          33        2014
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
 ActiveState=active
-ActiveEnterTimestamp=Wed 2026-12-16 20:32:48 UTC
+ActiveEnterTimestamp=Wed 2026-12-16 20:43:00 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-16T20:42:53+00:00
+heartbeat: 2026-12-16T20:53:02+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: e32b65c Merge pull request #13 from exerook/claude/project-thread-fgtjk0
+kod: eb14cb8 Merge pull request #14 from exerook/claude/project-thread-9usu7l
 oto guncelleme: active
-2026-12-16 18:29:21 guncellendi 28d9458 Merge pull request #11 from exerook/claude/project-thread-bje0go | yeniden baslatildi | degisen: araclar/kacan_olc.py ayarlar.env bot.py deploy/durum.py sistem.py tests/test_bot.py tests/test_usta.py usta.py
-2026-12-16 19:31:50 guncellendi 3709268 Merge pull request #12 from exerook/claude/project-thread-0hmkxh | yeniden baslatildi | degisen: araclar/cikis_olc.py ayarlar.env bot.py deploy/durum.py sistem.py tests/test_bot.py usta.py
 2026-12-16 20:32:48 guncellendi e32b65c Merge pull request #13 from exerook/claude/project-thread-fgtjk0 | yeniden baslatildi | degisen: araclar/buyuk_olc.py tests/test_usta.py usta.py
+2026-12-16 20:43:00 guncellendi eb14cb8 Merge pull request #14 from exerook/claude/project-thread-9usu7l | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/gercek_kur.sh deploy/oto_guncelle.sh gercek.py sistem.py tests/test_bot.py tests/test_gercek.py
+2026-12-16 20:53:02 gercek hesap: yeni islem acik=true (ayarlar.env GERCEK_ISLEM=1)
