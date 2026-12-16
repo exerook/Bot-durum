@@ -1,8 +1,3 @@
-Dec 14 22:07:07 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 22:07:07 [U] ETC-USDT SHORT: tetik geldi ama girilmedi: ölü saat (00:00-03:00)
-Dec 14 22:10:06 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 22:10:06 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: ölü saat (00:00-03:00)
-Dec 14 22:26:09 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 22:26:09 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.56 ATR ötede (sınır 0.5)
-Dec 14 22:29:07 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 22:29:07 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.66 ATR ötede (sınır 0.5)
-Dec 14 22:32:08 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 22:32:08 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.61 ATR ötede (sınır 0.5)
 Dec 14 22:34:11 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 22:34:11 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.41 ATR ötede (sınır 0.5)
 Dec 14 22:34:11 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 22:34:11 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.07 ATR ötede (sınır 0.5)
 Dec 14 22:34:12 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 22:34:12 [U] ETC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.94 ATR ötede (sınır 0.5)
@@ -798,3 +793,8 @@ Dec 16 03:42:08 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:42:08 [U] LINK-U
 Dec 16 03:44:08 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:44:08 [U] LINK-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.50 ATR ötede (sınır 0.35)
 Dec 16 03:46:09 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:46:09 [U] 1INCH-USDT SHORT: tetik geldi ama girilmedi: aynı yön 15 dk: son 7 dakikada SHORT açıldı (coinler birlikte döner)
 Dec 16 03:47:14 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:47:14 [U] LINK-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.48 ATR ötede (sınır 0.35)
+Dec 16 03:50:06 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:50:06 [U] LINK-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.50 ATR ötede (sınır 0.35)
+Dec 16 03:50:09 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:50:09 ntfy bildirimi gitti: Bot kendini kontrol etti: dikkat
+Dec 16 03:55:12 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:55:12 1INCH-USDT: defterde %0.2 icinde 20,282 USDT var -> tutar 24,588 yerine 20,282 USDT
+Dec 16 03:55:14 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:55:14 ntfy bildirimi gitti: Bot işlem açtı: 1INCH SHORT
+Dec 16 03:55:14 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:55:14 ACILDI [U] 1INCH-USDT SHORT | giris 0.04667 stop 0.04836 hedef yok, stop iz surer | 433921 adet, 10x, risk 733.33 USDT (%2.57)
