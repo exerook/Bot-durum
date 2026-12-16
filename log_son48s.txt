@@ -1,6 +1,3 @@
-Dec 15 02:50:10 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:50:10 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.07 ATR ötede (sınır 0.5)
-Dec 15 02:50:11 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:50:11 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.79 ATR ötede (sınır 0.5)
-Dec 15 02:51:11 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:51:11 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.11 ATR ötede (sınır 0.5)
 Dec 15 02:51:11 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:51:11 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.81 ATR ötede (sınır 0.5)
 Dec 15 02:52:12 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:52:12 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.83 ATR ötede (sınır 0.5)
 Dec 15 02:54:12 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:54:12 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.90 ATR ötede (sınır 0.5)
@@ -798,3 +795,6 @@ Dec 16 09:50:27 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 3min 56
 Dec 16 09:50:27 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 16 09:50:29 ubuntu-1gb-fsn1-1 python[703730]: 2026-12-16 09:50:29 Bot basladi | DEMO (VST) | bakiye 29455.98 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
 Dec 16 10:00:35 ubuntu-1gb-fsn1-1 python[703730]: 2026-12-16 10:00:35 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, HYPE, STRK, XRP, LTC, OPENEDEN, FRAX, TAO, ENA, AAVE, LINK, XAUT, DOGE, BTW, SUI, BNB, AVAX, UNI, RIVER, POWER, TRX, ONDO, ICNT, DOT, BCH, FIGHTID, O | makasi genis / demoda yok: NEAR, 1000PEPE, ARB, WLD, INJ, APT, ADA, OP, BANK, EVAA, FARTCOIN, ORDI
+Dec 16 10:01:11 ubuntu-1gb-fsn1-1 python[703730]: 2026-12-16 10:01:11 [U] tarama: 39 coine bakildi, 25 kurulum (17 coin); 4s trendi zayif (ADX < 20.0): 13; evren disi 9 coinde 3 golge kurulum
+Dec 16 10:01:32 ubuntu-1gb-fsn1-1 python[703730]: 2026-12-16 10:01:32 [U] O-USDT LONG: fiyat 0.9314 seviyeye (0.90265) geldi, 1 dk mum bekleniyor
+Dec 16 10:05:01 ubuntu-1gb-fsn1-1 python[703730]: 2026-12-16 10:05:01 [U] O-USDT LONG: tetik geldi ama girilmedi: BTC son 1 saatte ters yönde (%-0.82)
