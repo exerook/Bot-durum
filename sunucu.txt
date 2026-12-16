@@ -1,18 +1,18 @@
-Wed Dec 16 02:52:47 PM UTC 2026
- 14:52:47 up 18 days, 16:59,  0 users,  load average: 0.05, 0.09, 0.08
+Wed Dec 16 02:57:14 PM UTC 2026
+ 14:57:14 up 18 days, 17:03,  0 users,  load average: 0.22, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         389         111           4         452         538
+Mem:             927         383         115           4         453         543
 Swap:           2047          33        2014
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Wed 2026-12-16 14:11:16 UTC
+ActiveEnterTimestamp=Wed 2026-12-16 14:52:48 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-16T14:52:45+00:00
+heartbeat: 2026-12-16T14:57:10+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 624cf18 Merge pull request #4 from exerook/claude/project-thread-8nmmhc
+kod: 0bcabe4 Merge pull request #6 from exerook/claude/project-thread-t66ljk
 oto guncelleme: active
-2026-12-16 12:06:16 guncellendi 89d69db Merge pull request #2 from exerook/claude/project-thread-2rgsh7 | yeniden baslatildi | degisen: deploy/durum.py tests/test_usta.py usta.py
 2026-12-16 12:27:17 guncellendi 1cc6c16 Proje hafızası: gerçek hesap ertelendi (para yüklenince) | yeniden baslatildi | degisen: araclar/yaris_olc.py ayarlar.env bot.py deploy/durum.py deploy/gercek_kur.sh sistem.py tests/test_bot.py tests/test_usta.py usta.py
 2026-12-16 14:11:16 guncellendi 624cf18 Merge pull request #4 from exerook/claude/project-thread-8nmmhc | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py sistem.py tests/test_bot.py tests/test_roket_bot.py tests/test_usta.py usta.py
+2026-12-16 14:52:49 guncellendi 0bcabe4 Merge pull request #6 from exerook/claude/project-thread-t66ljk | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py sistem.py tests/test_bot.py tests/test_usta.py usta.py
