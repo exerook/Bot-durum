@@ -236,7 +236,7 @@
   "kasa": 28696.55
  },
  "oz": {
-  "t": 1797418303052,
+  "t": 1797419205626,
   "satirlar": [
    [
     "poz",
@@ -265,7 +265,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 51 dk \u00f6nce",
+    "evet: 6 dk \u00f6nce",
     "ok"
    ],
    [
@@ -765,7 +765,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 1.03 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 0.548,
     "oi": -0.05586855598589291,
-    "bak_dk": 29956983
+    "bak_dk": 29956986
    },
    {
     "s": 1,
@@ -968,7 +968,7 @@
    "hs": false,
    "badx": 23.5,
    "gg": 1.54,
-   "son": 0.002908
+   "son": 0.002907
   },
   {
    "a": "SOL-USDT|E15|124820",
@@ -986,7 +986,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": -0.11,
-   "son": 55.258
+   "son": 55.291
   },
   {
    "a": "AAVE-USDT|SA|2026-12-16|-1",
@@ -1004,7 +1004,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": -0.33,
-   "son": 85.82
+   "son": 85.86
   },
   {
    "a": "ZEC-USDT|SA|2026-12-16|-1",
@@ -1022,7 +1022,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": 2.09,
-   "son": 614.4
+   "son": 616.18
   },
   {
    "a": "XRP-USDT|SA|2026-12-16|-1",
@@ -1040,7 +1040,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": -0.14,
-   "son": 0.7356
+   "son": 0.7358
   },
   {
    "a": "SOL-USDT|VW|124820",
@@ -1053,12 +1053,12 @@
    "n": "yeni: g\u00fcnl\u00fck VWAP geri \u00e7ekilme",
    "t": 1797417034219,
    "tepe": 0.347,
-   "dip": -0.272,
+   "dip": -0.388,
    "kov": 0.19,
    "hs": false,
    "badx": 28.1,
    "gg": -0.11,
-   "son": 55.258
+   "son": 55.291
   },
   {
    "a": "ICNT-USDT|E15|124820",
@@ -1076,7 +1076,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": -2.81,
-   "son": 0.4395
+   "son": 0.4406
   },
   {
    "a": "SUI-USDT|SA|2026-12-16|-1",
@@ -1088,13 +1088,13 @@
    "tur": "sa",
    "n": "yeni: Asya aral\u0131\u011f\u0131 k\u0131r\u0131l\u0131m\u0131 \u00b7 trend y\u00f6n\u00fcnde",
    "t": 1797417932805,
-   "tepe": 0.036,
+   "tepe": 0.06,
    "dip": -0.31,
    "kov": 0.11,
    "hs": false,
    "badx": 28.1,
    "gg": 1.47,
-   "son": 0.5239
+   "son": 0.5237
   },
   {
    "a": "TWO-USDT|DU|20803",
@@ -1106,13 +1106,13 @@
    "tur": "du",
    "n": "yeni: sert d\u00fc\u015f\u00fc\u015f long",
    "t": 1797418877711,
-   "tepe": 0.0,
+   "tepe": 0.098,
    "dip": -0.049,
    "kov": 0.0,
    "hs": false,
    "badx": 28.1,
    "gg": null,
-   "son": 0.004113
+   "son": 0.004172
   }
  ],
  "u_golge_gor": {
@@ -6939,7 +6939,7 @@
   "tepe": 2.65,
   "dip": -2.0,
   "dur": null,
-  "son_ms": 1797418979067,
+  "son_ms": 1797419211506,
   "pct": 2.65
  },
  "u_son_ac": {
