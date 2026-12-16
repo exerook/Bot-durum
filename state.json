@@ -236,7 +236,7 @@
   "kasa": 28696.55
  },
  "oz": {
-  "t": 1797427330840,
+  "t": 1797428233278,
   "satirlar": [
    [
     "poz",
@@ -265,7 +265,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 21 dk \u00f6nce",
+    "evet: 36 dk \u00f6nce",
     "ok"
    ],
    [
@@ -826,7 +826,7 @@
     "uc": 0.9159,
     "kur_ms": 1797415292178,
     "neden": "uzak giri\u015f: fiyat seviyeden 1.18 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
-    "bak_dk": 29957130
+    "bak_dk": 29957140
    },
    {
     "s": 1,
@@ -996,7 +996,7 @@
    "hs": false,
    "badx": 23.5,
    "gg": 1.54,
-   "son": 0.002907
+   "son": 0.002913
   },
   {
    "a": "SOL-USDT|E15|124820",
@@ -1014,7 +1014,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": -0.11,
-   "son": 55.076
+   "son": 55.021
   },
   {
    "a": "ZEC-USDT|SA|2026-12-16|-1",
@@ -1032,7 +1032,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": 2.09,
-   "son": 619.69
+   "son": 614.22
   },
   {
    "a": "DOGE-USDT|K|1797408000000",
@@ -1050,7 +1050,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": 0.88,
-   "son": 0.0437
+   "son": 0.04365
   },
   {
    "a": "SUI-USDT|K|1797408000000",
@@ -1068,7 +1068,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": 1.47,
-   "son": 0.5224
+   "son": 0.5227
   },
   {
    "a": "POWER-USDT|PU|20803",
@@ -1086,7 +1086,7 @@
    "hs": false,
    "badx": 29.1,
    "gg": -52.39,
-   "son": 0.16444
+   "son": 0.1711
   },
   {
    "a": "BCH-USDT|SA|2026-12-16|-1",
@@ -1104,7 +1104,7 @@
    "hs": false,
    "badx": 29.1,
    "gg": -2.57,
-   "son": 177.77
+   "son": 177.36
   },
   {
    "a": "UNI-USDT|VW|124821",
@@ -1116,13 +1116,13 @@
    "tur": "vw",
    "n": "yeni: g\u00fcnl\u00fck VWAP geri \u00e7ekilme",
    "t": 1797425134554,
-   "tepe": 0.342,
+   "tepe": 0.581,
    "dip": -0.616,
    "kov": 0.17,
    "hs": false,
    "badx": 29.1,
    "gg": -1.96,
-   "son": 3.797
+   "son": 3.782
   },
   {
    "a": "BCH-USDT|OD|124821",
@@ -1140,7 +1140,7 @@
    "hs": false,
    "badx": 29.1,
    "gg": 2.57,
-   "son": 177.77
+   "son": 177.36
   },
   {
    "a": "CLO-USDT|YM|20803",
@@ -1158,7 +1158,7 @@
    "hs": false,
    "badx": 29.1,
    "gg": null,
-   "son": 0.05937
+   "son": 0.0587
   },
   {
    "a": "BR-USDT|DM|20803",
@@ -1170,13 +1170,13 @@
    "tur": "dm",
    "n": "yeni: d\u00fc\u015fen devam short",
    "t": 1797426082512,
-   "tepe": 0.221,
+   "tepe": 0.235,
    "dip": -0.202,
    "kov": -0.0,
    "hs": false,
    "badx": 29.1,
    "gg": null,
-   "son": 0.2934
+   "son": 0.2928
   },
   {
    "a": "BROK-USDT|DM|20803",
@@ -1188,13 +1188,13 @@
    "tur": "dm",
    "n": "yeni: d\u00fc\u015fen devam short",
    "t": 1797426082512,
-   "tepe": 0.348,
+   "tepe": 0.359,
    "dip": -0.038,
    "kov": -0.0,
    "hs": false,
    "badx": 29.1,
    "gg": null,
-   "son": 0.000502
+   "son": 0.000347
   }
  ],
  "u_golge_gor": {
@@ -6354,7 +6354,7 @@
   ]
  ],
  "u_btc_adx": 29.1,
- "u_y15": 1997141,
+ "u_y15": 1997142,
  "u_yon": {
   "SOL-USDT": [
    -1,
@@ -7479,7 +7479,7 @@
   "tepe": 2.65,
   "dip": -2.0,
   "dur": null,
-  "son_ms": 1797427782094,
+  "son_ms": 1797428381864,
   "pct": 2.65
  },
  "u_son_ac": {
@@ -8413,7 +8413,7 @@
   "RUNE-USDT": 6.47,
   "PEOPLE-USDT": 3.97
  },
- "u_terfi_t": 1797426938373,
+ "u_terfi_t": 1797427836863,
  "u_terfi": {},
  "u_tahmin_oz": {
   "4": [
