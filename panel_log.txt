@@ -272,3 +272,10 @@ Dec 16 13:58:43 ubuntu-1gb-fsn1-1 python[706651]:     ~~~~~~~~~~~~~~~~~~^^^
 Dec 16 13:58:43 ubuntu-1gb-fsn1-1 python[706651]: ConnectionResetError: [Errno 104] Connection reset by peer
 Dec 16 13:58:43 ubuntu-1gb-fsn1-1 python[706651]: ----------------------------------------
 Dec 16 14:06:47 ubuntu-1gb-fsn1-1 python[706651]: analiz: 318 coin, 0 hata, 0 haber
+Dec 16 14:11:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
+Dec 16 14:11:16 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
+Dec 16 14:11:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 16 14:11:16 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 1min 32.909s CPU time over 1h 43min 59.320s wall clock time, 114.8M memory peak.
+Dec 16 14:11:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 16 14:11:19 ubuntu-1gb-fsn1-1 python[708016]: positionHistory ATH-USDT: {"positionHistory": []}
+Dec 16 14:11:19 ubuntu-1gb-fsn1-1 python[708016]: gecmis teshis: borsa yolu: 5 satir
