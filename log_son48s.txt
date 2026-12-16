@@ -1,7 +1,3 @@
-Dec 15 01:39:05 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 01:39:05 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.77 ATR ötede (sınır 0.5)
-Dec 15 01:46:05 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 01:46:05 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.84 ATR ötede (sınır 0.5)
-Dec 15 01:57:03 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 01:57:03 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.04 ATR ötede (sınır 0.5)
-Dec 15 02:00:22 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:00:22 [U] haber takvimi: 4 ABD yuksek etkili veri bu hafta
 Dec 15 02:00:58 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:00:58 [U] tarama: 30 coine bakildi, 17 kurulum (10 coin); 4s trendi zayif (ADX < 20.0): 16
 Dec 15 02:01:00 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:01:00 [U] LINK-USDT SHORT: fiyat 6.869 seviyeye (6.89867) geldi, 1 dk mum bekleniyor
 Dec 15 02:02:07 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:02:07 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.06 ATR ötede (sınır 0.5)
@@ -798,3 +794,7 @@ Dec 16 06:58:24 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 06:58:24 ntfy bildi
 Dec 16 06:58:31 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 06:58:31 KAPANDI [U] JASMY-USDT SHORT | net +0.21R (+180.44 USDT, komisyon dahil, tahmin) | bugun %-0.03
 Dec 16 07:01:07 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 07:01:07 [U] tarama: 37 coine bakildi, 24 kurulum (17 coin); 4s trendi zayif (ADX < 20.0): 13; evren disi 9 coinde 2 golge kurulum
 Dec 16 07:04:07 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 07:04:07 [U] LINK-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.95 ATR ötede (sınır 0.35)
+Dec 16 07:07:13 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 07:07:13 [U] LINK-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.07 ATR ötede (sınır 0.35)
+Dec 16 07:10:57 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 07:10:57 [U] ETH-USDT SHORT kapatildi: kâr zirveden geri veriyordu: zirve 220, şimdi 137 USDT (%35 geri verince çıkar)
+Dec 16 07:10:58 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 07:10:58 ntfy bildirimi gitti: Bot kapattı: ETH SHORT +137 USDT
+Dec 16 07:11:05 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 07:11:05 KAPANDI [U] ETH-USDT SHORT | net +0.16R (+139.87 USDT, komisyon dahil, tahmin) | bugun %+0.46
