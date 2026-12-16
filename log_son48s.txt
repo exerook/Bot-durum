@@ -1,9 +1,3 @@
-Dec 14 18:16:17 ubuntu-1gb-fsn1-1 python[652395]: 2026-12-14 18:16:17 ACILDI [U] LINK-USDT SHORT | giris 7.077 stop 7.375 hedef yok, stop iz surer | 17915.3 adet, 10x, risk 5338.76 USDT (%14.01)
-Dec 14 18:16:25 ubuntu-1gb-fsn1-1 python[652395]: 2026-12-14 18:16:25 LINK-USDT: acil fren yaklaştırıldı, stop -> 7.36
-Dec 14 18:17:05 ubuntu-1gb-fsn1-1 python[652395]: 2026-12-14 18:17:05 [U] NEAR-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 2.10 ATR ötede (sınır 0.5)
-Dec 14 18:20:10 ubuntu-1gb-fsn1-1 python[652395]: 2026-12-14 18:20:10 [U] NEAR-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 2.17 ATR ötede (sınır 0.5)
-Dec 14 18:21:04 ubuntu-1gb-fsn1-1 python[652395]: 2026-12-14 18:21:04 [U] NEAR-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 2.38 ATR ötede (sınır 0.5)
-Dec 14 18:49:04 ubuntu-1gb-fsn1-1 python[652395]: 2026-12-14 18:49:04 [U] ETHFI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.64 ATR ötede (sınır 0.5)
 Dec 14 18:52:09 ubuntu-1gb-fsn1-1 python[652395]: 2026-12-14 18:52:09 [U] NEAR-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 2.25 ATR ötede (sınır 0.5)
 Dec 14 19:00:22 ubuntu-1gb-fsn1-1 python[652395]: 2026-12-14 19:00:22 [U] haber takvimi: 4 ABD yuksek etkili veri bu hafta
 Dec 14 19:00:55 ubuntu-1gb-fsn1-1 python[652395]: 2026-12-14 19:00:55 [U] tarama: 28 coine bakildi, 8 kurulum (6 coin); 4s trendi zayif (ADX < 20.0): 16
@@ -798,3 +792,9 @@ Dec 15 23:32:06 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-15 23:32:06 [U] SOL-US
 Dec 15 23:39:02 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-15 23:39:02 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.67 ATR ötede (sınır 0.35)
 Dec 15 23:39:02 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-15 23:39:02 [U] LINK-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.23 ATR ötede (sınır 0.35)
 Dec 15 23:44:04 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-15 23:44:04 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.52 ATR ötede (sınır 0.35)
+Dec 16 00:01:13 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 00:01:13 [U] tarama: 40 coine bakildi, 27 kurulum (21 coin); 4s trendi zayif (ADX < 20.0): 12; evren disi 10 coinde 6 golge kurulum
+Dec 16 00:01:29 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 00:01:29 [U] ATH-USDT SHORT: fiyat 0.002542 seviyeye (0.0025655) geldi, 1 dk mum bekleniyor
+Dec 16 00:02:11 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 00:02:11 [U] LINK-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.24 ATR ötede (sınır 0.35)
+Dec 16 00:03:12 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 00:03:12 ATH-USDT: defterde %0.2 icinde 8,715 USDT var -> tutar 22,330 yerine 8,715 USDT
+Dec 16 00:03:14 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 00:03:14 ntfy bildirimi gitti: Bot işlem açtı: ATH SHORT
+Dec 16 00:03:14 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 00:03:14 ACILDI [U] ATH-USDT SHORT | giris 0.002542 stop 0.002644 hedef yok, stop iz surer | 3.42292e+06 adet, 10x, risk 349.14 USDT (%1.22)
