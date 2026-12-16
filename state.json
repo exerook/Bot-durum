@@ -224,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797417721827,
+  "t": 1797418381502,
   "karar": "BEKLE",
-  "sebep": "O seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 0.90 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+  "sebep": "O seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.06 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
   "sembol": "O-USDT"
  },
  "r_red": {},
@@ -236,7 +236,7 @@
   "kasa": 28696.55
  },
  "oz": {
-  "t": 1797417402341,
+  "t": 1797418303052,
   "satirlar": [
    [
     "poz",
@@ -265,7 +265,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 36 dk \u00f6nce",
+    "evet: 51 dk \u00f6nce",
     "ok"
    ],
    [
@@ -764,8 +764,8 @@
     "oi": -0.03874680572180156,
     "kur_ms": 1797415292178,
     "uc": 0.9159,
-    "bak_dk": 29956962,
-    "neden": "uzak giri\u015f: fiyat seviyeden 0.90 ATR \u00f6tede (s\u0131n\u0131r 0.35)"
+    "bak_dk": 29956973,
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.06 ATR \u00f6tede (s\u0131n\u0131r 0.35)"
    },
    {
     "s": 1,
@@ -968,7 +968,7 @@
    "hs": false,
    "badx": 23.5,
    "gg": 1.54,
-   "son": 0.002935
+   "son": 0.002908
   },
   {
    "a": "SOL-USDT|E15|124820",
@@ -980,13 +980,13 @@
    "tur": "e15",
    "n": "yeni: 15dk EMA devam",
    "t": 1797413431331,
-   "tepe": 0.124,
+   "tepe": 0.142,
    "dip": -0.45,
    "kov": 0.29,
    "hs": false,
    "badx": 28.1,
    "gg": -0.11,
-   "son": 55.192
+   "son": 55.158
   },
   {
    "a": "AAVE-USDT|SA|2026-12-16|-1",
@@ -1004,7 +1004,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": -0.33,
-   "son": 85.79
+   "son": 85.77
   },
   {
    "a": "ZEC-USDT|SA|2026-12-16|-1",
@@ -1022,25 +1022,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": 2.09,
-   "son": 615.24
-  },
-  {
-   "a": "SUI-USDT|E15|124820",
-   "c": "SUI-USDT",
-   "s": -1,
-   "e": 0.5266,
-   "y": 0.531621891607859,
-   "k": 0.4863364110891103,
-   "tur": "e15",
-   "n": "yeni: 15dk EMA devam",
-   "t": 1797413431331,
-   "tepe": 0.299,
-   "dip": -0.816,
-   "kov": 0.34,
-   "hs": false,
-   "badx": 28.1,
-   "gg": 1.47,
-   "son": 0.5261
+   "son": 613.96
   },
   {
    "a": "XRP-USDT|SA|2026-12-16|-1",
@@ -1058,7 +1040,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": -0.14,
-   "son": 0.7388
+   "son": 0.7366
   },
   {
    "a": "SOL-USDT|VW|124820",
@@ -1070,31 +1052,13 @@
    "tur": "vw",
    "n": "yeni: g\u00fcnl\u00fck VWAP geri \u00e7ekilme",
    "t": 1797417034219,
-   "tepe": 0.315,
+   "tepe": 0.347,
    "dip": -0.162,
    "kov": 0.19,
    "hs": false,
    "badx": 28.1,
    "gg": -0.11,
-   "son": 55.192
-  },
-  {
-   "a": "LINK-USDT|VW|124820",
-   "c": "LINK-USDT",
-   "s": -1,
-   "e": 6.969,
-   "y": 7.003375278617356,
-   "k": 6.861,
-   "tur": "vw",
-   "n": "yeni: g\u00fcnl\u00fck VWAP geri \u00e7ekilme",
-   "t": 1797417034219,
-   "tepe": 0.553,
-   "dip": -0.116,
-   "kov": 0.05,
-   "hs": false,
-   "badx": 28.1,
-   "gg": -2.41,
-   "son": 6.96
+   "son": 55.158
   },
   {
    "a": "XRP-USDT|VW|124820",
@@ -1106,13 +1070,13 @@
    "tur": "vw",
    "n": "yeni: g\u00fcnl\u00fck VWAP geri \u00e7ekilme",
    "t": 1797417034219,
-   "tepe": 0.249,
+   "tepe": 0.598,
    "dip": -0.124,
    "kov": 0.11,
    "hs": false,
    "badx": 28.1,
    "gg": -0.14,
-   "son": 0.7388
+   "son": 0.7366
   },
   {
    "a": "ONDO-USDT|VW|124820",
@@ -1124,13 +1088,13 @@
    "tur": "vw",
    "n": "yeni: g\u00fcnl\u00fck VWAP geri \u00e7ekilme",
    "t": 1797417034219,
-   "tepe": 0.168,
+   "tepe": 0.673,
    "dip": -0.336,
    "kov": 0.11,
    "hs": false,
    "badx": 28.1,
    "gg": 0.44,
-   "son": 0.1991
+   "son": 0.1982
   },
   {
    "a": "ICNT-USDT|E15|124820",
@@ -1142,13 +1106,49 @@
    "tur": "e15",
    "n": "yeni: 15dk EMA devam",
    "t": 1797417034219,
-   "tepe": 0.047,
-   "dip": -0.06,
+   "tepe": 0.051,
+   "dip": -0.069,
    "kov": 0.03,
    "hs": false,
    "badx": 28.1,
    "gg": -2.81,
-   "son": 0.4397
+   "son": 0.4384
+  },
+  {
+   "a": "SUI-USDT|SA|2026-12-16|-1",
+   "c": "SUI-USDT",
+   "s": -1,
+   "e": 0.5241,
+   "y": 0.5325,
+   "k": 0.5117999999999999,
+   "tur": "sa",
+   "n": "yeni: Asya aral\u0131\u011f\u0131 k\u0131r\u0131l\u0131m\u0131 \u00b7 trend y\u00f6n\u00fcnde",
+   "t": 1797417932805,
+   "tepe": 0.024,
+   "dip": -0.155,
+   "kov": 0.11,
+   "hs": false,
+   "badx": 28.1,
+   "gg": 1.47,
+   "son": 0.5254
+  },
+  {
+   "a": "O-USDT|E15|124820",
+   "c": "O-USDT",
+   "s": 1,
+   "e": 0.9778,
+   "y": 0.9071183066044302,
+   "k": 1.2704441677643108,
+   "tur": "e15",
+   "n": "yeni: 15dk EMA devam",
+   "t": 1797417932805,
+   "tepe": 0.4,
+   "dip": -0.007,
+   "kov": 0.06,
+   "hs": false,
+   "badx": 28.1,
+   "gg": -13.11,
+   "son": 1.0061
   }
  ],
  "u_golge_gor": {
@@ -1384,7 +1384,9 @@
   "SUI-USDT|VW|124820": 1797417034219,
   "XRP-USDT|VW|124820": 1797417034219,
   "ONDO-USDT|VW|124820": 1797417034219,
-  "ICNT-USDT|E15|124820": 1797417034219
+  "ICNT-USDT|E15|124820": 1797417034219,
+  "SUI-USDT|SA|2026-12-16|-1": 1797417932805,
+  "O-USDT|E15|124820": 1797417932805
  },
  "u_golge_bitti": [
   [
@@ -5754,10 +5756,46 @@
    1797417568038,
    0.5316275557602219,
    1.47
+  ],
+  [
+   1797413431331,
+   "SUI-USDT",
+   "SHORT",
+   "e15",
+   "yeni: 15dk EMA devam",
+   -0.07,
+   0.538,
+   -0.816,
+   0.34,
+   false,
+   28.1,
+   0.5266,
+   0.5251,
+   1797418069183,
+   0.531621891607859,
+   1.47
+  ],
+  [
+   1797417034219,
+   "LINK-USDT",
+   "SHORT",
+   "vw",
+   "yeni: g\u00fcnl\u00fck VWAP geri \u00e7ekilme",
+   -0.24,
+   0.756,
+   -0.116,
+   0.05,
+   false,
+   28.1,
+   6.969,
+   6.953,
+   1797418202298,
+   7.003375278617356,
+   -2.41
   ]
  ],
  "u_btc_adx": 28.1,
- "u_y15": 1997130,
+ "u_y15": 1997131,
  "u_yon": {
   "SOL-USDT": [
    -1,
@@ -6882,7 +6920,7 @@
   "tepe": 2.65,
   "dip": -2.0,
   "dur": null,
-  "son_ms": 1797417760767,
+  "son_ms": 1797418359483,
   "pct": 2.65
  },
  "u_son_ac": {
@@ -7820,7 +7858,7 @@
   "BLESS-USDT": -11.74,
   "PEOPLE-USDT": 1.94
  },
- "u_terfi_t": 1797417034219,
+ "u_terfi_t": 1797417932805,
  "u_terfi": {},
  "u_tahmin_oz": {
   "4": [
