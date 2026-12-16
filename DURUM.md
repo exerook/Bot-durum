@@ -1,8 +1,8 @@
-# Bot durumu — 2026-12-16 08:06 UTC
+# Bot durumu — 2026-12-16 08:07 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 29,111.58 USDT · kullanılabilir 28,262.64 USDT
-Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 29,115.06 USDT · sıfırlamadan (15.12 20:40 UTC, 28,696.55 USDT) beri +418.51 USDT
+Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 29,115.18 USDT · sıfırlamadan (15.12 20:40 UTC, 28,696.55 USDT) beri +418.63 USDT
 Botun işlemleri (net): ATH 12-16T00:03 -188; JASMY 12-16T03:39 +184; ETH 12-16T03:12 +140; 1INCH 12-16T03:55 +306
 Çalışan sistem: U (long+short) · en çok 3 işlem · çıkış seviyesi bozulursa kayıp (masraf dahil) hesabın %1.5 kadarı · tek işlem en çok bakiyenin 1.5 katı (kaldıraç en çok 10) · acil fren: tek işlemde en çok %3, toplam %9 · canlı giriş türleri: seviye, fib
 USTA: 30 coin (demo makası dar) · günlük + 4s yön aynı, fiyat destek / direnç / Fibonacci seviyesine gelip 1 dk mum hacimle dönünce girer · yapı bozulursa kayıp kasanın %1.5'i · acil fren %9 · kâr zirveden geri verince çıkar · en çok 3 işlem
@@ -71,9 +71,9 @@ Son tarama: 2026-12-16T08:00:21+00:00
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| ATH-USDT | SHORT | 3276961.2 | 0.002659 | 0.002666 | -23.21 | U |
+| ATH-USDT | SHORT | 3276961.2 | 0.002659 | 0.002666 | -23.30 | U |
 
-Toplam anlık K/Z: -23.21 USDT
+Toplam anlık K/Z: -23.30 USDT
 
 ## Açık emirler (özet)
 
