@@ -56,11 +56,11 @@
     "d_ms": null
    },
    "sure_bas": 1797379200000,
-   "u_net": -25.82,
+   "u_net": -36.1,
    "u_dip": -56.65,
    "u_e5": 5991264,
    "u_ek45": -0.25,
-   "u_b5": 5991274,
+   "u_b5": 5991276,
    "u_ek6": null
   }
  },
@@ -288,9 +288,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797382204193,
+  "t": 1797382685593,
   "karar": "BEKLE",
-  "sebep": "1INCH seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.11 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+  "sebep": "LINK seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.08 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
   "sembol": "ATH-USDT"
  },
  "r_red": {},
@@ -550,10 +550,10 @@
     "son_ms": 1797386424978,
     "uc": 56.65,
     "kur_ms": 1797282857941,
-    "neden": "uzak giri\u015f: fiyat seviyeden 1.47 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.56 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 3.1339,
     "oi": -0.0051327612243415865,
-    "bak_dk": 29956370
+    "bak_dk": 29956379
    },
    {
     "s": -1,
@@ -701,10 +701,10 @@
     "son_ms": 1797386424978,
     "uc": 7.088,
     "kur_ms": 1797368498096,
-    "neden": "uzak giri\u015f: fiyat seviyeden 0.95 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.08 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 1.3912,
     "oi": 0.0034000036257020305,
-    "bak_dk": 29956370
+    "bak_dk": 29956379
    },
    {
     "s": -1,
@@ -772,7 +772,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 1.11 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 1.7609,
     "oi": 2.027535091375654e-05,
-    "bak_dk": 29956370
+    "bak_dk": 29956379
    },
    {
     "s": -1,
@@ -908,7 +908,7 @@
     "son_ms": 1797386424978,
     "uc": 0.3835,
     "kur_ms": 1797369871233,
-    "bak_dk": 29956370
+    "bak_dk": 29956379
    },
    {
     "s": -1,
@@ -941,7 +941,7 @@
     "son_ms": 1797386424978,
     "uc": 1.883,
     "kur_ms": 1797362529759,
-    "bak_dk": 29956370
+    "bak_dk": 29956379
    },
    {
     "s": -1,
@@ -974,7 +974,7 @@
     "son_ms": 1797386424978,
     "kur_ms": 1797381028918,
     "uc": 3.828,
-    "bak_dk": 29956370
+    "bak_dk": 29956379
    },
    {
     "s": -1,
@@ -1014,7 +1014,7 @@
    "hs": false,
    "badx": 23.5,
    "gg": 1.54,
-   "son": 0.002905
+   "son": 0.002898
   },
   {
    "a": "ZRO-USDT|OD|124818",
@@ -1027,12 +1027,12 @@
    "n": "yeni: yatay ortalamaya d\u00f6n\u00fc\u015f",
    "t": 1797381040984,
    "tepe": 0.0,
-   "dip": -0.526,
+   "dip": -0.805,
    "kov": 0.3,
    "hs": false,
    "badx": 26.4,
    "gg": 2.25,
-   "son": 0.6018
+   "son": 0.5997
   }
  ],
  "u_golge_gor": {
@@ -5520,8 +5520,8 @@
   "tepe": 0.25,
   "dip": -0.16,
   "dur": null,
-  "son_ms": 1797382179739,
-  "pct": -0.01
+  "son_ms": 1797382790831,
+  "pct": -0.09
  },
  "u_son_ac": {
   "SHORT": 1797379387266,
