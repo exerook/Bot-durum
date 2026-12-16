@@ -1,18 +1,18 @@
-Wed Dec 16 11:45:39 AM UTC 2026
- 11:45:39 up 18 days, 13:52,  0 users,  load average: 0.07, 0.10, 0.09
+Wed Dec 16 11:49:34 AM UTC 2026
+ 11:49:34 up 18 days, 13:56,  0 users,  load average: 0.04, 0.10, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         398         121           4         432         529
+Mem:             927         348         158           4         445         578
 Swap:           2047          33        2014
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Wed 2026-12-16 10:32:16 UTC
+ActiveEnterTimestamp=Wed 2026-12-16 11:45:42 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-16T11:45:27+00:00
+heartbeat: 2026-12-16T11:49:31+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: ee3b268 Proje hafızası: yinelenen 'geniş bak' satırı tekleştirildi
+kod: 312589c Merge pull request #1 from exerook/claude/project-thread-tntlsk
 oto guncelleme: active
-2026-12-16 09:50:27 guncellendi f91ae5a Acil fren: giriş kayması payı fren mesafesinden düşülür (tek işlem kaybı %3'ü aşmasın) | yeniden baslatildi | degisen: tests/test_bot.py usta.py
 2026-12-16 10:22:04 guncellendi 1c2d91a Gölge: sert artış sonrası short ölçümü (bütün borsa, 24s >= %40; işlem açmaz) | yeniden baslatildi | degisen: ayarlar.env bot.py sistem.py tests/test_bot.py usta.py
 2026-12-16 10:32:16 guncellendi 841b1a3 Fikir defteri: vurkaç (hızlı gir-çık) sınaması | yeniden baslatildi | degisen: ayarlar.env bot.py sistem.py tests/test_bot.py usta.py
+2026-12-16 11:45:42 guncellendi 312589c Merge pull request #1 from exerook/claude/project-thread-tntlsk | yeniden baslatildi | degisen: ayarlar.env bot.py sistem.py tests/test_bot.py tests/test_usta.py usta.py
