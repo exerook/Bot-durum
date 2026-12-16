@@ -56,10 +56,10 @@
     "d_ms": null
    },
    "sure_bas": 1797390000000,
-   "u_net": -102.53,
-   "u_dip": -140.65,
+   "u_net": -199.69,
+   "u_dip": -240.85,
    "u_e5": 5991303,
-   "u_b5": 5991315,
+   "u_b5": 5991317,
    "u_ek45": -0.26,
    "u_ek6": null
   },
@@ -119,10 +119,10 @@
     "d_ms": null
    },
    "sure_bas": 1797390000000,
-   "u_net": -85.75,
+   "u_net": -69.62,
    "u_dip": -198.68,
    "u_e5": 5991308,
-   "u_b5": 5991315,
+   "u_b5": 5991317,
    "u_ek45": -0.34,
    "u_ek6": null
   },
@@ -182,11 +182,11 @@
     "d_ms": null
    },
    "sure_bas": 1797390000000,
-   "u_net": 14.48,
+   "u_net": 66.58,
    "u_dip": -193.91,
    "u_e5": 5991311,
    "u_ek45": -0.27,
-   "u_b5": 5991315,
+   "u_b5": 5991317,
    "u_ek6": null
   }
  },
@@ -426,7 +426,7 @@
   "kasa": 28696.55
  },
  "oz": {
-  "t": 1797393910801,
+  "t": 1797394813259,
   "satirlar": [
    [
     "poz",
@@ -443,7 +443,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "3 i\u015flem, anl\u0131k toplam -349 USDT",
+    "3 i\u015flem, anl\u0131k toplam -133 USDT",
     "bilgi"
    ],
    [
@@ -455,13 +455,13 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 21,970 / hesap 28,181 USDT",
+    "evet: kullan\u0131labilir 21,970 / hesap 28,343 USDT",
     "ok"
    ],
    [
     "risk",
     "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
-    "~2,466 USDT (hesab\u0131n %8.8'i)",
+    "~2,466 USDT (hesab\u0131n %8.7'i)",
     "uyari"
    ],
    [
@@ -473,7 +473,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 4 dk \u00f6nce",
+    "evet: 19 dk \u00f6nce",
     "ok"
    ],
    [
@@ -840,7 +840,7 @@
     "neden": "uzak giri\u015f: fiyat seviyeden 0.53 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 1.4096,
     "oi": 0.003089249921225612,
-    "bak_dk": 29956578
+    "bak_dk": 29956588
    },
    {
     "s": -1,
@@ -1101,7 +1101,7 @@
    "hs": false,
    "badx": 23.5,
    "gg": 1.54,
-   "son": 0.002907
+   "son": 0.002885
   },
   {
    "a": "JASMY-USDT|-1|0.00265",
@@ -1137,7 +1137,7 @@
    "hs": false,
    "badx": 27.6,
    "gg": -2.98,
-   "son": 0.02932
+   "son": 0.02924
   },
   {
    "a": "AAVE-USDT|OD|124819",
@@ -1149,13 +1149,13 @@
    "tur": "od",
    "n": "yeni: yatay ortalamaya d\u00f6n\u00fc\u015f",
    "t": 1797394537633,
-   "tepe": 0.0,
+   "tepe": 0.042,
    "dip": -0.282,
    "kov": -0.03,
    "hs": false,
    "badx": 27.6,
    "gg": -3.32,
-   "son": 87.44
+   "son": 87.43
   },
   {
    "a": "PEOPLE-USDT|DT|2026-12-16|-1",
@@ -1168,12 +1168,12 @@
    "n": "yeni: d\u00fcnk\u00fc tepe/dip tuza\u011f\u0131 \u00b7 trend y\u00f6n\u00fcnde",
    "t": 1797394537633,
    "tepe": 0.0,
-   "dip": -0.382,
+   "dip": -0.404,
    "kov": 0.25,
    "hs": false,
    "badx": 27.6,
    "gg": -2.94,
-   "son": 0.003951
+   "son": 0.003949
   },
   {
    "a": "MEW-USDT|DT|2026-12-16|-1",
@@ -1186,12 +1186,12 @@
    "n": "yeni: d\u00fcnk\u00fc tepe/dip tuza\u011f\u0131 \u00b7 trend y\u00f6n\u00fcnde",
    "t": 1797394537633,
    "tepe": 0.0,
-   "dip": -0.464,
+   "dip": -0.515,
    "kov": 0.09,
    "hs": false,
    "badx": 27.6,
    "gg": -3.68,
-   "son": 0.000252
+   "son": 0.0002517
   }
  ],
  "u_golge_gor": {
@@ -6050,8 +6050,8 @@
   "tepe": 0.25,
   "dip": -2.0,
   "dur": null,
-  "son_ms": 1797394709083,
-  "pct": -0.96
+  "son_ms": 1797395336475,
+  "pct": -1.09
  },
  "u_son_ac": {
   "SHORT": 1797393307940,
