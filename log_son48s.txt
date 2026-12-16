@@ -1,10 +1,3 @@
-Dec 14 21:05:18 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 21:05:18 Bot basladi | DEMO (VST) | bakiye 37138.76 USDT | risk/islem: U her islem bakiyenin %33'i teminat, tek islem acil freni en cok %12 | ayni anda en cok acik islem: U 3
-Dec 14 21:14:19 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 21:14:19 [U] SOL-USDT SHORT: fiyat 56.502 seviyeye (56.8245) geldi, 1 dk mum bekleniyor
-Dec 14 21:34:07 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 21:34:07 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: ölü saat (00:00-03:00)
-Dec 14 22:00:30 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 22:00:30 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, LINK, OPENEDEN, XRP, STRK, AAVE, DYDX, BNB, LTC, BTW, AVAX, UNI, TURBO, 1INCH, TAO, SUI, RUNE, TRB, KAS, ENA, ETHFI, BOME, ETC, DOGE, TRX, INIT, XAUT | makasi genis / demoda yok: HYPE, 1000PEPE, ATOM, JUP, NEAR, WLD, OP, INJ, APT, RENDER
-Dec 14 22:01:00 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 22:01:00 [U] tarama: 30 coine bakildi, 14 kurulum (10 coin); 4s trendi zayif (ADX < 20.0): 16
-Dec 14 22:01:15 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 22:01:15 [U] UNI-USDT SHORT: fiyat 3.84 seviyeye (3.85483) geldi, 1 dk mum bekleniyor
-Dec 14 22:01:15 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 22:01:15 [U] ETC-USDT SHORT: fiyat 4.635 seviyeye (4.67025) geldi, 1 dk mum bekleniyor
 Dec 14 22:07:07 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 22:07:07 [U] ETC-USDT SHORT: tetik geldi ama girilmedi: ölü saat (00:00-03:00)
 Dec 14 22:10:06 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 22:10:06 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: ölü saat (00:00-03:00)
 Dec 14 22:26:09 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-14 22:26:09 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.56 ATR ötede (sınır 0.5)
@@ -798,3 +791,10 @@ Dec 16 03:18:13 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:18:13 [U] SOL-US
 Dec 16 03:18:14 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:18:14 [U] 1INCH-USDT SHORT: tetik geldi ama girilmedi: aynı yön 15 dk: son 6 dakikada SHORT açıldı (coinler birlikte döner)
 Dec 16 03:20:05 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:20:05 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.87 ATR ötede (sınır 0.35)
 Dec 16 03:21:07 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:21:07 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.89 ATR ötede (sınır 0.35)
+Dec 16 03:39:04 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:39:04 [U] LINK-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.37 ATR ötede (sınır 0.35)
+Dec 16 03:39:08 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:39:08 ntfy bildirimi gitti: Bot işlem açtı: JASMY SHORT
+Dec 16 03:39:08 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:39:08 ACILDI [U] JASMY-USDT SHORT | giris 0.002632 stop 0.002737 hedef yok, stop iz surer | 8.06221e+06 adet, 10x, risk 846.53 USDT (%2.98)
+Dec 16 03:42:08 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:42:08 [U] LINK-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.45 ATR ötede (sınır 0.35)
+Dec 16 03:44:08 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:44:08 [U] LINK-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.50 ATR ötede (sınır 0.35)
+Dec 16 03:46:09 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:46:09 [U] 1INCH-USDT SHORT: tetik geldi ama girilmedi: aynı yön 15 dk: son 7 dakikada SHORT açıldı (coinler birlikte döner)
+Dec 16 03:47:14 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:47:14 [U] LINK-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.48 ATR ötede (sınır 0.35)
