@@ -236,12 +236,12 @@
   "kasa": 28696.55
  },
  "oz": {
-  "t": 1797411992079,
+  "t": 1797412893941,
   "satirlar": [
    [
     "poz",
     "Borsadaki pozisyonlar botun kayd\u0131yla ayn\u0131 m\u0131?",
-    "evet (1 bot i\u015flemi)",
+    "evet (0 bot i\u015flemi)",
     "ok"
    ],
    [
@@ -251,39 +251,21 @@
     "ok"
    ],
    [
-    "kz",
-    "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "1 i\u015flem, anl\u0131k toplam +150 USDT",
-    "bilgi"
-   ],
-   [
-    "stop",
-    "Botun her a\u00e7\u0131k i\u015fleminin borsada zarar kesi var m\u0131?",
-    "evet, hepsinde",
-    "ok"
-   ],
-   [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 28,263 / hesap 29,302 USDT",
-    "ok"
-   ],
-   [
-    "risk",
-    "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
-    "~347 USDT (hesab\u0131n %1.2'i)",
+    "evet: kullan\u0131labilir 29,456 / hesap 29,456 USDT",
     "ok"
    ],
    [
     "gun",
     "G\u00fcnl\u00fck zarar s\u0131n\u0131r\u0131 var m\u0131?",
-    "yok (kullan\u0131c\u0131 karar\u0131); kapanan i\u015flemler bug\u00fcn %+1.52",
+    "yok (kullan\u0131c\u0131 karar\u0131); kapanan i\u015flemler bug\u00fcn %+2.60",
     "bilgi"
    ],
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 6 dk \u00f6nce",
+    "evet: 21 dk \u00f6nce",
     "ok"
    ],
    [
@@ -954,25 +936,7 @@
    "hs": false,
    "badx": 23.5,
    "gg": 1.54,
-   "son": 0.002907
-  },
-  {
-   "a": "BTC-USDT|SA|2026-12-16|-1",
-   "c": "BTC-USDT",
-   "s": -1,
-   "e": 43962.9,
-   "y": 44662.9,
-   "k": 43022.2,
-   "tur": "sa",
-   "n": "yeni: Asya aral\u0131\u011f\u0131 k\u0131r\u0131l\u0131m\u0131 \u00b7 trend y\u00f6n\u00fcnde",
-   "t": 1797405339461,
-   "tepe": 0.681,
-   "dip": -0.886,
-   "kov": 0.15,
-   "hs": false,
-   "badx": 27.6,
-   "gg": -0.0,
-   "son": 43595.4
+   "son": 0.002924
   },
   {
    "a": "STRK-USDT|SA|2026-12-16|-1",
@@ -990,7 +954,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": 5.1,
-   "son": 0.04098
+   "son": 0.04091
   }
  ],
  "u_golge_gor": {
@@ -5341,6 +5305,24 @@
    1797412794705,
    0.044535,
    0.74
+  ],
+  [
+   1797405339461,
+   "BTC-USDT",
+   "SHORT",
+   "sa",
+   "yeni: Asya aral\u0131\u011f\u0131 k\u0131r\u0131l\u0131m\u0131 \u00b7 trend y\u00f6n\u00fcnde",
+   0.15,
+   0.681,
+   -0.886,
+   0.15,
+   false,
+   27.6,
+   43962.9,
+   43701.2,
+   1797412816547,
+   44662.9,
+   -0.0
   ]
  ],
  "u_btc_adx": 28.1,
@@ -6469,7 +6451,7 @@
   "tepe": 2.65,
   "dip": -2.0,
   "dur": null,
-  "son_ms": 1797412778601,
+  "son_ms": 1797413403925,
   "pct": 2.65
  },
  "u_son_ac": {
