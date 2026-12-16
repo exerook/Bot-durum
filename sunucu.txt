@@ -1,7 +1,7 @@
-Wed Dec 16 05:51:15 AM UTC 2026
- 05:51:15 up 18 days,  7:57,  0 users,  load average: 0.06, 0.08, 0.08
+Wed Dec 16 06:01:17 AM UTC 2026
+ 06:01:17 up 18 days,  8:07,  0 users,  load average: 0.15, 0.10, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         350         151           4         451         576
+Mem:             927         383         106           4         462         543
 Swap:           2047          85        1962
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Tue 2026-12-15 20:40:19 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-16T05:51:14+00:00
+heartbeat: 2026-12-16T06:01:17+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 519dfdc Proje hafızası: süre 1 hafta (karar 22 Aralık)
+kod: f0fd993 Fikir defteri: YouTube / TikTok taraması (süpür ve içeride kapan)
 oto guncelleme: active
 2026-12-15 20:09:51 guncellendi 3f23760 Planlı sistem: risk boyu + masraf, defter derinliği, canlı türler, yön tahmini ölçümü; sade panel; yeni | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_bot.py tests/test_mt5.py tests/test_roket_bot.py usta.py
 2026-12-15 20:19:56 guncellendi ad84867 300 soru denetimi (SORULAR_300.md); saatlik tarama sürerken açık işlemin çıkış kontrolü beklemez | yeniden baslatildi | degisen: bot.py tests/test_bot.py
