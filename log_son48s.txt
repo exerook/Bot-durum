@@ -1,5 +1,3 @@
-Dec 15 05:33:10 ubuntu-1gb-fsn1-1 python[668558]: 2026-12-15 05:33:10 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.71 ATR ötede (sınır 0.5)
-Dec 15 05:34:05 ubuntu-1gb-fsn1-1 python[668558]: 2026-12-15 05:34:05 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.76 ATR ötede (sınır 0.5)
 Dec 15 05:36:07 ubuntu-1gb-fsn1-1 python[668558]: 2026-12-15 05:36:07 [U] ETC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.92 ATR ötede (sınır 0.5)
 Dec 15 05:41:05 ubuntu-1gb-fsn1-1 python[668558]: 2026-12-15 05:41:05 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.53 ATR ötede (sınır 0.5)
 Dec 15 05:44:01 ubuntu-1gb-fsn1-1 python[668558]: 2026-12-15 05:44:01 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.52 ATR ötede (sınır 0.5)
@@ -798,3 +796,5 @@ Dec 16 12:27:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 5.915s 
 Dec 16 12:27:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 16 12:27:19 ubuntu-1gb-fsn1-1 python[706646]: 2026-12-16 12:27:19 Bot basladi | DEMO (VST) | bakiye 29455.98 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
 Dec 16 12:27:20 ubuntu-1gb-fsn1-1 python[706646]: 2026-12-16 12:27:20 [U] YARIS: lider yok · olcum 0 gun, lider 0 giris ort +0.00R, obur 0 giris ort +0.00R · canli: yok
+Dec 16 13:00:32 ubuntu-1gb-fsn1-1 python[706646]: 2026-12-16 13:00:32 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, HYPE, STRK, XRP, LTC, FRAX, TAO, OPENEDEN, ENA, LINK, AAVE, DOGE, XAUT, BTW, SUI, POWER, BNB, AVAX, UNI, ONDO, DOT, TRX, RIVER, BCH, ZRO, EVAA, ICNT | makasi genis / demoda yok: 1000PEPE, NEAR, ARB, WLD, INJ, APT, ADA, OP, BANANA, ORDI, FARTCOIN, ICP
+Dec 16 13:01:16 ubuntu-1gb-fsn1-1 python[706646]: 2026-12-16 13:01:16 [U] tarama: 37 coine bakildi, 23 kurulum (17 coin); 4s trendi zayif (ADX < 20.0): 13; evren disi 7 coinde 7 golge kurulum
