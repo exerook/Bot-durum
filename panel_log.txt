@@ -1,4 +1,3 @@
-Dec 16 17:22:53 ubuntu-1gb-fsn1-1 python[710276]:   File "/usr/lib/python3.14/socketserver.py", line 362, in finish_request
 Dec 16 17:22:53 ubuntu-1gb-fsn1-1 python[710276]:     self.RequestHandlerClass(request, client_address, self)
 Dec 16 17:22:53 ubuntu-1gb-fsn1-1 python[710276]:     ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Dec 16 17:22:53 ubuntu-1gb-fsn1-1 python[710276]:   File "/usr/lib/python3.14/socketserver.py", line 766, in __init__
@@ -298,3 +297,4 @@ Dec 16 17:59:08 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 1min 57.
 Dec 16 17:59:08 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
 Dec 16 17:59:10 ubuntu-1gb-fsn1-1 python[712297]: positionHistory ATH-USDT: {"positionHistory": []}
 Dec 16 17:59:11 ubuntu-1gb-fsn1-1 python[712297]: gecmis teshis: borsa yolu: 5 satir
+Dec 16 18:09:48 ubuntu-1gb-fsn1-1 python[712297]: analiz: 320 coin, 0 hata, 0 haber
