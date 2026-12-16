@@ -60,7 +60,7 @@
    "u_dip": -56.65,
    "u_e5": 5991264,
    "u_ek45": -0.25,
-   "u_b5": 5991271,
+   "u_b5": 5991274,
    "u_ek6": null
   }
  },
@@ -288,9 +288,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797381426281,
+  "t": 1797382204193,
   "karar": "BEKLE",
-  "sebep": "SOL seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.24 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+  "sebep": "1INCH seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.11 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
   "sembol": "ATH-USDT"
  },
  "r_red": {},
@@ -300,7 +300,7 @@
   "kasa": 28696.55
  },
  "oz": {
-  "t": 1797381271313,
+  "t": 1797382173446,
   "satirlar": [
    [
     "poz",
@@ -317,7 +317,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "1 i\u015flem, anl\u0131k toplam -6 USDT",
+    "1 i\u015flem, anl\u0131k toplam -18 USDT",
     "bilgi"
    ],
    [
@@ -329,7 +329,7 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 27,822 / hesap 28,696 USDT",
+    "evet: kullan\u0131labilir 27,822 / hesap 28,688 USDT",
     "ok"
    ],
    [
@@ -347,7 +347,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 34 dk \u00f6nce",
+    "evet: 49 dk \u00f6nce",
     "ok"
    ],
    [
@@ -550,10 +550,10 @@
     "son_ms": 1797386424978,
     "uc": 56.65,
     "kur_ms": 1797282857941,
-    "neden": "uzak giri\u015f: fiyat seviyeden 1.24 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.47 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 3.1339,
     "oi": -0.0051327612243415865,
-    "bak_dk": 29956359
+    "bak_dk": 29956370
    },
    {
     "s": -1,
@@ -701,10 +701,10 @@
     "son_ms": 1797386424978,
     "uc": 7.088,
     "kur_ms": 1797368498096,
-    "neden": "uzak giri\u015f: fiyat seviyeden 1.01 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 0.95 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 1.3912,
     "oi": 0.0034000036257020305,
-    "bak_dk": 29956359
+    "bak_dk": 29956370
    },
    {
     "s": -1,
@@ -769,10 +769,10 @@
     "son_ms": 1797386424978,
     "uc": 0.04697,
     "kur_ms": 1797362414608,
-    "neden": "uzak giri\u015f: fiyat seviyeden 1.54 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.11 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 1.7609,
     "oi": 2.027535091375654e-05,
-    "bak_dk": 29956359
+    "bak_dk": 29956370
    },
    {
     "s": -1,
@@ -908,7 +908,7 @@
     "son_ms": 1797386424978,
     "uc": 0.3835,
     "kur_ms": 1797369871233,
-    "bak_dk": 29956359
+    "bak_dk": 29956370
    },
    {
     "s": -1,
@@ -941,7 +941,7 @@
     "son_ms": 1797386424978,
     "uc": 1.883,
     "kur_ms": 1797362529759,
-    "bak_dk": 29956359
+    "bak_dk": 29956370
    },
    {
     "s": -1,
@@ -974,7 +974,7 @@
     "son_ms": 1797386424978,
     "kur_ms": 1797381028918,
     "uc": 3.828,
-    "bak_dk": 29956359
+    "bak_dk": 29956370
    },
    {
     "s": -1,
@@ -1014,7 +1014,7 @@
    "hs": false,
    "badx": 23.5,
    "gg": 1.54,
-   "son": 0.002906
+   "son": 0.002905
   },
   {
    "a": "ZRO-USDT|OD|124818",
@@ -1027,12 +1027,12 @@
    "n": "yeni: yatay ortalamaya d\u00f6n\u00fc\u015f",
    "t": 1797381040984,
    "tepe": 0.0,
-   "dip": -0.39,
+   "dip": -0.526,
    "kov": 0.3,
    "hs": false,
    "badx": 26.4,
    "gg": 2.25,
-   "son": 0.6032
+   "son": 0.6018
   }
  ],
  "u_golge_gor": {
@@ -4558,7 +4558,7 @@
   ]
  ],
  "u_btc_adx": 26.4,
- "u_y15": 1997090,
+ "u_y15": 1997091,
  "u_yon": {
   "SOL-USDT": [
    -1,
@@ -5520,7 +5520,7 @@
   "tepe": 0.25,
   "dip": -0.16,
   "dur": null,
-  "son_ms": 1797381592103,
+  "son_ms": 1797382179739,
   "pct": -0.01
  },
  "u_son_ac": {
@@ -6400,7 +6400,7 @@
   "TURBO-USDT": 1.04,
   "XAUT-USDT": 3.98
  },
- "u_terfi_t": 1797381040984,
+ "u_terfi_t": 1797381930313,
  "u_terfi": {},
  "u_tahmin_oz": {},
  "u_tahmin": [
