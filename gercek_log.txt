@@ -1,1 +1,6 @@
--- No entries --
+Dec 16 20:54:47 ubuntu-1gb-fsn1-1 systemd[1]: Started bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
+Dec 16 20:54:48 ubuntu-1gb-fsn1-1 python[716044]: 2026-12-16 20:54:48 SIFIRLANDI (2026-12-16b-gercek): gunluk sayaclar ve gunun sonucu sifir; botun kendi kasasi ve panel gecmisi bu andan, 3.48 USDT'den sayiliyor
+Dec 16 20:54:48 ubuntu-1gb-fsn1-1 python[716044]: 2026-12-16 20:54:48 Bot basladi | GERCEK HESAP | bakiye 3.48 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
+Dec 16 20:54:49 ubuntu-1gb-fsn1-1 python[716044]: 2026-12-16 20:54:49 [U] haber takvimi: 4 ABD yuksek etkili veri bu hafta
+Dec 16 20:54:56 ubuntu-1gb-fsn1-1 python[716044]: 2026-12-16 20:54:56 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, HYPE, XRP, 1000PEPE, LTC, STRK, FRAX, NEAR, WLD, LINK, TAO, DOGE, POWER, XAUT, ENA, ARB, BNB, AAVE, SUI, CLO, BTW, OPENEDEN, AVAX, INJ, ADA, APT, ZRO
+Dec 16 20:55:23 ubuntu-1gb-fsn1-1 python[716044]: 2026-12-16 20:55:23 [U] tarama: 30 coine bakildi, 26 kurulum (14 coin); 4s trendi zayif (ADX < 20.0): 11
