@@ -1,7 +1,3 @@
-Dec 15 02:15:06 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:15:06 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.11 ATR ötede (sınır 0.5)
-Dec 15 02:15:07 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:15:07 [U] ETC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.01 ATR ötede (sınır 0.5)
-Dec 15 02:20:51 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:20:51 LINK-USDT: stop konamadi (BingX 109501: network issue, please retry later), pozisyon kapatildi
-Dec 15 02:20:51 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:20:51 ntfy bildirimi gitti: Bot işlemi kapattı: LINK SHORT
 Dec 15 02:20:57 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:20:57 LINK-USDT artik emir iptali hatasi: BingX 109400: order not exist
 Dec 15 02:20:58 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:20:58 KAPANDI [U] LINK-USDT SHORT | net -0.01R (-62.58 USDT, komisyon dahil, tahmin) | bugun %-0.17
 Dec 15 02:21:54 ubuntu-1gb-fsn1-1 python[660361]: 2026-12-15 02:21:54 [U] BTW-USDT LONG: fiyat 3.8407 seviyeye (3.73203) geldi, 1 dk mum bekleniyor
@@ -798,3 +794,7 @@ Dec 16 07:26:07 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 07:26:07 [U] LINK-U
 Dec 16 07:27:02 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 07:27:02 [U] ATH-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.83 ATR ötede (sınır 0.35)
 Dec 16 07:48:01 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 07:48:01 [U] ATH-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.49 ATR ötede (sınır 0.35)
 Dec 16 07:49:09 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 07:49:09 [U] ATH-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.48 ATR ötede (sınır 0.35)
+Dec 16 08:00:05 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 08:00:05 ATH-USDT: defterde %0.2 icinde 8,733 USDT var -> tutar 20,147 yerine 8,733 USDT
+Dec 16 08:00:09 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 08:00:09 ntfy bildirimi gitti: Bot işlem açtı: ATH SHORT
+Dec 16 08:00:09 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 08:00:09 ACILDI [U] ATH-USDT SHORT | giris 0.002659 stop 0.002765 hedef yok, stop iz surer | 3.27696e+06 adet, 10x, risk 347.36 USDT (%1.19)
+Dec 16 08:01:01 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 08:01:01 [U] tarama: 38 coine bakildi, 26 kurulum (17 coin); 4s trendi zayif (ADX < 20.0): 14; evren disi 9 coinde 2 golge kurulum
