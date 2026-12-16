@@ -224,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797419646453,
+  "t": 1797420125254,
   "karar": "BEKLE",
-  "sebep": "O seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.14 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+  "sebep": "O seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.36 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
   "sembol": "FIGHTID-USDT"
  },
  "r_red": {},
@@ -236,7 +236,7 @@
   "kasa": 28696.55
  },
  "oz": {
-  "t": 1797419205626,
+  "t": 1797420108065,
   "satirlar": [
    [
     "poz",
@@ -265,7 +265,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 6 dk \u00f6nce",
+    "evet: 21 dk \u00f6nce",
     "ok"
    ],
    [
@@ -762,10 +762,10 @@
     "son_ms": 1797426022083,
     "uc": 0.9159,
     "kur_ms": 1797415292178,
-    "neden": "uzak giri\u015f: fiyat seviyeden 1.14 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.36 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "ls": 0.548,
     "oi": -0.05586855598589291,
-    "bak_dk": 29956994
+    "bak_dk": 29957005
    },
    {
     "s": 1,
@@ -968,7 +968,7 @@
    "hs": false,
    "badx": 23.5,
    "gg": 1.54,
-   "son": 0.002907
+   "son": 0.002903
   },
   {
    "a": "SOL-USDT|E15|124820",
@@ -986,7 +986,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": -0.11,
-   "son": 55.316
+   "son": 55.325
   },
   {
    "a": "AAVE-USDT|SA|2026-12-16|-1",
@@ -1004,7 +1004,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": -0.33,
-   "son": 86.16
+   "son": 86.12
   },
   {
    "a": "ZEC-USDT|SA|2026-12-16|-1",
@@ -1022,7 +1022,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": 2.09,
-   "son": 618.47
+   "son": 616.22
   },
   {
    "a": "XRP-USDT|SA|2026-12-16|-1",
@@ -1040,7 +1040,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": -0.14,
-   "son": 0.7375
+   "son": 0.7372
   },
   {
    "a": "SOL-USDT|VW|124820",
@@ -1058,7 +1058,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": -0.11,
-   "son": 55.316
+   "son": 55.325
   },
   {
    "a": "ICNT-USDT|E15|124820",
@@ -1071,12 +1071,12 @@
    "n": "yeni: 15dk EMA devam",
    "t": 1797417034219,
    "tepe": 0.086,
-   "dip": -0.356,
+   "dip": -0.377,
    "kov": 0.03,
    "hs": false,
    "badx": 28.1,
    "gg": -2.81,
-   "son": 0.4313
+   "son": 0.432
   },
   {
    "a": "SUI-USDT|SA|2026-12-16|-1",
@@ -1094,7 +1094,7 @@
    "hs": false,
    "badx": 28.1,
    "gg": 1.47,
-   "son": 0.5258
+   "son": 0.5248
   },
   {
    "a": "TWO-USDT|DU|20803",
@@ -1107,12 +1107,12 @@
    "n": "yeni: sert d\u00fc\u015f\u00fc\u015f long",
    "t": 1797418877711,
    "tepe": 0.29,
-   "dip": -0.049,
+   "dip": -0.236,
    "kov": 0.0,
    "hs": false,
    "badx": 28.1,
    "gg": null,
-   "son": 0.004202
+   "son": 0.004029
   }
  ],
  "u_golge_gor": {
@@ -1351,7 +1351,9 @@
   "ICNT-USDT|E15|124820": 1797417034219,
   "SUI-USDT|SA|2026-12-16|-1": 1797417932805,
   "O-USDT|E15|124820": 1797417932805,
-  "TWO-USDT|DU|20803": 1797418877711
+  "TWO-USDT|DU|20803": 1797418877711,
+  "ZEC-USDT|VW|124820": 1797419734180,
+  "UNI-USDT|VW|124820": 1797419734180
  },
  "u_golge_bitti": [
   [
@@ -5811,10 +5813,46 @@
    1797418702210,
    0.9071183066044302,
    -13.11
+  ],
+  [
+   1797419734180,
+   "ZEC-USDT",
+   "SHORT",
+   "vw",
+   "yeni: g\u00fcnl\u00fck VWAP geri \u00e7ekilme",
+   -0.12,
+   0.489,
+   0.0,
+   0.07,
+   false,
+   28.1,
+   617.2,
+   615.65,
+   1797419904455,
+   622.3138126921793,
+   2.09
+  ],
+  [
+   1797419734180,
+   "UNI-USDT",
+   "SHORT",
+   "vw",
+   "yeni: g\u00fcnl\u00fck VWAP geri \u00e7ekilme",
+   -0.39,
+   0.629,
+   0.0,
+   0.09,
+   false,
+   28.1,
+   3.814,
+   3.808,
+   1797419947888,
+   3.833075838496236,
+   -0.85
   ]
  ],
  "u_btc_adx": 28.1,
- "u_y15": 1997132,
+ "u_y15": 1997133,
  "u_yon": {
   "SOL-USDT": [
    -1,
@@ -6939,7 +6977,7 @@
   "tepe": 2.65,
   "dip": -2.0,
   "dur": null,
-  "son_ms": 1797419640951,
+  "son_ms": 1797420280607,
   "pct": 2.65
  },
  "u_son_ac": {
@@ -7871,7 +7909,7 @@
   "BR-USDT": -8.61,
   "PEOPLE-USDT": 1.94
  },
- "u_terfi_t": 1797418877711,
+ "u_terfi_t": 1797419734180,
  "u_terfi": {},
  "u_tahmin_oz": {
   "4": [
