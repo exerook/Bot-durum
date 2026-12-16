@@ -1,7 +1,7 @@
-Wed Dec 16 10:11:14 AM UTC 2026
- 10:11:14 up 18 days, 12:17,  0 users,  load average: 0.11, 0.10, 0.09
+Wed Dec 16 10:22:02 AM UTC 2026
+ 10:22:02 up 18 days, 12:28,  0 users,  load average: 0.10, 0.10, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         387         122           4         442         540
+Mem:             927         390         108           4         454         536
 Swap:           2047          33        2014
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Wed 2026-12-16 09:50:27 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-16T10:11:11+00:00
+heartbeat: 2026-12-16T10:21:59+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: 3757e42 Fikir defteri: CRT 2 yıllık sınama (reddedildi), temiz kurulum kovaları
+kod: 3b467fe Fikir defteri: Fibonacci ve risk videoları, fib seviyeleri sınaması
 oto guncelleme: active
 2026-12-15 20:19:56 guncellendi ad84867 300 soru denetimi (SORULAR_300.md); saatlik tarama sürerken açık işlemin çıkış kontrolü beklemez | yeniden baslatildi | degisen: bot.py tests/test_bot.py
 2026-12-15 20:40:19 guncellendi 0ee6e39 Günlük zarar sınırı kaldırıldı, günün sayımı sıfırlandı (kullanıcı 15 Aralık 23:33) | yeniden baslatildi | degisen: ayarlar.env bot.py config.py deploy/durum.py deploy/mt5.py oz_denetim.py risk.py tests/test_bot.py tests/test_roket_bot.py
