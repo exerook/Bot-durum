@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-16 23:38 UTC
+# Bot durumu — 2026-12-16 23:48 UTC
 
 Mod: GERCEK HESAP
 Bakiye (özsermaye): 274.72 USDT · kullanılabilir 274.72 USDT
@@ -9,8 +9,8 @@ USTA evren (30): BTC, ETH, SOL, ZEC, HYPE, XRP, 1000PEPE, LTC, STRK, FRAX, NEAR,
 USTA kurulumlar: BTC SHORT 46155 (seviye); BTC SHORT 48201.3 (seviye); ETH SHORT 1411.53 (seviye); ETH SHORT 1476.67 (seviye); SOL SHORT 56.7663 (seviye); SOL SHORT 57.5382 (fib); ZEC SHORT 675.647 (seviye); ZEC SHORT 683.56 (seviye); XRP SHORT 0.76065 (seviye); XRP SHORT 0.772689 (fib); NEAR SHORT 2.51696 (seviye); NEAR SHORT 2.554 (seviye); WLD SHORT 0.198229 (seviye); WLD SHORT 0.20395 (seviye); LINK SHORT 7.14468 (seviye); LINK SHORT 7.316 (seviye); DOGE SHORT 0.0460913 (seviye); DOGE SHORT 0.04779 (seviye); POWER LONG 0.103565 (seviye); POWER LONG 0.08816 (seviye); BNB SHORT 439.36 (seviye); SUI SHORT 0.565281 (fib); SUI SHORT 0.57562 (seviye); INJ SHORT 4.786 (seviye, seviyede, girilmedi: uzak giriş: fiyat seviyeden 0.53 ATR ötede (sınır 0.35)); INJ SHORT 4.9486 (seviye); ADA SHORT 0.12295 (seviye); ADA SHORT 0.124841 (fib)
 USTA karne: henüz kapanan işlem yok
 USTA gölge (süzgece takılan girişler, sanal): 1 bitti +0.20R · uzak giriş 1 giriş +0.20R · izleniyor 2
-  Gölge açık: LINK SHORT 17.12 00:01 giriş 6.855 · şimdi 6.922 (-0.76R) · yapı 6.94271 · gece saati
-  Gölge açık: INJ SHORT 17.12 01:27 giriş 4.69 · şimdi 4.72 (-0.23R) · yapı 4.81902 · uzak giriş
+  Gölge açık: LINK SHORT 17.12 00:01 giriş 6.855 · şimdi 6.937 (-0.93R) · yapı 6.94271 · gece saati
+  Gölge açık: INJ SHORT 17.12 01:27 giriş 4.69 · şimdi 4.736 (-0.36R) · yapı 4.81902 · uzak giriş
   Gölge bitti: INJ SHORT 17.12 00:10 giriş 4.727 → çıkış 4.692 (17.12 01:08) · +0.20R (zirve +0.60R) · uzak giriş
 USTA KAÇAN FIRSAT DENETİMİ (bot kendi kaçırdığını kendisi listeler; kural değil, işlem açmaz):
   Engeller (girseydi sanal sonuç, son 7 gün, masraf dahil; ARTI = engel kazanç kaçırdı, EKSİ = zarardan korudu): uzak giriş 0,35-0,7 ATR 1 giriş +0.20R · izlenen 2 (gece saati 1, uzak giriş 1)
@@ -21,12 +21,12 @@ USTA göreceli güç ölçümü (girişte coin son 24 saatte BTC'ye göre işlem
 Kapanan işlemler bugün: %+0.00 · günlük zarar sınırı yok (kullanıcı kararı)
 USTA koruma: kendi sonucu +0 USDT (tepe +0; tepeden hesabın %10'i kadar düşerse durur)
 Son tarama kararı (16.12 23:32 UTC): BEKLE · INJ seviyede döndü ama girilmedi: uzak giriş: fiyat seviyeden 0.53 ATR ötede (sınır 0.35)
-Botun kendine sorduğu sorular (16.12 23:25 UTC):
+Botun kendine sorduğu sorular (16.12 23:40 UTC):
   ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (0 bot işlemi)
   ✅ Elle açılmış pozisyon var mı? yok
   ✅ Bot yeni işleme girebilecek kadar boş teminat var mı? evet: kullanılabilir 275 / hesap 275 USDT
   ℹ️ Günlük zarar sınırı var mı? yok (kullanıcı kararı); kapanan işlemler bugün %+0.00
-  ✅ Son tarama zamanında yapıldı mı? evet: 25 dk önce
+  ✅ Son tarama zamanında yapıldı mı? evet: 40 dk önce
   ✅ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? hayır
   ✅ Piyasa trend takibine uygun mu? evet: BTC günlük trend aşağı, 4 saatlik trend gücü 32 (güçlü)
 Son tarama: 2026-12-16T23:00:24+00:00
