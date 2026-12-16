@@ -1,15 +1,3 @@
-Dec 15 07:02:02 ubuntu-1gb-fsn1-1 python[670038]: 2026-12-15 07:02:02 [U] UNI-USDT SHORT: fiyat 3.747 seviyeye (3.771) geldi, 1 dk mum bekleniyor
-Dec 15 07:05:03 ubuntu-1gb-fsn1-1 python[670038]: 2026-12-15 07:05:03 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: bugünkü hedefe ulaşıldı, kâr korunuyor (%5.3)
-Dec 15 07:05:03 ubuntu-1gb-fsn1-1 python[670038]: 2026-12-15 07:05:03 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.02 ATR ötede (sınır 0.5)
-Dec 15 07:23:04 ubuntu-1gb-fsn1-1 python[670038]: 2026-12-15 07:23:04 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.39 ATR ötede (sınır 0.5)
-Dec 15 07:28:06 ubuntu-1gb-fsn1-1 python[670038]: 2026-12-15 07:28:06 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.46 ATR ötede (sınır 0.5)
-Dec 15 07:29:02 ubuntu-1gb-fsn1-1 python[670038]: 2026-12-15 07:29:02 [U] JTO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.70 ATR ötede (sınır 0.5)
-Dec 15 07:36:05 ubuntu-1gb-fsn1-1 python[670038]: 2026-12-15 07:36:05 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.06 ATR ötede (sınır 0.5)
-Dec 15 07:45:07 ubuntu-1gb-fsn1-1 python[670038]: 2026-12-15 07:45:07 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.07 ATR ötede (sınır 0.5)
-Dec 15 07:53:06 ubuntu-1gb-fsn1-1 python[670038]: 2026-12-15 07:53:06 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.49 ATR ötede (sınır 0.5)
-Dec 15 07:53:06 ubuntu-1gb-fsn1-1 python[670038]: 2026-12-15 07:53:06 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.04 ATR ötede (sınır 0.5)
-Dec 15 08:00:24 ubuntu-1gb-fsn1-1 python[670038]: 2026-12-15 08:00:24 [U] BTC-USDT SHORT: 4s trend kirilimi (45033.3) ama girilmedi: bugünkü hedefe ulaşıldı, kâr korunuyor (%5.3)
-Dec 15 08:00:26 ubuntu-1gb-fsn1-1 python[670038]: 2026-12-15 08:00:26 [U] ETH-USDT SHORT: 4s trend kirilimi (1365.61) ama girilmedi: bugünkü hedefe ulaşıldı, kâr korunuyor (%5.3)
 Dec 15 08:00:30 ubuntu-1gb-fsn1-1 python[670038]: 2026-12-15 08:00:30 [U] XRP-USDT SHORT: 4s trend kirilimi (0.7393) ama girilmedi: bugünkü hedefe ulaşıldı, kâr korunuyor (%5.3)
 Dec 15 08:00:34 ubuntu-1gb-fsn1-1 python[670038]: 2026-12-15 08:00:34 [U] 1INCH-USDT SHORT: 4s trend kirilimi (0.04547) ama girilmedi: bugünkü hedefe ulaşıldı, kâr korunuyor (%5.3)
 Dec 15 08:00:36 ubuntu-1gb-fsn1-1 python[670038]: 2026-12-15 08:00:36 [U] PENDLE-USDT SHORT: 4s trend kirilimi (0.8788) ama girilmedi: bugünkü hedefe ulaşıldı, kâr korunuyor (%5.3)
@@ -798,3 +786,15 @@ Dec 16 15:56:08 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piram
 Dec 16 15:56:08 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 3.165s CPU time over 10min 3.320s wall clock time, 79.2M memory peak.
 Dec 16 15:56:08 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 16 15:56:10 ubuntu-1gb-fsn1-1 python[710272]: 2026-12-16 15:56:10 Bot basladi | DEMO (VST) | bakiye 29455.98 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
+Dec 16 16:00:37 ubuntu-1gb-fsn1-1 python[710272]: 2026-12-16 16:00:37 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, XRP, STRK, LTC, NEAR, FRAX, LINK, TAO, DOGE, XAUT, POWER, AAVE, ENA, BNB, OPENEDEN, BTW, SUI, WLD, AVAX, UNI, DOT, TRX, ZRO, PEOPLE, BCH, ICNT, ONDO | makasi genis / demoda yok: HYPE, 1000PEPE, ARB, ADA, APT, INJ, CLO, ORDI, OP, APE, ETHFI, BANANA, ICP, CRV
+Dec 16 16:01:37 ubuntu-1gb-fsn1-1 python[710272]: 2026-12-16 16:01:37 [U] PIYASA HALI (sanal): SAKİN (oynaklık son 30 günün %71 diliminde, ADX 31, 24 saat %-4.9, fiyat EMA50'nin altında)
+Dec 16 16:01:37 ubuntu-1gb-fsn1-1 python[710272]: 2026-12-16 16:01:37 [U] hal SANAL giris: BTC-USDT SHORT 42845.4 · sakin trend · stop 45080.5
+Dec 16 16:01:37 ubuntu-1gb-fsn1-1 python[710272]: 2026-12-16 16:01:37 [U] hal SANAL giris: ETH-USDT SHORT 1313.81 · sakin trend · stop 1386.35
+Dec 16 16:01:37 ubuntu-1gb-fsn1-1 python[710272]: 2026-12-16 16:01:37 [U] hal SANAL giris: SOL-USDT SHORT 53.633 · sakin trend · stop 56.2195
+Dec 16 16:01:37 ubuntu-1gb-fsn1-1 python[710272]: 2026-12-16 16:01:37 [U] hal SANAL giris: XRP-USDT SHORT 0.7202 · sakin trend · stop 0.750465
+Dec 16 16:01:37 ubuntu-1gb-fsn1-1 python[710272]: 2026-12-16 16:01:37 [U] hal SANAL giris: NEAR-USDT SHORT 2.151 · sakin trend · stop 2.31312
+Dec 16 16:01:37 ubuntu-1gb-fsn1-1 python[710272]: 2026-12-16 16:01:37 [U] hal SANAL giris: DOGE-USDT SHORT 0.04276 · sakin trend · stop 0.0448922
+Dec 16 16:01:37 ubuntu-1gb-fsn1-1 python[710272]: 2026-12-16 16:01:37 [U] hal SANAL giris: XAUT-USDT SHORT 3604.48 · sakin trend · stop 3659.52
+Dec 16 16:01:37 ubuntu-1gb-fsn1-1 python[710272]: 2026-12-16 16:01:37 [U] hal SANAL giris: AAVE-USDT SHORT 83.74 · sakin trend · stop 88.3264
+Dec 16 16:01:37 ubuntu-1gb-fsn1-1 python[710272]: 2026-12-16 16:01:37 [U] hal SANAL giris: SUI-USDT SHORT 0.5178 · sakin trend · stop 0.543818
+Dec 16 16:01:37 ubuntu-1gb-fsn1-1 python[710272]: 2026-12-16 16:01:37 [U] tarama: 38 coine bakildi, 26 kurulum (18 coin); 4s trendi zayif (ADX < 20.0): 12; evren disi 8 coinde 6 golge kurulum
