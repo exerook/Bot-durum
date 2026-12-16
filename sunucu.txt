@@ -1,18 +1,18 @@
-Wed Dec 16 09:50:24 AM UTC 2026
- 09:50:24 up 18 days, 11:57,  0 users,  load average: 0.08, 0.11, 0.09
+Wed Dec 16 09:55:06 AM UTC 2026
+ 09:55:06 up 18 days, 12:01,  0 users,  load average: 0.08, 0.09, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         376         134           4         441         551
-Swap:           2047          84        1963
+Mem:             927         343         134           4         474         583
+Swap:           2047          33        2014
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
 ActiveState=active
-ActiveEnterTimestamp=Tue 2026-12-15 20:40:19 UTC
+ActiveEnterTimestamp=Wed 2026-12-16 09:50:27 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-16T09:50:20+00:00
+heartbeat: 2026-12-16T09:55:06+00:00
 bgercek: ActiveState=inactive NRestarts=0 
-kod: f0fd993 Fikir defteri: YouTube / TikTok taraması (süpür ve içeride kapan)
+kod: f91ae5a Acil fren: giriş kayması payı fren mesafesinden düşülür (tek işlem kaybı %3'ü aşmasın)
 oto guncelleme: active
-2026-12-15 20:09:51 guncellendi 3f23760 Planlı sistem: risk boyu + masraf, defter derinliği, canlı türler, yön tahmini ölçümü; sade panel; yeni | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/mt5.py sistem.py tests/test_bot.py tests/test_mt5.py tests/test_roket_bot.py usta.py
 2026-12-15 20:19:56 guncellendi ad84867 300 soru denetimi (SORULAR_300.md); saatlik tarama sürerken açık işlemin çıkış kontrolü beklemez | yeniden baslatildi | degisen: bot.py tests/test_bot.py
 2026-12-15 20:40:19 guncellendi 0ee6e39 Günlük zarar sınırı kaldırıldı, günün sayımı sıfırlandı (kullanıcı 15 Aralık 23:33) | yeniden baslatildi | degisen: ayarlar.env bot.py config.py deploy/durum.py deploy/mt5.py oz_denetim.py risk.py tests/test_bot.py tests/test_roket_bot.py
+2026-12-16 09:50:27 guncellendi f91ae5a Acil fren: giriş kayması payı fren mesafesinden düşülür (tek işlem kaybı %3'ü aşmasın) | yeniden baslatildi | degisen: tests/test_bot.py usta.py
