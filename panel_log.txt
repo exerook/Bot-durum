@@ -285,3 +285,11 @@ Dec 17 15:28:45 ubuntu-1gb-fsn1-1 python[756978]: gecmis teshis: borsa yolu: 14 
 Dec 17 15:30:07 ubuntu-1gb-fsn1-1 python[756978]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 202 istek (son 10 sn 35): quote/depth 93, user/positions 47, user/balance 46, quote/klines 12, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
 Dec 17 15:33:02 ubuntu-1gb-fsn1-1 python[756978]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 12 istek (son 10 sn 12): quote/ticker 5, quote/klines 4, quote/contracts 2, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 17 15:40:54 ubuntu-1gb-fsn1-1 python[756978]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 192 istek (son 10 sn 33): quote/depth 76, user/positions 51, user/balance 50, quote/klines 11, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 15:49:06 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
+Dec 17 15:49:06 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
+Dec 17 15:49:06 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 17 15:49:06 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 21.260s CPU time over 20min 25.444s wall clock time, 89.8M memory peak.
+Dec 17 15:49:06 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 17 15:49:08 ubuntu-1gb-fsn1-1 python[757662]: positionHistory BTC-USDT: {"positionHistory": []}
+Dec 17 15:49:11 ubuntu-1gb-fsn1-1 python[757662]: gecmis teshis: borsa yolu: 14 satir
+Dec 17 15:51:18 ubuntu-1gb-fsn1-1 python[757662]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 193 istek (son 10 sn 34): quote/depth 76, user/balance 51, user/positions 51, quote/klines 11, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
