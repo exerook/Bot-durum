@@ -1,12 +1,3 @@
-Dec 16 02:38:11 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 02:38:11 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.14 ATR ötede (sınır 0.35)
-Dec 16 02:40:25 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 02:40:25 [U] JASMY-USDT SHORT: fiyat 0.002634 seviyeye (0.00265) geldi, 1 dk mum bekleniyor
-Dec 16 02:42:06 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 02:42:06 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.06 ATR ötede (sınır 0.35)
-Dec 16 02:42:40 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 02:42:40 [U] ETH-USDT SHORT: fiyat 1396.96 seviyeye (1406.26) geldi, 1 dk mum bekleniyor
-Dec 16 02:45:06 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 02:45:06 [U] ETH-USDT SHORT: tetik geldi ama girilmedi: BTC son 1 saatte ters yönde (%+0.77)
-Dec 16 02:45:07 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 02:45:07 [U] JASMY-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.39 ATR ötede (sınır 0.35)
-Dec 16 02:48:10 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 02:48:10 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.94 ATR ötede (sınır 0.35)
-Dec 16 03:00:35 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:00:35 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, STX, STRK, PEOPLE, XRP, PENDLE, OPENEDEN, AVAX, TRX, LINK, JASMY, SUI, TAO, BNB, ATH, MEW, 1INCH, LTC, AAVE, NOT, SEI, ZRO, ENS, KAS, DOGE, BLUR, LDO | makasi genis / demoda yok: NEAR, HYPE, ADA, APT, 1000PEPE, INJ, ORDI, ICP, ARB, JUP, JTO, COMP, TIA
-Dec 16 03:01:13 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:01:13 [U] tarama: 39 coine bakildi, 31 kurulum (20 coin); 4s trendi zayif (ADX < 20.0): 12; evren disi 9 coinde 4 golge kurulum
 Dec 16 03:12:08 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:12:08 ntfy bildirimi gitti: Bot işlem açtı: ETH SHORT
 Dec 16 03:12:08 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:12:08 ACILDI [U] ETH-USDT SHORT | giris 1398.63 stop 1451.18 hedef yok, stop iz surer | 16.86 adet, 10x, risk 885.99 USDT (%3.11)
 Dec 16 03:12:08 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:12:08 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.90 ATR ötede (sınır 0.35)
@@ -798,3 +789,12 @@ Dec 17 14:31:30 ubuntu-1gb-fsn1-1 python[749295]: 2026-12-17 14:31:30 [U] BTC-US
 Dec 17 14:31:30 ubuntu-1gb-fsn1-1 python[749295]: 2026-12-17 14:31:30 ntfy bildirimi gitti: Bot kapattı: BTC SHORT +172 USDT
 Dec 17 14:31:37 ubuntu-1gb-fsn1-1 python[749295]: 2026-12-17 14:31:37 KAPANDI [U] BTC-USDT SHORT | net +0.21R (+176.77 USDT, komisyon dahil, tahmin) | bugun %-4.50
 Dec 17 14:40:08 ubuntu-1gb-fsn1-1 python[749295]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 41 istek (son 10 sn 11): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 4, quote/klines 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 14:47:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 17 14:47:15 ubuntu-1gb-fsn1-1 python[749295]: 2026-12-17 14:47:15 Bot durduruldu (guvenli kapanis)
+Dec 17 14:47:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 17 14:47:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 17 14:47:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 1min 11.875s CPU time over 2h 32min 29.202s wall clock time, 84.9M memory peak.
+Dec 17 14:47:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 17 14:47:18 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 14:47:18 Bot basladi | DEMO (VST) | bakiye 28208.27 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
+Dec 17 14:47:18 ubuntu-1gb-fsn1-1 python[755586]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 8 istek (son 10 sn 8): trade/openOrders 2, quote/contracts 1, positionSide/dual 1, user/balance 1, user/positions 1, quote/depth 1, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 14:50:25 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 14:50:25 [U] DOGE-USDT SHORT: fiyat 0.04595 seviyeye (0.0462526) geldi, 1 dk mum bekleniyor

@@ -487,3 +487,10 @@ Dec 17 14:01:09 ubuntu-1gb-fsn1-1 python[749331]: 2026-12-17 14:01:09 [U] FIRSAT
 Dec 17 14:01:09 ubuntu-1gb-fsn1-1 python[749331]: 2026-12-17 14:01:09 [U] tarama: 29 coine bakildi, 16 kurulum (10 coin); 4s trendi zayif (ADX < 20.0): 8
 Dec 17 14:47:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz)...
 Dec 17 14:47:16 ubuntu-1gb-fsn1-1 python[749331]: 2026-12-17 14:47:16 Bot durduruldu (guvenli kapanis)
+Dec 17 14:47:16 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Deactivated successfully.
+Dec 17 14:47:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
+Dec 17 14:47:16 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Consumed 30.906s CPU time over 2h 32min 29.003s wall clock time, 82.2M memory peak.
+Dec 17 14:47:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
+Dec 17 14:47:19 ubuntu-1gb-fsn1-1 python[755608]: 2026-12-17 14:47:19 Bot basladi | GERCEK HESAP | bakiye 352.90 USDT | risk/islem: U %0.5 | ayni anda en cok acik islem: U 3
+Dec 17 14:50:41 ubuntu-1gb-fsn1-1 python[755608]: 2026-12-17 14:50:41 [U] DOGE-USDT SHORT: fiyat 0.04596 seviyeye (0.0462526) geldi, 1 dk mum bekleniyor
+Dec 17 14:50:41 ubuntu-1gb-fsn1-1 python[755608]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 20 istek (son 10 sn 4): user/positions 12, quote/ticker 6, user/balance 1, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
