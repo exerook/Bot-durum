@@ -140,3 +140,20 @@ Dec 17 07:01:07 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 07:01:07 [U] tarama
 Dec 17 07:20:04 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 07:20:04 [U] INJ-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.56 ATR ötede (sınır 0.35)
 Dec 17 07:21:12 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 07:21:12 [U] INJ-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.57 ATR ötede (sınır 0.35)
 Dec 17 07:21:53 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 07:21:53 [U] XRP-USDT SHORT: fiyat 0.7563 seviyeye (0.76065) geldi, 1 dk mum bekleniyor
+Dec 17 07:31:03 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 07:31:03 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.36 ATR ötede (sınır 0.35)
+Dec 17 07:32:09 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 07:32:09 Hata (1): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797493029288 (in 300s).
+Dec 17 07:32:19 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 07:32:19 Hata (2): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797493029288 (in 290s).
+Dec 17 07:32:35 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 07:32:35 Hata (3): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797493029288 (in 275s).
+Dec 17 07:32:55 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 07:32:55 Hata (4): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797493029288 (in 254s).
+Dec 17 07:33:21 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 07:33:21 Hata (5): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797493029289 (in 229s).
+Dec 17 07:33:21 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 07:33:21 Bot ust uste 5 hata aldi: BingX 100410: Rate limit exceeded. Please retry after 1797493029289 (in 229s).
+Dec 17 07:33:51 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 07:33:51 Hata (6): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797493029288 (in 198s).
+Dec 17 07:34:27 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 07:34:27 Hata (7): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797493029288 (in 163s).
+Dec 17 07:35:07 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 07:35:07 Hata (8): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797493029288 (in 122s).
+Dec 17 07:35:53 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 07:35:53 Hata (9): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797493029288 (in 77s).
+Dec 17 07:36:43 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 07:36:43 Hata (10): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797493029288 (in 26s).
+Dec 17 07:39:07 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 07:39:07 ntfy bildirimi gitti: Bot işlem açtı: XRP SHORT
+Dec 17 07:39:07 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 07:39:07 ACILDI [U] XRP-USDT SHORT | giris 0.7559 stop 0.7742 hedef yok, stop iz surer | 428 adet, 10x, risk 7.83 USDT (%2.94)
+Dec 17 07:40:36 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 07:40:36 Hata (1): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797493536746 (in 300s).
+Dec 17 07:40:47 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 07:40:47 Hata (2): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797493536747 (in 290s).
+Dec 17 07:41:02 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 07:41:02 Hata (3): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797493536746 (in 275s).
