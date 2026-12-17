@@ -265,3 +265,14 @@ Dec 17 08:38:03 ubuntu-1gb-fsn1-1 python[734824]: [ISTEK SINIRI] 100410 su istek
 Dec 17 08:39:15 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:39:15 [U] INJ-USDT SHORT: tetik geldi ama girilmedi: en çok 3 işlem
 Dec 17 08:41:04 ubuntu-1gb-fsn1-1 python[734824]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 52 istek (son 10 sn 12): trade/openOrders 26, quote/klines 10, user/positions 10, quote/ticker 4, user/balance 2
 Dec 17 08:42:27 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz)...
+Dec 17 08:42:28 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:42:28 Bot durduruldu (guvenli kapanis)
+Dec 17 08:42:28 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Deactivated successfully.
+Dec 17 08:42:28 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
+Dec 17 08:42:28 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Consumed 4.632s CPU time over 30min 3.155s wall clock time, 77.9M memory peak.
+Dec 17 08:42:28 ubuntu-1gb-fsn1-1 systemd[1]: Started bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
+Dec 17 08:42:31 ubuntu-1gb-fsn1-1 python[736151]: 2026-12-17 08:42:31 Bot basladi | GERCEK HESAP | bakiye 265.38 USDT | risk/islem: U %0.5 | ayni anda en cok acik islem: U 3
+Dec 17 08:44:07 ubuntu-1gb-fsn1-1 python[736151]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 43 istek (son 10 sn 10): trade/openOrders 26, user/positions 10, quote/ticker 4, quote/klines 2, user/balance 1
+Dec 17 08:45:08 ubuntu-1gb-fsn1-1 python[736151]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 49 istek (son 10 sn 12): trade/openOrders 24, user/positions 10, quote/klines 9, quote/ticker 4, user/balance 2
+Dec 17 08:45:09 ubuntu-1gb-fsn1-1 python[736151]: 2026-12-17 08:45:09 [U] WLD-USDT SHORT kapatildi: yapı bozuldu: 5 dakikalık mum 0.2 seviyenin (0.199944) ötesinde kapandı
+Dec 17 08:45:10 ubuntu-1gb-fsn1-1 python[736151]: 2026-12-17 08:45:10 ntfy bildirimi gitti: Bot kapattı: WLD SHORT -3 USDT
+Dec 17 08:45:18 ubuntu-1gb-fsn1-1 python[736151]: 2026-12-17 08:45:18 KAPANDI [U] WLD-USDT SHORT | net -0.60R (-2.90 USDT, komisyon dahil, borsa) | bugun %-2.78
