@@ -1,7 +1,7 @@
-Thu Dec 17 03:28:40 PM UTC 2026
- 15:28:40 up 19 days, 17:35,  0 users,  load average: 0.25, 0.13, 0.10
+Thu Dec 17 03:32:55 PM UTC 2026
+ 15:32:55 up 19 days, 17:39,  0 users,  load average: 0.12, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         467          49           4         435         459
+Mem:             927         440          72           4         439         486
 Swap:           2047          67        1980
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
@@ -9,10 +9,10 @@ ActiveState=active
 ActiveEnterTimestamp=Thu 2026-12-17 15:28:40 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-17T15:28:37+00:00
-bgercek: ActiveState=deactivating NRestarts=0 
+heartbeat: 2026-12-17T15:32:54+00:00
+bgercek: ActiveState=active NRestarts=0 
 kod: 9fdec29 Merge pull request #30 from exerook/claude/aday-onay
 oto guncelleme: active
-2026-12-17 11:54:39 guncellendi 853b806 Merge pull request #26 from exerook/claude/mola-kapat | yeniden baslatildi | degisen: araclar/yz_fikir_olc.py ayarlar.env ayarlar_gercek.env config.py risk.py tests/test_env_dosya.py tests/test_roket_bot.py
 2026-12-17 12:14:48 guncellendi c03f4a0 Merge pull request #27 from exerook/claude/gercek-pay | yeniden baslatildi | degisen: ayarlar_gercek.env bot.py config.py deploy/durum.py sistem.py tests/test_bot.py tests/test_env_dosya.py usta.py
 2026-12-17 14:47:17 guncellendi 2609389 Merge pull request #28 from exerook/claude/yukselen-short | yeniden baslatildi | degisen: ayarlar.env bot.py sistem.py tests/test_bot.py
+2026-12-17 15:28:41 guncellendi 9fdec29 Merge pull request #30 from exerook/claude/aday-onay | yeniden baslatildi | degisen: aday.py ayarlar.env bot.py deploy/durum.py deploy/mt5.py deploy/panel.py sistem.py tests/test_aday.py

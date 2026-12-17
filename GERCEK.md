@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-17 15:28 UTC
+# Bot durumu — 2026-12-17 15:32 UTC
 
 Mod: GERCEK HESAP
 Bakiye (özsermaye): 352.90 USDT · kullanılabilir 352.90 USDT
@@ -6,17 +6,17 @@ Bot kasası hesaplanamadı: yalnız demo hesapta
 Çalışan sistem: U (long+short) · en çok 3 işlem · her işlemin pozisyonu bakiyenin %33.3'i · tek işlem en çok bakiyenin 1.5 katı (kaldıraç en çok 10) · acil fren: tek işlemde en çok %3, toplam %9 · canlı giriş türleri: seviye, fib
 USTA: 30 coin (demo makası dar) · günlük + 4s yön aynı, fiyat destek / direnç / Fibonacci seviyesine gelip 1 dk mum hacimle dönünce girer · her işlem bakiyenin %33.3'i · acil fren %9 · kâr zirveden geri verince çıkar · en çok 3 işlem
 USTA evren (30): BTC, ETH, SOL, ZEC, HYPE, 1000PEPE, XRP, LTC, WLD, CLO, STRK, NEAR, DOGE, ENA, LINK, TAO, XAUT, ARB, SUI, AAVE, AVAX, BNB, INJ, BTW, ZRO, FRAX, POWER, ONDO, ADA, FARTCOIN
-USTA kurulumlar: BTC SHORT 48201.3 (seviye); BTC SHORT 48730.6 (seviye); SOL SHORT 58.44 (seviye); ZEC SHORT 696.399 (fib); ZEC SHORT 727.843 (seviye); XRP SHORT 0.7773 (seviye, seviyede); XRP SHORT 0.7916 (seviye); NEAR SHORT 2.44278 (fib); NEAR SHORT 2.4995 (seviye); DOGE SHORT 0.04779 (seviye); DOGE SHORT 0.049265 (seviye); SUI SHORT 0.57562 (seviye, seviyede, girilmedi: uzak giriş: fiyat seviyeden 0.81 ATR ötede (sınır 0.35)); SUI SHORT 0.5903 (seviye); BNB SHORT 467.605 (seviye); POWER LONG 0.146841 (fib, seviyede, girilmedi: bugünkü kâr kilitlendi (%31.4'e çıkıp %28.5'e indi)); POWER LONG 0.134635 (seviye); ONDO SHORT 0.2189 (seviye)
+USTA kurulumlar: BTC SHORT 48201.3 (seviye); BTC SHORT 48730.6 (seviye); SOL SHORT 58.44 (seviye); ZEC SHORT 696.399 (fib); ZEC SHORT 727.843 (seviye); XRP SHORT 0.7773 (seviye, seviyede); XRP SHORT 0.7916 (seviye); NEAR SHORT 2.44278 (fib); NEAR SHORT 2.4995 (seviye); DOGE SHORT 0.04779 (seviye); DOGE SHORT 0.049265 (seviye); SUI SHORT 0.57562 (seviye, seviyede, girilmedi: uzak giriş: fiyat seviyeden 0.81 ATR ötede (sınır 0.35)); SUI SHORT 0.5903 (seviye); BNB SHORT 467.605 (seviye); POWER LONG 0.146841 (fib, seviyede, girilmedi: bugünkü kâr kilitlendi (%31.4'e çıkıp %28.5'e indi)); POWER LONG 0.134635 (seviye, seviyede); ONDO SHORT 0.2189 (seviye)
 USTA karne: 7 işlem · 2 kazanan · -15.80 USDT · seviye 7 işlem -5.67R
 USTA kanıt ölçer (seviye + fib, bütün dönemler): 7 işlem · işlem başı ort -0.81R · %90 aralık -1.25..-0.37R · kenarın sıfır / eksi olma olasılığı %100 · karar 100 işlemde (93 kaldı); o zamana dek kural değişmez
 USTA katlama ölçer (ölçüm, söz değil): işlem başı risk en çok %0.5 · günde ~7.0 işlem · ölçülen ort -0.81R sürerse kasa katlanmaz (küçülür) (günde ~%-2.83) · %90 aralığın alt ucunda (-1.25R) katlanmaz (küçülür), üst ucunda (-0.37R) katlanmaz (küçülür)
 USTA piyasa hâline göre fırsat: şu an DÜŞEN + sakin piyasa · bu hâlde gerçek işleme izinli (deneme boyu): RSI dönüşü LONG, önceki gün tuzağı LONG · aday (ölçüt beklenmeden): önceki gün tuzağı LONG [DÜŞEN + sakin], RSI dönüşü LONG [DÜŞEN + sakin] · sanal ölçüm: 13 giriş bitti, 2 izleniyor · bu hâlde en iyiler: önceki gün tuzağı LONG 2 giriş +0.5R · önceki gün tuzağı SHORT 2 giriş -2.7R · RSI dönüşü SHORT 9 giriş -9.7R · izin ölçütü: >= 40 giriş, >= +6R, iki yarı artı, >= 8 gün · geçmiş sınama (2 yıl): 169 hücreden 1'i geçti; bu izin kuralı son 30 günde 61 giriş ort +0,13R, 2 yılda 543 giriş ort -0,02R
 USTA erken kesme ölçümü (7 işlem): 6 dk kuralı 0 işlemde tetiklenirdi, fark +0.00R · 45 dk kuralı 7 işlemde, fark +4.79R (artı = kural daha iyi)
 USTA gölge (süzgece takılan girişler, sanal): 38 bitti -22.07R · uzak giriş 18 giriş -14.64R · işlem sayısı 6 giriş -0.66R · yeni: tuzak kırılım 4 giriş -0.83R · günlük koruma 4 giriş -0.95R · BTC 4 saat 3 giriş -2.60R · gece saati 1 giriş -1.28R · BTC 1 saat 1 giriş -1.23R · aynı yön 15 dk 1 giriş +0.12R · izleniyor 4
-  Gölge açık: ZEC SHORT 17.12 17:58 giriş 676.8 · şimdi 666.93 (+0.77R) · yapı 689.649 · günlük kâr kilidi
-  Gölge açık: POWER LONG 17.12 18:10 giriş 0.14982 · şimdi 0.14445 (-0.53R) · yapı 0.139683 · günlük kâr kilidi
-  Gölge açık: SUI SHORT 17.12 18:20 giriş 0.5667 · şimdi 0.5669 (-0.02R) · yapı 0.579016 · uzak giriş
-  Gölge açık: SUI SHORT 17.12 18:21 giriş 0.566 · şimdi 0.5669 (-0.07R) · yapı 0.579016 · uzak giriş
+  Gölge açık: ZEC SHORT 17.12 17:58 giriş 676.8 · şimdi 666.63 (+0.79R) · yapı 689.649 · günlük kâr kilidi
+  Gölge açık: POWER LONG 17.12 18:10 giriş 0.14982 · şimdi 0.14249 (-0.72R) · yapı 0.139683 · günlük kâr kilidi
+  Gölge açık: SUI SHORT 17.12 18:20 giriş 0.5667 · şimdi 0.5645 (+0.18R) · yapı 0.579016 · uzak giriş
+  Gölge açık: SUI SHORT 17.12 18:21 giriş 0.566 · şimdi 0.5645 (+0.12R) · yapı 0.579016 · uzak giriş
   Gölge bitti: XRP SHORT 17.12 10:31 giriş 0.7553 → çıkış 0.7661 (17.12 13:31) · -1.48R (zirve +0.18R) · uzak giriş
   Gölge bitti: SUI SHORT 17.12 12:56 giriş 0.5531 → çıkış 0.5617 (17.12 13:32) · -1.23R (zirve +0.23R) · uzak giriş
   Gölge bitti: POWER LONG 17.12 13:53 giriş 0.14211 → çıkış 0.14573 (17.12 13:55) · +0.21R (zirve +0.41R) · günlük koruma
