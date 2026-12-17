@@ -485,3 +485,5 @@ Dec 17 13:09:41 ubuntu-1gb-fsn1-1 python[749331]: 2026-12-17 13:09:41 KAPANDI [U
 Dec 17 14:00:28 ubuntu-1gb-fsn1-1 python[749331]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 42 istek (son 10 sn 23): quote/klines 17, user/positions 12, quote/price 5, user/balance 4, quote/ticker 4 | borsa: BingX 100410: Too many requests, please retry later
 Dec 17 14:01:09 ubuntu-1gb-fsn1-1 python[749331]: 2026-12-17 14:01:09 [U] FIRSAT: 4 sanal giris (DÜŞEN sakin); izlenen 7
 Dec 17 14:01:09 ubuntu-1gb-fsn1-1 python[749331]: 2026-12-17 14:01:09 [U] tarama: 29 coine bakildi, 16 kurulum (10 coin); 4s trendi zayif (ADX < 20.0): 8
+Dec 17 14:47:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz)...
+Dec 17 14:47:16 ubuntu-1gb-fsn1-1 python[749331]: 2026-12-17 14:47:16 Bot durduruldu (guvenli kapanis)
