@@ -140,3 +140,14 @@ Dec 17 08:02:02 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot pane
 Dec 17 08:02:04 ubuntu-1gb-fsn1-1 python[734353]: positionHistory POWER-USDT: {"positionHistory": []}
 Dec 17 08:02:06 ubuntu-1gb-fsn1-1 python[734353]: gecmis teshis: borsa yolu: 9 satir
 Dec 17 08:10:01 ubuntu-1gb-fsn1-1 python[734353]: analiz: 318 coin, 0 hata, 0 haber
+Dec 17 08:12:25 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
+Dec 17 08:12:25 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
+Dec 17 08:12:25 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 17 08:12:25 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 16.695s CPU time over 10min 23.612s wall clock time, 111.3M memory peak.
+Dec 17 08:12:25 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 17 08:12:28 ubuntu-1gb-fsn1-1 python[734828]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/trade/openOrders | bu surec son 60 sn 6 istek (son 10 sn 6): quote/contracts 1, user/balance 1, user/positions 1, quote/depth 1, quote/klines 1, trade/openOrders 1
+Dec 17 08:12:28 ubuntu-1gb-fsn1-1 python[734828]: positionHistory POWER-USDT: {"positionHistory": []}
+Dec 17 08:12:31 ubuntu-1gb-fsn1-1 python[734828]: gecmis teshis: borsa yolu: 9 satir
+Dec 17 08:13:32 ubuntu-1gb-fsn1-1 python[734828]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/trade/openOrders | bu surec son 60 sn 206 istek (son 10 sn 36): quote/depth 103, user/positions 40, user/balance 39, quote/klines 13, trade/openOrders 11
+Dec 17 08:14:36 ubuntu-1gb-fsn1-1 python[734828]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 208 istek (son 10 sn 35): quote/depth 105, user/balance 41, user/positions 41, quote/klines 11, trade/openOrders 10
+Dec 17 08:15:41 ubuntu-1gb-fsn1-1 python[734828]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/trade/openOrders | bu surec son 60 sn 205 istek (son 10 sn 34): quote/depth 101, user/balance 41, user/positions 41, quote/klines 11, trade/openOrders 11

@@ -205,3 +205,25 @@ Dec 17 08:11:13 ubuntu-1gb-fsn1-1 python[734350]: 2026-12-17 08:11:13 Hata (3): 
 Dec 17 08:11:34 ubuntu-1gb-fsn1-1 python[734350]: 2026-12-17 08:11:34 Hata (4): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 254s).
 Dec 17 08:11:59 ubuntu-1gb-fsn1-1 python[734350]: 2026-12-17 08:11:59 Hata (5): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 228s).
 Dec 17 08:11:59 ubuntu-1gb-fsn1-1 python[734350]: 2026-12-17 08:11:59 Bot ust uste 5 hata aldi: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 228s).
+Dec 17 08:12:24 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz)...
+Dec 17 08:12:25 ubuntu-1gb-fsn1-1 python[734350]: 2026-12-17 08:12:25 Bot durduruldu (guvenli kapanis)
+Dec 17 08:12:25 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Deactivated successfully.
+Dec 17 08:12:25 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
+Dec 17 08:12:25 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Consumed 2.717s CPU time over 10min 23.651s wall clock time, 77.3M memory peak.
+Dec 17 08:12:25 ubuntu-1gb-fsn1-1 systemd[1]: Started bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
+Dec 17 08:12:27 ubuntu-1gb-fsn1-1 python[734824]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/trade/openOrders | bu surec son 60 sn 3 istek (son 10 sn 3): quote/contracts 1, positionSide/dual 1, trade/openOrders 1
+Dec 17 08:12:27 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:12:27 yarim emir kontrolu hatasi: BingX 100410: Rate limit exceeded. Please retry after 1797495347584 (in 200s).
+Dec 17 08:12:28 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:12:28 Bot basladi | GERCEK HESAP | bakiye 267.49 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
+Dec 17 08:12:28 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:12:28 Hata (1): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495347584 (in 200s).
+Dec 17 08:12:39 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:12:39 Hata (2): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 189s).
+Dec 17 08:12:54 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:12:54 Hata (3): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 174s).
+Dec 17 08:13:15 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:13:15 Hata (4): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 153s).
+Dec 17 08:13:40 ubuntu-1gb-fsn1-1 python[734824]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/trade/openOrders | bu surec son 60 sn 6 istek (son 10 sn 2): user/positions 3, trade/openOrders 3
+Dec 17 08:13:40 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:13:40 Hata (5): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 128s).
+Dec 17 08:13:40 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:13:40 Bot ust uste 5 hata aldi: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 128s).
+Dec 17 08:14:11 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:14:11 Hata (6): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 97s).
+Dec 17 08:14:46 ubuntu-1gb-fsn1-1 python[734824]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/trade/openOrders | bu surec son 60 sn 4 istek (son 10 sn 2): user/positions 2, trade/openOrders 2
+Dec 17 08:14:46 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:14:46 Hata (7): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 62s).
+Dec 17 08:15:27 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:15:27 Hata (8): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 21s).
+Dec 17 08:16:13 ubuntu-1gb-fsn1-1 python[734824]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 9 istek (son 10 sn 7): quote/klines 4, trade/openOrders 3, user/positions 2
+Dec 17 08:16:16 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:16:16 [U] INJ-USDT SHORT: fiyat 4.913 seviyeye (4.9486) geldi, 1 dk mum bekleniyor
