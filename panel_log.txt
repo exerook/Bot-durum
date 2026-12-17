@@ -1,4 +1,3 @@
-Dec 17 08:02:06 ubuntu-1gb-fsn1-1 python[734353]: gecmis teshis: borsa yolu: 9 satir
 Dec 17 08:10:01 ubuntu-1gb-fsn1-1 python[734353]: analiz: 318 coin, 0 hata, 0 haber
 Dec 17 08:12:25 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
 Dec 17 08:12:25 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
@@ -298,3 +297,4 @@ Dec 17 19:07:05 ubuntu-1gb-fsn1-1 python[759903]: analiz: 323 coin, 0 hata, 0 ha
 Dec 17 19:10:12 ubuntu-1gb-fsn1-1 python[759903]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 192 istek (son 10 sn 32): quote/depth 77, user/balance 50, user/positions 50, quote/klines 11, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
 Dec 17 19:20:29 ubuntu-1gb-fsn1-1 python[759903]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 176 istek (son 10 sn 30): quote/depth 54, user/balance 53, user/positions 53, quote/klines 12, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
 Dec 17 19:30:54 ubuntu-1gb-fsn1-1 python[759903]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 175 istek (son 10 sn 30): user/positions 53, quote/depth 53, user/balance 52, quote/klines 13, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 19:41:37 ubuntu-1gb-fsn1-1 python[759903]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 176 istek (son 10 sn 29): user/positions 54, quote/depth 54, user/balance 53, quote/klines 12, trade/openOrders 3 | borsa: BingX 100410: Too many requests, please retry later
