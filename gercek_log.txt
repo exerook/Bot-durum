@@ -498,3 +498,9 @@ Dec 17 14:53:43 ubuntu-1gb-fsn1-1 python[755608]: 2026-12-17 14:53:43 [U] BNB-US
 Dec 17 14:54:29 ubuntu-1gb-fsn1-1 python[755608]: 2026-12-17 14:54:29 [U] ONDO-USDT SHORT: fiyat 0.2105 seviyeye (0.211741) geldi, 1 dk mum bekleniyor
 Dec 17 14:56:10 ubuntu-1gb-fsn1-1 python[755608]: 2026-12-17 14:56:10 [U] XRP-USDT SHORT: fiyat 0.7734 seviyeye (0.7773) geldi, 1 dk mum bekleniyor
 Dec 17 14:56:56 ubuntu-1gb-fsn1-1 python[755608]: 2026-12-17 14:56:56 [U] ZEC-USDT SHORT: fiyat 677.96 seviyeye (683.56) geldi, 1 dk mum bekleniyor
+Dec 17 14:58:06 ubuntu-1gb-fsn1-1 python[755608]: 2026-12-17 14:58:06 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: bugünkü kâr kilitlendi (%31.4'e çıkıp %28.5'e indi)
+Dec 17 15:00:30 ubuntu-1gb-fsn1-1 python[755608]: 2026-12-17 15:00:30 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, HYPE, 1000PEPE, XRP, LTC, WLD, CLO, STRK, NEAR, DOGE, ENA, LINK, TAO, XAUT, ARB, SUI, AAVE, AVAX, BNB, INJ, BTW, ZRO, FRAX, POWER, ONDO, ADA, FARTCOIN | makasi genis / demoda yok: NOT
+Dec 17 15:00:44 ubuntu-1gb-fsn1-1 python[755608]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 100 istek (son 10 sn 36): quote/klines 45, quote/depth 31, quote/price 11, user/positions 8, quote/ticker 4, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 15:01:22 ubuntu-1gb-fsn1-1 python[755608]: 2026-12-17 15:01:22 [U] tarama: 30 coine bakildi, 17 kurulum (10 coin); 4s trendi zayif (ADX < 20.0): 8
+Dec 17 15:01:23 ubuntu-1gb-fsn1-1 python[755608]: 2026-12-17 15:01:23 [U] SUI-USDT SHORT: fiyat 0.5725 seviyeye (0.57562) geldi, 1 dk mum bekleniyor
+Dec 17 15:01:23 ubuntu-1gb-fsn1-1 python[755608]: 2026-12-17 15:01:23 [U] POWER-USDT LONG: fiyat 0.15267 seviyeye (0.146841) geldi, 1 dk mum bekleniyor

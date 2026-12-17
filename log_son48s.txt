@@ -1,15 +1,3 @@
-Dec 16 03:18:13 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:18:13 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.88 ATR ötede (sınır 0.35)
-Dec 16 03:18:14 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:18:14 [U] 1INCH-USDT SHORT: tetik geldi ama girilmedi: aynı yön 15 dk: son 6 dakikada SHORT açıldı (coinler birlikte döner)
-Dec 16 03:20:05 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:20:05 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.87 ATR ötede (sınır 0.35)
-Dec 16 03:21:07 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:21:07 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.89 ATR ötede (sınır 0.35)
-Dec 16 03:39:04 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:39:04 [U] LINK-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.37 ATR ötede (sınır 0.35)
-Dec 16 03:39:08 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:39:08 ntfy bildirimi gitti: Bot işlem açtı: JASMY SHORT
-Dec 16 03:39:08 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:39:08 ACILDI [U] JASMY-USDT SHORT | giris 0.002632 stop 0.002737 hedef yok, stop iz surer | 8.06221e+06 adet, 10x, risk 846.53 USDT (%2.98)
-Dec 16 03:42:08 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:42:08 [U] LINK-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.45 ATR ötede (sınır 0.35)
-Dec 16 03:44:08 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:44:08 [U] LINK-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.50 ATR ötede (sınır 0.35)
-Dec 16 03:46:09 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:46:09 [U] 1INCH-USDT SHORT: tetik geldi ama girilmedi: aynı yön 15 dk: son 7 dakikada SHORT açıldı (coinler birlikte döner)
-Dec 16 03:47:14 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:47:14 [U] LINK-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.48 ATR ötede (sınır 0.35)
-Dec 16 03:50:06 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:50:06 [U] LINK-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.50 ATR ötede (sınır 0.35)
 Dec 16 03:50:09 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:50:09 ntfy bildirimi gitti: Bot kendini kontrol etti: dikkat
 Dec 16 03:55:12 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:55:12 1INCH-USDT: defterde %0.2 icinde 20,282 USDT var -> tutar 24,588 yerine 20,282 USDT
 Dec 16 03:55:14 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:55:14 ntfy bildirimi gitti: Bot işlem açtı: 1INCH SHORT
@@ -798,3 +786,15 @@ Dec 17 14:53:44 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 14:53:44 [U] BNB-US
 Dec 17 14:54:37 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 14:54:37 [U] ONDO-USDT SHORT: fiyat 0.2107 seviyeye (0.211741) geldi, 1 dk mum bekleniyor
 Dec 17 14:54:50 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 14:54:50 [U] ATH-USDT SHORT: fiyat 0.002713 seviyeye (0.0027355) geldi, 1 dk mum bekleniyor
 Dec 17 14:56:20 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 14:56:20 [U] XRP-USDT SHORT: fiyat 0.7732 seviyeye (0.7773) geldi, 1 dk mum bekleniyor
+Dec 17 14:58:07 ubuntu-1gb-fsn1-1 python[755586]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 46 istek (son 10 sn 10): user/positions 12, trade/openOrders 10, quote/depth 10, quote/klines 7, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 15:00:21 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 15:00:21 [U] haber takvimi: 4 ABD yuksek etkili veri bu hafta
+Dec 17 15:00:34 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 15:00:34 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, HYPE, XRP, LTC, STRK, DOGE, ENA, LINK, TAO, XAUT, SUI, NOT, AAVE, AVAX, BNB, BTW, ZRO, FRAX, POWER, ONDO, INIT, TRX, OPENEDEN, UNI, BCH, RIVER, DOT | makasi genis / demoda yok: 1000PEPE, WLD, CLO, NEAR, ARB, INJ, ADA, FARTCOIN, APT, WIF, TIA, EVAA, PUMP
+Dec 17 15:00:43 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 15:00:43 [U] denetim: DOGE-USDT 24 saatte %+7.2 (3 ATR) gitti, bot LONG işlemde değildi: bot ters yöne bakıyordu
+Dec 17 15:00:46 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 15:00:46 [U] denetim: LINK-USDT 24 saatte %+9.2 (3.5 ATR) gitti, bot LONG işlemde değildi: günlük ve 4s yön ayrı
+Dec 17 15:00:52 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 15:00:52 [U] denetim: AAVE-USDT 24 saatte %+9.2 (3.3 ATR) gitti, bot LONG işlemde değildi: 4s trend zayıf (ADX)
+Dec 17 15:01:03 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 15:01:03 [U] denetim: INIT-USDT 24 saatte %+38.4 (3.2 ATR) gitti, bot LONG işlemde değildi: fiyat seviyeye dönmeden gitti
+Dec 17 15:01:15 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 15:01:15 [U] denetim: DOT-USDT 24 saatte %+8.8 (3.2 ATR) gitti, bot LONG işlemde değildi: 4s trend zayıf (ADX)
+Dec 17 15:01:34 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 15:01:34 [U] FIRSAT: 5 sanal giris (DÜŞEN sakin); izlenen 33
+Dec 17 15:01:34 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 15:01:34 [U] tarama: 38 coine bakildi, 15 kurulum (11 coin); 4s trendi zayif (ADX < 20.0): 12; evren disi 9 coinde 3 golge kurulum
+Dec 17 15:01:36 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 15:01:36 [U] SUI-USDT SHORT: fiyat 0.573 seviyeye (0.57562) geldi, 1 dk mum bekleniyor
+Dec 17 15:01:37 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 15:01:37 [U] POWER-USDT LONG: fiyat 0.15321 seviyeye (0.146841) geldi, 1 dk mum bekleniyor
