@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-17 23:11 UTC
+# Bot durumu — 2026-12-17 23:21 UTC
 
 Mod: GERCEK HESAP
 Bakiye (özsermaye): 0.27 USDT · kullanılabilir 0.27 USDT
@@ -13,7 +13,7 @@ USTA katlama ölçer (ölçüm, söz değil): işlem başı risk en çok %0.5 ·
 USTA piyasa hâline göre fırsat: şu an DÜŞEN + sakin piyasa · bu hâlde gerçek işleme izinli (deneme boyu): RSI dönüşü LONG, önceki gün tuzağı LONG · aday (ölçüt beklenmeden): önceki gün tuzağı LONG [DÜŞEN + sakin], RSI dönüşü LONG [DÜŞEN + sakin] · sanal ölçüm: 29 giriş bitti, 9 izleniyor · bu hâlde en iyiler: önceki gün tuzağı LONG 2 giriş +0.5R · önceki gün tuzağı SHORT 4 giriş -3.4R · RSI dönüşü SHORT 23 giriş -15.8R · izin ölçütü: >= 40 giriş, >= +6R, iki yarı artı, >= 8 gün · geçmiş sınama (2 yıl): 169 hücreden 1'i geçti; bu izin kuralı son 30 günde 61 giriş ort +0,13R, 2 yılda 543 giriş ort -0,02R
 USTA erken kesme ölçümü (7 işlem): 6 dk kuralı 0 işlemde tetiklenirdi, fark +0.00R · 45 dk kuralı 7 işlemde, fark +4.79R (artı = kural daha iyi)
 USTA gölge (süzgece takılan girişler, sanal): 51 bitti -24.09R · uzak giriş 22 giriş -17.03R · yeni: tuzak kırılım 7 giriş -0.64R · işlem sayısı 6 giriş -0.66R · günlük kâr kilidi 6 giriş +0.18R · günlük koruma 4 giriş -0.95R · BTC 4 saat 3 giriş -2.60R · gece saati 1 giriş -1.28R · BTC 1 saat 1 giriş -1.23R · aynı yön 15 dk 1 giriş +0.12R · izleniyor 1
-  Gölge açık: ZEC SHORT 17.12 21:37 giriş 675.48 · şimdi 666.46 (+0.60R) · yapı 690.449 · uzak giriş
+  Gölge açık: ZEC SHORT 17.12 21:37 giriş 675.48 · şimdi 663.98 (+0.77R) · yapı 690.449 · uzak giriş
   Gölge bitti: ONDO SHORT 17.12 13:41 giriş 0.2087 → çıkış 0.213 (17.12 18:02) · -1.23R (zirve +0.34R) · uzak giriş
   Gölge bitti: XRP SHORT 17.12 18:03 giriş 0.7765 → çıkış 0.7739 (17.12 18:10) · -0.02R (zirve +0.76R) · yeni: tuzak kırılım
   Gölge bitti: POWER LONG 17.12 18:10 giriş 0.14982 → çıkış 0.1396 (17.12 18:37) · -1.06R (zirve +0.16R) · günlük kâr kilidi
