@@ -451,3 +451,5 @@ Dec 17 12:00:33 ubuntu-1gb-fsn1-1 python[748130]: 2026-12-17 12:00:33 [U] evren 
 Dec 17 12:01:23 ubuntu-1gb-fsn1-1 python[748130]: 2026-12-17 12:01:23 [U] tarama: 28 coine bakildi, 14 kurulum (8 coin); 4s trendi zayif (ADX < 20.0): 8
 Dec 17 12:05:02 ubuntu-1gb-fsn1-1 python[748130]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 57 istek (son 10 sn 12): quote/depth 20, user/positions 11, trade/openOrders 10, quote/klines 7, quote/ticker 5, user/balance 4 | borsa: BingX 100410: Too many requests, please retry later
 Dec 17 12:06:13 ubuntu-1gb-fsn1-1 python[748130]: 2026-12-17 12:06:13 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.35 ATR ötede (sınır 0.35)
+Dec 17 12:08:10 ubuntu-1gb-fsn1-1 python[748130]: 2026-12-17 12:08:10 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: aynı yön 15 dk: son 12 dakikada SHORT açıldı (coinler birlikte döner)
+Dec 17 12:14:46 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz)...
