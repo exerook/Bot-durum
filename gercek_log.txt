@@ -83,3 +83,10 @@ Dec 17 05:10:13 ubuntu-1gb-fsn1-1 python[728593]: 2026-12-17 05:10:13 [U] WLD-US
 Dec 17 05:12:05 ubuntu-1gb-fsn1-1 python[728593]: 2026-12-17 05:12:05 [U] ETH-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.45 ATR ötede (sınır 0.35)
 Dec 17 05:18:11 ubuntu-1gb-fsn1-1 python[728593]: 2026-12-17 05:18:11 ntfy bildirimi gitti: Bot işlem açtı: ETH SHORT
 Dec 17 05:18:11 ubuntu-1gb-fsn1-1 python[728593]: 2026-12-17 05:18:11 ACILDI [U] ETH-USDT SHORT | giris 1399.88 stop 1455.78 hedef yok, stop iz surer | 0.12 adet, 10x, risk 6.71 USDT (%2.46)
+Dec 17 05:18:14 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz)...
+Dec 17 05:18:15 ubuntu-1gb-fsn1-1 python[728593]: 2026-12-17 05:18:15 Bot durduruldu (guvenli kapanis)
+Dec 17 05:18:15 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Deactivated successfully.
+Dec 17 05:18:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
+Dec 17 05:18:15 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Consumed 2.419s CPU time over 10min 11.031s wall clock time, 78M memory peak.
+Dec 17 05:18:15 ubuntu-1gb-fsn1-1 systemd[1]: Started bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
+Dec 17 05:18:18 ubuntu-1gb-fsn1-1 python[729027]: 2026-12-17 05:18:18 Bot basladi | GERCEK HESAP | bakiye 273.21 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
