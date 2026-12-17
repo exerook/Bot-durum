@@ -183,3 +183,4 @@ Dec 17 10:22:53 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot pane
 Dec 17 10:22:56 ubuntu-1gb-fsn1-1 python[743833]: positionHistory POWER-USDT: {"positionHistory": []}
 Dec 17 10:22:57 ubuntu-1gb-fsn1-1 python[743833]: gecmis teshis: borsa yolu: 9 satir
 Dec 17 10:24:19 ubuntu-1gb-fsn1-1 python[743833]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 213 istek (son 10 sn 34): quote/depth 110, user/balance 44, user/positions 44, quote/klines 11, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 10:37:20 ubuntu-1gb-fsn1-1 python[743833]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 177 istek (son 10 sn 30): user/balance 54, user/positions 54, quote/depth 54, quote/klines 11, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later

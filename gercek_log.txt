@@ -389,3 +389,15 @@ Dec 17 10:22:56 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:22:56 Bot baslad
 Dec 17 10:25:06 ubuntu-1gb-fsn1-1 python[743830]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 57 istek (son 10 sn 10): quote/depth 25, user/positions 11, trade/openOrders 9, quote/klines 4, user/balance 4, quote/ticker 4 | borsa: BingX 100410: Too many requests, please retry later
 Dec 17 10:31:23 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:31:23 [U] ZEC-USDT SHORT: fiyat 670.09 seviyeye (675.647) geldi, 1 dk mum bekleniyor
 Dec 17 10:31:23 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:31:23 [U] WLD-USDT SHORT: fiyat 0.2086 seviyeye (0.210425) geldi, 1 dk mum bekleniyor
+Dec 17 10:35:07 ubuntu-1gb-fsn1-1 python[743830]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 60 istek (son 10 sn 11): quote/depth 25, user/positions 11, trade/openOrders 9, quote/klines 7, user/balance 4, quote/ticker 4 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 10:35:08 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:35:08 [U] ETH-USDT SHORT kapatildi: yapı bozuldu: 5 dakikalık mum 1425.45 seviyenin (1420.53) ötesinde kapandı
+Dec 17 10:35:08 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:35:08 ntfy bildirimi gitti: Bot kapattı: ETH SHORT -3 USDT
+Dec 17 10:35:09 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:35:09 [U] XRP-USDT SHORT kapatildi: yapı bozuldu: 5 dakikalık mum 0.7664 seviyenin (0.764383) ötesinde kapandı
+Dec 17 10:35:09 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:35:09 ntfy bildirimi gitti: Bot kapattı: XRP SHORT -4 USDT
+Dec 17 10:35:17 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:35:17 KAPANDI [U] ETH-USDT SHORT | net -0.44R (-2.97 USDT, komisyon dahil, borsa) | bugun %-3.87
+Dec 17 10:35:18 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:35:18 KAPANDI [U] XRP-USDT SHORT | net -0.54R (-4.24 USDT, komisyon dahil, borsa) | bugun %-5.46
+Dec 17 10:36:18 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:36:18 [U] ONDO-USDT SHORT: fiyat 0.2099 seviyeye (0.211467) geldi, 1 dk mum bekleniyor
+Dec 17 10:36:39 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:36:39 ntfy bildirimi gitti: Bot kendini kontrol etti: dikkat
+Dec 17 10:38:16 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:38:16 [U] WLD-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.56 ATR ötede (sınır 0.35)
+Dec 17 10:39:06 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:39:06 [U] WLD-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.65 ATR ötede (sınır 0.35)
+Dec 17 10:41:14 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:41:14 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.53 ATR ötede (sınır 0.35)
