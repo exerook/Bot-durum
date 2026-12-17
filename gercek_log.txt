@@ -343,3 +343,15 @@ Dec 17 09:41:20 ubuntu-1gb-fsn1-1 python[736151]: 2026-12-17 09:41:20 Hata (6): 
 Dec 17 09:41:56 ubuntu-1gb-fsn1-1 python[736151]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/trade/openOrders | bu surec son 60 sn 4 istek (son 10 sn 2): user/positions 2, trade/openOrders 2
 Dec 17 09:41:56 ubuntu-1gb-fsn1-1 python[736151]: 2026-12-17 09:41:56 Hata (7): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797500678009 (in 163s).
 Dec 17 09:42:36 ubuntu-1gb-fsn1-1 python[736151]: 2026-12-17 09:42:36 Hata (8): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797500678009 (in 122s).
+Dec 17 09:43:17 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz)...
+Dec 17 09:43:17 ubuntu-1gb-fsn1-1 python[736151]: 2026-12-17 09:43:17 Bot durduruldu (guvenli kapanis)
+Dec 17 09:43:17 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Deactivated successfully.
+Dec 17 09:43:17 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
+Dec 17 09:43:17 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Consumed 13.614s CPU time over 1h 48.716s wall clock time, 80.6M memory peak.
+Dec 17 09:43:17 ubuntu-1gb-fsn1-1 systemd[1]: Started bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
+Dec 17 09:43:19 ubuntu-1gb-fsn1-1 python[740180]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/trade/openOrders | bu surec son 60 sn 3 istek (son 10 sn 3): quote/contracts 1, positionSide/dual 1, trade/openOrders 1 | borsa: BingX 100410: Rate limit exceeded. Please retry after 1797500678009 (in 79s).
+Dec 17 09:43:19 ubuntu-1gb-fsn1-1 python[740180]: 2026-12-17 09:43:19 yarim emir kontrolu hatasi: BingX 100410: Rate limit exceeded. Please retry after 1797500678009 (in 79s).
+Dec 17 09:43:19 ubuntu-1gb-fsn1-1 python[740180]: 2026-12-17 09:43:19 Bot basladi | GERCEK HESAP | bakiye 264.17 USDT | risk/islem: U %0.5 | ayni anda en cok acik islem: U 3
+Dec 17 09:43:20 ubuntu-1gb-fsn1-1 python[740180]: 2026-12-17 09:43:20 acik emirler okunamiyor (borsa bu okumayi gecici kapatti: BingX 100410: yerel bekleme: borsa bu istegi kapatti / mesgul, 78 sn sonra yeniden denenec); emirlere dokunulmuyor, acil frenler borsada; cikis kurallari calismaya devam ediyor
+Dec 17 09:46:02 ubuntu-1gb-fsn1-1 python[740180]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 66 istek (son 10 sn 13): quote/depth 27, quote/klines 14, user/positions 10, trade/openOrders 9, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 09:47:06 ubuntu-1gb-fsn1-1 python[740180]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 55 istek (son 10 sn 14): quote/depth 27, user/positions 10, trade/openOrders 9, quote/ticker 4, quote/klines 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
