@@ -494,3 +494,7 @@ Dec 17 14:47:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bgercek.service - USTA bot
 Dec 17 14:47:19 ubuntu-1gb-fsn1-1 python[755608]: 2026-12-17 14:47:19 Bot basladi | GERCEK HESAP | bakiye 352.90 USDT | risk/islem: U %0.5 | ayni anda en cok acik islem: U 3
 Dec 17 14:50:41 ubuntu-1gb-fsn1-1 python[755608]: 2026-12-17 14:50:41 [U] DOGE-USDT SHORT: fiyat 0.04596 seviyeye (0.0462526) geldi, 1 dk mum bekleniyor
 Dec 17 14:50:41 ubuntu-1gb-fsn1-1 python[755608]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 20 istek (son 10 sn 4): user/positions 12, quote/ticker 6, user/balance 1, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 14:53:43 ubuntu-1gb-fsn1-1 python[755608]: 2026-12-17 14:53:43 [U] BNB-USDT SHORT: fiyat 439.28 seviyeye (440.419) geldi, 1 dk mum bekleniyor
+Dec 17 14:54:29 ubuntu-1gb-fsn1-1 python[755608]: 2026-12-17 14:54:29 [U] ONDO-USDT SHORT: fiyat 0.2105 seviyeye (0.211741) geldi, 1 dk mum bekleniyor
+Dec 17 14:56:10 ubuntu-1gb-fsn1-1 python[755608]: 2026-12-17 14:56:10 [U] XRP-USDT SHORT: fiyat 0.7734 seviyeye (0.7773) geldi, 1 dk mum bekleniyor
+Dec 17 14:56:56 ubuntu-1gb-fsn1-1 python[755608]: 2026-12-17 14:56:56 [U] ZEC-USDT SHORT: fiyat 677.96 seviyeye (683.56) geldi, 1 dk mum bekleniyor

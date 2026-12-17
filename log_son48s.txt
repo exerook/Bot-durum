@@ -1,7 +1,3 @@
-Dec 16 03:12:08 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:12:08 ntfy bildirimi gitti: Bot işlem açtı: ETH SHORT
-Dec 16 03:12:08 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:12:08 ACILDI [U] ETH-USDT SHORT | giris 1398.63 stop 1451.18 hedef yok, stop iz surer | 16.86 adet, 10x, risk 885.99 USDT (%3.11)
-Dec 16 03:12:08 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:12:08 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.90 ATR ötede (sınır 0.35)
-Dec 16 03:12:09 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:12:09 [U] 1INCH-USDT SHORT: tetik geldi ama girilmedi: aynı yön 15 dk: son 0 dakikada SHORT açıldı (coinler birlikte döner)
 Dec 16 03:18:13 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:18:13 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.88 ATR ötede (sınır 0.35)
 Dec 16 03:18:14 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:18:14 [U] 1INCH-USDT SHORT: tetik geldi ama girilmedi: aynı yön 15 dk: son 6 dakikada SHORT açıldı (coinler birlikte döner)
 Dec 16 03:20:05 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:20:05 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.87 ATR ötede (sınır 0.35)
@@ -798,3 +794,7 @@ Dec 17 14:47:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piram
 Dec 17 14:47:18 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 14:47:18 Bot basladi | DEMO (VST) | bakiye 28208.27 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
 Dec 17 14:47:18 ubuntu-1gb-fsn1-1 python[755586]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 8 istek (son 10 sn 8): trade/openOrders 2, quote/contracts 1, positionSide/dual 1, user/balance 1, user/positions 1, quote/depth 1, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 17 14:50:25 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 14:50:25 [U] DOGE-USDT SHORT: fiyat 0.04595 seviyeye (0.0462526) geldi, 1 dk mum bekleniyor
+Dec 17 14:53:44 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 14:53:44 [U] BNB-USDT SHORT: fiyat 439.24 seviyeye (440.419) geldi, 1 dk mum bekleniyor
+Dec 17 14:54:37 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 14:54:37 [U] ONDO-USDT SHORT: fiyat 0.2107 seviyeye (0.211741) geldi, 1 dk mum bekleniyor
+Dec 17 14:54:50 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 14:54:50 [U] ATH-USDT SHORT: fiyat 0.002713 seviyeye (0.0027355) geldi, 1 dk mum bekleniyor
+Dec 17 14:56:20 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 14:56:20 [U] XRP-USDT SHORT: fiyat 0.7732 seviyeye (0.7773) geldi, 1 dk mum bekleniyor
