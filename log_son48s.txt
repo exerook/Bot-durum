@@ -1,5 +1,3 @@
-Dec 15 14:31:40 ubuntu-1gb-fsn1-1 python[681855]: 2026-12-15 14:31:40 [U] günlük zarar sınırı: bugün %-5.2 (sınır -%5) -> bugun yeni islem yok, acik islemlere dokunulmaz
-Dec 15 14:31:40 ubuntu-1gb-fsn1-1 python[681855]: 2026-12-15 14:31:40 ntfy bildirimi gitti: Bot bugün yeni işlem açmayacak
 Dec 15 14:32:12 ubuntu-1gb-fsn1-1 python[681855]: 2026-12-15 14:32:12 [U] ETH-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.56 ATR ötede (sınır 0.5)
 Dec 15 14:32:12 ubuntu-1gb-fsn1-1 python[681855]: 2026-12-15 14:32:12 [U] AAVE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.65 ATR ötede (sınır 0.5)
 Dec 15 14:33:03 ubuntu-1gb-fsn1-1 python[681855]: 2026-12-15 14:33:03 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.93 ATR ötede (sınır 0.5)
@@ -798,3 +796,5 @@ Dec 17 06:06:05 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 06:06:05 Hata (5): 
 Dec 17 06:06:05 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 06:06:05 Bot ust uste 5 hata aldi: BingX 100410: Rate limit exceeded. Please retry after 1797487787355 (in 223s).
 Dec 17 06:06:35 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 06:06:35 Hata (6): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797487787355 (in 192s).
 Dec 17 06:07:11 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 06:07:11 Hata (7): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797487787355 (in 157s).
+Dec 17 06:07:51 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 06:07:51 Hata (8): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797487787355 (in 116s).
+Dec 17 06:08:37 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 06:08:37 Hata (9): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797487787355 (in 71s).

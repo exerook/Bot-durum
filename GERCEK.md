@@ -1,7 +1,7 @@
-# Bot durumu — 2026-12-17 06:07 UTC
+# Bot durumu — 2026-12-17 06:09 UTC
 
 Mod: GERCEK HESAP
-Bakiye (özsermaye): 270.13 USDT · kullanılabilir 221.45 USDT
+Bakiye (özsermaye): 270.44 USDT · kullanılabilir 221.45 USDT
 Bot kasası hesaplanamadı: yalnız demo hesapta
 Çalışan sistem: U (long+short) · en çok 3 işlem · çıkış seviyesi bozulursa kayıp (masraf dahil) hesabın %1.5 kadarı · tek işlem en çok bakiyenin 1.5 katı (kaldıraç en çok 10) · acil fren: tek işlemde en çok %3, toplam %9 · canlı giriş türleri: seviye, fib
 USTA: 30 coin (demo makası dar) · günlük + 4s yön aynı, fiyat destek / direnç / Fibonacci seviyesine gelip 1 dk mum hacimle dönünce girer · yapı bozulursa kayıp kasanın %1.5'i · acil fren %9 · kâr zirveden geri verince çıkar · en çok 3 işlem
@@ -60,12 +60,12 @@ Son tarama: 2026-12-17T06:00:23+00:00
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| ADA-USDT | SHORT | 1973 | 0.1225 | 0.1245 | -4.02 | U |
-| ETH-USDT | SHORT | 0.12 | 1399.88 | 1403.08 | -0.38 | U |
-| WLD-USDT | SHORT | 615.484 | 0.1956 | 0.1956 | +0.00 | U |
+| ADA-USDT | SHORT | 1973 | 0.1225 | 0.1245 | -4.01 | U |
+| ETH-USDT | SHORT | 0.12 | 1399.88 | 1403.14 | -0.39 | U |
+| WLD-USDT | SHORT | 615.484 | 0.1956 | 0.1955 | +0.09 | U |
 
-Toplam anlık K/Z: -4.40 USDT
+Toplam anlık K/Z: -4.31 USDT
 
 ## Açık emirler (özet)
 
-Emirler okunamadı: BingX 100410: Rate limit exceeded. Please retry after 1797487787355 (in 152s).
+Emirler okunamadı: BingX 100410: Rate limit exceeded. Please retry after 1797487787355 (in 39s).

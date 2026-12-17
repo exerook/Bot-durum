@@ -1,8 +1,8 @@
-# Bot durumu — 2026-12-17 06:07 UTC
+# Bot durumu — 2026-12-17 06:09 UTC
 
 Mod: DEMO (VST)
-Bakiye (özsermaye): 29,244.65 USDT · kullanılabilir 27,197.07 USDT
-Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 29,244.71 USDT · sıfırlamadan (15.12 20:40 UTC, 28,696.55 USDT) beri +548.16 USDT
+Bakiye (özsermaye): 29,248.23 USDT · kullanılabilir 27,197.07 USDT
+Botun kendi kasası (elle işlemler hariç, komisyon + fonlama dahil): 29,249.38 USDT · sıfırlamadan (15.12 20:40 UTC, 28,696.55 USDT) beri +552.83 USDT
 Botun işlemleri (net): ATH 12-16T00:03 -188; JASMY 12-16T03:39 +184; ETH 12-16T03:12 +140; 1INCH 12-16T03:55 +306; ATH 12-16T08:00 +318; POWER 12-17T01:06 +413; 1000BONK 12-17T00:22 -533
 Çalışan sistem: U (long+short) · en çok 3 işlem · çıkış seviyesi bozulursa kayıp (masraf dahil) hesabın %1.5 kadarı · tek işlem en çok bakiyenin 1.5 katı (kaldıraç en çok 10) · acil fren: tek işlemde en çok %3, toplam %9 · canlı giriş türleri: seviye, fib
 USTA: 30 coin (demo makası dar) · günlük + 4s yön aynı, fiyat destek / direnç / Fibonacci seviyesine gelip 1 dk mum hacimle dönünce girer · yapı bozulursa kayıp kasanın %1.5'i · acil fren %9 · kâr zirveden geri verince çıkar · en çok 3 işlem
@@ -101,11 +101,11 @@ Son tarama: 2026-12-17T06:00:21+00:00
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| ETH-USDT | SHORT | 11.870 | 1398.35 | 1404.07 | -67.88 | U |
-| STRK-USDT | LONG | 121261.818 | 0.03865 | 0.03854 | -13.35 | U |
+| ETH-USDT | SHORT | 11.870 | 1398.35 | 1404.57 | -73.84 | U |
+| STRK-USDT | LONG | 121261.818 | 0.03865 | 0.03863 | -2.44 | U |
 
-Toplam anlık K/Z: -81.23 USDT
+Toplam anlık K/Z: -76.27 USDT
 
 ## Açık emirler (özet)
 
-Emirler okunamadı: BingX 100410: Rate limit exceeded. Please retry after 1797487787355 (in 153s).
+Emirler okunamadı: BingX 100410: Rate limit exceeded. Please retry after 1797487787355 (in 40s).
