@@ -276,3 +276,6 @@ Dec 17 08:45:08 ubuntu-1gb-fsn1-1 python[736151]: [ISTEK SINIRI] 100410 su istek
 Dec 17 08:45:09 ubuntu-1gb-fsn1-1 python[736151]: 2026-12-17 08:45:09 [U] WLD-USDT SHORT kapatildi: yapı bozuldu: 5 dakikalık mum 0.2 seviyenin (0.199944) ötesinde kapandı
 Dec 17 08:45:10 ubuntu-1gb-fsn1-1 python[736151]: 2026-12-17 08:45:10 ntfy bildirimi gitti: Bot kapattı: WLD SHORT -3 USDT
 Dec 17 08:45:18 ubuntu-1gb-fsn1-1 python[736151]: 2026-12-17 08:45:18 KAPANDI [U] WLD-USDT SHORT | net -0.60R (-2.90 USDT, komisyon dahil, borsa) | bugun %-2.78
+Dec 17 08:47:09 ubuntu-1gb-fsn1-1 python[736151]: 2026-12-17 08:47:09 SOL-USDT atlandi: yapı girişe çok yakın (%1.12 < %1.2): masraf riske göre büyük
+Dec 17 08:48:10 ubuntu-1gb-fsn1-1 python[736151]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 38 istek (son 10 sn 10): trade/openOrders 18, user/positions 10, quote/ticker 5, quote/klines 4, user/balance 1
+Dec 17 08:51:18 ubuntu-1gb-fsn1-1 python[736151]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 46 istek (son 10 sn 12): trade/openOrders 20, user/positions 12, quote/klines 6, quote/ticker 5, user/balance 3

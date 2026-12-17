@@ -1,7 +1,3 @@
-Dec 15 17:53:07 ubuntu-1gb-fsn1-1 python[687241]: 2026-12-15 17:53:07 [U] PENDLE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.39 ATR ötede (sınır 0.35)
-Dec 15 17:54:10 ubuntu-1gb-fsn1-1 python[687241]: 2026-12-15 17:54:10 [U] ETH-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.47 ATR ötede (sınır 0.35)
-Dec 15 17:54:10 ubuntu-1gb-fsn1-1 python[687241]: 2026-12-15 17:54:10 [U] PENDLE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.43 ATR ötede (sınır 0.35)
-Dec 15 17:55:12 ubuntu-1gb-fsn1-1 python[687241]: 2026-12-15 17:55:12 [U] ETH-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.48 ATR ötede (sınır 0.35)
 Dec 15 17:57:05 ubuntu-1gb-fsn1-1 python[687241]: 2026-12-15 17:57:05 [U] PENDLE-USDT SHORT: tetik geldi ama girilmedi: bugün günlük zarar sınırına geldi
 Dec 15 17:58:08 ubuntu-1gb-fsn1-1 python[687241]: 2026-12-15 17:58:08 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.22 ATR ötede (sınır 0.35)
 Dec 15 18:00:38 ubuntu-1gb-fsn1-1 python[687241]: 2026-12-15 18:00:38 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, STX, XRP, STRK, PEOPLE, OPENEDEN, PENDLE, AVAX, TRX, LINK, JASMY, 1INCH, TAO, BNB, SUI, ATH, KAS, MEW, AAVE, NOT, ENS, SEI, ZRO, DOGE, LDO, LTC, BLUR | makasi genis / demoda yok: NEAR, HYPE, ADA, APT, INJ, 1000PEPE, JUP, ORDI, ICP, JTO, ARB, CFX, COMP, 10000SATS, TIA, WLD
@@ -798,3 +794,7 @@ Dec 17 08:42:27 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 7.843s 
 Dec 17 08:42:27 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 17 08:42:29 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 08:42:29 Bot basladi | DEMO (VST) | bakiye 29068.02 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
 Dec 17 08:45:43 ubuntu-1gb-fsn1-1 python[736113]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 56 istek (son 10 sn 15): trade/openOrders 24, quote/klines 13, user/positions 10, quote/ticker 5, user/balance 2, quote/trades 1, quote/openInterest 1
+Dec 17 08:47:11 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 08:47:11 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: en çok 3 işlem
+Dec 17 08:47:11 ubuntu-1gb-fsn1-1 python[736113]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 51 istek (son 10 sn 14): trade/openOrders 24, user/positions 10, quote/klines 8, quote/ticker 5, user/balance 2, quote/trades 1, quote/openInterest 1
+Dec 17 08:49:06 ubuntu-1gb-fsn1-1 python[736113]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 52 istek (son 10 sn 11): trade/openOrders 27, user/positions 10, quote/klines 9, quote/ticker 4, user/balance 2
+Dec 17 08:50:07 ubuntu-1gb-fsn1-1 python[736113]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 55 istek (son 10 sn 16): trade/openOrders 24, quote/klines 14, user/positions 10, quote/ticker 5, user/balance 2
