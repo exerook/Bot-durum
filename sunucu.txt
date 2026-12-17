@@ -1,17 +1,17 @@
-Thu Dec 17 05:12:15 AM UTC 2026
- 05:12:15 up 19 days,  7:18,  0 users,  load average: 0.21, 0.19, 0.13
+Thu Dec 17 05:18:13 AM UTC 2026
+ 05:18:13 up 19 days,  7:24,  0 users,  load average: 0.36, 0.20, 0.14
                total        used        free      shared  buff/cache   available
-Mem:             927         430          82           4         439         496
+Mem:             927         427          82           4         442         499
 Swap:           2047          64        1983
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-ActiveState=active
+ActiveState=deactivating
 ActiveEnterTimestamp=Thu 2026-12-17 05:08:04 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-17T05:12:15+00:00
+heartbeat: 2026-12-17T05:18:13+00:00
 bgercek: ActiveState=active NRestarts=0 
-kod: 8adbceb Merge pull request #16 from exerook/claude/project-thread-9usu7l
+kod: 0761b51 Merge pull request #18 from exerook/claude/project-thread-73tc2t
 oto guncelleme: active
 2026-12-16 20:53:02 gercek hesap: yeni islem acik=true (ayarlar.env GERCEK_ISLEM=1)
 2026-12-16 21:03:06 guncellendi 7387301 Merge pull request #15 from exerook/claude/project-thread-9usu7l | yeniden baslatildi | degisen: deploy/gercek_kur.sh deploy/mt5.py deploy/panel.py tests/test_mt5.py
