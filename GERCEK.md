@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-17 20:07 UTC
+# Bot durumu — 2026-12-17 20:08 UTC
 
 Mod: GERCEK HESAP
 Bakiye (özsermaye): 0.27 USDT · kullanılabilir 0.27 USDT
@@ -13,9 +13,9 @@ USTA katlama ölçer (ölçüm, söz değil): işlem başı risk en çok %0.5 ·
 USTA piyasa hâline göre fırsat: şu an DÜŞEN + sakin piyasa · bu hâlde gerçek işleme izinli (deneme boyu): RSI dönüşü LONG, önceki gün tuzağı LONG · aday (ölçüt beklenmeden): önceki gün tuzağı LONG [DÜŞEN + sakin], RSI dönüşü LONG [DÜŞEN + sakin] · sanal ölçüm: 23 giriş bitti, 6 izleniyor · bu hâlde en iyiler: önceki gün tuzağı LONG 2 giriş +0.5R · önceki gün tuzağı SHORT 4 giriş -3.4R · RSI dönüşü SHORT 17 giriş -17.6R · izin ölçütü: >= 40 giriş, >= +6R, iki yarı artı, >= 8 gün · geçmiş sınama (2 yıl): 169 hücreden 1'i geçti; bu izin kuralı son 30 günde 61 giriş ort +0,13R, 2 yılda 543 giriş ort -0,02R
 USTA erken kesme ölçümü (7 işlem): 6 dk kuralı 0 işlemde tetiklenirdi, fark +0.00R · 45 dk kuralı 7 işlemde, fark +4.79R (artı = kural daha iyi)
 USTA gölge (süzgece takılan girişler, sanal): 49 bitti -24.11R · uzak giriş 21 giriş -17.06R · yeni: tuzak kırılım 7 giriş -0.64R · işlem sayısı 6 giriş -0.66R · günlük kâr kilidi 5 giriş +0.19R · günlük koruma 4 giriş -0.95R · BTC 4 saat 3 giriş -2.60R · gece saati 1 giriş -1.28R · BTC 1 saat 1 giriş -1.23R · aynı yön 15 dk 1 giriş +0.12R · izleniyor 3
-  Gölge açık: ZEC SHORT 17.12 21:37 giriş 675.48 · şimdi 673.6 (+0.13R) · yapı 690.449 · uzak giriş
-  Gölge açık: DOGE SHORT 17.12 22:02 giriş 0.04742 · şimdi 0.0473 (+0.19R) · yapı 0.0480583 · günlük kâr kilidi
-  Gölge açık: DOGE SHORT 17.12 22:10 giriş 0.04733 · şimdi 0.0473 (+0.04R) · yapı 0.0480583 · uzak giriş
+  Gölge açık: ZEC SHORT 17.12 21:37 giriş 675.48 · şimdi 674.04 (+0.10R) · yapı 690.449 · uzak giriş
+  Gölge açık: DOGE SHORT 17.12 22:02 giriş 0.04742 · şimdi 0.04731 (+0.17R) · yapı 0.0480583 · günlük kâr kilidi
+  Gölge açık: DOGE SHORT 17.12 22:10 giriş 0.04733 · şimdi 0.04731 (+0.03R) · yapı 0.0480583 · uzak giriş
   Gölge bitti: ZEC SHORT 17.12 15:08 giriş 667.66 → çıkış 663.66 (17.12 16:38) · +0.12R (zirve +0.44R) · aynı yön 15 dk
   Gölge bitti: ZEC SHORT 17.12 13:58 giriş 664.14 → çıkış 682.21 (17.12 18:00) · -1.15R (zirve +0.28R) · uzak giriş
   Gölge bitti: ONDO SHORT 17.12 13:41 giriş 0.2087 → çıkış 0.213 (17.12 18:02) · -1.23R (zirve +0.34R) · uzak giriş

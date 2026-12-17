@@ -22,37 +22,37 @@ USTA piyasa hâline göre fırsat: şu an DÜŞEN + sakin piyasa · bu hâlde ge
   Hâl fırsatı gerçek işlemleri (deneme boyu): 1 işlem · toplam +0.53R (+52.28 USDT) · önceki gün tuzağı STRK +0.53R
 USTA piyasa hâli (BTC 4s, 3 mum onaylı, sanal): SAKİN · neden: oynaklık son 30 günün %59 diliminde, ADX 25, 24 saat %+4.8, fiyat EMA50'nin altında · bu hâlin oyunu: trendi izler, iz süren stop
 USTA hâl stratejileri (sanal, masraf dahil; geçmiş sınamayı GEÇMEDİ, yalnız ölçüm): sakin trend 11 giriş -10.21R · yatay bant henüz yok · gergin yarım boy henüz yok · serbest düşüşte atlanan 0 · izleniyor 5
-  Hâl açık: HYPE LONG giriş 65.9 · şimdi 65.051 (-0.24R) · stop 62.6499 · sakin trend
-  Hâl açık: INIT LONG giriş 0.2076 · şimdi 0.24168 (+1.16R) · stop 0.209731 · sakin trend
-  Hâl açık: ENA LONG giriş 0.11276 · şimdi 0.11805 (+0.65R) · stop 0.111334 · sakin trend
-  Hâl açık: TAO LONG giriş 164.77 · şimdi 164.48 (-0.03R) · stop 155.115 · sakin trend
-  Hâl açık: RIVER LONG giriş 1.1014 · şimdi 1.115 (+0.09R) · stop 0.945169 · sakin trend
+  Hâl açık: HYPE LONG giriş 65.9 · şimdi 65.076 (-0.23R) · stop 62.6499 · sakin trend
+  Hâl açık: INIT LONG giriş 0.2076 · şimdi 0.24244 (+1.19R) · stop 0.209731 · sakin trend
+  Hâl açık: ENA LONG giriş 0.11276 · şimdi 0.11806 (+0.65R) · stop 0.111334 · sakin trend
+  Hâl açık: TAO LONG giriş 164.77 · şimdi 164.52 (-0.03R) · stop 155.115 · sakin trend
+  Hâl açık: RIVER LONG giriş 1.1014 · şimdi 1.1125 (+0.07R) · stop 0.945169 · sakin trend
 USTA sanal acil fren (botu DURDURMAZ; tepeden -%15, gün -%3, risk <= %1, stop, taze veri): şu an takılırdı: günün zararı %-8.7 (sınır -%3); işlem başı risk %1.5 (sınır %1) · toplam 2 kez takılırdı
   16.12 19:00 işlem başı risk %1.5 (sınır %1)
   17.12 14:00 günün zararı %-3.8 (sınır -%3)
 USTA erken kesme ölçümü (17 işlem): 6 dk kuralı 2 işlemde tetiklenirdi, fark -1.21R · 45 dk kuralı 13 işlemde, fark +2.64R (artı = kural daha iyi)
 USTA gölge (süzgece takılan girişler, sanal): 532 bitti -273.24R · yeni: 15dk EMA devam 98 giriş -34.41R · yeni: günlük VWAP geri çekilme 87 giriş -58.53R · yeni: yatay ortalamaya dönüş 80 giriş -91.96R · uzak giriş 24 giriş -18.57R · yeni: yükselen devam long 19 giriş -4.06R · yeni: dünkü tepe/dip tuzağı · trende ters 18 giriş -8.49R · günlük hedef 17 giriş -9.92R · yeni: dünkü tepe/dip tuzağı · trend yönünde 15 giriş -17.61R · yeni: 4s kırılım 15 giriş -6.18R · BTC 1 saat 14 giriş -2.90R · yeni: evren dışı coin 13 giriş -4.44R · yeni: Asya aralığı kırılımı · trend yönünde 11 giriş -0.27R · yeni: Asya aralığı kırılımı · trend yok 11 giriş +1.96R · fren dolu 10 giriş -1.73R · gece saati 10 giriş -1.83R · yeni: sert artış short 9 giriş +3.46R · yeni: dünkü tepe/dip tuzağı · trend yok 8 giriş -6.06R · yeni: Asya aralığı kırılımı · trende ters 7 giriş +2.21R · yeni: tuzak kırılım 7 giriş -4.86R · günlük taban 6 giriş -0.88R · yeni: düşen devam short 6 giriş +0.32R · BTC 4 saat 5 giriş -1.24R · yeni: 15dk sıkışma 5 giriş -0.47R · yeni: sert düşüş long 5 giriş -2.82R · aynı yön 4 giriş +1.04R · makas 4 giriş -0.84R · günlük zarar 4 giriş +0.31R · aynı yön 15 dk 4 giriş -1.29R · işlem sayısı 4 giriş +0.20R · günlük koruma 3 giriş -1.13R · yeni: kapitülasyon iğnesi · trende ters 2 giriş +0.34R · kazanç/risk düşük 2 giriş -1.32R · fonlama 1 giriş -1.02R · aday: sert artış short (24s %+ 1 giriş +0.13R · kalabalık 1 giriş -1.19R · bayat fiyat 1 giriş +0.37R · bot DURDU: kendi sonucu tepede 1 giriş +0.44R · izleniyor 21
-  Gölge açık: AGENC SHORT 16.12 23:15 giriş 0.004186 · şimdi 0.002801 (+0.30R) · yapı 0.00884365 · yeni: sert artış short
-  Gölge açık: AGENC SHORT 16.12 23:15 giriş 0.004186 · şimdi 0.002801 (+0.30R) · yapı 0.00884365 · BTC 4 saat
-  Gölge açık: AGENC SHORT 17.12 03:01 giriş 0.003575 · şimdi 0.002801 (+0.15R) · yapı 0.00884365 · yeni: sert artış short
-  Gölge açık: AGENC SHORT 17.12 03:01 giriş 0.003575 · şimdi 0.002801 (+0.15R) · yapı 0.00884365 · makas
-  Gölge açık: NOT LONG 17.12 06:01 giriş 0.0004082 · şimdi 0.0003258 (-0.44R) · yapı 0.000221855 · yeni: yükselen devam long
-  Gölge açık: POWER SHORT 17.12 09:01 giriş 0.117 · şimdi 0.12706 (-0.21R) · yapı 0.16532 · yeni: düşen devam short
-  Gölge açık: AEONBSC LONG 17.12 15:01 giriş 0.01704 · şimdi 0.01555 (-0.59R) · yapı 0.0145109 · yeni: yükselen devam long
-  Gölge açık: FF LONG 17.12 15:01 giriş 0.04547 · şimdi 0.04551 (+0.01R) · yapı 0.0417463 · yeni: yükselen devam long
-  Gölge açık: AAVE LONG 17.12 18:01 giriş 93.73 · şimdi 94.45 (+0.19R) · yapı 89.875 · yeni: Asya aralığı kırılımı · trend yok
-  Gölge açık: TRX LONG 17.12 18:01 giriş 0.28094 · şimdi 0.28069 (-0.19R) · yapı 0.27963 · yeni: Asya aralığı kırılımı · trend yok
-  Gölge açık: ENA LONG 17.12 18:01 giriş 0.11842 · şimdi 0.11805 (-0.06R) · yapı 0.112165 · yeni: yükselen devam long
-  Gölge açık: FIL LONG 17.12 20:02 giriş 0.4626 · şimdi 0.4444 (-0.38R) · yapı 0.414469 · yeni: yükselen devam long
-  Gölge açık: CLO SHORT 17.12 20:02 giriş 0.05416 · şimdi 0.05438 (-0.03R) · yapı 0.0608214 · yeni: düşen devam short
+  Gölge açık: AGENC SHORT 16.12 23:15 giriş 0.004186 · şimdi 0.00281 (+0.30R) · yapı 0.00884365 · yeni: sert artış short
+  Gölge açık: AGENC SHORT 16.12 23:15 giriş 0.004186 · şimdi 0.00281 (+0.30R) · yapı 0.00884365 · BTC 4 saat
+  Gölge açık: AGENC SHORT 17.12 03:01 giriş 0.003575 · şimdi 0.00281 (+0.15R) · yapı 0.00884365 · yeni: sert artış short
+  Gölge açık: AGENC SHORT 17.12 03:01 giriş 0.003575 · şimdi 0.00281 (+0.15R) · yapı 0.00884365 · makas
+  Gölge açık: NOT LONG 17.12 06:01 giriş 0.0004082 · şimdi 0.0003254 (-0.44R) · yapı 0.000221855 · yeni: yükselen devam long
+  Gölge açık: POWER SHORT 17.12 09:01 giriş 0.117 · şimdi 0.12688 (-0.20R) · yapı 0.16532 · yeni: düşen devam short
+  Gölge açık: AEONBSC LONG 17.12 15:01 giriş 0.01704 · şimdi 0.01552 (-0.60R) · yapı 0.0145109 · yeni: yükselen devam long
+  Gölge açık: FF LONG 17.12 15:01 giriş 0.04547 · şimdi 0.0455 (+0.01R) · yapı 0.0417463 · yeni: yükselen devam long
+  Gölge açık: AAVE LONG 17.12 18:01 giriş 93.73 · şimdi 94.53 (+0.21R) · yapı 89.875 · yeni: Asya aralığı kırılımı · trend yok
+  Gölge açık: TRX LONG 17.12 18:01 giriş 0.28094 · şimdi 0.28068 (-0.20R) · yapı 0.27963 · yeni: Asya aralığı kırılımı · trend yok
+  Gölge açık: ENA LONG 17.12 18:01 giriş 0.11842 · şimdi 0.11806 (-0.06R) · yapı 0.112165 · yeni: yükselen devam long
+  Gölge açık: FIL LONG 17.12 20:02 giriş 0.4626 · şimdi 0.4438 (-0.39R) · yapı 0.414469 · yeni: yükselen devam long
+  Gölge açık: CLO SHORT 17.12 20:02 giriş 0.05416 · şimdi 0.05451 (-0.05R) · yapı 0.0608214 · yeni: düşen devam short
   Gölge açık: SIREN SHORT 17.12 21:01 giriş 0.01005 · şimdi 0.01012 (-0.02R) · yapı 0.0130861 · yeni: düşen devam short
-  Gölge açık: XAUT SHORT 17.12 21:30 giriş 3693.93 · şimdi 3693.03 (+0.09R) · yapı 3704.44 · yeni: yatay ortalamaya dönüş
-  Gölge açık: FRAX LONG 17.12 22:01 giriş 0.374 · şimdi 0.3488 (-0.48R) · yapı 0.321256 · yeni: yükselen devam long
+  Gölge açık: XAUT SHORT 17.12 21:30 giriş 3693.93 · şimdi 3692.24 (+0.16R) · yapı 3704.44 · yeni: yatay ortalamaya dönüş
+  Gölge açık: FRAX LONG 17.12 22:01 giriş 0.374 · şimdi 0.3477 (-0.50R) · yapı 0.321256 · yeni: yükselen devam long
   Gölge açık: DOGE SHORT 17.12 22:10 giriş 0.04733 · şimdi 0.04731 (+0.03R) · yapı 0.0480583 · uzak giriş
-  Gölge açık: INIT LONG 17.12 23:00 giriş 0.24267 · şimdi 0.24168 (-0.04R) · yapı 0.217449 · yeni: 4s kırılım
-  Gölge açık: EGLD SHORT 17.12 23:00 giriş 2.265 · şimdi 2.274 (-0.07R) · yapı 2.39177 · yeni: sert artış short
-  Gölge açık: EGLD SHORT 17.12 23:00 giriş 2.265 · şimdi 2.274 (-0.07R) · yapı 2.39177 · bot DURDU: kendi sonucu tepede
-  Gölge açık: EGLD LONG 17.12 23:01 giriş 2.267 · şimdi 2.274 (+0.08R) · yapı 2.18263 · yeni: yükselen devam long
+  Gölge açık: INIT LONG 17.12 23:00 giriş 0.24267 · şimdi 0.24244 (-0.01R) · yapı 0.217449 · yeni: 4s kırılım
+  Gölge açık: EGLD SHORT 17.12 23:00 giriş 2.265 · şimdi 2.277 (-0.09R) · yapı 2.39177 · yeni: sert artış short
+  Gölge açık: EGLD SHORT 17.12 23:00 giriş 2.265 · şimdi 2.277 (-0.09R) · yapı 2.39177 · bot DURDU: kendi sonucu tepede
+  Gölge açık: EGLD LONG 17.12 23:01 giriş 2.267 · şimdi 2.277 (+0.12R) · yapı 2.18263 · yeni: yükselen devam long
   Gölge bitti: PENDLE SHORT 17.12 20:26 giriş 0.9192 → çıkış 0.9138 (17.12 21:11) · +0.17R (zirve +0.67R) · yeni: evren dışı coin
   Gölge bitti: BTC SHORT 17.12 18:30 giriş 45366.1 → çıkış 46373 (17.12 21:11) · -1.17R (zirve +0.31R) · yeni: 15dk EMA devam
   Gölge bitti: O LONG 17.12 21:01 giriş 0.8172 → çıkış 0.8648 (17.12 21:31) · +0.37R (zirve +0.78R) · yeni: sert düşüş long
