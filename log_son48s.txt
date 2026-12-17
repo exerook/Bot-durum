@@ -1,7 +1,3 @@
-Dec 16 09:50:27 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 16 09:50:27 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 16 09:50:27 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 3min 56.029s CPU time over 13h 10min 8.299s wall clock time, 82.4M memory peak, 28.4M memory swap peak.
-Dec 16 09:50:27 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 16 09:50:29 ubuntu-1gb-fsn1-1 python[703730]: 2026-12-16 09:50:29 Bot basladi | DEMO (VST) | bakiye 29455.98 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
 Dec 16 10:00:35 ubuntu-1gb-fsn1-1 python[703730]: 2026-12-16 10:00:35 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, HYPE, STRK, XRP, LTC, OPENEDEN, FRAX, TAO, ENA, AAVE, LINK, XAUT, DOGE, BTW, SUI, BNB, AVAX, UNI, RIVER, POWER, TRX, ONDO, ICNT, DOT, BCH, FIGHTID, O | makasi genis / demoda yok: NEAR, 1000PEPE, ARB, WLD, INJ, APT, ADA, OP, BANK, EVAA, FARTCOIN, ORDI
 Dec 16 10:01:11 ubuntu-1gb-fsn1-1 python[703730]: 2026-12-16 10:01:11 [U] tarama: 39 coine bakildi, 25 kurulum (17 coin); 4s trendi zayif (ADX < 20.0): 13; evren disi 9 coinde 3 golge kurulum
@@ -798,3 +794,7 @@ Dec 17 17:05:34 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-17 17:05:34 [U] SOL-US
 Dec 17 17:07:06 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-17 17:07:06 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: BTC son 1 saatte ters yönde (%+1.49)
 Dec 17 17:14:03 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 56 istek (son 10 sn 11): quote/depth 20, user/positions 11, trade/openOrders 10, quote/klines 9, quote/ticker 5, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 17 17:25:06 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 48 istek (son 10 sn 10): quote/depth 19, user/positions 12, trade/openOrders 10, quote/ticker 4, user/balance 2, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 17:35:09 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 59 istek (son 10 sn 16): quote/depth 18, quote/klines 14, user/positions 11, trade/openOrders 9, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 17:40:06 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-17 17:40:06 [U] POWER-USDT LONG kapatildi: yapı bozuldu: 5 dakikalık mum 0.12806 seviyenin (0.128121) ötesinde kapandı
+Dec 17 17:40:06 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-17 17:40:06 ntfy bildirimi gitti: Bot kapattı: POWER LONG -433 USDT
+Dec 17 17:40:18 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-17 17:40:18 KAPANDI [U] POWER-USDT LONG | net -0.88R (-433.05 USDT, komisyon dahil, tahmin) | bugun %-7.89
