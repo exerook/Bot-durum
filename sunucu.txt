@@ -1,18 +1,18 @@
-Thu Dec 17 05:22:15 AM UTC 2026
- 05:22:15 up 19 days,  7:28,  0 users,  load average: 0.28, 0.18, 0.14
+Thu Dec 17 05:28:16 AM UTC 2026
+ 05:28:16 up 19 days,  7:34,  0 users,  load average: 0.11, 0.12, 0.11
                total        used        free      shared  buff/cache   available
-Mem:             927         440          69           4         443         487
+Mem:             927         279         228           4         444         647
 Swap:           2047          64        1983
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
 ActiveState=active
-ActiveEnterTimestamp=Thu 2026-12-17 05:18:14 UTC
+ActiveEnterTimestamp=Thu 2026-12-17 05:28:16 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-17T05:22:14+00:00
+heartbeat: 2026-12-17T05:28:11+00:00
 bgercek: ActiveState=active NRestarts=0 
-kod: 0761b51 Merge pull request #18 from exerook/claude/project-thread-73tc2t
+kod: 0f42ec2 Merge pull request #17 from exerook/claude/project-thread-nrvt5m
 oto guncelleme: active
-2026-12-16 21:03:06 guncellendi 7387301 Merge pull request #15 from exerook/claude/project-thread-9usu7l | yeniden baslatildi | degisen: deploy/gercek_kur.sh deploy/mt5.py deploy/panel.py tests/test_mt5.py
 2026-12-17 05:08:04 guncellendi 8adbceb Merge pull request #16 from exerook/claude/project-thread-9usu7l | yeniden baslatildi | degisen: bot.py tests/test_bot.py
 2026-12-17 05:18:15 guncellendi 0761b51 Merge pull request #18 from exerook/claude/project-thread-73tc2t | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py firsat.py sistem.py tests/test_firsat.py
+2026-12-17 05:28:16 guncellendi 0f42ec2 Merge pull request #17 from exerook/claude/project-thread-nrvt5m | yeniden baslatildi | degisen: deploy/mt5.py
