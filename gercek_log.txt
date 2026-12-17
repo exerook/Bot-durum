@@ -550,3 +550,12 @@ Dec 17 16:55:01 ubuntu-1gb-fsn1-1 python[757659]: 2026-12-17 16:55:01 [U] POWER-
 Dec 17 16:58:02 ubuntu-1gb-fsn1-1 python[757659]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 24 istek (son 10 sn 5): user/positions 12, quote/ticker 6, quote/klines 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 17 16:58:03 ubuntu-1gb-fsn1-1 python[757659]: 2026-12-17 16:58:03 [U] POWER-USDT LONG: tetik geldi ama girilmedi: bugünkü kâr kilitlendi (%55.0'e çıkıp %30.4'e indi)
 Dec 17 17:00:28 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz)...
+Dec 17 17:00:59 ubuntu-1gb-fsn1-1 python[757659]: 2026-12-17 17:00:59 [U] FIRSAT: 1 sanal giris (DÜŞEN sakin); izlenen 10
+Dec 17 17:00:59 ubuntu-1gb-fsn1-1 python[757659]: 2026-12-17 17:00:59 [U] tarama: 30 coine bakildi, 12 kurulum (9 coin); 4s trendi zayif (ADX < 20.0): 8
+Dec 17 17:00:59 ubuntu-1gb-fsn1-1 python[757659]: 2026-12-17 17:00:59 Bot durduruldu (guvenli kapanis)
+Dec 17 17:00:59 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Deactivated successfully.
+Dec 17 17:00:59 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
+Dec 17 17:00:59 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Consumed 15.589s CPU time over 1h 11min 53.264s wall clock time, 81.7M memory peak.
+Dec 17 17:00:59 ubuntu-1gb-fsn1-1 systemd[1]: Started bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
+Dec 17 17:01:01 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-17 17:01:01 Bot basladi | GERCEK HESAP | bakiye 316.96 USDT | risk/islem: U %0.5 | ayni anda en cok acik islem: U 3
+Dec 17 17:04:06 ubuntu-1gb-fsn1-1 python[759900]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 25 istek (son 10 sn 4): user/positions 13, quote/ticker 6, user/balance 4, quote/klines 2 | borsa: BingX 100410: Too many requests, please retry later
