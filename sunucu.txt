@@ -1,17 +1,17 @@
-Thu Dec 17 08:07:17 AM UTC 2026
- 08:07:17 up 19 days, 10:13,  0 users,  load average: 0.12, 0.16, 0.11
+Thu Dec 17 08:12:06 AM UTC 2026
+ 08:12:06 up 19 days, 10:18,  0 users,  load average: 0.25, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         445          84           4         423         481
+Mem:             927         463          65           4         423         463
 Swap:           2047          65        1982
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-ActiveState=active
+ActiveState=deactivating
 ActiveEnterTimestamp=Thu 2026-12-17 08:02:01 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-17T08:07:12+00:00
+heartbeat: 2026-12-17T08:10:41+00:00
 bgercek: ActiveState=active NRestarts=0 
-kod: bad0a95 Merge pull request #19 from exerook/claude/project-thread-nrvt5m
+kod: 383fd93 Merge pull request #20 from exerook/claude/project-thread-nrvt5m
 oto guncelleme: active
 2026-12-17 05:18:15 guncellendi 0761b51 Merge pull request #18 from exerook/claude/project-thread-73tc2t | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py firsat.py sistem.py tests/test_firsat.py
 2026-12-17 05:28:16 guncellendi 0f42ec2 Merge pull request #17 from exerook/claude/project-thread-nrvt5m | yeniden baslatildi | degisen: deploy/mt5.py

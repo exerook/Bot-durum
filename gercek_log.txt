@@ -199,3 +199,9 @@ Dec 17 08:02:02 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Consumed 34.002s 
 Dec 17 08:02:02 ubuntu-1gb-fsn1-1 systemd[1]: Started bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
 Dec 17 08:02:05 ubuntu-1gb-fsn1-1 python[734350]: 2026-12-17 08:02:05 Bot basladi | GERCEK HESAP | bakiye 267.64 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
 Dec 17 08:04:06 ubuntu-1gb-fsn1-1 python[734350]: 2026-12-17 08:04:06 [U] DOGE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.48 ATR ötede (sınır 0.35)
+Dec 17 08:10:47 ubuntu-1gb-fsn1-1 python[734350]: 2026-12-17 08:10:47 Hata (1): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495347584 (in 300s).
+Dec 17 08:10:58 ubuntu-1gb-fsn1-1 python[734350]: 2026-12-17 08:10:58 Hata (2): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 290s).
+Dec 17 08:11:13 ubuntu-1gb-fsn1-1 python[734350]: 2026-12-17 08:11:13 Hata (3): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 274s).
+Dec 17 08:11:34 ubuntu-1gb-fsn1-1 python[734350]: 2026-12-17 08:11:34 Hata (4): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 254s).
+Dec 17 08:11:59 ubuntu-1gb-fsn1-1 python[734350]: 2026-12-17 08:11:59 Hata (5): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 228s).
+Dec 17 08:11:59 ubuntu-1gb-fsn1-1 python[734350]: 2026-12-17 08:11:59 Bot ust uste 5 hata aldi: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 228s).
