@@ -175,3 +175,11 @@ Dec 17 10:14:08 ubuntu-1gb-fsn1-1 python[740183]: [ISTEK SINIRI] 100410 su istek
 Dec 17 10:15:28 ubuntu-1gb-fsn1-1 python[740183]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 204 istek (son 10 sn 36): quote/depth 105, user/balance 42, user/positions 42, quote/klines 11, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
 Dec 17 10:20:04 ubuntu-1gb-fsn1-1 python[740183]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 209 istek (son 10 sn 35): quote/depth 108, user/balance 43, user/positions 43, quote/klines 11, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
 Dec 17 10:21:46 ubuntu-1gb-fsn1-1 python[740183]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 209 istek (son 10 sn 37): quote/depth 108, user/balance 43, user/positions 43, quote/klines 11, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 10:22:53 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
+Dec 17 10:22:53 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
+Dec 17 10:22:53 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 17 10:22:53 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 45.601s CPU time over 39min 36.101s wall clock time, 114.6M memory peak, 10.7M memory swap peak.
+Dec 17 10:22:53 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 17 10:22:56 ubuntu-1gb-fsn1-1 python[743833]: positionHistory POWER-USDT: {"positionHistory": []}
+Dec 17 10:22:57 ubuntu-1gb-fsn1-1 python[743833]: gecmis teshis: borsa yolu: 9 satir
+Dec 17 10:24:19 ubuntu-1gb-fsn1-1 python[743833]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 213 istek (son 10 sn 34): quote/depth 110, user/balance 44, user/positions 44, quote/klines 11, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
