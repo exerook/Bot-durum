@@ -197,3 +197,5 @@ Dec 17 08:02:02 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Deactivated succe
 Dec 17 08:02:02 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
 Dec 17 08:02:02 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Consumed 34.002s CPU time over 2h 33min 45.477s wall clock time, 80M memory peak.
 Dec 17 08:02:02 ubuntu-1gb-fsn1-1 systemd[1]: Started bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
+Dec 17 08:02:05 ubuntu-1gb-fsn1-1 python[734350]: 2026-12-17 08:02:05 Bot basladi | GERCEK HESAP | bakiye 267.64 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
+Dec 17 08:04:06 ubuntu-1gb-fsn1-1 python[734350]: 2026-12-17 08:04:06 [U] DOGE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.48 ATR ötede (sınır 0.35)
