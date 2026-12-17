@@ -105,3 +105,38 @@ Dec 17 05:28:19 ubuntu-1gb-fsn1-1 python[729538]: positionHistory 1000BONK-USDT:
 Dec 17 05:28:20 ubuntu-1gb-fsn1-1 python[729538]: gecmis teshis: borsa yolu: 7 satir
 Dec 17 06:09:24 ubuntu-1gb-fsn1-1 python[729538]: analiz: 324 coin, 0 hata, 0 haber
 Dec 17 07:06:43 ubuntu-1gb-fsn1-1 python[729538]: analiz: 323 coin, 0 hata, 0 haber
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]: ----------------------------------------
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]: Exception occurred during processing of request from ('5.27.222.106', 24388)
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]: Traceback (most recent call last):
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:   File "/usr/lib/python3.14/socketserver.py", line 697, in process_request_thread
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:     self.finish_request(request, client_address)
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:   File "/usr/lib/python3.14/socketserver.py", line 362, in finish_request
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:     self.RequestHandlerClass(request, client_address, self)
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:     ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:   File "/usr/lib/python3.14/socketserver.py", line 766, in __init__
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:     self.handle()
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:     ~~~~~~~~~~~^^
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:   File "/usr/lib/python3.14/http/server.py", line 496, in handle
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:     self.handle_one_request()
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:     ~~~~~~~~~~~~~~~~~~~~~~~^^
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:   File "/usr/lib/python3.14/http/server.py", line 484, in handle_one_request
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:     method()
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:     ~~~~~~^^
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:   File "/opt/tradingbot/deploy/panel.py", line 1387, in do_GET
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:     return self._send(200, MT.json_bayt(d), js)
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:            ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:   File "/opt/tradingbot/deploy/panel.py", line 1325, in _send
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:     self.end_headers()
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:     ~~~~~~~~~~~~~~~~^^
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:   File "/usr/lib/python3.14/http/server.py", line 598, in end_headers
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:     self.flush_headers()
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:     ~~~~~~~~~~~~~~~~~~^^
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:   File "/usr/lib/python3.14/http/server.py", line 602, in flush_headers
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:     self.wfile.write(b"".join(self._headers_buffer))
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:   File "/usr/lib/python3.14/socketserver.py", line 845, in write
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:     self._sock.sendall(b)
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]:     ~~~~~~~~~~~~~~~~~~^^^
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]: ConnectionResetError: [Errno 104] Connection reset by peer
+Dec 17 07:26:26 ubuntu-1gb-fsn1-1 python[729538]: ----------------------------------------
