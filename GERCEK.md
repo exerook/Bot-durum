@@ -1,20 +1,20 @@
-# Bot durumu — 2026-12-17 16:40 UTC
+# Bot durumu — 2026-12-17 16:50 UTC
 
 Mod: GERCEK HESAP
-Bakiye (özsermaye): 379.82 USDT · kullanılabilir 232.62 USDT
+Bakiye (özsermaye): 373.93 USDT · kullanılabilir 232.62 USDT
 Bot kasası hesaplanamadı: yalnız demo hesapta
 Çalışan sistem: U (long+short) · en çok 3 işlem · her işlemin pozisyonu bakiyenin %33.3'i · tek işlem en çok bakiyenin 1.5 katı (kaldıraç en çok 10) · acil fren: tek işlemde en çok %3, toplam %9 · canlı giriş türleri: seviye, fib
 USTA: 30 coin (demo makası dar) · günlük + 4s yön aynı, fiyat destek / direnç / Fibonacci seviyesine gelip 1 dk mum hacimle dönünce girer · her işlem bakiyenin %33.3'i · acil fren %9 · kâr zirveden geri verince çıkar · en çok 3 işlem
 USTA evren (30): BTC, ETH, SOL, ZEC, HYPE, 1000PEPE, XRP, LTC, WLD, CLO, NEAR, STRK, ENA, DOGE, TAO, LINK, XAUT, SUI, ARB, AVAX, AAVE, BNB, INJ, BTW, ZRO, ADA, ONDO, FRAX, POWER, FARTCOIN
-USTA kurulumlar: BTC SHORT 48201.3 (seviye); SOL SHORT 58.44 (seviye); ZEC SHORT 684.312 (seviye); XRP SHORT 0.7773 (seviye, seviyede); XRP SHORT 0.7916 (seviye); NEAR SHORT 2.42154 (fib); NEAR SHORT 2.4995 (seviye); DOGE SHORT 0.04779 (seviye); DOGE SHORT 0.049265 (seviye); BNB SHORT 467.605 (seviye); ONDO SHORT 0.2189 (seviye); POWER LONG 0.134635 (seviye, seviyede, girilmedi: bugünkü kâr kilitlendi (%35.4'e çıkıp %35.4'e indi))
+USTA kurulumlar: BTC SHORT 48201.3 (seviye); SOL SHORT 58.44 (seviye); ZEC SHORT 684.312 (seviye); XRP SHORT 0.7773 (seviye, seviyede); XRP SHORT 0.7916 (seviye); NEAR SHORT 2.42154 (fib); NEAR SHORT 2.4995 (seviye); DOGE SHORT 0.04779 (seviye); DOGE SHORT 0.049265 (seviye); BNB SHORT 467.605 (seviye); ONDO SHORT 0.2189 (seviye); POWER LONG 0.134635 (seviye, seviyede, girilmedi: bugünkü kâr kilitlendi (%55.0'e çıkıp %26.7'e indi))
 USTA karne: 7 işlem · 2 kazanan · -15.80 USDT · seviye 7 işlem -5.67R
 USTA kanıt ölçer (seviye + fib, bütün dönemler): 7 işlem · işlem başı ort -0.81R · %90 aralık -1.25..-0.37R · kenarın sıfır / eksi olma olasılığı %100 · karar 100 işlemde (93 kaldı); o zamana dek kural değişmez
 USTA katlama ölçer (ölçüm, söz değil): işlem başı risk en çok %0.5 · günde ~7.0 işlem · ölçülen ort -0.81R sürerse kasa katlanmaz (küçülür) (günde ~%-2.83) · %90 aralığın alt ucunda (-1.25R) katlanmaz (küçülür), üst ucunda (-0.37R) katlanmaz (küçülür)
 USTA piyasa hâline göre fırsat: şu an DÜŞEN + sakin piyasa · bu hâlde gerçek işleme izinli (deneme boyu): RSI dönüşü LONG, önceki gün tuzağı LONG · aday (ölçüt beklenmeden): önceki gün tuzağı LONG [DÜŞEN + sakin], RSI dönüşü LONG [DÜŞEN + sakin] · sanal ölçüm: 16 giriş bitti, 9 izleniyor · bu hâlde en iyiler: önceki gün tuzağı LONG 2 giriş +0.5R · önceki gün tuzağı SHORT 4 giriş -3.4R · RSI dönüşü SHORT 10 giriş -9.3R · izin ölçütü: >= 40 giriş, >= +6R, iki yarı artı, >= 8 gün · geçmiş sınama (2 yıl): 169 hücreden 1'i geçti; bu izin kuralı son 30 günde 61 giriş ort +0,13R, 2 yılda 543 giriş ort -0,02R
 USTA erken kesme ölçümü (7 işlem): 6 dk kuralı 0 işlemde tetiklenirdi, fark +0.00R · 45 dk kuralı 7 işlemde, fark +4.79R (artı = kural daha iyi)
 USTA gölge (süzgece takılan girişler, sanal): 41 bitti -21.95R · uzak giriş 18 giriş -14.64R · işlem sayısı 6 giriş -0.66R · yeni: tuzak kırılım 4 giriş -0.83R · günlük koruma 4 giriş -0.95R · BTC 4 saat 3 giriş -2.60R · günlük kâr kilidi 3 giriş +0.12R · gece saati 1 giriş -1.28R · BTC 1 saat 1 giriş -1.23R · aynı yön 15 dk 1 giriş +0.12R · izleniyor 2
-  Gölge açık: SUI SHORT 17.12 18:20 giriş 0.5667 · şimdi 0.5703 (-0.29R) · yapı 0.579016 · uzak giriş
-  Gölge açık: SUI SHORT 17.12 18:21 giriş 0.566 · şimdi 0.5703 (-0.33R) · yapı 0.579016 · uzak giriş
+  Gölge açık: SUI SHORT 17.12 18:20 giriş 0.5667 · şimdi 0.5735 (-0.55R) · yapı 0.579016 · uzak giriş
+  Gölge açık: SUI SHORT 17.12 18:21 giriş 0.566 · şimdi 0.5735 (-0.58R) · yapı 0.579016 · uzak giriş
   Gölge bitti: POWER LONG 17.12 13:54 giriş 0.1464 → çıkış 0.1253 (17.12 14:16) · -1.14R (zirve +0.17R) · uzak giriş
   Gölge bitti: WLD SHORT 17.12 13:38 giriş 0.2066 → çıkış 0.2041 (17.12 14:33) · +0.32R (zirve +0.71R) · uzak giriş
   Gölge bitti: ONDO SHORT 17.12 14:14 giriş 0.2097 → çıkış 0.2088 (17.12 14:40) · +0.05R (zirve +0.46R) · günlük koruma
@@ -33,7 +33,7 @@ USTA gölge (süzgece takılan girişler, sanal): 41 bitti -21.95R · uzak giri�
 USTA KAÇAN FIRSAT DENETİMİ (bot kendi kaçırdığını kendisi listeler; kural değil, işlem açmaz):
   Engeller (girseydi sanal sonuç, son 7 gün, masraf dahil; ARTI = engel kazanç kaçırdı, EKSİ = zarardan korudu): aynı yön 15 dk 1 giriş +0.12R · günlük kâr kilidi 3 giriş +0.12R · işlem sayısı 6 giriş -0.66R · günlük koruma 4 giriş -0.95R · BTC 1 saat 1 giriş -1.23R · gece saati 1 giriş -1.28R · uzak giriş 0,7-1,5 ATR 3 giriş -2.09R · BTC 4 saat 3 giriş -2.60R · uzak giriş 0,35-0,7 ATR 15 giriş -12.55R · izlenen 2 (uzak giriş 2)
   En zayıf nokta: henüz belirgin değil (veri birikiyor)
-Günlük kilit (bakiye, UTC gün 2026-12-17): bugün %+34.67 · en yüksek %+55.01 · DURDU: kâr kilidi
+Günlük kilit (bakiye, UTC gün 2026-12-17): bugün %+38.83 · en yüksek %+55.01 · DURDU: kâr kilidi
 Gün özeti (bakiye, UTC gün): 12-16 %+7788.4 (tepe %+7788.4, dip %+0.0)
 USTA eşik ölçümü (gerçek işlemlerin sanal kopyası; takip şu eşikte başlasaydı): 0.2R: 7 işlem -5.51R · 0.35R: 7 işlem -5.32R · 0.7R: 7 işlem -7.55R · 0.7R + 4 saatte +0,2R görmezse çık: 7 işlem -6.73R · 0.7R + hedefin yarısını geçince koru: 7 işlem -7.55R · 1R: 7 işlem -7.43R · trader usulü (SL yapıda, TP karşı seviyede, bekle): 6 işlem -7.90R · süren 1
 USTA sepet ölçümü (gerçek işlemlerin sanal kopyası; aynı çıkış, risk aynı): 7 işlem · tek giriş (şimdiki) -7.55R · kademeli giriş -8.68R · 1R'de yarı kâr -7.55R · kademeli + yarı kâr -8.68R · 2. kademesi dolan 6 · 1R'de yarı kâr alınan 0 · süren 0
@@ -43,7 +43,7 @@ USTA düz gün ölçümü: gerçek işlemler düz (BTC ADX<20) 0 +0.00R / trendl
 USTA göreceli güç ölçümü (girişte coin son 24 saatte BTC'ye göre işlem yönünde): gerçek güçlü 3 -3.94R / zayıf 4 -1.73R · gölge güçlü 10 -9.55R / zayıf 31 -12.40R
 Kapanan işlemler bugün: %-5.82 · günlük zarar sınırı yok (kullanıcı kararı)
 USTA koruma: kendi sonucu -1 USDT (tepe +0; tepeden hesabın %10'i kadar düşerse durur)
-Son tarama kararı (17.12 16:30 UTC): BEKLE · POWER seviyede döndü ama girilmedi: bugünkü kâr kilitlendi (%35.4'e çıkıp %35.4'e indi)
+Son tarama kararı (17.12 16:49 UTC): BEKLE · POWER seviyede döndü ama girilmedi: bugünkü kâr kilitlendi (%55.0'e çıkıp %26.7'e indi)
 Botun kendine sorduğu sorular (17.12 16:37 UTC):
   ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (0 bot işlemi)
   ℹ️ Elle açılmış pozisyon var mı? 1: NOT SHORT (bot bu coinlere girmez, dokunmaz)
@@ -59,9 +59,9 @@ Son tarama: 2026-12-17T16:00:23+00:00
 
 | Coin | Yön | Adet | Giriş | Şimdi | Anlık K/Z (USDT) | Sahibi |
 |---|---|---|---|---|---|---|
-| NOT-USDT | SHORT | 15867978 | 0.0003150 | 0.0003160 | -14.28 | elle/diğer |
+| NOT-USDT | SHORT | 15867978 | 0.0003150 | 0.0003168 | -26.68 | elle/diğer |
 
-Toplam anlık K/Z: -14.28 USDT
+Toplam anlık K/Z: -26.68 USDT
 
 ## Açık emirler (özet)
 
