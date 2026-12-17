@@ -1,17 +1,17 @@
-Thu Dec 17 10:12:51 AM UTC 2026
- 10:12:51 up 19 days, 12:19,  0 users,  load average: 0.20, 0.16, 0.12
+Thu Dec 17 10:22:52 AM UTC 2026
+ 10:22:52 up 19 days, 12:29,  0 users,  load average: 0.25, 0.17, 0.12
                total        used        free      shared  buff/cache   available
-Mem:             927         446          49           4         456         480
-Swap:           2047         117        1930
+Mem:             927         439          49           4         463         487
+Swap:           2047          98        1949
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
 ActiveState=active
-ActiveEnterTimestamp=Thu 2026-12-17 09:43:17 UTC
+ActiveEnterTimestamp=Thu 2026-12-17 10:22:52 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-17T10:12:46+00:00
-bgercek: ActiveState=active NRestarts=0 
-kod: 317152e Merge pull request #22 from exerook/claude/istek-siniri-gercek-hesap
+heartbeat: 2026-12-17T10:22:46+00:00
+bgercek: ActiveState=deactivating NRestarts=0 
+kod: 3e46cf1 Merge pull request #23 from exerook/claude/mum-sirasi-kaldir
 oto guncelleme: active
 2026-12-17 08:12:25 guncellendi 383fd93 Merge pull request #20 from exerook/claude/project-thread-nrvt5m | yeniden baslatildi | degisen: bingx.py
 2026-12-17 08:42:29 guncellendi a8be4f2 Merge pull request #21 from exerook/claude/project-thread-si8ec6 | yeniden baslatildi | degisen: araclar/ayir_olc.py araclar/kacan_olc.py ayarlar_gercek.env bot.py config.py tests/test_env_dosya.py

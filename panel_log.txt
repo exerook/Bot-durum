@@ -1,26 +1,3 @@
-Dec 16 22:18:06 ubuntu-1gb-fsn1-1 python[716395]: ----------------------------------------
-Dec 16 22:18:06 ubuntu-1gb-fsn1-1 python[716395]: Exception occurred during processing of request from ('47.88.31.236', 50540)
-Dec 16 22:18:06 ubuntu-1gb-fsn1-1 python[716395]: Traceback (most recent call last):
-Dec 16 22:18:06 ubuntu-1gb-fsn1-1 python[716395]:   File "/usr/lib/python3.14/socketserver.py", line 697, in process_request_thread
-Dec 16 22:18:06 ubuntu-1gb-fsn1-1 python[716395]:     self.finish_request(request, client_address)
-Dec 16 22:18:06 ubuntu-1gb-fsn1-1 python[716395]:     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
-Dec 16 22:18:06 ubuntu-1gb-fsn1-1 python[716395]:   File "/usr/lib/python3.14/socketserver.py", line 362, in finish_request
-Dec 16 22:18:06 ubuntu-1gb-fsn1-1 python[716395]:     self.RequestHandlerClass(request, client_address, self)
-Dec 16 22:18:06 ubuntu-1gb-fsn1-1 python[716395]:     ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Dec 16 22:18:06 ubuntu-1gb-fsn1-1 python[716395]:   File "/usr/lib/python3.14/socketserver.py", line 766, in __init__
-Dec 16 22:18:06 ubuntu-1gb-fsn1-1 python[716395]:     self.handle()
-Dec 16 22:18:06 ubuntu-1gb-fsn1-1 python[716395]:     ~~~~~~~~~~~^^
-Dec 16 22:18:06 ubuntu-1gb-fsn1-1 python[716395]:   File "/usr/lib/python3.14/http/server.py", line 496, in handle
-Dec 16 22:18:06 ubuntu-1gb-fsn1-1 python[716395]:     self.handle_one_request()
-Dec 16 22:18:06 ubuntu-1gb-fsn1-1 python[716395]:     ~~~~~~~~~~~~~~~~~~~~~~~^^
-Dec 16 22:18:06 ubuntu-1gb-fsn1-1 python[716395]:   File "/usr/lib/python3.14/http/server.py", line 464, in handle_one_request
-Dec 16 22:18:06 ubuntu-1gb-fsn1-1 python[716395]:     self.raw_requestline = self.rfile.readline(65537)
-Dec 16 22:18:06 ubuntu-1gb-fsn1-1 python[716395]:                            ~~~~~~~~~~~~~~~~~~~^^^^^^^
-Dec 16 22:18:06 ubuntu-1gb-fsn1-1 python[716395]:   File "/usr/lib/python3.14/socket.py", line 725, in readinto
-Dec 16 22:18:06 ubuntu-1gb-fsn1-1 python[716395]:     return self._sock.recv_into(b)
-Dec 16 22:18:06 ubuntu-1gb-fsn1-1 python[716395]:            ~~~~~~~~~~~~~~~~~~~~^^^
-Dec 16 22:18:06 ubuntu-1gb-fsn1-1 python[716395]: ConnectionResetError: [Errno 104] Connection reset by peer
-Dec 16 22:18:06 ubuntu-1gb-fsn1-1 python[716395]: ----------------------------------------
 Dec 16 23:06:45 ubuntu-1gb-fsn1-1 python[716395]: analiz: 321 coin, 0 hata, 0 haber
 Dec 17 00:09:22 ubuntu-1gb-fsn1-1 python[716395]: analiz: 320 coin, 0 hata, 0 haber
 Dec 17 01:06:52 ubuntu-1gb-fsn1-1 python[716395]: analiz: 320 coin, 0 hata, 0 haber
@@ -193,3 +170,8 @@ Dec 17 10:08:22 ubuntu-1gb-fsn1-1 python[740183]: [ISTEK SINIRI] 100410 su istek
 Dec 17 10:09:23 ubuntu-1gb-fsn1-1 python[740183]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 197 istek (son 10 sn 35): quote/klines 159, quote/openInterest 38 | borsa: BingX 100410: Too many requests, please retry later
 Dec 17 10:10:21 ubuntu-1gb-fsn1-1 python[740183]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 199 istek (son 10 sn 33): quote/depth 102, user/balance 41, user/positions 41, quote/klines 11, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
 Dec 17 10:10:28 ubuntu-1gb-fsn1-1 python[740183]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 184 istek (son 10 sn 30): quote/klines 149, quote/openInterest 35 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 10:13:02 ubuntu-1gb-fsn1-1 python[740183]: analiz: 321 coin, 0 hata, 0 haber
+Dec 17 10:14:08 ubuntu-1gb-fsn1-1 python[740183]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 205 istek (son 10 sn 35): quote/depth 106, user/balance 42, user/positions 42, quote/klines 11, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 10:15:28 ubuntu-1gb-fsn1-1 python[740183]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 204 istek (son 10 sn 36): quote/depth 105, user/balance 42, user/positions 42, quote/klines 11, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 10:20:04 ubuntu-1gb-fsn1-1 python[740183]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 209 istek (son 10 sn 35): quote/depth 108, user/balance 43, user/positions 43, quote/klines 11, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 10:21:46 ubuntu-1gb-fsn1-1 python[740183]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 209 istek (son 10 sn 37): quote/depth 108, user/balance 43, user/positions 43, quote/klines 11, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
