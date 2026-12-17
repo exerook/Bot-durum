@@ -1,9 +1,3 @@
-Dec 15 19:16:35 ubuntu-1gb-fsn1-1 python[688381]: 2026-12-15 19:16:35 [U] günlük zarar sınırı: bugün %-10.4 (sınır -%10) -> bugun yeni islem yok, acik islemlere dokunulmaz
-Dec 15 19:16:36 ubuntu-1gb-fsn1-1 python[688381]: 2026-12-15 19:16:36 ntfy bildirimi gitti: Bot bugün yeni işlem açmayacak
-Dec 15 19:17:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 15 19:17:15 ubuntu-1gb-fsn1-1 python[688381]: 2026-12-15 19:17:15 Bot durduruldu (guvenli kapanis)
-Dec 15 19:17:15 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 15 19:17:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
 Dec 15 19:17:15 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 18.994s CPU time over 51min 52.351s wall clock time, 88.5M memory peak.
 Dec 15 19:17:15 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 15 19:17:18 ubuntu-1gb-fsn1-1 python[689288]: 2026-12-15 19:17:18 Bot basladi | DEMO (VST) | bakiye 32603.42 USDT | risk/islem: U her islem bakiyenin %33'i teminat, tek islem acil freni en cok %12 | ayni anda en cok acik islem: U 3
@@ -798,3 +792,9 @@ Dec 17 09:20:02 ubuntu-1gb-fsn1-1 python[736113]: [ISTEK SINIRI] 100410 su istek
 Dec 17 09:20:13 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 09:20:13 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: en çok 3 işlem
 Dec 17 09:21:07 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 09:21:07 [U] DOGE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.44 ATR ötede (sınır 0.35)
 Dec 17 09:22:03 ubuntu-1gb-fsn1-1 python[736113]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 50 istek (son 10 sn 9): trade/openOrders 26, user/positions 11, quote/klines 7, quote/ticker 4, user/balance 2
+Dec 17 09:25:08 ubuntu-1gb-fsn1-1 python[736113]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 52 istek (son 10 sn 14): trade/openOrders 27, user/positions 10, quote/klines 9, quote/ticker 5, user/balance 1
+Dec 17 09:27:08 ubuntu-1gb-fsn1-1 python[736113]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 52 istek (son 10 sn 15): trade/openOrders 27, user/positions 11, quote/klines 7, quote/ticker 4, user/balance 3
+Dec 17 09:28:50 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 09:28:50 [U] ATH-USDT SHORT: fiyat 0.002653 seviyeye (0.0026805) geldi, 1 dk mum bekleniyor
+Dec 17 09:29:06 ubuntu-1gb-fsn1-1 python[736113]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 53 istek (son 10 sn 14): trade/openOrders 25, quote/klines 11, user/positions 10, quote/ticker 5, user/balance 2
+Dec 17 09:30:36 ubuntu-1gb-fsn1-1 python[736113]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 58 istek (son 10 sn 15): trade/openOrders 24, quote/klines 16, user/positions 10, quote/ticker 4, user/balance 2, quote/trades 1, quote/openInterest 1
+Dec 17 09:31:44 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 09:31:44 [U] SUI-USDT SHORT: fiyat 0.5548 seviyeye (0.558406) geldi, 1 dk mum bekleniyor

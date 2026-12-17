@@ -324,3 +324,7 @@ Dec 17 09:18:12 ubuntu-1gb-fsn1-1 python[736151]: 2026-12-17 09:18:12 Hata (9): 
 Dec 17 09:19:03 ubuntu-1gb-fsn1-1 python[736151]: 2026-12-17 09:19:03 Hata (10): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797499168613 (in 26s).
 Dec 17 09:20:02 ubuntu-1gb-fsn1-1 python[736151]: 2026-12-17 09:20:02 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: en çok 3 işlem
 Dec 17 09:21:08 ubuntu-1gb-fsn1-1 python[736151]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 52 istek (son 10 sn 12): trade/openOrders 27, user/positions 10, quote/klines 10, quote/ticker 4, user/balance 1
+Dec 17 09:24:03 ubuntu-1gb-fsn1-1 python[736151]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 47 istek (son 10 sn 10): trade/openOrders 26, user/positions 10, quote/klines 6, quote/ticker 4, user/balance 1
+Dec 17 09:25:08 ubuntu-1gb-fsn1-1 python[736151]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 48 istek (son 10 sn 13): trade/openOrders 27, user/positions 10, quote/klines 6, quote/ticker 4, user/balance 1
+Dec 17 09:30:06 ubuntu-1gb-fsn1-1 python[736151]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 49 istek (son 10 sn 12): trade/openOrders 26, quote/klines 9, user/positions 9, quote/ticker 4, user/balance 1
+Dec 17 09:31:41 ubuntu-1gb-fsn1-1 python[736151]: 2026-12-17 09:31:41 [U] SUI-USDT SHORT: fiyat 0.5548 seviyeye (0.558406) geldi, 1 dk mum bekleniyor
