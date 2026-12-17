@@ -460,3 +460,4 @@ Dec 17 12:14:47 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Consumed 6.385s C
 Dec 17 12:14:47 ubuntu-1gb-fsn1-1 systemd[1]: Started bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
 Dec 17 12:14:50 ubuntu-1gb-fsn1-1 python[749331]: 2026-12-17 12:14:50 U_DUR_SIFIR (2026-12-17-1500): durma siniri bu andan sayiliyor (eski toplam -14.81 USDT sifirlandi)
 Dec 17 12:14:50 ubuntu-1gb-fsn1-1 python[749331]: 2026-12-17 12:14:50 Bot basladi | GERCEK HESAP | bakiye 258.85 USDT | risk/islem: U %0.5 | ayni anda en cok acik islem: U 3
+Dec 17 12:19:03 ubuntu-1gb-fsn1-1 python[749331]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 54 istek (son 10 sn 9): quote/depth 19, user/positions 12, trade/openOrders 10, quote/ticker 5, quote/klines 4, user/balance 4 | borsa: BingX 100410: Too many requests, please retry later
