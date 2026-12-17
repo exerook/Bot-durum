@@ -1,4 +1,3 @@
-Dec 16 06:32:14 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 06:32:14 [U] LINK-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.97 ATR ötede (sınır 0.35)
 Dec 16 06:33:12 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 06:33:12 [U] LINK-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.98 ATR ötede (sınır 0.35)
 Dec 16 06:41:16 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 06:41:16 [U] ATH-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.83 ATR ötede (sınır 0.35)
 Dec 16 06:57:06 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 06:57:06 [U] ATH-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.09 ATR ötede (sınır 0.35)
@@ -798,3 +797,4 @@ Dec 17 16:01:48 ubuntu-1gb-fsn1-1 python[757624]: 2026-12-17 16:01:48 [U] POWER-
 Dec 17 16:01:48 ubuntu-1gb-fsn1-1 python[757624]: 2026-12-17 16:01:48 [U] KAS-USDT SHORT: fiyat 0.02203 seviyeye (0.022185) geldi, 1 dk mum bekleniyor
 Dec 17 16:07:12 ubuntu-1gb-fsn1-1 python[757624]: 2026-12-17 16:07:12 ntfy bildirimi gitti: Bot işlem açtı: POWER LONG
 Dec 17 16:07:12 ubuntu-1gb-fsn1-1 python[757624]: 2026-12-17 16:07:12 ACILDI [U] POWER-USDT LONG | giris 0.13995 stop 0.12578 hedef yok, stop iz surer | 34856.6 adet, 6x, risk 493.92 USDT (%1.78)
+Dec 17 16:12:04 ubuntu-1gb-fsn1-1 python[757624]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 54 istek (son 10 sn 10): quote/depth 20, user/positions 12, trade/openOrders 10, quote/klines 6, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
