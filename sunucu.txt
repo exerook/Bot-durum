@@ -1,18 +1,18 @@
-Thu Dec 17 07:51:56 AM UTC 2026
- 07:51:56 up 19 days,  9:58,  0 users,  load average: 0.10, 0.12, 0.09
+Thu Dec 17 08:02:03 AM UTC 2026
+ 08:02:03 up 19 days, 10:08,  0 users,  load average: 0.23, 0.18, 0.11
                total        used        free      shared  buff/cache   available
-Mem:             927         429          75           4         447         497
+Mem:             927         365         177           4         409         561
 Swap:           2047          65        1982
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
 ActiveState=active
-ActiveEnterTimestamp=Thu 2026-12-17 05:28:16 UTC
+ActiveEnterTimestamp=Thu 2026-12-17 08:02:01 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-17T07:47:20+00:00
+heartbeat: 2026-12-17T08:01:59+00:00
 bgercek: ActiveState=active NRestarts=0 
-kod: 0f42ec2 Merge pull request #17 from exerook/claude/project-thread-nrvt5m
+kod: bad0a95 Merge pull request #19 from exerook/claude/project-thread-nrvt5m
 oto guncelleme: active
-2026-12-17 05:08:04 guncellendi 8adbceb Merge pull request #16 from exerook/claude/project-thread-9usu7l | yeniden baslatildi | degisen: bot.py tests/test_bot.py
 2026-12-17 05:18:15 guncellendi 0761b51 Merge pull request #18 from exerook/claude/project-thread-73tc2t | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py firsat.py sistem.py tests/test_firsat.py
 2026-12-17 05:28:16 guncellendi 0f42ec2 Merge pull request #17 from exerook/claude/project-thread-nrvt5m | yeniden baslatildi | degisen: deploy/mt5.py
+2026-12-17 08:02:02 guncellendi bad0a95 Merge pull request #19 from exerook/claude/project-thread-nrvt5m | yeniden baslatildi | degisen: araclar/kacan_olc.py
