@@ -368,3 +368,4 @@ Dec 17 10:01:39 ubuntu-1gb-fsn1-1 python[740180]: 2026-12-17 10:01:39 [U] FIRSAT
 Dec 17 10:01:39 ubuntu-1gb-fsn1-1 python[740180]: 2026-12-17 10:01:39 [U] tarama: 27 coine bakildi, 17 kurulum (10 coin); 4s trendi zayif (ADX < 20.0): 11
 Dec 17 10:01:51 ubuntu-1gb-fsn1-1 python[740180]: 2026-12-17 10:01:51 [U] INJ-USDT SHORT: fiyat 4.92 seviyeye (4.9486) geldi, 1 dk mum bekleniyor
 Dec 17 10:02:13 ubuntu-1gb-fsn1-1 python[740180]: 2026-12-17 10:02:13 [U] SUI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.54 ATR ötede (sınır 0.35)
+Dec 17 10:05:05 ubuntu-1gb-fsn1-1 python[740180]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 56 istek (son 10 sn 12): quote/depth 26, user/positions 10, trade/openOrders 9, quote/klines 5, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
