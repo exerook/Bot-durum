@@ -585,3 +585,4 @@ Dec 17 19:01:02 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-17 19:01:02 [U] tarama
 Dec 17 19:01:03 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-17 19:01:03 [U] DOGE-USDT SHORT: fiyat 0.04747 seviyeye (0.04779) geldi, 1 dk mum bekleniyor
 Dec 17 19:01:10 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-17 19:01:10 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: bugünkü kâr kilitlendi (%55.0'e çıkıp %-85.3'e indi)
 Dec 17 19:02:08 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-17 19:02:08 [U] DOGE-USDT SHORT: tetik geldi ama girilmedi: bugünkü kâr kilitlendi (%55.0'e çıkıp %-85.5'e indi)
+Dec 17 19:06:07 ubuntu-1gb-fsn1-1 python[759900]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 24 istek (son 10 sn 5): user/positions 12, quote/ticker 6, quote/klines 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
