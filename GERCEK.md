@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-17 04:06 UTC
+# Bot durumu — 2026-12-17 04:07 UTC
 
 Mod: GERCEK HESAP
 Bakiye (özsermaye): 274.72 USDT · kullanılabilir 274.72 USDT
@@ -9,7 +9,7 @@ USTA evren (30): BTC, ETH, SOL, ZEC, HYPE, XRP, 1000PEPE, LTC, STRK, FRAX, NEAR,
 USTA kurulumlar: BTC SHORT 46091.9 (seviye); BTC SHORT 48201.3 (seviye); ETH SHORT 1411.53 (seviye); ETH SHORT 1481.77 (seviye); SOL SHORT 56.7663 (seviye); SOL SHORT 57.2867 (fib); ZEC SHORT 675.647 (seviye); ZEC SHORT 683.56 (seviye); XRP SHORT 0.76065 (seviye); XRP SHORT 0.769502 (fib); NEAR SHORT 2.49853 (seviye); NEAR SHORT 2.527 (seviye); WLD SHORT 0.198229 (seviye); WLD SHORT 0.20395 (seviye); DOGE SHORT 0.04593 (seviye); DOGE SHORT 0.0462526 (fib); POWER LONG 0.134635 (seviye); BNB SHORT 439.36 (seviye); BNB SHORT 467.605 (seviye); SUI SHORT 0.565281 (fib); SUI SHORT 0.57562 (seviye); INJ SHORT 4.94644 (seviye); ADA SHORT 0.12295 (seviye); ADA SHORT 0.124394 (fib)
 USTA karne: henüz kapanan işlem yok
 USTA gölge (süzgece takılan girişler, sanal): 4 bitti -3.45R · uzak giriş 2 giriş -0.94R · gece saati 1 giriş -1.28R · BTC 1 saat 1 giriş -1.23R · izleniyor 1
-  Gölge açık: LINK SHORT 17.12 06:58 giriş 7.239 · şimdi 7.27 (-0.26R) · yapı 7.35913 · uzak giriş
+  Gölge açık: LINK SHORT 17.12 06:58 giriş 7.239 · şimdi 7.267 (-0.23R) · yapı 7.35913 · uzak giriş
   Gölge bitti: INJ SHORT 17.12 00:10 giriş 4.727 → çıkış 4.692 (17.12 01:08) · +0.20R (zirve +0.60R) · uzak giriş
   Gölge bitti: LINK SHORT 17.12 00:01 giriş 6.855 → çıkış 6.943 (17.12 02:49) · -1.28R (zirve +0.18R) · gece saati
   Gölge bitti: INJ SHORT 17.12 03:47 giriş 4.742 → çıkış 4.819 (17.12 04:54) · -1.23R (zirve +0.25R) · BTC 1 saat
