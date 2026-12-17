@@ -464,3 +464,9 @@ Dec 17 12:19:03 ubuntu-1gb-fsn1-1 python[749331]: [ISTEK SINIRI] 100410 su istek
 Dec 17 12:27:13 ubuntu-1gb-fsn1-1 python[749331]: 2026-12-17 12:27:13 ntfy bildirimi gitti: Bot işlem açtı: ZEC SHORT
 Dec 17 12:27:13 ubuntu-1gb-fsn1-1 python[749331]: 2026-12-17 12:27:13 ACILDI [U] ZEC-USDT SHORT | giris 669.05 stop 695.81 hedef yok, stop iz surer | 0.09 adet, 10x, risk 2.41 USDT (%0.93)
 Dec 17 12:30:08 ubuntu-1gb-fsn1-1 python[749331]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 59 istek (son 10 sn 17): quote/depth 27, user/positions 10, trade/openOrders 9, quote/klines 6, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 12:40:09 ubuntu-1gb-fsn1-1 python[749331]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 63 istek (son 10 sn 18): quote/depth 26, user/positions 11, trade/openOrders 9, quote/klines 9, user/balance 4, quote/ticker 4 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 12:40:32 ubuntu-1gb-fsn1-1 python[749331]: 2026-12-17 12:40:32 [U] DOGE-USDT SHORT kapatildi: günlük hedef doldu, kâr korunuyor · hareket yavaşladı: zirve 0, şimdi -1 USDT (%20 geri verince çıkar)
+Dec 17 12:40:32 ubuntu-1gb-fsn1-1 python[749331]: 2026-12-17 12:40:32 ntfy bildirimi gitti: Bot kapattı: DOGE SHORT -1 USDT
+Dec 17 12:40:40 ubuntu-1gb-fsn1-1 python[749331]: 2026-12-17 12:40:40 KAPANDI [U] DOGE-USDT SHORT | net -0.35R (-1.30 USDT, komisyon dahil, tahmin) | bugun %-5.94
+Dec 17 12:41:00 ubuntu-1gb-fsn1-1 python[749331]: 2026-12-17 12:41:00 [U] günlük kâr kilidi: bugün %+17.1'e çıktı, %+0.7'e indi (kilit %10) -> bugun yeni islem yok, acik islemlere dokunulmaz
+Dec 17 12:41:00 ubuntu-1gb-fsn1-1 python[749331]: 2026-12-17 12:41:00 ntfy bildirimi gitti: Bot bugün yeni işlem açmayacak
