@@ -575,3 +575,8 @@ Dec 17 18:20:09 ubuntu-1gb-fsn1-1 python[759900]: [ISTEK SINIRI] 100410 su istek
 Dec 17 18:37:01 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-17 18:37:01 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.36 ATR ötede (sınır 0.35)
 Dec 17 18:38:07 ubuntu-1gb-fsn1-1 python[759900]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 22 istek (son 10 sn 4): user/positions 13, quote/ticker 6, user/balance 2, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 17 18:44:09 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-17 18:44:09 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.38 ATR ötede (sınır 0.35)
+Dec 17 18:47:09 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-17 18:47:09 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.42 ATR ötede (sınır 0.35)
+Dec 17 18:49:01 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-17 18:49:01 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.41 ATR ötede (sınır 0.35)
+Dec 17 18:53:15 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-17 18:53:15 ntfy bildirimi gitti: Bot kendini kontrol etti: dikkat
+Dec 17 18:54:06 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-17 18:54:06 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: bugünkü kâr kilitlendi (%55.0'e çıkıp %-87.7'e indi)
+Dec 17 18:55:04 ubuntu-1gb-fsn1-1 python[759900]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 26 istek (son 10 sn 4): user/positions 13, quote/ticker 6, user/balance 4, quote/klines 2, quote/depth 1 | borsa: BingX 100410: Too many requests, please retry later
