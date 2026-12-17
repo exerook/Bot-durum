@@ -100,3 +100,9 @@ Dec 17 05:28:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bgercek.service - USTA bot
 Dec 17 05:28:19 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 05:28:19 Bot basladi | GERCEK HESAP | bakiye 273.32 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
 Dec 17 05:34:12 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 05:34:12 [U] INJ-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.39 ATR ötede (sınır 0.35)
 Dec 17 05:35:07 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 05:35:07 [U] INJ-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.43 ATR ötede (sınır 0.35)
+Dec 17 05:44:05 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 05:44:05 [U] INJ-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.51 ATR ötede (sınır 0.35)
+Dec 17 05:45:17 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 05:45:17 ntfy bildirimi gitti: Bot işlem açtı: WLD SHORT
+Dec 17 05:45:17 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 05:45:17 ACILDI [U] WLD-USDT SHORT | giris 0.1956 stop 0.2034 hedef yok, stop iz surer | 615.484 adet, 10x, risk 4.80 USDT (%1.77)
+Dec 17 05:45:17 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 05:45:17 [U] POWER-USDT LONG: fiyat 0.11017 seviyeye (0.103565) geldi, 1 dk mum bekleniyor
+Dec 17 05:46:11 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 05:46:11 [U] POWER-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.42 ATR ötede (sınır 0.35)
+Dec 17 05:47:18 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 05:47:18 [U] POWER-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.93 ATR ötede (sınır 0.35)
