@@ -472,3 +472,10 @@ Dec 17 12:41:00 ubuntu-1gb-fsn1-1 python[749331]: 2026-12-17 12:41:00 [U] günl�
 Dec 17 12:41:00 ubuntu-1gb-fsn1-1 python[749331]: 2026-12-17 12:41:00 ntfy bildirimi gitti: Bot bugün yeni işlem açmayacak
 Dec 17 12:51:03 ubuntu-1gb-fsn1-1 python[749331]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 57 istek (son 10 sn 8): quote/depth 19, user/positions 12, trade/openOrders 10, quote/klines 8, user/balance 4, quote/ticker 4 | borsa: BingX 100410: Too many requests, please retry later
 Dec 17 12:52:06 ubuntu-1gb-fsn1-1 python[749331]: 2026-12-17 12:52:06 ntfy bildirimi gitti: Bot kendini kontrol etti: dikkat
+Dec 17 13:00:29 ubuntu-1gb-fsn1-1 python[749331]: 2026-12-17 13:00:29 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, HYPE, 1000PEPE, XRP, LTC, CLO, NEAR, WLD, LINK, STRK, DOGE, ENA, TAO, XAUT, ARB, AAVE, SUI, NOT, AVAX, BNB, FRAX, BTW, POWER, INJ, ZRO, ADA, ONDO
+Dec 17 13:01:04 ubuntu-1gb-fsn1-1 python[749331]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 179 istek (son 10 sn 37): quote/klines 104, quote/depth 39, quote/price 25, user/positions 4, trade/openOrders 4, quote/ticker 3 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 13:01:12 ubuntu-1gb-fsn1-1 python[749331]: 2026-12-17 13:01:12 [U] FIRSAT: 2 sanal giris (DÜŞEN sakin); izlenen 3
+Dec 17 13:01:12 ubuntu-1gb-fsn1-1 python[749331]: 2026-12-17 13:01:12 [U] tarama: 27 coine bakildi, 14 kurulum (8 coin); 4s trendi zayif (ADX < 20.0): 8
+Dec 17 13:03:02 ubuntu-1gb-fsn1-1 python[749331]: 2026-12-17 13:03:02 [U] BTC-USDT SHORT kapatildi: günlük hedef doldu, kâr korunuyor · hareket yavaşladı: zirve 0, şimdi 0 USDT (%20 geri verince çıkar)
+Dec 17 13:03:02 ubuntu-1gb-fsn1-1 python[749331]: 2026-12-17 13:03:02 ntfy bildirimi gitti: Bot kapattı: BTC SHORT +0 USDT
+Dec 17 13:03:10 ubuntu-1gb-fsn1-1 python[749331]: 2026-12-17 13:03:10 KAPANDI [U] BTC-USDT SHORT | net +0.07R (+0.16 USDT, komisyon dahil, tahmin) | bugun %-5.88
