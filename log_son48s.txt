@@ -1,4 +1,3 @@
-Dec 16 13:01:16 ubuntu-1gb-fsn1-1 python[706646]: 2026-12-16 13:01:16 [U] tarama: 37 coine bakildi, 23 kurulum (17 coin); 4s trendi zayif (ADX < 20.0): 13; evren disi 7 coinde 7 golge kurulum
 Dec 16 14:01:07 ubuntu-1gb-fsn1-1 python[706646]: 2026-12-16 14:01:07 [U] tarama: 37 coine bakildi, 23 kurulum (16 coin); 4s trendi zayif (ADX < 20.0): 13; evren disi 7 coinde 6 golge kurulum
 Dec 16 14:11:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 16 14:11:16 ubuntu-1gb-fsn1-1 python[706646]: 2026-12-16 14:11:16 Bot durduruldu (guvenli kapanis)
@@ -798,3 +797,4 @@ Dec 17 23:00:29 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istek
 Dec 17 23:01:19 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-17 23:01:19 [U] FIRSAT: 5 sanal giris (DÜŞEN sakin); izlenen 33
 Dec 17 23:01:19 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-17 23:01:19 [U] tarama: 41 coine bakildi, 8 kurulum (8 coin); 4s trendi zayif (ADX < 20.0): 12; evren disi 11 coinde 5 golge kurulum
 Dec 17 23:15:42 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 38 istek (son 10 sn 21): quote/klines 18, user/positions 12, quote/ticker 6, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 23:30:38 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 34 istek (son 10 sn 17): user/positions 13, quote/klines 12, quote/ticker 7, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
