@@ -227,3 +227,11 @@ Dec 17 11:41:03 ubuntu-1gb-fsn1-1 python[743833]:     ~~~~~~~~~~~~~~~~~~^^^
 Dec 17 11:41:03 ubuntu-1gb-fsn1-1 python[743833]: ConnectionResetError: [Errno 104] Connection reset by peer
 Dec 17 11:41:03 ubuntu-1gb-fsn1-1 python[743833]: ----------------------------------------
 Dec 17 11:42:21 ubuntu-1gb-fsn1-1 python[743833]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 192 istek (son 10 sn 32): quote/depth 76, user/balance 51, user/positions 51, quote/klines 11, trade/openOrders 3 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 11:54:39 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
+Dec 17 11:54:39 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
+Dec 17 11:54:39 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 17 11:54:39 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 1min 40.325s CPU time over 1h 31min 45.540s wall clock time, 120M memory peak.
+Dec 17 11:54:39 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 17 11:54:41 ubuntu-1gb-fsn1-1 python[748135]: positionHistory POWER-USDT: {"positionHistory": []}
+Dec 17 11:54:43 ubuntu-1gb-fsn1-1 python[748135]: gecmis teshis: borsa yolu: 13 satir
+Dec 17 11:57:38 ubuntu-1gb-fsn1-1 python[748135]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 194 istek (son 10 sn 33): quote/depth 77, user/balance 51, user/positions 51, quote/klines 11, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later

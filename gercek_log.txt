@@ -436,3 +436,14 @@ Dec 17 11:52:08 ubuntu-1gb-fsn1-1 python[743830]: [ISTEK SINIRI] 100410 su istek
 Dec 17 11:52:09 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 11:52:09 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.43 ATR ötede (sınır 0.35)
 Dec 17 11:52:09 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 11:52:09 [U] WLD-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.90 ATR ötede (sınır 0.35)
 Dec 17 11:54:03 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 11:54:03 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.42 ATR ötede (sınır 0.35)
+Dec 17 11:54:38 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz)...
+Dec 17 11:54:39 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 11:54:39 Bot durduruldu (guvenli kapanis)
+Dec 17 11:54:39 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Deactivated successfully.
+Dec 17 11:54:39 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
+Dec 17 11:54:39 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Consumed 21.437s CPU time over 1h 31min 45.534s wall clock time, 79.9M memory peak.
+Dec 17 11:54:39 ubuntu-1gb-fsn1-1 systemd[1]: Started bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
+Dec 17 11:54:41 ubuntu-1gb-fsn1-1 python[748130]: 2026-12-17 11:54:41 Bot basladi | GERCEK HESAP | bakiye 258.86 USDT | risk/islem: U %0.5 | ayni anda en cok acik islem: U 3
+Dec 17 11:55:02 ubuntu-1gb-fsn1-1 python[748130]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 23 istek (son 10 sn 8): trade/openOrders 5, user/positions 5, quote/depth 4, user/balance 3, quote/klines 2, quote/ticker 2, quote/contracts 1, positionSide/dual 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 11:55:09 ubuntu-1gb-fsn1-1 python[748130]: 2026-12-17 11:55:09 [U] WLD-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.87 ATR ötede (sınır 0.35)
+Dec 17 11:56:15 ubuntu-1gb-fsn1-1 python[748130]: 2026-12-17 11:56:15 ntfy bildirimi gitti: Bot işlem açtı: BTC SHORT
+Dec 17 11:56:15 ubuntu-1gb-fsn1-1 python[748130]: 2026-12-17 11:56:15 ACILDI [U] BTC-USDT SHORT | giris 45721.4 stop 47550.3 hedef yok, stop iz surer | 0.0013 adet, 10x, risk 2.38 USDT (%0.92)
