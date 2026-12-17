@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-17 18:23 UTC
+# Bot durumu — 2026-12-17 18:34 UTC
 
 Mod: GERCEK HESAP
 Bakiye (özsermaye): 31.99 USDT · kullanılabilir 31.99 USDT
@@ -13,10 +13,10 @@ USTA katlama ölçer (ölçüm, söz değil): işlem başı risk en çok %0.5 ·
 USTA piyasa hâline göre fırsat: şu an DÜŞEN + sakin piyasa · bu hâlde gerçek işleme izinli (deneme boyu): RSI dönüşü LONG, önceki gün tuzağı LONG · aday (ölçüt beklenmeden): önceki gün tuzağı LONG [DÜŞEN + sakin], RSI dönüşü LONG [DÜŞEN + sakin] · sanal ölçüm: 22 giriş bitti, 4 izleniyor · bu hâlde en iyiler: önceki gün tuzağı LONG 2 giriş +0.5R · önceki gün tuzağı SHORT 4 giriş -3.4R · RSI dönüşü SHORT 16 giriş -16.6R · izin ölçütü: >= 40 giriş, >= +6R, iki yarı artı, >= 8 gün · geçmiş sınama (2 yıl): 169 hücreden 1'i geçti; bu izin kuralı son 30 günde 61 giriş ort +0,13R, 2 yılda 543 giriş ort -0,02R
 USTA erken kesme ölçümü (7 işlem): 6 dk kuralı 0 işlemde tetiklenirdi, fark +0.00R · 45 dk kuralı 7 işlemde, fark +4.79R (artı = kural daha iyi)
 USTA gölge (süzgece takılan girişler, sanal): 43 bitti -24.36R · uzak giriş 20 giriş -17.05R · işlem sayısı 6 giriş -0.66R · yeni: tuzak kırılım 4 giriş -0.83R · günlük koruma 4 giriş -0.95R · BTC 4 saat 3 giriş -2.60R · günlük kâr kilidi 3 giriş +0.12R · gece saati 1 giriş -1.28R · BTC 1 saat 1 giriş -1.23R · aynı yön 15 dk 1 giriş +0.12R · izleniyor 4
-  Gölge açık: SOL SHORT 17.12 20:07 giriş 58.217 · şimdi 58.236 (-0.04R) · yapı 58.7579 · günlük kâr kilidi
-  Gölge açık: SOL SHORT 17.12 20:11 giriş 58.251 · şimdi 58.236 (+0.02R) · yapı 58.9439 · yeni: tuzak kırılım
-  Gölge açık: DOGE SHORT 17.12 20:56 giriş 0.04764 · şimdi 0.04759 (+0.08R) · yapı 0.0482383 · yeni: tuzak kırılım
-  Gölge açık: ZEC SHORT 17.12 21:18 giriş 677.92 · şimdi 679.8 (-0.15R) · yapı 690.449 · günlük kâr kilidi
+  Gölge açık: SOL SHORT 17.12 20:07 giriş 58.217 · şimdi 58.123 (+0.17R) · yapı 58.7579 · günlük kâr kilidi
+  Gölge açık: SOL SHORT 17.12 20:11 giriş 58.251 · şimdi 58.123 (+0.18R) · yapı 58.9439 · yeni: tuzak kırılım
+  Gölge açık: DOGE SHORT 17.12 20:56 giriş 0.04764 · şimdi 0.04742 (+0.37R) · yapı 0.0482383 · yeni: tuzak kırılım
+  Gölge açık: ZEC SHORT 17.12 21:18 giriş 677.92 · şimdi 677.33 (+0.05R) · yapı 690.449 · günlük kâr kilidi
   Gölge bitti: ONDO SHORT 17.12 14:14 giriş 0.2097 → çıkış 0.2088 (17.12 14:40) · +0.05R (zirve +0.46R) · günlük koruma
   Gölge bitti: INJ SHORT 17.12 13:49 giriş 4.909 → çıkış 4.981 (17.12 14:45) · -1.24R (zirve +0.07R) · günlük koruma
   Gölge bitti: DOGE SHORT 17.12 11:04 giriş 0.04542 → çıkış 0.04621 (17.12 15:32) · -1.23R (zirve +0.07R) · uzak giriş
