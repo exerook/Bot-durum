@@ -405,3 +405,13 @@ Dec 17 10:47:04 ubuntu-1gb-fsn1-1 python[743830]: [ISTEK SINIRI] 100410 su istek
 Dec 17 10:49:12 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:49:12 [U] INJ-USDT SHORT: tetik geldi ama girilmedi: koruma: ust uste kayip molasi
 Dec 17 10:52:12 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:52:12 [U] POWER-USDT LONG: fiyat 0.14116 seviyeye (0.133756) geldi, 1 dk mum bekleniyor
 Dec 17 10:53:03 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:53:03 [U] POWER-USDT LONG: tetik geldi ama girilmedi: koruma: ust uste kayip molasi
+Dec 17 10:54:07 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:54:07 [U] WLD-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.99 ATR ötede (sınır 0.35)
+Dec 17 10:54:07 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:54:07 [U] POWER-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.51 ATR ötede (sınır 0.35)
+Dec 17 10:57:09 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:57:09 [U] POWER-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.60 ATR ötede (sınır 0.35)
+Dec 17 10:57:10 ubuntu-1gb-fsn1-1 python[743830]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 49 istek (son 10 sn 18): user/positions 12, trade/openOrders 10, quote/depth 10, quote/klines 8, quote/ticker 5, user/balance 4 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 10:58:14 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:58:14 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.46 ATR ötede (sınır 0.35)
+Dec 17 10:59:05 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:59:05 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.47 ATR ötede (sınır 0.35)
+Dec 17 11:00:32 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 11:00:32 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, HYPE, 1000PEPE, XRP, STRK, CLO, LINK, WLD, NEAR, DOGE, ENA, XAUT, AAVE, TAO, LTC, ARB, POWER, BNB, SUI, AVAX, FRAX, BTW, ZRO, INJ, ONDO, ADA, APT | makasi genis / demoda yok: NOT
+Dec 17 11:01:17 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 11:01:17 [U] tarama: 29 coine bakildi, 21 kurulum (12 coin); 4s trendi zayif (ADX < 20.0): 11
+Dec 17 11:02:08 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 11:02:08 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.43 ATR ötede (sınır 0.35)
+Dec 17 11:03:15 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 11:03:15 [U] POWER-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.41 ATR ötede (sınır 0.35)
