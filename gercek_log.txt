@@ -401,3 +401,7 @@ Dec 17 10:36:39 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:36:39 ntfy bildi
 Dec 17 10:38:16 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:38:16 [U] WLD-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.56 ATR ötede (sınır 0.35)
 Dec 17 10:39:06 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:39:06 [U] WLD-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.65 ATR ötede (sınır 0.35)
 Dec 17 10:41:14 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:41:14 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.53 ATR ötede (sınır 0.35)
+Dec 17 10:47:04 ubuntu-1gb-fsn1-1 python[743830]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 50 istek (son 10 sn 13): quote/klines 12, user/positions 11, trade/openOrders 9, quote/depth 9, quote/ticker 5, user/balance 4 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 10:49:12 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:49:12 [U] INJ-USDT SHORT: tetik geldi ama girilmedi: koruma: ust uste kayip molasi
+Dec 17 10:52:12 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:52:12 [U] POWER-USDT LONG: fiyat 0.14116 seviyeye (0.133756) geldi, 1 dk mum bekleniyor
+Dec 17 10:53:03 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:53:03 [U] POWER-USDT LONG: tetik geldi ama girilmedi: koruma: ust uste kayip molasi
