@@ -559,3 +559,5 @@ Dec 17 17:00:59 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Consumed 15.589s 
 Dec 17 17:00:59 ubuntu-1gb-fsn1-1 systemd[1]: Started bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
 Dec 17 17:01:01 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-17 17:01:01 Bot basladi | GERCEK HESAP | bakiye 316.96 USDT | risk/islem: U %0.5 | ayni anda en cok acik islem: U 3
 Dec 17 17:04:06 ubuntu-1gb-fsn1-1 python[759900]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 25 istek (son 10 sn 4): user/positions 13, quote/ticker 6, user/balance 4, quote/klines 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 17 17:05:24 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-17 17:05:24 [U] DOGE-USDT SHORT: fiyat 0.0476 seviyeye (0.04779) geldi, 1 dk mum bekleniyor
+Dec 17 17:05:37 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-17 17:05:37 [U] SOL-USDT SHORT: fiyat 58.07 seviyeye (58.44) geldi, 1 dk mum bekleniyor
