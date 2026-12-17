@@ -1,6 +1,3 @@
-Dec 16 03:50:09 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:50:09 ntfy bildirimi gitti: Bot kendini kontrol etti: dikkat
-Dec 16 03:55:12 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:55:12 1INCH-USDT: defterde %0.2 icinde 20,282 USDT var -> tutar 24,588 yerine 20,282 USDT
-Dec 16 03:55:14 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:55:14 ntfy bildirimi gitti: Bot işlem açtı: 1INCH SHORT
 Dec 16 03:55:14 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 03:55:14 ACILDI [U] 1INCH-USDT SHORT | giris 0.04667 stop 0.04836 hedef yok, stop iz surer | 433921 adet, 10x, risk 733.33 USDT (%2.57)
 Dec 16 04:00:58 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 04:00:58 [U] tarama: 36 coine bakildi, 26 kurulum (16 coin); 4s trendi zayif (ADX < 20.0): 13; evren disi 9 coinde 2 golge kurulum
 Dec 16 04:04:11 ubuntu-1gb-fsn1-1 python[691133]: 2026-12-16 04:04:11 [U] LINK-USDT SHORT: tetik geldi ama girilmedi: aynı yön 15 dk: son 9 dakikada SHORT açıldı (coinler birlikte döner)
@@ -798,3 +795,6 @@ Dec 17 15:01:34 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 15:01:34 [U] FIRSAT
 Dec 17 15:01:34 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 15:01:34 [U] tarama: 38 coine bakildi, 15 kurulum (11 coin); 4s trendi zayif (ADX < 20.0): 12; evren disi 9 coinde 3 golge kurulum
 Dec 17 15:01:36 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 15:01:36 [U] SUI-USDT SHORT: fiyat 0.573 seviyeye (0.57562) geldi, 1 dk mum bekleniyor
 Dec 17 15:01:37 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 15:01:37 [U] POWER-USDT LONG: fiyat 0.15321 seviyeye (0.146841) geldi, 1 dk mum bekleniyor
+Dec 17 15:10:14 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 15:10:14 ntfy bildirimi gitti: Bot işlem açtı: POWER LONG
+Dec 17 15:10:14 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 15:10:14 ACILDI [U] POWER-USDT LONG | giris 0.15043 stop 0.13757 hedef yok, stop iz surer | 38333.5 adet, 7x, risk 492.97 USDT (%1.76)
+Dec 17 15:11:07 ubuntu-1gb-fsn1-1 python[755586]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 72 istek (son 10 sn 9): quote/depth 23, quote/klines 11, user/positions 11, trade/openOrders 9, quote/ticker 5, user/balance 4, trade/order 2, quote/price 1 | borsa: BingX 100410: Too many requests, please retry later
