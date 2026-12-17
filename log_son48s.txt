@@ -1,13 +1,3 @@
-Dec 15 11:09:06 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 11:09:06 [U] OPENEDEN-USDT LONG: tetik geldi ama girilmedi: bugün tabana indi (%1.5, taban %2)
-Dec 15 11:13:11 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 11:13:11 [U] AAVE-USDT SHORT: tetik geldi ama girilmedi: bugün tabana indi (%2.2, taban %2)
-Dec 15 11:14:11 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 11:14:11 [U] OPENEDEN-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.53 ATR ötede (sınır 0.5)
-Dec 15 11:14:12 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 11:14:12 [U] AAVE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.50 ATR ötede (sınır 0.5)
-Dec 15 11:17:11 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 11:17:11 [U] OPENEDEN-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.64 ATR ötede (sınır 0.5)
-Dec 15 11:18:12 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 11:18:12 [U] OPENEDEN-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.66 ATR ötede (sınır 0.5)
-Dec 15 11:18:12 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 11:18:12 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: bugün tabana indi (%2.7, taban %2)
-Dec 15 11:19:13 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 11:19:13 [U] OPENEDEN-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.76 ATR ötede (sınır 0.5)
-Dec 15 11:20:02 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 11:20:02 [U] OPENEDEN-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.80 ATR ötede (sınır 0.5)
-Dec 15 11:22:04 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 11:22:04 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.03 ATR ötede (sınır 0.5)
 Dec 15 11:23:05 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 11:23:05 [U] OPENEDEN-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.85 ATR ötede (sınır 0.5)
 Dec 15 11:24:06 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 11:24:06 [U] UNI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.56 ATR ötede (sınır 0.5)
 Dec 15 11:25:06 ubuntu-1gb-fsn1-1 python[672213]: 2026-12-15 11:25:06 [U] AAVE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.58 ATR ötede (sınır 0.5)
@@ -798,3 +788,13 @@ Dec 17 00:45:29 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 00:45:29 [U] CLO-US
 Dec 17 00:51:03 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 00:51:03 [U] PEOPLE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.50 ATR ötede (sınır 0.35)
 Dec 17 00:57:09 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 00:57:09 [U] PEOPLE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.57 ATR ötede (sınır 0.35)
 Dec 17 01:00:24 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 01:00:24 [U] haber takvimi: 4 ABD yuksek etkili veri bu hafta
+Dec 17 01:01:16 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 01:01:16 [U] FIRSAT: 7 sanal giris (DÜŞEN sakin); izlenen 28
+Dec 17 01:01:16 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 01:01:16 [U] tarama: 36 coine bakildi, 28 kurulum (19 coin); 4s trendi zayif (ADX < 20.0): 14; evren disi 7 coinde 8 golge kurulum
+Dec 17 01:01:17 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 01:01:17 [U] POWER-USDT LONG: fiyat 0.131 seviyeye (0.126465) geldi, 1 dk mum bekleniyor
+Dec 17 01:01:57 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 01:01:56 [U] BCH-USDT SHORT: fiyat 178.14 seviyeye (179.195) geldi, 1 dk mum bekleniyor
+Dec 17 01:02:34 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 01:02:34 [U] ATH-USDT SHORT: fiyat 0.002539 seviyeye (0.0025655) geldi, 1 dk mum bekleniyor
+Dec 17 01:04:14 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 01:04:14 [U] BCH-USDT SHORT: tetik geldi ama girilmedi: BTC son 1 saatte ters yönde (%+1.47)
+Dec 17 01:05:04 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 01:05:04 [U] BCH-USDT SHORT: tetik geldi ama girilmedi: BTC son 1 saatte ters yönde (%+1.42)
+Dec 17 01:06:08 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 01:06:08 POWER-USDT: defterde %0.2 icinde 4,777 USDT var -> tutar 7,153 yerine 4,777 USDT
+Dec 17 01:06:11 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 01:06:11 ntfy bildirimi gitti: Bot işlem açtı: POWER LONG
+Dec 17 01:06:11 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 01:06:11 ACILDI [U] POWER-USDT LONG | giris 0.12851 stop 0.11932 hedef yok, stop iz surer | 37198.9 adet, 9x, risk 341.86 USDT (%1.17)
