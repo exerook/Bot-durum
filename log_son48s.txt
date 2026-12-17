@@ -1,18 +1,3 @@
-Dec 15 17:03:53 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 15 17:03:54 ubuntu-1gb-fsn1-1 python[685354]: 2026-12-15 17:03:54 Bot durduruldu (guvenli kapanis)
-Dec 15 17:03:54 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 15 17:03:54 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 15 17:03:54 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 8.437s CPU time over 20min 49.518s wall clock time, 86M memory peak.
-Dec 15 17:03:54 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 15 17:03:56 ubuntu-1gb-fsn1-1 python[685746]: 2026-12-15 17:03:56 Bot basladi | DEMO (VST) | bakiye 35638.47 USDT | risk/islem: U her islem bakiyenin %33'i teminat, tek islem acil freni en cok %12 | ayni anda en cok acik islem: U 3
-Dec 15 17:09:12 ubuntu-1gb-fsn1-1 python[685746]: 2026-12-15 17:09:12 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.17 ATR ötede (sınır 0.35)
-Dec 15 17:10:03 ubuntu-1gb-fsn1-1 python[685746]: 2026-12-15 17:10:03 [U] PENDLE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.54 ATR ötede (sınır 0.35)
-Dec 15 17:11:06 ubuntu-1gb-fsn1-1 python[685746]: 2026-12-15 17:11:06 [U] ENS-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.40 ATR ötede (sınır 0.35)
-Dec 15 17:14:12 ubuntu-1gb-fsn1-1 python[685746]: 2026-12-15 17:14:12 [U] PENDLE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.49 ATR ötede (sınır 0.35)
-Dec 15 17:16:03 ubuntu-1gb-fsn1-1 python[685746]: 2026-12-15 17:16:03 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.11 ATR ötede (sınır 0.35)
-Dec 15 17:17:04 ubuntu-1gb-fsn1-1 python[685746]: 2026-12-15 17:17:04 [U] PENDLE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.53 ATR ötede (sınır 0.35)
-Dec 15 17:18:07 ubuntu-1gb-fsn1-1 python[685746]: 2026-12-15 17:18:07 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.17 ATR ötede (sınır 0.35)
-Dec 15 17:18:07 ubuntu-1gb-fsn1-1 python[685746]: 2026-12-15 17:18:07 [U] PENDLE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.61 ATR ötede (sınır 0.35)
 Dec 15 17:20:13 ubuntu-1gb-fsn1-1 python[685746]: 2026-12-15 17:20:13 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.25 ATR ötede (sınır 0.35)
 Dec 15 17:21:04 ubuntu-1gb-fsn1-1 python[685746]: 2026-12-15 17:21:04 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.27 ATR ötede (sınır 0.35)
 Dec 15 17:21:04 ubuntu-1gb-fsn1-1 python[685746]: 2026-12-15 17:21:04 [U] PENDLE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.71 ATR ötede (sınır 0.35)
@@ -798,3 +783,18 @@ Dec 17 08:14:44 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:14:44 Hata (7): 
 Dec 17 08:15:25 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:15:25 Hata (8): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 23s).
 Dec 17 08:16:11 ubuntu-1gb-fsn1-1 python[734819]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 6 istek (son 10 sn 4): user/positions 2, trade/openOrders 2, quote/klines 2
 Dec 17 08:16:24 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:16:24 [U] DOGE-USDT SHORT: fiyat 0.04584 seviyeye (0.04593) geldi, 1 dk mum bekleniyor
+Dec 17 08:17:31 ubuntu-1gb-fsn1-1 python[734819]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/trade/openOrders | bu surec son 60 sn 52 istek (son 10 sn 8): trade/openOrders 26, user/positions 11, quote/klines 8, quote/ticker 4, user/balance 3
+Dec 17 08:17:31 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:17:31 Hata (1): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744649 (in 294s).
+Dec 17 08:17:41 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:17:41 Hata (2): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744650 (in 284s).
+Dec 17 08:17:56 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:17:56 Hata (3): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744649 (in 268s).
+Dec 17 08:18:17 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:18:17 Hata (4): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744649 (in 248s).
+Dec 17 08:18:43 ubuntu-1gb-fsn1-1 python[734819]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/trade/openOrders | bu surec son 60 sn 6 istek (son 10 sn 2): user/positions 3, trade/openOrders 3
+Dec 17 08:18:43 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:18:43 Hata (5): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744649 (in 222s).
+Dec 17 08:18:43 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:18:43 Bot ust uste 5 hata aldi: BingX 100410: Rate limit exceeded. Please retry after 1797495744649 (in 222s).
+Dec 17 08:19:13 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:19:13 Hata (6): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744650 (in 192s).
+Dec 17 08:19:49 ubuntu-1gb-fsn1-1 python[734819]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/trade/openOrders | bu surec son 60 sn 4 istek (son 10 sn 2): user/positions 2, trade/openOrders 2
+Dec 17 08:19:49 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:19:49 Hata (7): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744649 (in 156s).
+Dec 17 08:20:29 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:20:29 Hata (8): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744649 (in 116s).
+Dec 17 08:21:15 ubuntu-1gb-fsn1-1 python[734819]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/trade/openOrders | bu surec son 60 sn 4 istek (son 10 sn 2): user/positions 2, trade/openOrders 2
+Dec 17 08:21:15 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:21:15 Hata (9): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744649 (in 70s).
+Dec 17 08:22:05 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:22:05 Hata (10): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744649 (in 20s).

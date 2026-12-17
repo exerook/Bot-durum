@@ -227,3 +227,18 @@ Dec 17 08:14:46 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:14:46 Hata (7): 
 Dec 17 08:15:27 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:15:27 Hata (8): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 21s).
 Dec 17 08:16:13 ubuntu-1gb-fsn1-1 python[734824]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 9 istek (son 10 sn 7): quote/klines 4, trade/openOrders 3, user/positions 2
 Dec 17 08:16:16 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:16:16 [U] INJ-USDT SHORT: fiyat 4.913 seviyeye (4.9486) geldi, 1 dk mum bekleniyor
+Dec 17 08:17:24 ubuntu-1gb-fsn1-1 python[734824]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/trade/openOrders | bu surec son 60 sn 50 istek (son 10 sn 10): trade/openOrders 26, user/positions 10, quote/klines 8, user/balance 3, quote/ticker 3
+Dec 17 08:17:24 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:17:24 Hata (1): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744649 (in 300s).
+Dec 17 08:17:35 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:17:35 Hata (2): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744649 (in 290s).
+Dec 17 08:17:50 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:17:50 Hata (3): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744649 (in 275s).
+Dec 17 08:18:11 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:18:11 Hata (4): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744650 (in 254s).
+Dec 17 08:18:36 ubuntu-1gb-fsn1-1 python[734824]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/trade/openOrders | bu surec son 60 sn 6 istek (son 10 sn 2): user/positions 3, trade/openOrders 3
+Dec 17 08:18:36 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:18:36 Hata (5): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744649 (in 229s).
+Dec 17 08:18:36 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:18:36 Bot ust uste 5 hata aldi: BingX 100410: Rate limit exceeded. Please retry after 1797495744649 (in 229s).
+Dec 17 08:19:07 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:19:07 Hata (6): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744649 (in 198s).
+Dec 17 08:19:42 ubuntu-1gb-fsn1-1 python[734824]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/trade/openOrders | bu surec son 60 sn 4 istek (son 10 sn 2): user/positions 2, trade/openOrders 2
+Dec 17 08:19:42 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:19:42 Hata (7): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744650 (in 163s).
+Dec 17 08:20:23 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:20:23 Hata (8): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744649 (in 122s).
+Dec 17 08:21:09 ubuntu-1gb-fsn1-1 python[734824]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/trade/openOrders | bu surec son 60 sn 4 istek (son 10 sn 2): user/positions 2, trade/openOrders 2
+Dec 17 08:21:09 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:21:09 Hata (9): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744649 (in 76s).
+Dec 17 08:21:59 ubuntu-1gb-fsn1-1 python[734824]: 2026-12-17 08:21:59 Hata (10): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744650 (in 26s).
