@@ -1,10 +1,3 @@
-Dec 15 12:21:28 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 15 12:21:28 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 5.337s CPU time over 19min 56.661s wall clock time, 87.9M memory peak.
-Dec 15 12:21:28 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 15 12:21:30 ubuntu-1gb-fsn1-1 python[679354]: 2026-12-15 12:21:30 Bot basladi | DEMO (VST) | bakiye 37501.36 USDT | risk/islem: U her islem bakiyenin %33'i teminat, tek islem acil freni en cok %12 | ayni anda en cok acik islem: U 3
-Dec 15 12:22:08 ubuntu-1gb-fsn1-1 python[679354]: 2026-12-15 12:22:08 [U] ENS-USDT SHORT: fiyat 2.757 seviyeye (2.78125) geldi, 1 dk mum bekleniyor
-Dec 15 12:29:12 ubuntu-1gb-fsn1-1 python[679354]: 2026-12-15 12:29:12 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.79 ATR ötede (sınır 0.5)
-Dec 15 12:30:02 ubuntu-1gb-fsn1-1 python[679354]: 2026-12-15 12:30:02 [U] SEI-USDT SHORT kapatildi: yapı bozuldu: 5 dakikalık mum 0.02906 seviyenin (0.0290488) ötesinde kapandı
 Dec 15 12:30:02 ubuntu-1gb-fsn1-1 python[679354]: 2026-12-15 12:30:02 ntfy bildirimi gitti: Bot kapattı: SEI SHORT -1,896 USDT
 Dec 15 12:30:11 ubuntu-1gb-fsn1-1 python[679354]: 2026-12-15 12:30:11 KAPANDI [U] SEI-USDT SHORT | net -0.52R (-1997.78 USDT, komisyon dahil, tahmin) | bugun %-1.50
 Dec 15 12:31:10 ubuntu-1gb-fsn1-1 python[679354]: 2026-12-15 12:31:10 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.77 ATR ötede (sınır 0.5)
@@ -798,3 +791,10 @@ Dec 17 02:32:58 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 02:32:58 [U] LINK-U
 Dec 17 02:33:10 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 02:33:10 [U] PEOPLE-USDT SHORT: fiyat 0.003993 seviyeye (0.00401754) geldi, 1 dk mum bekleniyor
 Dec 17 02:34:07 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 02:34:07 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: BTC son 4 saatte ters yönde (%+1.54)
 Dec 17 02:53:07 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 02:53:07 [U] PEOPLE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.35 ATR ötede (sınır 0.35)
+Dec 17 02:58:33 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 02:58:33 [U] POWER-USDT LONG: fiyat 0.13981 seviyeye (0.134635) geldi, 1 dk mum bekleniyor
+Dec 17 03:00:04 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 03:00:04 [U] PEOPLE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.47 ATR ötede (sınır 0.35)
+Dec 17 03:01:16 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 03:01:16 [U] FIRSAT: 6 sanal giris (DÜŞEN sakin); izlenen 26
+Dec 17 03:01:16 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 03:01:16 [U] tarama: 37 coine bakildi, 30 kurulum (20 coin); 4s trendi zayif (ADX < 20.0): 14; evren disi 7 coinde 8 golge kurulum
+Dec 17 03:01:36 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 03:01:36 [U] 1000BONK-USDT SHORT: fiyat 0.001844 seviyeye (0.00185632) geldi, 1 dk mum bekleniyor
+Dec 17 03:03:02 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 03:03:02 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: BTC son 4 saatte ters yönde (%+1.96)
+Dec 17 03:03:02 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 03:03:02 [U] PEOPLE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.41 ATR ötede (sınır 0.35)
