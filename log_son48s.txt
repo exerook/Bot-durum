@@ -1,7 +1,3 @@
-Dec 17 08:12:05 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 17 08:12:24 ubuntu-1gb-fsn1-1 python[734345]: 2026-12-17 08:12:24 Bot durduruldu (guvenli kapanis)
-Dec 17 08:12:24 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 17 08:12:24 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
 Dec 17 08:12:24 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 4.051s CPU time over 10min 23.481s wall clock time, 81M memory peak.
 Dec 17 08:12:24 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 17 08:12:26 ubuntu-1gb-fsn1-1 python[734819]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/trade/openOrders | bu surec son 60 sn 3 istek (son 10 sn 3): quote/contracts 1, positionSide/dual 1, trade/openOrders 1
@@ -798,3 +794,7 @@ Dec 18 08:42:11 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 08:42:11 [U] ONDO-U
 Dec 18 08:45:10 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 23 istek (son 10 sn 5): user/positions 13, quote/ticker 6, user/balance 2, quote/klines 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 18 08:45:11 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 08:45:11 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.72 ATR ötede (sınır 0.35)
 Dec 18 08:45:11 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 08:45:11 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.17 ATR ötede (sınır 0.35)
+Dec 18 08:56:08 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 29 istek (son 10 sn 8): user/positions 13, quote/klines 8, quote/ticker 6, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 18 08:59:10 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 08:59:10 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.17 ATR ötede (sınır 0.35)
+Dec 18 09:00:07 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 09:00:07 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.19 ATR ötede (sınır 0.35)
+Dec 18 09:00:36 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 09:00:36 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, XRP, LTC, ENA, AAVE, TAO, STRK, DOGE, SUI, LINK, XAUT, BNB, CLO, AVAX, BLESS, INIT, NOT, RIVER, BTW, FRAX, UNI, FIL, ONDO, 1000BONK, POWER, ZRO, BCH | makasi genis / demoda yok: HYPE, 1000PEPE, WLD, NEAR, ADA, ARB, INJ, FARTCOIN, GALA, JTO, APT
