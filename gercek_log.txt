@@ -637,3 +637,8 @@ Dec 18 00:45:02 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 00:45:02 [U] XRP-US
 Dec 18 00:48:04 ubuntu-1gb-fsn1-1 python[759900]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 26 istek (son 10 sn 5): user/positions 12, quote/klines 7, quote/ticker 6, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 18 00:49:01 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 00:49:01 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: BTC son 1 saatte ters yönde (%+1.21)
 Dec 18 00:55:04 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 00:55:04 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: BTC son 1 saatte ters yönde (%+0.78)
+Dec 18 00:59:03 ubuntu-1gb-fsn1-1 python[759900]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 30 istek (son 10 sn 7): user/positions 13, quote/klines 9, quote/ticker 6, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 18 01:00:27 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 01:00:27 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, HYPE, 1000PEPE, XRP, LTC, ENA, WLD, NEAR, DOGE, XAUT, LINK, TAO, AAVE, SUI, CLO, STRK, NOT, AVAX, BNB, ARB, INIT, RIVER, ADA, BTW, FARTCOIN, INJ, FRAX
+Dec 18 01:01:19 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 01:01:19 [U] NEAR-USDT LONG: hâl fırsatı: önceki gün tuzağı ama girilmedi: BTC son 4 saatte ters yönde (%-1.80)
+Dec 18 01:01:19 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 01:01:19 [U] FIRSAT: 1 sanal giris (DÜŞEN sakin); izlenen 5
+Dec 18 01:01:19 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 01:01:19 [U] tarama: 30 coine bakildi, 16 kurulum (10 coin); 4s trendi zayif (ADX < 20.0): 5
