@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-18 11:27 UTC
+# Bot durumu — 2026-12-18 11:38 UTC
 
 Mod: GERCEK HESAP
 Bakiye (özsermaye): 0.27 USDT · kullanılabilir 0.27 USDT
@@ -6,15 +6,15 @@ Bot kasası hesaplanamadı: yalnız demo hesapta
 Çalışan sistem: U (long+short) · en çok 3 işlem · her işlemin pozisyonu bakiyenin %33.3'i · tek işlem en çok bakiyenin 1.5 katı (kaldıraç en çok 10) · acil fren: tek işlemde en çok %3, toplam %9 · canlı giriş türleri: seviye, fib
 USTA: 30 coin (demo makası dar) · günlük + 4s yön aynı, fiyat destek / direnç / Fibonacci seviyesine gelip 1 dk mum hacimle dönünce girer · her işlem bakiyenin %33.3'i · acil fren %9 · kâr zirveden geri verince çıkar · en çok 3 işlem
 USTA evren (30): BTC, ETH, SOL, ZEC, HYPE, 1000PEPE, XRP, LTC, ENA, WLD, NEAR, AAVE, TAO, STRK, DOGE, SUI, LINK, XAUT, ADA, BNB, CLO, ARB, AVAX, BLESS, INIT, NOT, INJ, RIVER, BTW, FRAX
-USTA kurulumlar: BTC SHORT 46153.7 (seviye); BTC SHORT 48201.3 (seviye); ETH SHORT 1485.67 (seviye); ETH SHORT 1538.59 (seviye); SOL SHORT 56.1279 (fib, seviyede, girilmedi: uzak giriş: fiyat seviyeden 0.59 ATR ötede (sınır 0.35)); SOL SHORT 56.7663 (seviye, seviyede, girilmedi: uzak giriş: fiyat seviyeden 1.07 ATR ötede (sınır 0.35)); ZEC SHORT 680.927 (seviye); ZEC SHORT 727.843 (seviye); XRP SHORT 0.7773 (seviye, seviyede, girilmedi: uzak giriş: fiyat seviyeden 1.06 ATR ötede (sınır 0.35)); XRP SHORT 0.7916 (seviye); NEAR SHORT 2.38291 (seviye); NEAR SHORT 2.4995 (seviye); DOGE SHORT 0.04785 (seviye); DOGE SHORT 0.049265 (seviye); SUI SHORT 0.576733 (seviye); SUI SHORT 0.5903 (seviye); BNB SHORT 440.419 (fib); INJ SHORT 4.79077 (seviye); INJ SHORT 4.9486 (seviye)
+USTA kurulumlar: BTC SHORT 46153.7 (seviye); BTC SHORT 48201.3 (seviye); ETH SHORT 1485.67 (seviye); ETH SHORT 1538.59 (seviye); SOL SHORT 56.1279 (fib, seviyede, girilmedi: uzak giriş: fiyat seviyeden 0.60 ATR ötede (sınır 0.35)); SOL SHORT 56.7663 (seviye, seviyede, girilmedi: uzak giriş: fiyat seviyeden 1.08 ATR ötede (sınır 0.35)); ZEC SHORT 680.927 (seviye); ZEC SHORT 727.843 (seviye); XRP SHORT 0.7773 (seviye, seviyede, girilmedi: uzak giriş: fiyat seviyeden 1.16 ATR ötede (sınır 0.35)); XRP SHORT 0.7916 (seviye); NEAR SHORT 2.38291 (seviye); NEAR SHORT 2.4995 (seviye); DOGE SHORT 0.04785 (seviye); DOGE SHORT 0.049265 (seviye); SUI SHORT 0.576733 (seviye); SUI SHORT 0.5903 (seviye); BNB SHORT 440.419 (fib); INJ SHORT 4.79077 (seviye); INJ SHORT 4.9486 (seviye)
 USTA karne: 7 işlem · 2 kazanan · -15.80 USDT · seviye 7 işlem -5.67R
 USTA kanıt ölçer (seviye + fib, bütün dönemler): 7 işlem · işlem başı ort -0.81R · %90 aralık -1.25..-0.37R · kenarın sıfır / eksi olma olasılığı %100 · karar 100 işlemde (93 kaldı); o zamana dek kural değişmez
-USTA katlama ölçer (ölçüm, söz değil): işlem başı risk en çok %0.5 · günde ~5.7 işlem · ölçülen ort -0.81R sürerse kasa katlanmaz (küçülür) (günde ~%-2.32) · %90 aralığın alt ucunda (-1.25R) katlanmaz (küçülür), üst ucunda (-0.37R) katlanmaz (küçülür)
-USTA piyasa hâline göre fırsat: şu an DÜŞEN + sakin piyasa · bu hâlde gerçek işleme izinli (deneme boyu): RSI dönüşü LONG, önceki gün tuzağı LONG · aday (ölçüt beklenmeden): önceki gün tuzağı LONG [DÜŞEN + sakin], RSI dönüşü LONG [DÜŞEN + sakin] · sanal ölçüm: 40 giriş bitti, 5 izleniyor · bu hâlde en iyiler: önceki gün tuzağı LONG 3 giriş -1.0R · önceki gün tuzağı SHORT 7 giriş -3.4R · RSI dönüşü SHORT 30 giriş -14.0R · izin ölçütü: >= 40 giriş, >= +6R, iki yarı artı, >= 8 gün · geçmiş sınama (2 yıl): 169 hücreden 1'i geçti; bu izin kuralı son 30 günde 61 giriş ort +0,13R, 2 yılda 543 giriş ort -0,02R
+USTA katlama ölçer (ölçüm, söz değil): işlem başı risk en çok %0.5 · günde ~5.7 işlem · ölçülen ort -0.81R sürerse kasa katlanmaz (küçülür) (günde ~%-2.31) · %90 aralığın alt ucunda (-1.25R) katlanmaz (küçülür), üst ucunda (-0.37R) katlanmaz (küçülür)
+USTA piyasa hâline göre fırsat: şu an DÜŞEN + sakin piyasa · bu hâlde gerçek işleme izinli (deneme boyu): RSI dönüşü LONG, önceki gün tuzağı LONG · aday (ölçüt beklenmeden): önceki gün tuzağı LONG [DÜŞEN + sakin], RSI dönüşü LONG [DÜŞEN + sakin] · sanal ölçüm: 41 giriş bitti, 4 izleniyor · bu hâlde en iyiler: önceki gün tuzağı LONG 4 giriş -2.2R · önceki gün tuzağı SHORT 7 giriş -3.4R · RSI dönüşü SHORT 30 giriş -14.0R · izin ölçütü: >= 40 giriş, >= +6R, iki yarı artı, >= 8 gün · geçmiş sınama (2 yıl): 169 hücreden 1'i geçti; bu izin kuralı son 30 günde 61 giriş ort +0,13R, 2 yılda 543 giriş ort -0,02R
 USTA erken kesme ölçümü (7 işlem): 6 dk kuralı 0 işlemde tetiklenirdi, fark +0.00R · 45 dk kuralı 7 işlemde, fark +4.79R (artı = kural daha iyi)
 USTA gölge (süzgece takılan girişler, sanal): 62 bitti -20.99R · uzak giriş 28 giriş -14.64R · yeni: tuzak kırılım 8 giriş -0.78R · işlem sayısı 6 giriş -0.66R · günlük kâr kilidi 6 giriş +0.18R · BTC 1 saat 4 giriş -0.41R · BTC 4 saat 4 giriş -2.57R · günlük koruma 4 giriş -0.95R · gece saati 1 giriş -1.28R · aynı yön 15 dk 1 giriş +0.12R · izleniyor 2
-  Gölge açık: DOGE SHORT 18.12 06:14 giriş 0.04561 · şimdi 0.04592 (-0.40R) · yapı 0.0463831 · uzak giriş
-  Gölge açık: SOL SHORT 18.12 12:52 giriş 55.152 · şimdi 55.412 (-0.20R) · yapı 56.463 · uzak giriş
+  Gölge açık: DOGE SHORT 18.12 06:14 giriş 0.04561 · şimdi 0.04585 (-0.31R) · yapı 0.0463831 · uzak giriş
+  Gölge açık: SOL SHORT 18.12 12:52 giriş 55.152 · şimdi 55.318 (-0.13R) · yapı 56.463 · uzak giriş
   Gölge bitti: ZEC SHORT 17.12 21:18 giriş 677.92 → çıkış 675.16 (17.12 22:53) · +0.03R (zirve +0.36R) · günlük kâr kilidi
   Gölge bitti: ZEC SHORT 17.12 22:29 giriş 680.29 → çıkış 676.45 (17.12 22:59) · +0.10R (zirve +0.46R) · yeni: tuzak kırılım
   Gölge bitti: DOGE SHORT 17.12 22:02 giriş 0.04742 → çıkış 0.04726 (17.12 23:37) · -0.01R (zirve +0.39R) · günlük kâr kilidi
@@ -43,7 +43,7 @@ USTA düz gün ölçümü: gerçek işlemler düz (BTC ADX<20) 0 +0.00R / trendl
 USTA göreceli güç ölçümü (girişte coin son 24 saatte BTC'ye göre işlem yönünde): gerçek güçlü 3 -3.94R / zayıf 4 -1.73R · gölge güçlü 11 -9.69R / zayıf 51 -11.30R
 Kapanan işlemler bugün: %+0.00 · günlük zarar sınırı yok (kullanıcı kararı)
 USTA koruma: kendi sonucu -1 USDT (tepe +0; tepeden hesabın %10'i kadar düşerse durur)
-Son tarama kararı (18.12 11:26 UTC): BEKLE · SOL seviyede döndü ama girilmedi: uzak giriş: fiyat seviyeden 1.07 ATR ötede (sınır 0.35)
+Son tarama kararı (18.12 11:37 UTC): BEKLE · SOL seviyede döndü ama girilmedi: uzak giriş: fiyat seviyeden 1.08 ATR ötede (sınır 0.35)
 Botun kendine sorduğu sorular (18.12 11:26 UTC):
   ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (0 bot işlemi)
   ✅ Elle açılmış pozisyon var mı? yok
