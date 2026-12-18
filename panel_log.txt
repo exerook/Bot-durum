@@ -1,4 +1,3 @@
-Dec 17 20:09:09 ubuntu-1gb-fsn1-1 python[759903]: analiz: 325 coin, 0 hata, 0 haber
 Dec 17 20:15:29 ubuntu-1gb-fsn1-1 python[759903]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 177 istek (son 10 sn 29): user/balance 54, user/positions 54, quote/depth 54, quote/klines 11, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
 Dec 17 20:17:34 ubuntu-1gb-fsn1-1 python[759903]: ----------------------------------------
 Dec 17 20:17:34 ubuntu-1gb-fsn1-1 python[759903]: Exception occurred during processing of request from ('91.92.47.162', 52552)
