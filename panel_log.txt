@@ -193,3 +193,4 @@ Dec 18 18:03:43 ubuntu-1gb-fsn1-1 python[783376]: ConnectionResetError: [Errno 1
 Dec 18 18:03:43 ubuntu-1gb-fsn1-1 python[783376]: ----------------------------------------
 Dec 18 18:07:16 ubuntu-1gb-fsn1-1 python[783376]: analiz: 318 coin, 0 hata, 0 haber
 Dec 18 18:11:04 ubuntu-1gb-fsn1-1 python[783376]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 213 istek (son 10 sn 36): quote/depth 110, user/balance 44, user/positions 44, quote/klines 12, trade/openOrders 3 | borsa: BingX 100410: Too many requests, please retry later
+Dec 18 18:21:14 ubuntu-1gb-fsn1-1 python[783376]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 211 istek (son 10 sn 33): quote/depth 110, user/balance 43, user/positions 43, quote/klines 11, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later

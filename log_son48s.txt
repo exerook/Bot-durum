@@ -1,5 +1,3 @@
-Dec 17 15:00:34 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 15:00:34 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, HYPE, XRP, LTC, STRK, DOGE, ENA, LINK, TAO, XAUT, SUI, NOT, AAVE, AVAX, BNB, BTW, ZRO, FRAX, POWER, ONDO, INIT, TRX, OPENEDEN, UNI, BCH, RIVER, DOT | makasi genis / demoda yok: 1000PEPE, WLD, CLO, NEAR, ARB, INJ, ADA, FARTCOIN, APT, WIF, TIA, EVAA, PUMP
-Dec 17 15:00:43 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 15:00:43 [U] denetim: DOGE-USDT 24 saatte %+7.2 (3 ATR) gitti, bot LONG işlemde değildi: bot ters yöne bakıyordu
 Dec 17 15:00:46 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 15:00:46 [U] denetim: LINK-USDT 24 saatte %+9.2 (3.5 ATR) gitti, bot LONG işlemde değildi: günlük ve 4s yön ayrı
 Dec 17 15:00:52 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 15:00:52 [U] denetim: AAVE-USDT 24 saatte %+9.2 (3.3 ATR) gitti, bot LONG işlemde değildi: 4s trend zayıf (ADX)
 Dec 17 15:01:03 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 15:01:03 [U] denetim: INIT-USDT 24 saatte %+38.4 (3.2 ATR) gitti, bot LONG işlemde değildi: fiyat seviyeye dönmeden gitti
@@ -798,3 +796,5 @@ Dec 18 18:01:30 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 18:01:30 [U] tarama
 Dec 18 18:07:02 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 63 istek (son 10 sn 9): quote/depth 27, user/positions 12, trade/openOrders 10, quote/klines 7, quote/ticker 4, user/balance 3 | borsa: BingX 100410: Too many requests, please retry later
 Dec 18 18:07:06 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 18:07:06 [U] BTC-USDT SHORT: tetik geldi ama girilmedi: en çok 3 işlem
 Dec 18 18:08:12 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 18:08:12 [U] BTC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.43 ATR ötede (sınır 0.35)
+Dec 18 18:19:08 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 63 istek (son 10 sn 14): quote/depth 30, user/positions 12, trade/openOrders 10, quote/ticker 5, quote/klines 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 18 18:19:16 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 18:19:16 [U] BTC-USDT SHORT: tetik geldi ama girilmedi: en çok 3 işlem
