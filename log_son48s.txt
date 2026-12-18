@@ -1,8 +1,3 @@
-Dec 17 01:02:34 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 01:02:34 [U] ATH-USDT SHORT: fiyat 0.002539 seviyeye (0.0025655) geldi, 1 dk mum bekleniyor
-Dec 17 01:04:14 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 01:04:14 [U] BCH-USDT SHORT: tetik geldi ama girilmedi: BTC son 1 saatte ters yönde (%+1.47)
-Dec 17 01:05:04 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 01:05:04 [U] BCH-USDT SHORT: tetik geldi ama girilmedi: BTC son 1 saatte ters yönde (%+1.42)
-Dec 17 01:06:08 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 01:06:08 POWER-USDT: defterde %0.2 icinde 4,777 USDT var -> tutar 7,153 yerine 4,777 USDT
-Dec 17 01:06:11 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 01:06:11 ntfy bildirimi gitti: Bot işlem açtı: POWER LONG
 Dec 17 01:06:11 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 01:06:11 ACILDI [U] POWER-USDT LONG | giris 0.12851 stop 0.11932 hedef yok, stop iz surer | 37198.9 adet, 9x, risk 341.86 USDT (%1.17)
 Dec 17 01:11:10 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 01:11:10 [U] BCH-USDT SHORT: tetik geldi ama girilmedi: BTC son 1 saatte ters yönde (%+1.26)
 Dec 17 01:12:03 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 01:12:03 [U] PEOPLE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.41 ATR ötede (sınır 0.35)
@@ -798,3 +793,8 @@ Dec 18 04:20:11 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 04:20:11 [U] SOL-US
 Dec 18 04:20:12 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 04:20:12 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.75 ATR ötede (sınır 0.35)
 Dec 18 04:21:06 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 04:21:06 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.80 ATR ötede (sınır 0.35)
 Dec 18 04:25:06 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 29 istek (son 10 sn 6): user/positions 13, quote/klines 8, quote/ticker 6, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 18 04:27:04 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 04:27:04 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.81 ATR ötede (sınır 0.35)
+Dec 18 04:30:07 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 04:30:07 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.77 ATR ötede (sınır 0.35)
+Dec 18 04:30:09 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 04:30:09 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: kazanç/risk düşük: hedef masraftan sonra riskin 0.79 katı (en az 1)
+Dec 18 04:30:10 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 04:30:10 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.69 ATR ötede (sınır 0.35)
+Dec 18 04:34:04 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 04:34:04 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.81 ATR ötede (sınır 0.35)
