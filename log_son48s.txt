@@ -1,8 +1,3 @@
-Dec 16 15:03:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 16 15:03:18 ubuntu-1gb-fsn1-1 python[709064]: 2026-12-16 15:03:18 Bot basladi | DEMO (VST) | bakiye 29455.98 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
-Dec 16 15:46:04 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 16 15:46:05 ubuntu-1gb-fsn1-1 python[709064]: 2026-12-16 15:46:05 Bot durduruldu (guvenli kapanis)
-Dec 16 15:46:05 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
 Dec 16 15:46:05 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
 Dec 16 15:46:05 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 12.919s CPU time over 42min 49.071s wall clock time, 79M memory peak.
 Dec 16 15:46:05 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
@@ -798,3 +793,8 @@ Dec 18 00:12:15 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 00:12:15 [U] ATH-US
 Dec 18 00:15:47 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 00:15:47 [U] EGLD-USDT SHORT: yeni: sert artış short ama girilmedi: bot DURDU: kendi sonucu tepeden 3,000 USDT düştü (hesabın %11.2'i, sınır %10); yeniden başlatmak için Claude'a söyle
 Dec 18 00:16:40 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 00:16:40 [U] XRP-USDT SHORT: fiyat 0.7725 seviyeye (0.7773) geldi, 1 dk mum bekleniyor
 Dec 18 00:21:07 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 36 istek (son 10 sn 15): quote/klines 17, user/positions 12, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 18 00:31:00 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 00:31:00 [U] ONDO-USDT SHORT: fiyat 0.2099 seviyeye (0.211467) geldi, 1 dk mum bekleniyor
+Dec 18 00:31:00 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 00:31:00 [U] PENDLE-USDT SHORT: fiyat 0.8882 seviyeye (0.896636) geldi, 1 dk mum bekleniyor
+Dec 18 00:31:13 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 65 istek (son 10 sn 11): quote/klines 46, user/positions 11, quote/ticker 6, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 18 00:34:10 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 00:34:10 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: bot DURDU: kendi sonucu tepeden 3,000 USDT düştü (hesabın %11.2'i, sınır %10); yeniden başlatmak için Claude'a söyle
+Dec 18 00:35:09 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 00:35:09 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: bot DURDU: kendi sonucu tepeden 3,000 USDT düştü (hesabın %11.2'i, sınır %10); yeniden başlatmak için Claude'a söyle
