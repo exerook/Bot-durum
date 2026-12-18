@@ -625,3 +625,5 @@ Dec 18 00:04:10 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 00:04:10 BNB-USDT a
 Dec 18 00:05:06 ubuntu-1gb-fsn1-1 python[759900]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 39 istek (son 10 sn 9): user/positions 13, quote/klines 10, quote/ticker 6, quote/depth 5, user/balance 3, quote/premiumIndex 1, quote/fundingRate 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 18 00:09:05 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 00:09:05 DOGE-USDT atlandi: yapı girişe çok yakın (%0.83 < %1.2): masraf riske göre büyük
 Dec 18 00:14:09 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 00:14:09 SOL-USDT atlandi: yapı girişe çok yakın (%0.91 < %1.2): masraf riske göre büyük
+Dec 18 00:16:02 ubuntu-1gb-fsn1-1 python[759900]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 30 istek (son 10 sn 7): user/positions 13, quote/klines 9, quote/ticker 6, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 18 00:16:47 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 00:16:47 [U] XRP-USDT SHORT: fiyat 0.7731 seviyeye (0.7773) geldi, 1 dk mum bekleniyor
