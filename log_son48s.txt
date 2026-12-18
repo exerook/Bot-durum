@@ -1,11 +1,3 @@
-Dec 17 08:18:43 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:18:43 Hata (5): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744649 (in 222s).
-Dec 17 08:18:43 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:18:43 Bot ust uste 5 hata aldi: BingX 100410: Rate limit exceeded. Please retry after 1797495744649 (in 222s).
-Dec 17 08:19:13 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:19:13 Hata (6): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744650 (in 192s).
-Dec 17 08:19:49 ubuntu-1gb-fsn1-1 python[734819]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/trade/openOrders | bu surec son 60 sn 4 istek (son 10 sn 2): user/positions 2, trade/openOrders 2
-Dec 17 08:19:49 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:19:49 Hata (7): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744649 (in 156s).
-Dec 17 08:20:29 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:20:29 Hata (8): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744649 (in 116s).
-Dec 17 08:21:15 ubuntu-1gb-fsn1-1 python[734819]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/trade/openOrders | bu surec son 60 sn 4 istek (son 10 sn 2): user/positions 2, trade/openOrders 2
-Dec 17 08:21:15 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:21:15 Hata (9): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744649 (in 70s).
 Dec 17 08:22:05 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:22:05 Hata (10): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495744649 (in 20s).
 Dec 17 08:25:06 ubuntu-1gb-fsn1-1 python[734819]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 49 istek (son 10 sn 9): trade/openOrders 25, user/positions 11, quote/klines 7, quote/ticker 4, user/balance 2
 Dec 17 08:25:17 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:25:17 [U] DOGE-USDT SHORT: tetik geldi ama girilmedi: en çok 3 işlem
@@ -798,3 +790,11 @@ Dec 18 09:28:02 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 09:28:02 [U] SOL-US
 Dec 18 09:30:07 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 32 istek (son 10 sn 8): user/positions 13, quote/klines 11, quote/ticker 6, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 18 09:32:09 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 09:32:09 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.54 ATR ötede (sınır 0.35)
 Dec 18 09:32:09 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 09:32:09 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.01 ATR ötede (sınır 0.35)
+Dec 18 09:33:08 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 09:33:08 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.80 ATR ötede (sınır 0.35)
+Dec 18 09:33:08 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 09:33:08 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.25 ATR ötede (sınır 0.35)
+Dec 18 09:36:02 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 09:36:02 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.86 ATR ötede (sınır 0.35)
+Dec 18 09:36:02 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 09:36:02 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.31 ATR ötede (sınır 0.35)
+Dec 18 09:41:11 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 09:41:11 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.30 ATR ötede (sınır 0.35)
+Dec 18 09:41:11 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 09:41:11 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.95 ATR ötede (sınır 0.35)
+Dec 18 09:41:12 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 09:41:12 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.40 ATR ötede (sınır 0.35)
+Dec 18 09:43:05 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 32 istek (son 10 sn 10): user/positions 13, quote/klines 11, quote/ticker 6, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
