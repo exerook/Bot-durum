@@ -1,11 +1,3 @@
-Dec 17 09:10:53 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 09:10:53 Hata (10): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797498678996 (in 26s).
-Dec 17 09:11:52 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 09:11:52 [U] DOGE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.45 ATR ötede (sınır 0.35)
-Dec 17 09:11:54 ubuntu-1gb-fsn1-1 python[736113]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 21 istek (son 10 sn 21): quote/klines 9, trade/openOrders 6, user/positions 3, user/balance 2, quote/ticker 1
-Dec 17 09:14:04 ubuntu-1gb-fsn1-1 python[736113]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 46 istek (son 10 sn 8): trade/openOrders 25, user/positions 10, quote/klines 6, quote/ticker 4, user/balance 1
-Dec 17 09:14:28 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 09:14:28 Hata (1): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797499168614 (in 300s).
-Dec 17 09:14:39 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 09:14:39 Hata (2): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797499168613 (in 290s).
-Dec 17 09:14:54 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 09:14:54 Hata (3): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797499168613 (in 275s).
-Dec 17 09:15:15 ubuntu-1gb-fsn1-1 python[736113]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/trade/openOrders | bu surec son 60 sn 16 istek (son 10 sn 2): trade/openOrders 9, user/positions 5, quote/klines 2
 Dec 17 09:15:15 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 09:15:15 Hata (4): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797499168613 (in 254s).
 Dec 17 09:15:40 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 09:15:40 Hata (5): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797499168613 (in 228s).
 Dec 17 09:15:40 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 09:15:40 Bot ust uste 5 hata aldi: BingX 100410: Rate limit exceeded. Please retry after 1797499168613 (in 228s).
@@ -798,3 +790,11 @@ Dec 18 11:11:10 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istek
 Dec 18 11:15:32 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:15:32 [E] OPENEDEN-USDT LONG elle acilan pozisyon devralindi: 73088.7 adet, giris 0.06841, zarar kes 0.047887 (acil fren: zarar hesabın %9'i)
 Dec 18 11:15:32 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:15:32 ntfy bildirimi gitti: Bot takibe aldı: OPENEDEN LONG
 Dec 18 11:15:35 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:15:35 OPENEDEN-USDT: eksik stop yeniden konuldu (0.04789)
+Dec 18 11:18:51 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:18:51 [E] OPENEDEN-USDT LONG kapatildi: hareket yavaşladı: zirve 53, şimdi 24 USDT (%20 geri verince çıkar)
+Dec 18 11:18:52 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:18:52 ntfy bildirimi gitti: Bot kapattı: OPENEDEN LONG +24 USDT
+Dec 18 11:18:59 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:18:59 KAPANDI [E] OPENEDEN-USDT LONG | yaklasik +0.02R (+29.24 USDT) | bugun %+0.00
+Dec 18 11:22:02 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:22:02 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.56 ATR ötede (sınır 0.35)
+Dec 18 11:22:02 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:22:02 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.04 ATR ötede (sınır 0.35)
+Dec 18 11:23:08 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 66 istek (son 10 sn 19): quote/depth 30, user/positions 11, trade/openOrders 10, quote/klines 8, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 18 11:26:04 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:26:04 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.59 ATR ötede (sınır 0.35)
+Dec 18 11:26:04 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:26:04 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.07 ATR ötede (sınır 0.35)
