@@ -1,6 +1,3 @@
-Dec 17 10:00:33 ubuntu-1gb-fsn1-1 python[740180]: 2026-12-17 10:00:33 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, HYPE, 1000PEPE, XRP, STRK, LINK, CLO, NEAR, WLD, DOGE, ENA, XAUT, AAVE, POWER, LTC, ARB, FRAX, BNB, TAO, SUI, AVAX, BTW, INJ, ZRO, ADA, ONDO, APT | makasi genis / demoda yok: NOT
-Dec 17 10:01:10 ubuntu-1gb-fsn1-1 python[740180]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 138 istek (son 10 sn 24): quote/klines 66, quote/depth 44, quote/price 17, user/positions 4, trade/openOrders 4, quote/ticker 3 | borsa: BingX 100410: Too many requests, please retry later
-Dec 17 10:01:39 ubuntu-1gb-fsn1-1 python[740180]: 2026-12-17 10:01:39 [U] FIRSAT: 2 sanal giris (DÜŞEN sakin); izlenen 6
 Dec 17 10:01:39 ubuntu-1gb-fsn1-1 python[740180]: 2026-12-17 10:01:39 [U] tarama: 27 coine bakildi, 17 kurulum (10 coin); 4s trendi zayif (ADX < 20.0): 11
 Dec 17 10:01:51 ubuntu-1gb-fsn1-1 python[740180]: 2026-12-17 10:01:51 [U] INJ-USDT SHORT: fiyat 4.92 seviyeye (4.9486) geldi, 1 dk mum bekleniyor
 Dec 17 10:02:13 ubuntu-1gb-fsn1-1 python[740180]: 2026-12-17 10:02:13 [U] SUI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.54 ATR ötede (sınır 0.35)
@@ -798,3 +795,6 @@ Dec 18 16:04:00 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 16:04:00 [U] XRP-US
 Dec 18 16:12:07 ubuntu-1gb-fsn1-1 python[783373]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 24 istek (son 10 sn 9): user/positions 14, quote/ticker 5, user/balance 3, quote/klines 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 18 16:26:07 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 16:26:07 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.76 ATR ötede (sınır 0.35)
 Dec 18 16:28:25 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 16:28:25 [U] INJ-USDT SHORT: fiyat 4.912 seviyeye (4.9486) geldi, 1 dk mum bekleniyor
+Dec 18 16:30:08 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 16:30:08 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.43 ATR ötede (sınır 0.35)
+Dec 18 16:30:08 ubuntu-1gb-fsn1-1 python[783373]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 25 istek (son 10 sn 7): user/positions 13, quote/ticker 6, quote/klines 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 18 16:32:02 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 16:32:02 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.56 ATR ötede (sınır 0.35)
