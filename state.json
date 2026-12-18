@@ -224,9 +224,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797552172627,
+  "t": 1797552241813,
   "karar": "BEKLE",
-  "sebep": "SOL seviyede d\u00f6nd\u00fc ama girilmedi: bot DURDU: kendi sonucu tepeden 3,000 USDT d\u00fc\u015ft\u00fc (hesab\u0131n %11.2'i, s\u0131n\u0131r %10); yeniden ba\u015flatmak i\u00e7in Claude'a s\u00f6yle",
+  "sebep": "BNB seviyede d\u00f6nd\u00fc ama girilmedi: bot DURDU: kendi sonucu tepeden 3,000 USDT d\u00fc\u015ft\u00fc (hesab\u0131n %11.2'i, s\u0131n\u0131r %10); yeniden ba\u015flatmak i\u00e7in Claude'a s\u00f6yle",
   "sembol": "DOGE-USDT"
  },
  "r_red": {},
@@ -411,8 +411,8 @@
     "ls": 2.9386,
     "oi": -0.0037074297798130873,
     "kur_ms": 1797552172627,
-    "uc": 56.436,
-    "bak_dk": 29959203,
+    "uc": 56.499,
+    "bak_dk": 29959207,
     "tk": 1,
     "rt": [
      "bot DURDU: kendi sonucu tepede"
@@ -515,8 +515,8 @@
     "ls": 1.7525,
     "oi": 0.014795965878914519,
     "kur_ms": 1797552172627,
-    "uc": 0.04588,
-    "bak_dk": 29959203
+    "uc": 0.04602,
+    "bak_dk": 29959207
    },
    {
     "s": -1,
@@ -582,8 +582,13 @@
     "ls": 2.2373,
     "oi": -0.00375909239466643,
     "kur_ms": 1797552172627,
-    "uc": 437.82,
-    "bak_dk": 29959203
+    "uc": 438.0,
+    "bak_dk": 29959207,
+    "tk": 1,
+    "rt": [
+     "bot DURDU: kendi sonucu tepede"
+    ],
+    "neden": "bot DURDU: kendi sonucu tepeden 3,000 USDT d\u00fc\u015ft\u00fc (hesab\u0131n %11.2'i, s\u0131n\u0131r %10); yeniden ba\u015flatmak i\u00e7in Claude'a s\u00f6yle"
    },
    {
     "s": -1,
@@ -632,7 +637,10 @@
     "anah": "ONDO-USDT|-1|0.209134",
     "son_ms": 1797559220821,
     "ls": 0.9976,
-    "oi": 0.007812213049682493
+    "oi": 0.007812213049682493,
+    "kur_ms": 1797552321997,
+    "uc": 0.2076,
+    "bak_dk": 29959207
    },
    {
     "s": -1,
@@ -785,7 +793,10 @@
     "adx": 20.9,
     "ek": true,
     "anah": "KAS-USDT|-1|0.022185",
-    "son_ms": 1797559220821
+    "son_ms": 1797559220821,
+    "kur_ms": 1797552333411,
+    "uc": 0.0221,
+    "bak_dk": 29959207
    },
    {
     "s": -1,
@@ -877,8 +888,8 @@
     "anah": "ATH-USDT|-1|0.0026805",
     "son_ms": 1797559220821,
     "kur_ms": 1797552102710,
-    "uc": 0.002668,
-    "bak_dk": 29959203
+    "uc": 0.002682,
+    "bak_dk": 29959207
    },
    {
     "s": -1,
@@ -1306,7 +1317,7 @@
      173.3
     ]
    },
-   "son": 0.0003026
+   "son": 0.0003056
   },
   {
    "a": "POWER-USDT|DM|20804",
@@ -1334,7 +1345,7 @@
      91.9
     ]
    },
-   "son": 0.12819
+   "son": 0.12899
   },
   {
    "a": "AEONBSC-USDT|YM|20804",
@@ -1362,7 +1373,7 @@
      20.7
     ]
    },
-   "son": 0.01523
+   "son": 0.0152
   },
   {
    "a": "FF-USDT|YM|20804",
@@ -1418,7 +1429,7 @@
      398.6
     ]
    },
-   "son": 92.12
+   "son": 92.19
   },
   {
    "a": "ENA-USDT|YM|20804",
@@ -1446,7 +1457,7 @@
      80.4
     ]
    },
-   "son": 0.11753
+   "son": 0.11747
   },
   {
    "a": "FIL-USDT|YM|20804",
@@ -1474,7 +1485,7 @@
      20.1
     ]
    },
-   "son": 0.4346
+   "son": 0.4356
   },
   {
    "a": "CLO-USDT|DM|20804",
@@ -1502,7 +1513,7 @@
      24.9
     ]
    },
-   "son": 0.05535
+   "son": 0.05575
   },
   {
    "a": "SIREN-USDT|DM|20804",
@@ -1530,7 +1541,7 @@
      569.6
     ]
    },
-   "son": 0.01036
+   "son": 0.01039
   },
   {
    "a": "FRAX-USDT|YM|20804",
@@ -1558,7 +1569,7 @@
      39.9
     ]
    },
-   "son": 0.3377
+   "son": 0.3427
   },
   {
    "a": "INIT-USDT|K|1797523200000",
@@ -1586,7 +1597,7 @@
      52.4
     ]
    },
-   "son": 0.24278
+   "son": 0.24163
   },
   {
    "a": "CLO-USDT|DU|20804",
@@ -1614,7 +1625,7 @@
      23.0
     ]
    },
-   "son": 0.05535
+   "son": 0.05575
   },
   {
    "a": "INIT-USDT|YM|20805",
@@ -1642,7 +1653,7 @@
      71.9
     ]
    },
-   "son": 0.24278
+   "son": 0.24163
   },
   {
    "a": "NOT-USDT|PU|20805",
@@ -1655,7 +1666,7 @@
    "n": "yeni: sert art\u0131\u015f short",
    "t": 1797552102710,
    "tepe": 0.015,
-   "dip": -0.029,
+   "dip": -0.06,
    "kov": -0.0,
    "hs": false,
    "badx": 23.9,
@@ -1670,7 +1681,7 @@
      20.8
     ]
    },
-   "son": 0.0003026
+   "son": 0.0003056
   },
   {
    "a": "NOT-USDT|PU|20805",
@@ -1683,7 +1694,7 @@
    "n": "bot DURDU: kendi sonucu tepede",
    "t": 1797552102710,
    "tepe": 0.015,
-   "dip": -0.029,
+   "dip": -0.06,
    "kov": -0.0,
    "hs": false,
    "badx": 23.9,
@@ -1698,7 +1709,7 @@
      20.8
     ]
    },
-   "son": 0.0003026
+   "son": 0.0003056
   },
   {
    "a": "AKE-USDT|PU|20805",
@@ -1711,7 +1722,7 @@
    "n": "yeni: sert art\u0131\u015f short",
    "t": 1797552102710,
    "tepe": 0.017,
-   "dip": -0.108,
+   "dip": -0.169,
    "kov": -0.0,
    "hs": false,
    "badx": 23.9,
@@ -1726,7 +1737,7 @@
      55.0
     ]
    },
-   "son": 0.0005802
+   "son": 0.0005854
   },
   {
    "a": "AKE-USDT|PU|20805",
@@ -1739,7 +1750,7 @@
    "n": "bot DURDU: kendi sonucu tepede",
    "t": 1797552102710,
    "tepe": 0.017,
-   "dip": -0.108,
+   "dip": -0.169,
    "kov": -0.0,
    "hs": false,
    "badx": 23.9,
@@ -1754,7 +1765,7 @@
      83.9
     ]
    },
-   "son": 0.0005802
+   "son": 0.0005854
   },
   {
    "a": "SIREN-USDT|DM|20805",
@@ -1767,7 +1778,7 @@
    "n": "yeni: d\u00fc\u015fen devam short",
    "t": 1797552102710,
    "tepe": 0.04,
-   "dip": -0.097,
+   "dip": -0.145,
    "kov": -0.0,
    "hs": false,
    "badx": 23.9,
@@ -1782,7 +1793,7 @@
      257.6
     ]
    },
-   "son": 0.01036
+   "son": 0.01039
   },
   {
    "a": "SOL-USDT|-1|56.7663",
@@ -1794,8 +1805,8 @@
    "tur": "seviye",
    "n": "bot DURDU: kendi sonucu tepede",
    "t": 1797552172627,
-   "tepe": 0.011,
-   "dip": -0.066,
+   "tepe": 0.025,
+   "dip": -0.116,
    "kov": 0.28,
    "hs": false,
    "badx": 23.9,
@@ -1810,7 +1821,35 @@
      4.6
     ]
    },
-   "son": 56.38
+   "son": 56.472
+  },
+  {
+   "a": "BNB-USDT|-1|439.36",
+   "c": "BNB-USDT",
+   "s": -1,
+   "e": 437.3,
+   "y": 441.4411194171602,
+   "k": 416.855,
+   "tur": "seviye",
+   "n": "bot DURDU: kendi sonucu tepede",
+   "t": 1797552241813,
+   "tepe": 0.014,
+   "dip": -0.155,
+   "kov": 0.25,
+   "hs": false,
+   "badx": 23.9,
+   "gg": 0.6,
+   "ak": {
+    "d": -0.213,
+    "sn": 850,
+    "oi": 7.79,
+    "db": -0.063,
+    "dv": [
+     1.545,
+     9.9
+    ]
+   },
+   "son": 437.94
   }
  ],
  "u_golge_gor": {
@@ -2193,7 +2232,8 @@
   "AKE-USDT|PU|20805#yeni: sert art\u0131\u015f short": 1797552102710,
   "AKE-USDT|PU|20805#bot DURDU: kendi sonucu tepede": 1797552102710,
   "SIREN-USDT|DM|20805#yeni: d\u00fc\u015fen devam short": 1797552102710,
-  "SOL-USDT|-1|56.7663#bot DURDU: kendi sonucu tepede": 1797552172627
+  "SOL-USDT|-1|56.7663#bot DURDU: kendi sonucu tepede": 1797552172627,
+  "BNB-USDT|-1|439.36#bot DURDU: kendi sonucu tepede": 1797552241813
  },
  "u_golge_bitti": [
   [
@@ -13758,7 +13798,7 @@
   "karne_n": 17,
   "cz_son": null,
   "imza": null,
-  "son_ms": 1797552229992,
+  "son_ms": 1797552401458,
   "pct": 0.0
  },
  "u_son_ac": {
@@ -18529,7 +18569,7 @@
    "t": 1797498022614,
    "uc": 0.24617,
    "hal": "sakin",
-   "son": 0.24278
+   "son": 0.24163
   },
   {
    "c": "ENA-USDT",
@@ -18545,7 +18585,7 @@
    "t": 1797508821607,
    "uc": 0.1197,
    "hal": "sakin",
-   "son": 0.11753
+   "son": 0.11747
   },
   {
    "c": "TAO-USDT",
@@ -18561,7 +18601,7 @@
    "t": 1797537624412,
    "uc": 164.83,
    "hal": "sakin",
-   "son": 160.24
+   "son": 160.53
   },
   {
    "c": "RIVER-USDT",
@@ -18577,7 +18617,7 @@
    "t": 1797537624412,
    "uc": 1.1267,
    "hal": "sakin",
-   "son": 1.0341
+   "son": 1.0355
   }
  ],
  "u_rejim_gor": {
@@ -22753,30 +22793,6 @@
    "hh": "sakin"
   },
   {
-   "c": "XRP-USDT",
-   "kod": "bd",
-   "s": -1,
-   "e": 0.7803,
-   "y": 0.8039413273772289,
-   "k": 0.74882,
-   "t": 1797537624412,
-   "tepe": 0.8798152349108112,
-   "hy": "dusen",
-   "hh": "sakin"
-  },
-  {
-   "c": "TAO-USDT",
-   "kod": "bd",
-   "s": -1,
-   "e": 164.77,
-   "y": 171.87100286618806,
-   "k": 150.874,
-   "t": 1797537624412,
-   "tepe": 0.9322626852499413,
-   "hy": "dusen",
-   "hh": "sakin"
-  },
-  {
    "c": "FRAX-USDT",
    "kod": "tz",
    "s": -1,
@@ -24583,6 +24599,24 @@
    0.674,
    "dusen",
    "sakin"
+  ],
+  [
+   1797537624412,
+   "XRP-USDT",
+   "bd",
+   -1,
+   0.456,
+   "dusen",
+   "sakin"
+  ],
+  [
+   1797537624412,
+   "TAO-USDT",
+   "bd",
+   -1,
+   0.52,
+   "dusen",
+   "sakin"
   ]
  ],
  "u_huni": {
@@ -24596,8 +24630,8 @@
    "t": 27
   },
   "2026-12-18": {
-   "g": 3,
-   "t": 1
+   "g": 4,
+   "t": 2
   }
  },
  "u_ret": [
@@ -24838,6 +24872,13 @@
    -1,
    "bot DURDU: kendi sonucu tepede",
    0.28
+  ],
+  [
+   1797552241813,
+   "BNB-USDT",
+   -1,
+   "bot DURDU: kendi sonucu tepede",
+   0.25
   ]
  ],
  "u_saat": {
