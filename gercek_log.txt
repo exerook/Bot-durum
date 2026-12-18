@@ -613,3 +613,11 @@ Dec 17 23:00:21 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-17 23:00:21 [U] haber 
 Dec 17 23:00:23 ubuntu-1gb-fsn1-1 python[759900]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 30 istek (son 10 sn 15): user/positions 13, quote/klines 8, quote/ticker 5, user/balance 2, quote/price 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 17 23:00:55 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-17 23:00:55 [U] FIRSAT: 4 sanal giris (DÜŞEN sakin); izlenen 9
 Dec 17 23:00:55 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-17 23:00:55 [U] tarama: 30 coine bakildi, 8 kurulum (5 coin); 4s trendi zayif (ADX < 20.0): 6
+Dec 17 23:54:06 ubuntu-1gb-fsn1-1 python[759900]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 25 istek (son 10 sn 9): user/positions 14, quote/ticker 6, user/balance 3, quote/klines 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 18 00:01:10 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 00:01:10 [U] FIRSAT: 1 sanal giris (DÜŞEN sakin); izlenen 6
+Dec 18 00:01:10 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 00:01:10 [U] tarama: 30 coine bakildi, 20 kurulum (11 coin); 4s trendi zayif (ADX < 20.0): 6
+Dec 18 00:02:46 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 00:02:46 [U] BNB-USDT SHORT: fiyat 437 seviyeye (439.36) geldi, 1 dk mum bekleniyor
+Dec 18 00:02:57 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 00:02:57 [U] SOL-USDT SHORT: fiyat 56.388 seviyeye (56.7663) geldi, 1 dk mum bekleniyor
+Dec 18 00:02:59 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 00:02:59 SOL-USDT atlandi: minimum emir tutarinin altinda
+Dec 18 00:02:59 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 00:02:59 [U] DOGE-USDT SHORT: fiyat 0.04583 seviyeye (0.0460913) geldi, 1 dk mum bekleniyor
+Dec 18 00:03:11 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 00:03:11 [U] INJ-USDT SHORT: fiyat 4.75 seviyeye (4.79077) geldi, 1 dk mum bekleniyor
