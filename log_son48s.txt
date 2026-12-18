@@ -1,13 +1,3 @@
-Dec 17 07:54:40 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 07:54:40 Bot ust uste 5 hata aldi: BingX 100410: Rate limit exceeded. Please retry after 1797494302596 (in 223s).
-Dec 17 07:55:10 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 07:55:10 Hata (6): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797494302596 (in 192s).
-Dec 17 07:55:46 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 07:55:46 Hata (7): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797494302596 (in 157s).
-Dec 17 07:56:26 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 07:56:26 Hata (8): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797494302596 (in 116s).
-Dec 17 07:57:12 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 07:57:12 Hata (9): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797494302596 (in 71s).
-Dec 17 07:58:02 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 07:58:02 Hata (10): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797494302596 (in 20s).
-Dec 17 08:00:25 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 08:00:25 [U] haber takvimi: 4 ABD yuksek etkili veri bu hafta
-Dec 17 08:01:33 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 08:01:33 [U] FIRSAT: 5 sanal giris (DÜŞEN sakin); izlenen 25
-Dec 17 08:01:33 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 08:01:33 [U] tarama: 34 coine bakildi, 14 kurulum (13 coin); 4s trendi zayif (ADX < 20.0): 12; evren disi 7 coinde 8 golge kurulum
-Dec 17 08:02:00 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 17 08:02:01 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 08:02:01 Bot durduruldu (guvenli kapanis)
 Dec 17 08:02:01 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
 Dec 17 08:02:01 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
@@ -798,3 +788,13 @@ Dec 18 08:26:10 ubuntu-1gb-fsn1-1 python[782155]: [ISTEK SINIRI] 100410 su istek
 Dec 18 08:27:08 ubuntu-1gb-fsn1-1 python[782155]: 2026-12-18 08:27:08 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.20 ATR ötede (sınır 0.35)
 Dec 18 08:29:01 ubuntu-1gb-fsn1-1 python[782155]: 2026-12-18 08:29:01 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.57 ATR ötede (sınır 0.35)
 Dec 18 08:29:01 ubuntu-1gb-fsn1-1 python[782155]: 2026-12-18 08:29:01 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.05 ATR ötede (sınır 0.35)
+Dec 18 08:30:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 18 08:30:16 ubuntu-1gb-fsn1-1 python[782155]: 2026-12-18 08:30:16 Bot durduruldu (guvenli kapanis)
+Dec 18 08:30:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 18 08:30:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 18 08:30:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 20.024s CPU time over 40min 30.975s wall clock time, 87.1M memory peak.
+Dec 18 08:30:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 18 08:30:19 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 08:30:19 Bot basladi | DEMO (VST) | bakiye 26889.77 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
+Dec 18 08:30:33 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 20 istek (son 10 sn 14): quote/klines 9, user/positions 4, user/balance 2, quote/ticker 2, quote/contracts 1, positionSide/dual 1, trade/openOrders 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 18 08:33:01 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 08:33:01 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.61 ATR ötede (sınır 0.35)
+Dec 18 08:33:01 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 08:33:01 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.06 ATR ötede (sınır 0.35)

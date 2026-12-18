@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-18 08:30 UTC
+# Bot durumu — 2026-12-18 08:34 UTC
 
 Mod: GERCEK HESAP
 Bakiye (özsermaye): 0.27 USDT · kullanılabilir 0.27 USDT
@@ -13,8 +13,8 @@ USTA katlama ölçer (ölçüm, söz değil): işlem başı risk en çok %0.5 ·
 USTA piyasa hâline göre fırsat: şu an DÜŞEN + sakin piyasa · bu hâlde gerçek işleme izinli (deneme boyu): RSI dönüşü LONG, önceki gün tuzağı LONG · aday (ölçüt beklenmeden): önceki gün tuzağı LONG [DÜŞEN + sakin], RSI dönüşü LONG [DÜŞEN + sakin] · sanal ölçüm: 38 giriş bitti, 7 izleniyor · bu hâlde en iyiler: önceki gün tuzağı LONG 3 giriş -1.0R · önceki gün tuzağı SHORT 6 giriş -2.3R · RSI dönüşü SHORT 29 giriş -13.0R · izin ölçütü: >= 40 giriş, >= +6R, iki yarı artı, >= 8 gün · geçmiş sınama (2 yıl): 169 hücreden 1'i geçti; bu izin kuralı son 30 günde 61 giriş ort +0,13R, 2 yılda 543 giriş ort -0,02R
 USTA erken kesme ölçümü (7 işlem): 6 dk kuralı 0 işlemde tetiklenirdi, fark +0.00R · 45 dk kuralı 7 işlemde, fark +4.79R (artı = kural daha iyi)
 USTA gölge (süzgece takılan girişler, sanal): 61 bitti -21.03R · uzak giriş 27 giriş -14.68R · yeni: tuzak kırılım 8 giriş -0.78R · işlem sayısı 6 giriş -0.66R · günlük kâr kilidi 6 giriş +0.18R · BTC 1 saat 4 giriş -0.41R · BTC 4 saat 4 giriş -2.57R · günlük koruma 4 giriş -0.95R · gece saati 1 giriş -1.28R · aynı yön 15 dk 1 giriş +0.12R · izleniyor 2
-  Gölge açık: DOGE SHORT 18.12 06:14 giriş 0.04561 · şimdi 0.04602 (-0.53R) · yapı 0.0463831 · uzak giriş
-  Gölge açık: SOL SHORT 18.12 09:36 giriş 55.613 · şimdi 55.358 (+0.29R) · yapı 56.4777 · uzak giriş
+  Gölge açık: DOGE SHORT 18.12 06:14 giriş 0.04561 · şimdi 0.04595 (-0.44R) · yapı 0.0463831 · uzak giriş
+  Gölge açık: SOL SHORT 18.12 09:36 giriş 55.613 · şimdi 55.396 (+0.25R) · yapı 56.4777 · uzak giriş
   Gölge bitti: SOL SHORT 17.12 22:24 giriş 57.949 → çıkış 57.758 (17.12 22:52) · -0.01R (zirve +0.37R) · uzak giriş
   Gölge bitti: ZEC SHORT 17.12 21:18 giriş 677.92 → çıkış 675.16 (17.12 22:53) · +0.03R (zirve +0.36R) · günlük kâr kilidi
   Gölge bitti: ZEC SHORT 17.12 22:29 giriş 680.29 → çıkış 676.45 (17.12 22:59) · +0.10R (zirve +0.46R) · yeni: tuzak kırılım
