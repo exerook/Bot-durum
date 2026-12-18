@@ -648,3 +648,6 @@ Dec 18 01:12:08 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 01:12:08 SOL-USDT a
 Dec 18 01:21:05 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 01:21:05 SOL-USDT atlandi: minimum emir tutarinin altinda
 Dec 18 01:24:15 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 01:24:15 [U] SUI-USDT SHORT: fiyat 0.5716 seviyeye (0.57562) geldi, 1 dk mum bekleniyor
 Dec 18 01:27:06 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 01:27:06 SOL-USDT atlandi: minimum emir tutarinin altinda
+Dec 18 01:29:10 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 01:29:10 XRP-USDT atlandi: yapı girişe çok yakın (%1.17 < %1.2): masraf riske göre büyük
+Dec 18 01:30:06 ubuntu-1gb-fsn1-1 python[759900]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 35 istek (son 10 sn 4): user/positions 13, quote/ticker 6, quote/klines 6, quote/depth 5, user/balance 3, quote/premiumIndex 1, quote/fundingRate 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 18 01:36:08 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 01:36:08 XRP-USDT atlandi: yapı girişe çok yakın (%1.11 < %1.2): masraf riske göre büyük
