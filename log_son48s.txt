@@ -1,10 +1,3 @@
-Dec 17 09:16:11 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 09:16:11 Hata (6): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797499168614 (in 198s).
-Dec 17 09:16:46 ubuntu-1gb-fsn1-1 python[736113]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/trade/openOrders | bu surec son 60 sn 4 istek (son 10 sn 2): user/positions 2, trade/openOrders 2
-Dec 17 09:16:46 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 09:16:46 Hata (7): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797499168613 (in 163s).
-Dec 17 09:17:27 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 09:17:27 Hata (8): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797499168613 (in 122s).
-Dec 17 09:18:12 ubuntu-1gb-fsn1-1 python[736113]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/trade/openOrders | bu surec son 60 sn 4 istek (son 10 sn 2): user/positions 2, trade/openOrders 2
-Dec 17 09:18:12 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 09:18:12 Hata (9): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797499168613 (in 77s).
-Dec 17 09:19:03 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 09:19:03 Hata (10): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797499168613 (in 26s).
 Dec 17 09:20:02 ubuntu-1gb-fsn1-1 python[736113]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 17 istek (son 10 sn 16): quote/klines 9, trade/openOrders 4, user/positions 2, user/balance 1, quote/ticker 1
 Dec 17 09:20:13 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 09:20:13 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: en çok 3 işlem
 Dec 17 09:21:07 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 09:21:07 [U] DOGE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.44 ATR ötede (sınır 0.35)
@@ -798,3 +791,10 @@ Dec 18 11:26:04 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:26:04 [U] SOL-US
 Dec 18 11:35:14 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 68 istek (son 10 sn 21): quote/depth 25, quote/klines 14, user/positions 12, trade/openOrders 10, quote/ticker 4, user/balance 3 | borsa: BingX 100410: Too many requests, please retry later
 Dec 18 11:37:09 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:37:09 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.60 ATR ötede (sınır 0.35)
 Dec 18 11:37:09 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:37:09 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.08 ATR ötede (sınır 0.35)
+Dec 18 11:41:05 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:41:05 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.63 ATR ötede (sınır 0.35)
+Dec 18 11:41:05 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:41:05 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.11 ATR ötede (sınır 0.35)
+Dec 18 11:42:12 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:42:12 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.95 ATR ötede (sınır 0.35)
+Dec 18 11:42:12 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:42:12 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.40 ATR ötede (sınır 0.35)
+Dec 18 11:43:04 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:43:04 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.65 ATR ötede (sınır 0.35)
+Dec 18 11:43:04 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:43:04 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.12 ATR ötede (sınır 0.35)
+Dec 18 11:45:35 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 77 istek (son 10 sn 18): quote/depth 27, quote/klines 23, user/positions 11, trade/openOrders 9, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later

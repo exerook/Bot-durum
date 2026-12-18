@@ -1,9 +1,3 @@
-Dec 17 07:57:57 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 07:57:57 Hata (10): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797494302596 (in 26s).
-Dec 17 07:59:11 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 07:59:11 [U] DOGE-USDT SHORT: fiyat 0.04561 seviyeye (0.04593) geldi, 1 dk mum bekleniyor
-Dec 17 08:01:09 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 08:01:09 [U] FIRSAT: 1 sanal giris (DÜŞEN sakin); izlenen 4
-Dec 17 08:01:09 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 08:01:09 [U] tarama: 27 coine bakildi, 15 kurulum (9 coin); 4s trendi zayif (ADX < 20.0): 12
-Dec 17 08:02:01 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz)...
-Dec 17 08:02:02 ubuntu-1gb-fsn1-1 python[729530]: 2026-12-17 08:02:02 Bot durduruldu (guvenli kapanis)
 Dec 17 08:02:02 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Deactivated successfully.
 Dec 17 08:02:02 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
 Dec 17 08:02:02 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Consumed 34.002s CPU time over 2h 33min 45.477s wall clock time, 80M memory peak.
@@ -798,3 +792,9 @@ Dec 18 11:36:11 ubuntu-1gb-fsn1-1 python[783373]: [ISTEK SINIRI] 100410 su istek
 Dec 18 11:36:12 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 11:36:12 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.16 ATR ötede (sınır 0.35)
 Dec 18 11:37:07 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 11:37:07 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.60 ATR ötede (sınır 0.35)
 Dec 18 11:37:07 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 11:37:07 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.08 ATR ötede (sınır 0.35)
+Dec 18 11:41:05 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 11:41:05 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.63 ATR ötede (sınır 0.35)
+Dec 18 11:41:05 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 11:41:05 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.11 ATR ötede (sınır 0.35)
+Dec 18 11:41:05 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 11:41:05 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.14 ATR ötede (sınır 0.35)
+Dec 18 11:43:11 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 11:43:11 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.65 ATR ötede (sınır 0.35)
+Dec 18 11:43:11 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 11:43:11 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.12 ATR ötede (sınır 0.35)
+Dec 18 11:47:06 ubuntu-1gb-fsn1-1 python[783373]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 26 istek (son 10 sn 5): user/positions 13, quote/ticker 6, quote/klines 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
