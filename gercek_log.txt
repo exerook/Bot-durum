@@ -1,5 +1,3 @@
-Dec 17 15:37:06 ubuntu-1gb-fsn1-1 python[756974]: 2026-12-17 15:37:06 [U] SUI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.88 ATR ötede (sınır 0.35)
-Dec 17 15:42:02 ubuntu-1gb-fsn1-1 python[756974]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 26 istek (son 10 sn 6): user/positions 12, quote/klines 7, quote/ticker 6, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 17 15:42:04 ubuntu-1gb-fsn1-1 python[756974]: 2026-12-17 15:42:04 [U] POWER-USDT LONG: tetik geldi ama girilmedi: bugünkü kâr kilitlendi (%31.4'e çıkıp %28.5'e indi)
 Dec 17 15:48:10 ubuntu-1gb-fsn1-1 python[756974]: 2026-12-17 15:48:10 [U] SUI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.74 ATR ötede (sınır 0.35)
 Dec 17 15:49:05 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz)...
@@ -798,3 +796,5 @@ Dec 18 23:01:03 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 23:01:03 [U] FIRSAT
 Dec 18 23:01:03 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 23:01:03 [U] tarama: 30 coine bakildi, 7 kurulum (4 coin); 4s trendi zayif (ADX < 20.0): 8
 Dec 18 23:02:28 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 23:02:28 [U] ZEC-USDT SHORT: fiyat 673.85 seviyeye (680.927) geldi, 1 dk mum bekleniyor
 Dec 18 23:11:05 ubuntu-1gb-fsn1-1 python[783373]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 25 istek (son 10 sn 5): user/positions 13, quote/ticker 6, quote/klines 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 18 23:16:08 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 23:16:08 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: ölü saat (00:00-03:00)
+Dec 18 23:17:05 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 23:17:05 [U] INJ-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.59 ATR ötede (sınır 0.35)
