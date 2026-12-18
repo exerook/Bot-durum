@@ -1,17 +1,17 @@
-Fri Dec 18 08:20:13 AM UTC 2026
- 08:20:13 up 20 days, 10:26,  0 users,  load average: 0.26, 0.17, 0.12
+Fri Dec 18 08:30:16 AM UTC 2026
+ 08:30:16 up 20 days, 10:36,  0 users,  load average: 0.11, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         451          68           4         432         475
+Mem:             927         449          92           4         411         478
 Swap:           2047          37        2010
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-ActiveState=active
+ActiveState=deactivating
 ActiveEnterTimestamp=Fri 2026-12-18 07:49:45 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-18T08:20:11+00:00
+heartbeat: 2026-12-18T08:30:11+00:00
 bgercek: ActiveState=active NRestarts=0 
-kod: 03458ce Merge pull request #33 from exerook/claude/demo-calistir
+kod: 32f8ecc Merge pull request #34 from exerook/claude/artidakiler-demo
 oto guncelleme: active
 2026-12-17 15:49:06 guncellendi 2fb364b Merge pull request #31 from exerook/claude/temizlik | yeniden baslatildi | degisen: bab.py coin_bak.py extra_data.py fetch_data.py g_oneriler.py gemibot/README.txt gemibot/bingx_client.py gemibot/bot.py gemibot/canli_test.py gemibot/config.py gemibot/gemibot.service gemibot/gemini_engine.py gemibot/kur.sh gemibot/market_data.py gemibot/son.sh gemibot/test_gemibot.py gemini_ek.py ha
 2026-12-17 17:00:59 guncellendi db5af96 Merge pull request #32 from exerook/claude/aday-sormadan | yeniden baslatildi | degisen: ayarlar.env
