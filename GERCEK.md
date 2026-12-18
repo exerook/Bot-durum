@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-18 04:05 UTC
+# Bot durumu — 2026-12-18 04:07 UTC
 
 Mod: GERCEK HESAP
 Bakiye (özsermaye): 0.27 USDT · kullanılabilir 0.27 USDT
@@ -13,9 +13,9 @@ USTA katlama ölçer (ölçüm, söz değil): işlem başı risk en çok %0.5 ·
 USTA piyasa hâline göre fırsat: şu an DÜŞEN + sakin piyasa · bu hâlde gerçek işleme izinli (deneme boyu): RSI dönüşü LONG, önceki gün tuzağı LONG · aday (ölçüt beklenmeden): önceki gün tuzağı LONG [DÜŞEN + sakin], RSI dönüşü LONG [DÜŞEN + sakin] · sanal ölçüm: 37 giriş bitti, 4 izleniyor · bu hâlde en iyiler: önceki gün tuzağı LONG 2 giriş +0.5R · önceki gün tuzağı SHORT 6 giriş -2.3R · RSI dönüşü SHORT 29 giriş -13.0R · izin ölçütü: >= 40 giriş, >= +6R, iki yarı artı, >= 8 gün · geçmiş sınama (2 yıl): 169 hücreden 1'i geçti; bu izin kuralı son 30 günde 61 giriş ort +0,13R, 2 yılda 543 giriş ort -0,02R
 USTA erken kesme ölçümü (7 işlem): 6 dk kuralı 0 işlemde tetiklenirdi, fark +0.00R · 45 dk kuralı 7 işlemde, fark +4.79R (artı = kural daha iyi)
 USTA gölge (süzgece takılan girişler, sanal): 59 bitti -21.06R · uzak giriş 27 giriş -14.68R · yeni: tuzak kırılım 8 giriş -0.78R · işlem sayısı 6 giriş -0.66R · günlük kâr kilidi 6 giriş +0.18R · günlük koruma 4 giriş -0.95R · BTC 1 saat 3 giriş -0.41R · BTC 4 saat 3 giriş -2.60R · gece saati 1 giriş -1.28R · aynı yön 15 dk 1 giriş +0.12R · izleniyor 3
-  Gölge açık: NEAR LONG 18.12 04:00 giriş 2.261 · şimdi 2.249 (-0.31R) · yapı 2.22178 · BTC 4 saat
-  Gölge açık: DOGE SHORT 18.12 06:14 giriş 0.04561 · şimdi 0.04581 (-0.26R) · yapı 0.0463831 · uzak giriş
-  Gölge açık: DOGE SHORT 18.12 06:48 giriş 0.04586 · şimdi 0.04581 (+0.10R) · yapı 0.0463831 · BTC 1 saat
+  Gölge açık: NEAR LONG 18.12 04:00 giriş 2.261 · şimdi 2.25 (-0.28R) · yapı 2.22178 · BTC 4 saat
+  Gölge açık: DOGE SHORT 18.12 06:14 giriş 0.04561 · şimdi 0.04583 (-0.28R) · yapı 0.0463831 · uzak giriş
+  Gölge açık: DOGE SHORT 18.12 06:48 giriş 0.04586 · şimdi 0.04583 (+0.06R) · yapı 0.0463831 · BTC 1 saat
   Gölge bitti: DOGE SHORT 17.12 20:56 giriş 0.04764 → çıkış 0.04743 (17.12 21:46) · +0.07R (zirve +0.57R) · yeni: tuzak kırılım
   Gölge bitti: SOL SHORT 17.12 20:11 giriş 58.251 → çıkış 58.036 (17.12 21:48) · +0.02R (zirve +0.55R) · yeni: tuzak kırılım
   Gölge bitti: SOL SHORT 17.12 22:24 giriş 57.949 → çıkış 57.758 (17.12 22:52) · -0.01R (zirve +0.37R) · uzak giriş
