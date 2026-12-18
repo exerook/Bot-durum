@@ -662,3 +662,12 @@ Dec 18 01:56:04 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 01:56:04 XRP-USDT a
 Dec 18 01:57:12 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 01:57:12 XRP-USDT atlandi: minimum emir tutarinin altinda
 Dec 18 01:58:09 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 01:58:09 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.44 ATR ötede (sınır 0.35)
 Dec 18 01:59:04 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 01:59:04 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.45 ATR ötede (sınır 0.35)
+Dec 18 02:01:14 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 02:01:14 [U] FIRSAT: 1 sanal giris (DÜŞEN sakin); izlenen 5
+Dec 18 02:01:14 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 02:01:14 [U] tarama: 30 coine bakildi, 16 kurulum (10 coin); 4s trendi zayif (ADX < 20.0): 5
+Dec 18 02:03:06 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 02:03:06 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.51 ATR ötede (sınır 0.35)
+Dec 18 02:03:06 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 02:03:06 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.43 ATR ötede (sınır 0.35)
+Dec 18 02:06:05 ubuntu-1gb-fsn1-1 python[759900]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 25 istek (son 10 sn 4): user/positions 13, quote/ticker 6, quote/klines 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 18 02:06:06 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 02:06:06 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.49 ATR ötede (sınır 0.35)
+Dec 18 02:06:07 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 02:06:07 [U] SUI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.53 ATR ötede (sınır 0.35)
+Dec 18 02:07:03 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 02:07:03 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.60 ATR ötede (sınır 0.35)
+Dec 18 02:07:03 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 02:07:03 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.52 ATR ötede (sınır 0.35)

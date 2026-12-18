@@ -1,11 +1,3 @@
-Dec 16 17:59:08 ubuntu-1gb-fsn1-1 python[710272]: 2026-12-16 17:59:08 Bot durduruldu (guvenli kapanis)
-Dec 16 17:59:08 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 16 17:59:08 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 16 17:59:08 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 40.983s CPU time over 2h 3min 68ms wall clock time, 82.4M memory peak.
-Dec 16 17:59:08 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 16 17:59:11 ubuntu-1gb-fsn1-1 python[712292]: 2026-12-16 17:59:11 Bot basladi | DEMO (VST) | bakiye 29455.98 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
-Dec 16 18:00:24 ubuntu-1gb-fsn1-1 python[712292]: 2026-12-16 18:00:24 [U] haber takvimi: 4 ABD yuksek etkili veri bu hafta
-Dec 16 18:00:37 ubuntu-1gb-fsn1-1 python[712292]: 2026-12-16 18:00:37 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, HYPE, XRP, STRK, FRAX, LINK, TAO, DOGE, POWER, XAUT, AAVE, ENA, BNB, SUI, OPENEDEN, BTW, AVAX, CLO, ONDO, ZRO, OP, DOT, TRX, PEOPLE, BCH, 1000BONK, ICNT | makasi genis / demoda yok: 1000PEPE, LTC, NEAR, ARB, WLD, ADA, INJ, APT, UNI, ORDI, BANANA, ETHFI, APE, ICP, CRV, TIA
 Dec 16 18:01:38 ubuntu-1gb-fsn1-1 python[712292]: 2026-12-16 18:01:38 [U] FIRSAT: piyasa hali DÜŞEN sakin · bu halde gercek isleme izinli: yok (hepsi sanal olculuyor)
 Dec 16 18:01:39 ubuntu-1gb-fsn1-1 python[712292]: 2026-12-16 18:01:39 [U] FIRSAT: 7 sanal giris (DÜŞEN sakin); izlenen 7
 Dec 16 18:01:39 ubuntu-1gb-fsn1-1 python[712292]: 2026-12-16 18:01:39 [U] tarama: 38 coine bakildi, 25 kurulum (17 coin); 4s trendi zayif (ADX < 20.0): 14; evren disi 8 coinde 4 golge kurulum
@@ -798,3 +790,11 @@ Dec 18 01:56:08 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 01:56:08 [U] XRP-US
 Dec 18 01:57:06 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 01:57:06 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: kazanç/risk düşük: hedef masraftan sonra riskin 0.75 katı (en az 1)
 Dec 18 01:58:03 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 01:58:03 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.44 ATR ötede (sınır 0.35)
 Dec 18 01:59:01 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 01:59:01 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.45 ATR ötede (sınır 0.35)
+Dec 18 02:00:10 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 25 istek (son 10 sn 7): user/positions 13, quote/ticker 6, quote/klines 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 18 02:01:18 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 02:01:18 [U] FIRSAT: 2 sanal giris (DÜŞEN sakin); izlenen 32
+Dec 18 02:01:18 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 02:01:18 [U] tarama: 41 coine bakildi, 17 kurulum (16 coin); 4s trendi zayif (ADX < 20.0): 9; evren disi 11 coinde 11 golge kurulum
+Dec 18 02:03:09 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 02:03:09 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.50 ATR ötede (sınır 0.35)
+Dec 18 02:03:09 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 02:03:09 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.43 ATR ötede (sınır 0.35)
+Dec 18 02:05:05 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 02:05:05 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.51 ATR ötede (sınır 0.35)
+Dec 18 02:06:02 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 02:06:02 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.49 ATR ötede (sınır 0.35)
+Dec 18 02:06:03 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 02:06:03 [U] SUI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.53 ATR ötede (sınır 0.35)
