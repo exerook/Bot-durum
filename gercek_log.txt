@@ -720,3 +720,9 @@ Dec 18 03:30:07 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 03:30:07 [U] SOL-US
 Dec 18 03:35:04 ubuntu-1gb-fsn1-1 python[759900]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 27 istek (son 10 sn 7): user/positions 13, quote/ticker 6, quote/klines 6, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 18 03:36:03 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 03:36:03 [U] SUI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.75 ATR ötede (sınır 0.35)
 Dec 18 03:37:11 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 03:37:11 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.71 ATR ötede (sınır 0.35)
+Dec 18 03:45:09 ubuntu-1gb-fsn1-1 python[759900]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 22 istek (son 10 sn 6): user/positions 12, quote/ticker 6, quote/klines 3, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 18 03:48:03 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 03:48:03 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.86 ATR ötede (sınır 0.35)
+Dec 18 03:48:04 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 03:48:04 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.59 ATR ötede (sınır 0.35)
+Dec 18 03:48:04 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 03:48:04 [U] DOGE-USDT SHORT: tetik geldi ama girilmedi: BTC son 1 saatte ters yönde (%+0.76)
+Dec 18 03:48:04 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 03:48:04 [U] SUI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.67 ATR ötede (sınır 0.35)
+Dec 18 03:51:06 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 03:51:06 DOGE-USDT atlandi: yapı girişe çok yakın (%1.16 < %1.2): masraf riske göre büyük
