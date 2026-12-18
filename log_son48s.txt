@@ -1,5 +1,3 @@
-Dec 17 14:47:18 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 14:47:18 Bot basladi | DEMO (VST) | bakiye 28208.27 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
-Dec 17 14:47:18 ubuntu-1gb-fsn1-1 python[755586]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 8 istek (son 10 sn 8): trade/openOrders 2, quote/contracts 1, positionSide/dual 1, user/balance 1, user/positions 1, quote/depth 1, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 17 14:50:25 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 14:50:25 [U] DOGE-USDT SHORT: fiyat 0.04595 seviyeye (0.0462526) geldi, 1 dk mum bekleniyor
 Dec 17 14:53:44 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 14:53:44 [U] BNB-USDT SHORT: fiyat 439.24 seviyeye (440.419) geldi, 1 dk mum bekleniyor
 Dec 17 14:54:37 ubuntu-1gb-fsn1-1 python[755586]: 2026-12-17 14:54:37 [U] ONDO-USDT SHORT: fiyat 0.2107 seviyeye (0.211741) geldi, 1 dk mum bekleniyor
@@ -798,3 +796,5 @@ Dec 18 17:42:13 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 17:42:13 [U] BTC-US
 Dec 18 17:45:29 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 17:45:29 [U] STAR-USDT SHORT: yeni: sert artış short ama girilmedi: BTC son 4 saatte ters yönde (%+3.92)
 Dec 18 17:46:06 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 86 istek (son 10 sn 9): quote/klines 45, quote/depth 15, user/positions 8, trade/openOrders 7, quote/ticker 5, quote/trades 2, quote/openInterest 2, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 18 17:46:14 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 17:46:14 [U] BTC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.47 ATR ötede (sınır 0.35)
+Dec 18 17:54:04 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 17:54:04 [U] BTC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.36 ATR ötede (sınır 0.35)
+Dec 18 17:56:06 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 59 istek (son 10 sn 11): quote/depth 20, quote/klines 12, user/positions 11, trade/openOrders 9, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
