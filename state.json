@@ -137,7 +137,7 @@
     "d_ms": null
    },
    "sure_bas": 1797613200000,
-   "u_net": -17.51,
+   "u_net": -11.96,
    "u_dip": -53.06,
    "u_e5": 5992044,
    "u_ek45": -0.08,
@@ -453,7 +453,7 @@
   "kasa": 28696.55
  },
  "oz": {
-  "t": 1797623498126,
+  "t": 1797624403078,
   "satirlar": [
    [
     "poz",
@@ -470,7 +470,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "3 i\u015flem, anl\u0131k toplam -22 USDT",
+    "3 i\u015flem, anl\u0131k toplam -28 USDT",
     "bilgi"
    ],
    [
@@ -482,7 +482,7 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 25,343 / hesap 26,310 USDT",
+    "evet: kullan\u0131labilir 25,343 / hesap 26,305 USDT",
     "ok"
    ],
    [
@@ -500,7 +500,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 51 dk \u00f6nce",
+    "evet: 6 dk \u00f6nce",
     "ok"
    ],
    [
@@ -512,14 +512,14 @@
    [
     "borsa",
     "Borsa botu yava\u015flatt\u0131 m\u0131 (me\u015fgul / k\u0131s\u0131tlama)?",
-    "evet: son 1 saatte 96 kez piyasa verisi anl\u0131k reddedildi \u00b7 sonuncusu 0 dk \u00f6nce",
+    "evet: son 1 saatte 93 kez piyasa verisi anl\u0131k reddedildi \u00b7 sonuncusu 1 dk \u00f6nce",
     "bilgi"
    ],
    [
     "hava",
     "Piyasa trend takibine uygun mu?",
-    "evet: BTC g\u00fcnl\u00fck trend a\u015fa\u011f\u0131, 4 saatlik trend g\u00fcc\u00fc 21 (orta)",
-    "ok"
+    "zay\u0131f: BTC g\u00fcnl\u00fck trend a\u015fa\u011f\u0131, 4 saatlik trend g\u00fcc\u00fc 19 (zay\u0131f (yatay)); yatay piyasada bot az i\u015flem a\u00e7ar, k\u00fc\u00e7\u00fck zararlar olabilir",
+    "bilgi"
    ]
   ]
  },
@@ -1218,7 +1218,7 @@
      20.8
     ]
    },
-   "son": 0.0002863
+   "son": 0.0002864
   },
   {
    "a": "NOT-USDT|PU|20805",
@@ -1246,7 +1246,7 @@
      20.8
     ]
    },
-   "son": 0.0002863
+   "son": 0.0002864
   },
   {
    "a": "NOT-USDT|SA|2026-12-18|-1",
@@ -1274,7 +1274,7 @@
      45.3
     ]
    },
-   "son": 0.0002863
+   "son": 0.0002864
   },
   {
    "a": "O-USDT|DM|20805",
@@ -1302,7 +1302,7 @@
      59.8
     ]
    },
-   "son": 0.7587
+   "son": 0.7568
   },
   {
    "a": "BLESS-USDT|SA|2026-12-18|-1",
@@ -1330,7 +1330,7 @@
      76.0
     ]
    },
-   "son": 0.009171
+   "son": 0.009182
   },
   {
    "a": "STAR-USDT|YM|20805",
@@ -1358,7 +1358,7 @@
      29.5
     ]
    },
-   "son": 0.03969
+   "son": 0.03977
   },
   {
    "a": "BTC-USDT|-1|46153.7",
@@ -1386,7 +1386,7 @@
      58.8
     ]
    },
-   "son": 45661.7
+   "son": 45680.2
   },
   {
    "a": "BTC-USDT|-1|46153.7",
@@ -1414,7 +1414,7 @@
      663.3
     ]
    },
-   "son": 45661.7
+   "son": 45680.2
   },
   {
    "a": "XAUT-USDT|VW|124834",
@@ -1470,7 +1470,7 @@
      6.2
     ]
    },
-   "son": 443.82
+   "son": 443.94
   },
   {
    "a": "BTC-USDT|Fek|1797620400000",
@@ -1498,7 +1498,7 @@
      19.6
     ]
    },
-   "son": 45661.7
+   "son": 45680.2
   },
   {
    "a": "SUI-USDT|Fot|1797620400000",
@@ -1526,7 +1526,7 @@
      7.7
     ]
    },
-   "son": 0.5842
+   "son": 0.5847
   },
   {
    "a": "STRK-USDT|Fot|1797620400000",
@@ -1554,7 +1554,7 @@
      30.3
     ]
    },
-   "son": 0.04396
+   "son": 0.04388
   },
   {
    "a": "FRAX-USDT|DM|20805",
@@ -1582,7 +1582,7 @@
      28.9
     ]
    },
-   "son": 0.297
+   "son": 0.2971
   },
   {
    "a": "ONDO-USDT|-1|0.218325",
@@ -1610,7 +1610,7 @@
      14.3
     ]
    },
-   "son": 0.2147
+   "son": 0.2148
   },
   {
    "a": "UNI-USDT|Fot|1797624000000",
@@ -1638,7 +1638,7 @@
      13.2
     ]
    },
-   "son": 4.224
+   "son": 4.235
   },
   {
    "a": "RIVER-USDT|Fot|1797624000000",
@@ -1666,7 +1666,7 @@
      67.0
     ]
    },
-   "son": 1.1895
+   "son": 1.1842
   },
   {
    "a": "TAKE-USDT|DM|20805",
@@ -1694,7 +1694,7 @@
      1891.8
     ]
    },
-   "son": 0.05054
+   "son": 0.05
   }
  ],
  "u_golge_gor": {
@@ -17246,13 +17246,13 @@
   "tepe": 1.18,
   "dip": -2.51,
   "dur": null,
-  "eq_son": 26299.5722,
+  "eq_son": 26303.8668,
   "poz_n": 3,
   "karne_n": 22,
   "cz_son": null,
   "imza": null,
-  "son_ms": 1797624361483,
-  "pct": -2.19
+  "son_ms": 1797624394618,
+  "pct": -2.18
  },
  "u_son_ac": {
   "SHORT": 1797609188667,
@@ -21724,7 +21724,7 @@
    "t": 1797498022614,
    "uc": 0.28398,
    "hal": "sakin",
-   "son": 0.25958
+   "son": 0.25841
   },
   {
    "c": "ENA-USDT",
@@ -21740,7 +21740,7 @@
    "t": 1797508821607,
    "uc": 0.1197,
    "hal": "sakin",
-   "son": 0.11774
+   "son": 0.11772
   },
   {
    "c": "TAO-USDT",
@@ -21756,7 +21756,7 @@
    "t": 1797537624412,
    "uc": 165.18,
    "hal": "sakin",
-   "son": 160.96
+   "son": 161.06
   },
   {
    "c": "RIVER-USDT",
@@ -21772,7 +21772,7 @@
    "t": 1797537624412,
    "uc": 1.2456,
    "hal": "sakin",
-   "son": 1.1895
+   "son": 1.1842
   },
   {
    "c": "LINK-USDT",
@@ -21788,7 +21788,7 @@
    "t": 1797609626580,
    "uc": 7.833,
    "hal": "sakin",
-   "son": 7.744
+   "son": 7.747
   },
   {
    "c": "AAVE-USDT",
@@ -21804,7 +21804,7 @@
    "t": 1797624025313,
    "uc": 95.19,
    "hal": "sakin",
-   "son": 94.87
+   "son": 94.81
   },
   {
    "c": "UNI-USDT",
@@ -21820,7 +21820,7 @@
    "t": 1797624025313,
    "uc": 4.256,
    "hal": "sakin",
-   "son": 4.224
+   "son": 4.235
   }
  ],
  "u_rejim_gor": {
@@ -28864,7 +28864,7 @@
    "y": 0.13661828945041113,
    "k": 0.08975849999999999,
    "t": 1797624025313,
-   "tepe": 0.06606839565721959,
+   "tepe": 0.20125449754045088,
    "hy": "dusen",
    "hh": "sakin"
   },
