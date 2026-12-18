@@ -1,7 +1,3 @@
-Dec 17 03:01:36 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 03:01:36 [U] 1000BONK-USDT SHORT: fiyat 0.001844 seviyeye (0.00185632) geldi, 1 dk mum bekleniyor
-Dec 17 03:03:02 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 03:03:02 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: BTC son 4 saatte ters yönde (%+1.96)
-Dec 17 03:03:02 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 03:03:02 [U] PEOPLE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.41 ATR ötede (sınır 0.35)
-Dec 17 03:15:12 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 03:15:12 [U] PEOPLE-USDT SHORT: tetik geldi ama girilmedi: kazanç/risk düşük: hedef masraftan sonra riskin 0.62 katı (en az 1)
 Dec 17 03:23:37 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 03:23:37 [U] LINK-USDT SHORT: fiyat 7.272 seviyeye (7.316) geldi, 1 dk mum bekleniyor
 Dec 17 03:57:08 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 03:57:08 [U] PEOPLE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.59 ATR ötede (sınır 0.35)
 Dec 17 03:58:05 ubuntu-1gb-fsn1-1 python[716388]: 2026-12-17 03:58:05 [U] LINK-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.44 ATR ötede (sınır 0.35)
@@ -798,3 +794,7 @@ Dec 18 05:01:22 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 05:01:22 [U] tarama
 Dec 18 05:03:12 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 05:03:12 [U] DOGE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.44 ATR ötede (sınır 0.35)
 Dec 18 05:07:05 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 05:07:05 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.48 ATR ötede (sınır 0.35)
 Dec 18 05:07:05 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 05:07:05 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.92 ATR ötede (sınır 0.35)
+Dec 18 05:10:03 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 29 istek (son 10 sn 6): user/positions 12, quote/klines 10, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 18 05:12:12 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 05:12:12 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.03 ATR ötede (sınır 0.35)
+Dec 18 05:14:09 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 05:14:09 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.63 ATR ötede (sınır 0.35)
+Dec 18 05:14:09 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 05:14:09 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.07 ATR ötede (sınır 0.35)
