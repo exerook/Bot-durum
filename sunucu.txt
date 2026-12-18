@@ -1,17 +1,17 @@
-Fri Dec 18 07:39:27 AM UTC 2026
- 07:39:27 up 20 days,  9:46,  0 users,  load average: 0.20, 0.18, 0.18
+Fri Dec 18 07:49:44 AM UTC 2026
+ 07:49:44 up 20 days,  9:56,  0 users,  load average: 0.07, 0.11, 0.14
                total        used        free      shared  buff/cache   available
-Mem:             927         405          69           4         477         521
+Mem:             927         391          95           4         465         535
 Swap:           2047         189        1858
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-ActiveState=active
+ActiveState=deactivating
 ActiveEnterTimestamp=Thu 2026-12-17 17:00:28 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-18T07:39:26+00:00
+heartbeat: 2026-12-18T07:49:43+00:00
 bgercek: ActiveState=active NRestarts=0 
-kod: db5af96 Merge pull request #32 from exerook/claude/aday-sormadan
+kod: 03458ce Merge pull request #33 from exerook/claude/demo-calistir
 oto guncelleme: active
 2026-12-17 15:28:41 guncellendi 9fdec29 Merge pull request #30 from exerook/claude/aday-onay | yeniden baslatildi | degisen: aday.py ayarlar.env bot.py deploy/durum.py deploy/mt5.py deploy/panel.py sistem.py tests/test_aday.py
 2026-12-17 15:49:06 guncellendi 2fb364b Merge pull request #31 from exerook/claude/temizlik | yeniden baslatildi | degisen: bab.py coin_bak.py extra_data.py fetch_data.py g_oneriler.py gemibot/README.txt gemibot/bingx_client.py gemibot/bot.py gemibot/canli_test.py gemibot/config.py gemibot/gemibot.service gemibot/gemini_engine.py gemibot/kur.sh gemibot/market_data.py gemibot/son.sh gemibot/test_gemibot.py gemini_ek.py ha
