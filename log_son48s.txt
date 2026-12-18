@@ -1,8 +1,3 @@
-Dec 17 16:00:34 ubuntu-1gb-fsn1-1 python[757624]: 2026-12-17 16:00:34 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, HYPE, XRP, STRK, ENA, DOGE, TAO, LINK, XAUT, SUI, NOT, AVAX, AAVE, BNB, BTW, ZRO, ONDO, FRAX, POWER, INIT, TRX, OPENEDEN, RIVER, UNI, BCH, DOT, JASMY | makasi genis / demoda yok: 1000PEPE, LTC, WLD, CLO, NEAR, ARB, INJ, ADA, FARTCOIN, APT, TIA, WIF, EVAA, PUMP
-Dec 17 16:00:37 ubuntu-1gb-fsn1-1 python[757624]: 2026-12-17 16:00:37 [U] denetim: ETH-USDT 24 saatte %+11.6 (4.1 ATR) gitti, bot LONG işlemde değildi: bot ters yöne bakıyordu
-Dec 17 16:00:43 ubuntu-1gb-fsn1-1 python[757624]: 2026-12-17 16:00:43 [U] denetim: XRP-USDT 24 saatte %+6.7 (3.1 ATR) gitti, bot LONG işlemde değildi: bot ters yöne bakıyordu
-Dec 17 16:01:44 ubuntu-1gb-fsn1-1 python[757624]: 2026-12-17 16:01:44 [U] FIRSAT: 15 sanal giris (DÜŞEN sakin); izlenen 32
-Dec 17 16:01:44 ubuntu-1gb-fsn1-1 python[757624]: 2026-12-17 16:01:44 [U] tarama: 38 coine bakildi, 11 kurulum (11 coin); 4s trendi zayif (ADX < 20.0): 14; evren disi 9 coinde 5 golge kurulum
 Dec 17 16:01:48 ubuntu-1gb-fsn1-1 python[757624]: 2026-12-17 16:01:48 [U] POWER-USDT LONG: fiyat 0.142 seviyeye (0.134635) geldi, 1 dk mum bekleniyor
 Dec 17 16:01:48 ubuntu-1gb-fsn1-1 python[757624]: 2026-12-17 16:01:48 [U] KAS-USDT SHORT: fiyat 0.02203 seviyeye (0.022185) geldi, 1 dk mum bekleniyor
 Dec 17 16:07:12 ubuntu-1gb-fsn1-1 python[757624]: 2026-12-17 16:07:12 ntfy bildirimi gitti: Bot işlem açtı: POWER LONG
@@ -798,3 +793,8 @@ Dec 18 19:23:15 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:23:15 [U] ONDO-U
 Dec 18 19:24:02 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 72 istek (son 10 sn 15): quote/depth 35, user/positions 11, quote/klines 11, trade/openOrders 9, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 18 19:24:30 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:24:30 [E] OPENEDEN-USDT LONG kapatildi: hareket yavaşladı: zirve 60, şimdi 46 USDT (%20 geri verince çıkar)
 Dec 18 19:24:30 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:24:30 ntfy bildirimi gitti: Bot kapattı: OPENEDEN LONG +46 USDT
+Dec 18 19:24:37 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:24:37 KAPANDI [E] OPENEDEN-USDT LONG | yaklasik +0.03R (+51.03 USDT) | bugun %-2.62
+Dec 18 19:33:10 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:33:10 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: kazanç/risk düşük: hedef masraftan sonra riskin 0.83 katı (en az 1)
+Dec 18 19:34:04 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:34:04 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: kazanç/risk düşük: hedef masraftan sonra riskin 0.85 katı (en az 1)
+Dec 18 19:34:05 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:34:05 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.58 ATR ötede (sınır 0.35)
+Dec 18 19:35:09 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 65 istek (son 10 sn 19): quote/depth 29, user/positions 12, trade/openOrders 10, quote/klines 8, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
