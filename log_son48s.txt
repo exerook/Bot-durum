@@ -1,7 +1,3 @@
-Dec 17 09:08:37 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 09:08:37 Hata (7): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797498678995 (in 163s).
-Dec 17 09:09:17 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 09:09:17 Hata (8): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797498678995 (in 122s).
-Dec 17 09:10:03 ubuntu-1gb-fsn1-1 python[736113]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/trade/openOrders | bu surec son 60 sn 4 istek (son 10 sn 2): user/positions 2, trade/openOrders 2
-Dec 17 09:10:03 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 09:10:03 Hata (9): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797498678995 (in 77s).
 Dec 17 09:10:53 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 09:10:53 Hata (10): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797498678996 (in 26s).
 Dec 17 09:11:52 ubuntu-1gb-fsn1-1 python[736113]: 2026-12-17 09:11:52 [U] DOGE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.45 ATR ötede (sınır 0.35)
 Dec 17 09:11:54 ubuntu-1gb-fsn1-1 python[736113]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 21 istek (son 10 sn 21): quote/klines 9, trade/openOrders 6, user/positions 3, user/balance 2, quote/ticker 1
@@ -798,3 +794,7 @@ Dec 18 11:01:25 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:01:25 ACILDI [U]
 Dec 18 11:01:25 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:01:25 [U] FIRSAT: 3 sanal giris (DÜŞEN sakin); izlenen 40
 Dec 18 11:01:25 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:01:25 [U] tarama: 37 coine bakildi, 13 kurulum (9 coin); 4s trendi zayif (ADX < 20.0): 5; evren disi 9 coinde 4 golge kurulum
 Dec 18 11:04:51 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:04:51 ntfy bildirimi gitti: Bot kendini kontrol etti: dikkat
+Dec 18 11:11:10 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 69 istek (son 10 sn 17): quote/depth 27, quote/klines 15, user/positions 11, trade/openOrders 9, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 18 11:15:32 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:15:32 [E] OPENEDEN-USDT LONG elle acilan pozisyon devralindi: 73088.7 adet, giris 0.06841, zarar kes 0.047887 (acil fren: zarar hesabın %9'i)
+Dec 18 11:15:32 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:15:32 ntfy bildirimi gitti: Bot takibe aldı: OPENEDEN LONG
+Dec 18 11:15:35 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 11:15:35 OPENEDEN-USDT: eksik stop yeniden konuldu (0.04789)
