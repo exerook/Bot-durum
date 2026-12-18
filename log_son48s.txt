@@ -1,7 +1,3 @@
-Dec 17 09:43:17 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 23.085s CPU time over 1h 49.226s wall clock time, 82.4M memory peak.
-Dec 17 09:43:17 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 17 09:43:18 ubuntu-1gb-fsn1-1 python[740176]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/trade/openOrders | bu surec son 60 sn 3 istek (son 10 sn 3): quote/contracts 1, positionSide/dual 1, trade/openOrders 1 | borsa: BingX 100410: Rate limit exceeded. Please retry after 1797500678010 (in 80s).
-Dec 17 09:43:18 ubuntu-1gb-fsn1-1 python[740176]: 2026-12-17 09:43:18 yarim emir kontrolu hatasi: BingX 100410: Rate limit exceeded. Please retry after 1797500678010 (in 80s).
 Dec 17 09:43:18 ubuntu-1gb-fsn1-1 python[740176]: 2026-12-17 09:43:18 Bot basladi | DEMO (VST) | bakiye 29020.71 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
 Dec 17 09:43:19 ubuntu-1gb-fsn1-1 python[740176]: 2026-12-17 09:43:19 acik emirler okunamiyor (borsa bu okumayi gecici kapatti: BingX 100410: yerel bekleme: borsa bu istegi kapatti / mesgul, 79 sn sonra yeniden denenec); emirlere dokunulmuyor, acil frenler borsada; cikis kurallari calismaya devam ediyor
 Dec 17 09:43:26 ubuntu-1gb-fsn1-1 python[740176]: 2026-12-17 09:43:26 ntfy bildirimi gitti: Bot kendini kontrol etti: dikkat
@@ -798,3 +794,7 @@ Dec 18 12:29:04 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 12:29:04 [U] ONDO-U
 Dec 18 12:33:08 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 12:33:08 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.45 ATR ötede (sınır 0.35)
 Dec 18 12:40:10 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 12:40:10 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.38 ATR ötede (sınır 0.35)
 Dec 18 12:41:03 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 65 istek (son 10 sn 15): quote/depth 27, user/positions 11, quote/klines 11, trade/openOrders 9, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 18 12:48:11 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 12:48:11 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.56 ATR ötede (sınır 0.35)
+Dec 18 12:48:11 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 12:48:11 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.05 ATR ötede (sınır 0.35)
+Dec 18 12:50:10 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 12:50:10 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.65 ATR ötede (sınır 0.35)
+Dec 18 12:50:10 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 12:50:10 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.14 ATR ötede (sınır 0.35)
