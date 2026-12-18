@@ -1,8 +1,3 @@
-Dec 17 08:12:24 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 4.051s CPU time over 10min 23.481s wall clock time, 81M memory peak.
-Dec 17 08:12:24 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 17 08:12:26 ubuntu-1gb-fsn1-1 python[734819]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/trade/openOrders | bu surec son 60 sn 3 istek (son 10 sn 3): quote/contracts 1, positionSide/dual 1, trade/openOrders 1
-Dec 17 08:12:26 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:12:26 yarim emir kontrolu hatasi: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 202s).
-Dec 17 08:12:26 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:12:26 Bot basladi | DEMO (VST) | bakiye 29304.13 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
 Dec 17 08:12:26 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:12:26 Hata (1): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 201s).
 Dec 17 08:12:37 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:12:37 Hata (2): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 191s).
 Dec 17 08:12:52 ubuntu-1gb-fsn1-1 python[734819]: 2026-12-17 08:12:52 Hata (3): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 175s).
@@ -798,3 +793,8 @@ Dec 18 08:56:08 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istek
 Dec 18 08:59:10 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 08:59:10 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.17 ATR ötede (sınır 0.35)
 Dec 18 09:00:07 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 09:00:07 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.19 ATR ötede (sınır 0.35)
 Dec 18 09:00:36 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 09:00:36 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, XRP, LTC, ENA, AAVE, TAO, STRK, DOGE, SUI, LINK, XAUT, BNB, CLO, AVAX, BLESS, INIT, NOT, RIVER, BTW, FRAX, UNI, FIL, ONDO, 1000BONK, POWER, ZRO, BCH | makasi genis / demoda yok: HYPE, 1000PEPE, WLD, NEAR, ADA, ARB, INJ, FARTCOIN, GALA, JTO, APT
+Dec 18 09:01:34 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 09:01:34 [U] FIRSAT: piyasa hali DÜŞEN sakin · bu halde gercek isleme izinli: Asya aralığı kırılımı LONG, EMA 20/50 kesişimi LONG, önceki gün tepe/dip kırılımı LONG, RSI dönüşü LONG, önceki gün tuzağı LONG
+Dec 18 09:01:34 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 09:01:34 [U] FIRSAT: 1 sanal giris (DÜŞEN sakin); izlenen 40
+Dec 18 09:01:34 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 09:01:34 [U] tarama: 39 coine bakildi, 19 kurulum (12 coin); 4s trendi zayif (ADX < 20.0): 5; evren disi 9 coinde 4 golge kurulum
+Dec 18 09:01:54 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 09:01:54 [U] PENDLE-USDT SHORT: fiyat 0.8642 seviyeye (0.87095) geldi, 1 dk mum bekleniyor
+Dec 18 09:03:09 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 09:03:09 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.26 ATR ötede (sınır 0.35)
