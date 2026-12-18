@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-18 15:15 UTC
+# Bot durumu — 2026-12-18 15:26 UTC
 
 Mod: GERCEK HESAP
 Bakiye (özsermaye): 0.27 USDT · kullanılabilir 0.27 USDT
@@ -9,14 +9,14 @@ USTA evren (30): BTC, ETH, SOL, ZEC, HYPE, 1000PEPE, XRP, NEAR, ENA, AAVE, LINK,
 USTA kurulumlar: BTC SHORT 46153.7 (seviye); BTC SHORT 48201.3 (seviye); SOL SHORT 56.1279 (fib, seviyede, girilmedi: uzak giriş: fiyat seviyeden 1.08 ATR ötede (sınır 0.35)); SOL SHORT 56.7663 (seviye, seviyede, girilmedi: uzak giriş: fiyat seviyeden 0.74 ATR ötede (sınır 0.35)); ZEC SHORT 680.927 (seviye); ZEC SHORT 709.413 (seviye); XRP SHORT 0.7773 (seviye, seviyede, girilmedi: uzak giriş: fiyat seviyeden 1.04 ATR ötede (sınır 0.35)); XRP SHORT 0.79165 (seviye); NEAR SHORT 2.38291 (seviye); NEAR SHORT 2.4995 (seviye); SUI SHORT 0.576733 (seviye, seviyede); SUI SHORT 0.5903 (seviye); DOGE SHORT 0.04785 (seviye); DOGE SHORT 0.049265 (seviye); BNB SHORT 440.419 (fib, seviyede, girilmedi: uzak giriş: fiyat seviyeden 0.48 ATR ötede (sınır 0.35)); BNB SHORT 447.73 (seviye); INIT LONG 0.180417 (fib); INJ SHORT 4.9486 (seviye)
 USTA karne: 7 işlem · 2 kazanan · -15.80 USDT · seviye 7 işlem -5.67R
 USTA kanıt ölçer (seviye + fib, bütün dönemler): 7 işlem · işlem başı ort -0.81R · %90 aralık -1.25..-0.37R · kenarın sıfır / eksi olma olasılığı %100 · karar 100 işlemde (93 kaldı); o zamana dek kural değişmez
-USTA katlama ölçer (ölçüm, söz değil): işlem başı risk en çok %0.5 · günde ~5.1 işlem · ölçülen ort -0.81R sürerse kasa katlanmaz (küçülür) (günde ~%-2.06) · %90 aralığın alt ucunda (-1.25R) katlanmaz (küçülür), üst ucunda (-0.37R) katlanmaz (küçülür)
+USTA katlama ölçer (ölçüm, söz değil): işlem başı risk en çok %0.5 · günde ~5.1 işlem · ölçülen ort -0.81R sürerse kasa katlanmaz (küçülür) (günde ~%-2.05) · %90 aralığın alt ucunda (-1.25R) katlanmaz (küçülür), üst ucunda (-0.37R) katlanmaz (küçülür)
 USTA piyasa hâline göre fırsat: şu an DÜŞEN + sakin piyasa · bu hâlde gerçek işleme izinli (deneme boyu): RSI dönüşü LONG, önceki gün tuzağı LONG · aday (ölçüt beklenmeden): önceki gün tuzağı LONG [DÜŞEN + sakin], RSI dönüşü LONG [DÜŞEN + sakin] · sanal ölçüm: 43 giriş bitti, 7 izleniyor · bu hâlde en iyiler: önceki gün tuzağı LONG 6 giriş -3.1R · önceki gün tuzağı SHORT 7 giriş -3.4R · RSI dönüşü SHORT 30 giriş -14.0R · izin ölçütü: >= 40 giriş, >= +6R, iki yarı artı, >= 8 gün · geçmiş sınama (2 yıl): 169 hücreden 1'i geçti; bu izin kuralı son 30 günde 61 giriş ort +0,13R, 2 yılda 543 giriş ort -0,02R
 USTA erken kesme ölçümü (7 işlem): 6 dk kuralı 0 işlemde tetiklenirdi, fark +0.00R · 45 dk kuralı 7 işlemde, fark +4.79R (artı = kural daha iyi)
 USTA gölge (süzgece takılan girişler, sanal): 70 bitti -22.81R · uzak giriş 34 giriş -16.80R · yeni: tuzak kırılım 9 giriş -0.34R · işlem sayısı 6 giriş -0.66R · günlük kâr kilidi 6 giriş +0.18R · BTC 1 saat 5 giriş -0.51R · BTC 4 saat 4 giriş -2.57R · günlük koruma 4 giriş -0.95R · gece saati 1 giriş -1.28R · aynı yön 15 dk 1 giriş +0.12R · izleniyor 4
-  Gölge açık: XRP SHORT 18.12 16:16 giriş 0.7533 · şimdi 0.7614 (-0.29R) · yapı 0.781234 · uzak giriş
-  Gölge açık: SOL SHORT 18.12 16:18 giriş 54.806 · şimdi 55.602 (-0.34R) · yapı 57.1405 · uzak giriş
-  Gölge açık: SUI SHORT 18.12 18:00 giriş 0.5691 · şimdi 0.571 (-0.14R) · yapı 0.582287 · yeni: tuzak kırılım
-  Gölge açık: BNB SHORT 18.12 18:11 giriş 436.62 · şimdi 437.13 (-0.08R) · yapı 443.173 · uzak giriş
+  Gölge açık: XRP SHORT 18.12 16:16 giriş 0.7533 · şimdi 0.7641 (-0.39R) · yapı 0.781234 · uzak giriş
+  Gölge açık: SOL SHORT 18.12 16:18 giriş 54.806 · şimdi 55.908 (-0.47R) · yapı 57.1405 · uzak giriş
+  Gölge açık: SUI SHORT 18.12 18:00 giriş 0.5691 · şimdi 0.5719 (-0.21R) · yapı 0.582287 · yeni: tuzak kırılım
+  Gölge açık: BNB SHORT 18.12 18:11 giriş 436.62 · şimdi 439.15 (-0.39R) · yapı 443.173 · uzak giriş
   Gölge bitti: XRP SHORT 18.12 05:23 giriş 0.763 → çıkış 0.7596 (18.12 05:43) · +0.04R (zirve +0.18R) · uzak giriş
   Gölge bitti: XRP SHORT 18.12 03:35 giriş 0.773 → çıkış 0.763 (18.12 05:50) · +0.86R (zirve +1.59R) · BTC 1 saat
   Gölge bitti: XRP SHORT 18.12 03:38 giriş 0.7711 → çıkış 0.763 (18.12 05:50) · +0.52R (zirve +1.11R) · uzak giriş
