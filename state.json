@@ -70,7 +70,7 @@
    "u_dip": -268.67,
    "u_e5": 5991965,
    "u_ek45": -0.3,
-   "u_b5": 5991981,
+   "u_b5": 5991983,
    "u_ek6": null
   },
   "cb1U97590824DOGE": {
@@ -139,10 +139,10 @@
     "d_ms": null
    },
    "sure_bas": 1797588000000,
-   "u_net": -11.93,
+   "u_net": -35.0,
    "u_dip": -99.62,
    "u_e5": 5991972,
-   "u_b5": 5991981,
+   "u_b5": 5991983,
    "u_ek6": null,
    "u_ek45": -0.25
   },
@@ -211,12 +211,44 @@
     "d_ms": null
    },
    "sure_bas": 1797591600000,
-   "u_net": -63.3,
+   "u_net": -57.53,
    "u_dip": -72.32,
    "u_e5": 5991972,
    "u_ek45": -0.2,
-   "u_b5": 5991981,
+   "u_b5": 5991983,
    "u_ek6": null
+  },
+  "cb1E97594567ICNT": {
+   "symbol": "ICNT-USDT",
+   "side": "SHORT",
+   "strat": "E",
+   "entry": 0.5214,
+   "stop": 0.6778,
+   "stop0": 0.6778,
+   "target": null,
+   "dist": 0.15642,
+   "qty": 9523.79,
+   "risk_usdt": 1489.7112318000002,
+   "risk_pct": 0.0,
+   "opened_ms": 1797594567115,
+   "be": false,
+   "best": 0.5159,
+   "trail_bar": 499331,
+   "stop_id": "2133892408172699648",
+   "tp_id": "",
+   "reasons": [
+    "elle acildi, bot takipte"
+   ],
+   "unit_qty": 9523.79,
+   "units": [
+    [
+     0.5214,
+     9523.79
+    ]
+   ],
+   "u_net": 43.63,
+   "u_tepe": 43.63,
+   "u_dip": -35.46
   }
  },
  "last_bar": {
@@ -443,9 +475,9 @@
   "zaman": "2026-12-08T13:22:03+00:00"
  },
  "r_durum": {
-  "t": 1797594182583,
+  "t": 1797594673868,
   "karar": "BEKLE",
-  "sebep": "SOL seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.12 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+  "sebep": "ONDO seviyede d\u00f6nd\u00fc ama girilmedi: uzak giri\u015f: fiyat seviyeden 1.44 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
   "sembol": "SOL-USDT"
  },
  "r_red": {},
@@ -455,12 +487,12 @@
   "kasa": 28696.55
  },
  "oz": {
-  "t": 1797593692732,
+  "t": 1797594597778,
   "satirlar": [
    [
     "poz",
     "Borsadaki pozisyonlar botun kayd\u0131yla ayn\u0131 m\u0131?",
-    "evet (3 bot i\u015flemi)",
+    "evet (4 bot i\u015flemi)",
     "ok"
    ],
    [
@@ -472,7 +504,7 @@
    [
     "kz",
     "Botun a\u00e7\u0131k i\u015flemleri \u015fu an ne durumda?",
-    "3 i\u015flem, anl\u0131k toplam -137 USDT",
+    "4 i\u015flem, anl\u0131k toplam -167 USDT",
     "bilgi"
    ],
    [
@@ -484,13 +516,13 @@
    [
     "teminat",
     "Bot yeni i\u015fleme girebilecek kadar bo\u015f teminat var m\u0131?",
-    "evet: kullan\u0131labilir 22,134 / hesap 26,740 USDT",
+    "evet: kullan\u0131labilir 22,034 / hesap 26,713 USDT",
     "ok"
    ],
    [
     "risk",
     "A\u00e7\u0131k i\u015flemlerin hepsi zarar keste kapan\u0131rsa ne gider?",
-    "~1,846 USDT (hesab\u0131n %6.9'i)",
+    "~3,335 USDT (hesab\u0131n %12.5'i)",
     "uyari"
    ],
    [
@@ -502,7 +534,7 @@
    [
     "tarama",
     "Son tarama zaman\u0131nda yap\u0131ld\u0131 m\u0131?",
-    "evet: 34 dk \u00f6nce",
+    "evet: 49 dk \u00f6nce",
     "ok"
    ],
    [
@@ -514,7 +546,7 @@
    [
     "borsa",
     "Borsa botu yava\u015flatt\u0131 m\u0131 (me\u015fgul / k\u0131s\u0131tlama)?",
-    "evet: son 1 saatte 85 kez piyasa verisi anl\u0131k reddedildi \u00b7 sonuncusu 2 dk \u00f6nce",
+    "evet: son 1 saatte 94 kez piyasa verisi anl\u0131k reddedildi \u00b7 sonuncusu 1 dk \u00f6nce",
     "bilgi"
    ],
    [
@@ -545,9 +577,7 @@
   "NEAR-USDT|1796918400000": 1796932820041,
   "COMP-USDT|1796918400000": 1796932820041
  },
- "elle_gor": {
-  "ICNT-USDT|SHORT": 1797594533573
- },
+ "elle_gor": {},
  "sev_kul": {},
  "u_haber_ms": 1797591624767,
  "u_haber": [],
@@ -690,7 +720,7 @@
     "son_ms": 1797598824767,
     "uc": 55.869,
     "kur_ms": 1797572443792,
-    "neden": "uzak giri\u015f: fiyat seviyeden 0.65 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 0.62 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "tk": 1,
     "rt": [
      "bot DURDU: kendi sonucu tepede",
@@ -698,7 +728,7 @@
     ],
     "ls": 3.0683,
     "oi": 0.011901370293031066,
-    "bak_dk": 29959908
+    "bak_dk": 29959919
    },
    {
     "s": -1,
@@ -714,7 +744,7 @@
     "son_ms": 1797598824767,
     "uc": 56.815,
     "kur_ms": 1797552172627,
-    "neden": "uzak giri\u015f: fiyat seviyeden 1.12 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.09 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "tk": 1,
     "rt": [
      "bot DURDU: kendi sonucu tepede",
@@ -722,7 +752,7 @@
     ],
     "ls": 3.0683,
     "oi": 0.011901370293031066,
-    "bak_dk": 29959908
+    "bak_dk": 29959919
    }
   ],
   "ZEC-USDT": [
@@ -821,7 +851,7 @@
     "son_ms": 1797598824767,
     "uc": 0.2085,
     "kur_ms": 1797562821151,
-    "neden": "uzak giri\u015f: fiyat seviyeden 0.95 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 0.99 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "tk": 1,
     "rt": [
      "kazan\u00e7/risk d\u00fc\u015f\u00fck",
@@ -829,7 +859,7 @@
     ],
     "ls": 1.0251,
     "oi": 0.010800889798352253,
-    "bak_dk": 29959908
+    "bak_dk": 29959919
    },
    {
     "s": -1,
@@ -845,7 +875,7 @@
     "son_ms": 1797598824767,
     "uc": 0.2102,
     "kur_ms": 1797553859660,
-    "neden": "uzak giri\u015f: fiyat seviyeden 1.40 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
+    "neden": "uzak giri\u015f: fiyat seviyeden 1.44 ATR \u00f6tede (s\u0131n\u0131r 0.35)",
     "tk": 1,
     "rt": [
      "bot DURDU: kendi sonucu tepede",
@@ -853,7 +883,7 @@
     ],
     "ls": 1.0251,
     "oi": 0.010800889798352253,
-    "bak_dk": 29959908
+    "bak_dk": 29959919
    }
   ],
   "ATH-USDT": [
@@ -902,7 +932,7 @@
     "son_ms": 1797598824767,
     "uc": 0.8653,
     "kur_ms": 1797584499859,
-    "bak_dk": 29959908
+    "bak_dk": 29959919
    },
    {
     "s": -1,
@@ -1330,7 +1360,7 @@
      20.7
     ]
    },
-   "son": 0.01481
+   "son": 0.0148
   },
   {
    "a": "AAVE-USDT|SA|2026-12-17|1",
@@ -1358,7 +1388,7 @@
      398.6
     ]
    },
-   "son": 91.95
+   "son": 92.14
   },
   {
    "a": "ENA-USDT|YM|20804",
@@ -1371,7 +1401,7 @@
    "n": "yeni: y\u00fckselen devam long",
    "t": 1797519702924,
    "tepe": 0.205,
-   "dip": -0.819,
+   "dip": -0.83,
    "kov": 0.0,
    "hs": false,
    "badx": 28.1,
@@ -1386,7 +1416,7 @@
      80.4
     ]
    },
-   "son": 0.11347
+   "son": 0.114
   },
   {
    "a": "FIL-USDT|YM|20804",
@@ -1414,7 +1444,7 @@
      20.1
     ]
    },
-   "son": 0.4217
+   "son": 0.4221
   },
   {
    "a": "NOT-USDT|PU|20805",
@@ -1442,7 +1472,7 @@
      20.8
     ]
    },
-   "son": 0.0002802
+   "son": 0.0002811
   },
   {
    "a": "NOT-USDT|PU|20805",
@@ -1470,7 +1500,7 @@
      20.8
     ]
    },
-   "son": 0.0002802
+   "son": 0.0002811
   },
   {
    "a": "BLESS-USDT|YM|20805",
@@ -1498,7 +1528,7 @@
      43.6
     ]
    },
-   "son": 0.009949
+   "son": 0.009838
   },
   {
    "a": "DOGE-USDT|-1|0.0460913",
@@ -1526,7 +1556,7 @@
      4.5
     ]
    },
-   "son": 0.04578
+   "son": 0.04585
   },
   {
    "a": "NOT-USDT|SA|2026-12-18|-1",
@@ -1554,7 +1584,7 @@
      45.3
     ]
    },
-   "son": 0.0002802
+   "son": 0.0002811
   },
   {
    "a": "ZEC-USDT|SA|2026-12-18|-1",
@@ -1582,7 +1612,7 @@
      366.7
     ]
    },
-   "son": 641.07
+   "son": 640.06
   },
   {
    "a": "XRP-USDT|SA|2026-12-18|-1",
@@ -1610,7 +1640,7 @@
      3.4
     ]
    },
-   "son": 0.7596
+   "son": 0.7598
   },
   {
    "a": "SOL-USDT|-1|56.1279",
@@ -1638,7 +1668,7 @@
      211.6
     ]
    },
-   "son": 55.351
+   "son": 55.286
   },
   {
    "a": "O-USDT|DM|20805",
@@ -1666,7 +1696,7 @@
      59.8
     ]
    },
-   "son": 0.7918
+   "son": 0.7911
   },
   {
    "a": "ONDO-USDT|-1|0.211467",
@@ -1722,7 +1752,7 @@
      12.2
     ]
    },
-   "son": 433.59
+   "son": 433.64
   },
   {
    "a": "BTC-USDT|SA|2026-12-18|-1",
@@ -1750,7 +1780,7 @@
      29.2
     ]
    },
-   "son": 44503.2
+   "son": 44505.0
   },
   {
    "a": "INIT-USDT|SA|2026-12-18|1",
@@ -1778,7 +1808,7 @@
      56.4
     ]
    },
-   "son": 0.25012
+   "son": 0.25166
   },
   {
    "a": "LISTA-USDT|YM|20805",
@@ -1790,7 +1820,7 @@
    "tur": "ym",
    "n": "yeni: y\u00fckselen devam long",
    "t": 1797591690628,
-   "tepe": 0.527,
+   "tepe": 0.659,
    "dip": -0.04,
    "kov": 0.0,
    "hs": false,
@@ -1806,7 +1836,7 @@
      46.5
     ]
    },
-   "son": 0.11678
+   "son": 0.11823
   },
   {
    "a": "TAO-USDT|SA|2026-12-18|-1",
@@ -1818,7 +1848,7 @@
    "tur": "sa",
    "n": "yeni: Asya aral\u0131\u011f\u0131 k\u0131r\u0131l\u0131m\u0131 \u00b7 trend yok",
    "t": 1797593431327,
-   "tepe": 0.343,
+   "tepe": 0.423,
    "dip": -0.047,
    "kov": 0.09,
    "hs": false,
@@ -1834,7 +1864,7 @@
      829.8
     ]
    },
-   "son": 157.38
+   "son": 157.07
   }
  ],
  "u_golge_gor": {
@@ -15823,13 +15853,13 @@
   "tepe": 0.0,
   "dip": -1.16,
   "dur": null,
-  "eq_son": 26751.8802,
-  "poz_n": 3,
+  "eq_son": 26772.928,
+  "poz_n": 4,
   "karne_n": 17,
   "cz_son": null,
   "imza": null,
-  "son_ms": 1797594520131,
-  "pct": -0.51
+  "son_ms": 1797595128544,
+  "pct": -0.43
  },
  "u_son_ac": {
   "SHORT": 1797590824424,
@@ -20275,7 +20305,7 @@
    "t": 1797498022614,
    "uc": 0.27,
    "hal": "sakin",
-   "son": 0.25012
+   "son": 0.25166
   },
   {
    "c": "ENA-USDT",
@@ -20291,7 +20321,7 @@
    "t": 1797508821607,
    "uc": 0.1197,
    "hal": "sakin",
-   "son": 0.11347
+   "son": 0.114
   },
   {
    "c": "TAO-USDT",
@@ -20307,7 +20337,7 @@
    "t": 1797537624412,
    "uc": 164.83,
    "hal": "sakin",
-   "son": 157.38
+   "son": 157.07
   },
   {
    "c": "RIVER-USDT",
@@ -20323,7 +20353,7 @@
    "t": 1797537624412,
    "uc": 1.1267,
    "hal": "sakin",
-   "son": 1.0064
+   "son": 1.0093
   }
  ],
  "u_rejim_gor": {
@@ -25844,7 +25874,7 @@
    "y": 0.12386497125226267,
    "k": 0.10213649999999999,
    "t": 1797523220733,
-   "tepe": 0.6890519278471365,
+   "tepe": 0.7002430264432618,
    "hy": "dusen",
    "hh": "sakin"
   },
@@ -25856,7 +25886,7 @@
    "y": 0.5983626332360092,
    "k": 0.545365,
    "t": 1797523220733,
-   "tepe": 0.5137585126331832,
+   "tepe": 0.5526141984625841,
    "hy": "dusen",
    "hh": "sakin"
   },
@@ -25952,7 +25982,7 @@
    "y": 0.11986974999999998,
    "k": 0.10787050000000004,
    "t": 1797552020821,
-   "tepe": 0.5606033612447319,
+   "tepe": 0.5772314270443638,
    "hy": "dusen",
    "hh": "sakin"
   },
@@ -26089,18 +26119,6 @@
    "hh": "sakin"
   },
   {
-   "c": "FRAX-USDT",
-   "kod": "ym",
-   "s": 1,
-   "e": 0.3467,
-   "y": 0.3160666,
-   "k": 0.4386002000000001,
-   "t": 1797570020062,
-   "tepe": 0.5320989508183865,
-   "hy": "dusen",
-   "hh": "sakin"
-  },
-  {
    "c": "NOT-USDT",
    "kod": "as",
    "s": -1,
@@ -26216,7 +26234,7 @@
    "y": 56.533490151147504,
    "k": 51.92352954655749,
    "t": 1797591624767,
-   "tepe": 0.2128477227433867,
+   "tepe": 0.21566068824219814,
    "hy": "dusen",
    "hh": "sakin"
   },
@@ -28016,6 +28034,15 @@
    "dm",
    -1,
    -1.062,
+   "dusen",
+   "sakin"
+  ],
+  [
+   1797570020062,
+   "FRAX-USDT",
+   "ym",
+   1,
+   -1.04,
    "dusen",
    "sakin"
   ]
