@@ -1,4 +1,3 @@
-Dec 17 08:10:58 ubuntu-1gb-fsn1-1 python[734350]: 2026-12-17 08:10:58 Hata (2): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 290s).
 Dec 17 08:11:13 ubuntu-1gb-fsn1-1 python[734350]: 2026-12-17 08:11:13 Hata (3): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 274s).
 Dec 17 08:11:34 ubuntu-1gb-fsn1-1 python[734350]: 2026-12-17 08:11:34 Hata (4): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 254s).
 Dec 17 08:11:59 ubuntu-1gb-fsn1-1 python[734350]: 2026-12-17 08:11:59 Hata (5): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797495347583 (in 228s).
@@ -798,3 +797,4 @@ Dec 18 12:01:11 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 12:01:11 [U] FIRSAT
 Dec 18 12:01:11 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 12:01:11 [U] tarama: 30 coine bakildi, 20 kurulum (10 coin); 4s trendi zayif (ADX < 20.0): 5
 Dec 18 12:01:13 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 12:01:13 [U] DOGE-USDT SHORT: fiyat 0.04588 seviyeye (0.0460913) geldi, 1 dk mum bekleniyor
 Dec 18 12:03:02 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 12:03:02 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.11 ATR ötede (sınır 0.35)
+Dec 18 12:08:11 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 12:08:11 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.07 ATR ötede (sınır 0.35)
