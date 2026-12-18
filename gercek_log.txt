@@ -1,7 +1,3 @@
-Dec 17 10:54:07 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:54:07 [U] POWER-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.51 ATR ötede (sınır 0.35)
-Dec 17 10:57:09 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:57:09 [U] POWER-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.60 ATR ötede (sınır 0.35)
-Dec 17 10:57:10 ubuntu-1gb-fsn1-1 python[743830]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 49 istek (son 10 sn 18): user/positions 12, trade/openOrders 10, quote/depth 10, quote/klines 8, quote/ticker 5, user/balance 4 | borsa: BingX 100410: Too many requests, please retry later
-Dec 17 10:58:14 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:58:14 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.46 ATR ötede (sınır 0.35)
 Dec 17 10:59:05 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:59:05 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.47 ATR ötede (sınır 0.35)
 Dec 17 11:00:32 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 11:00:32 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, HYPE, 1000PEPE, XRP, STRK, CLO, LINK, WLD, NEAR, DOGE, ENA, XAUT, AAVE, TAO, LTC, ARB, POWER, BNB, SUI, AVAX, FRAX, BTW, ZRO, INJ, ONDO, ADA, APT | makasi genis / demoda yok: NOT
 Dec 17 11:01:17 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 11:01:17 [U] tarama: 29 coine bakildi, 21 kurulum (12 coin); 4s trendi zayif (ADX < 20.0): 11
@@ -798,3 +794,7 @@ Dec 18 18:03:03 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 18:03:03 [U] INJ-US
 Dec 18 18:05:08 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 18:05:08 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.71 ATR ötede (sınır 0.35)
 Dec 18 18:06:04 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 18:06:04 [U] BTC-USDT SHORT: fiyat 45839.1 seviyeye (46153.7) geldi, 1 dk mum bekleniyor
 Dec 18 18:07:04 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 18:07:04 BTC-USDT atlandi: minimum emir tutarinin altinda
+Dec 18 18:08:10 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 18:08:10 [U] BTC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.41 ATR ötede (sınır 0.35)
+Dec 18 18:08:10 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 18:08:10 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.67 ATR ötede (sınır 0.35)
+Dec 18 18:09:06 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 18:09:06 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.68 ATR ötede (sınır 0.35)
+Dec 18 18:10:02 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 18:10:02 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.70 ATR ötede (sınır 0.35)
