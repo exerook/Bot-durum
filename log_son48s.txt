@@ -1,6 +1,3 @@
-Dec 16 15:46:05 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 16 15:46:05 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 12.919s CPU time over 42min 49.071s wall clock time, 79M memory peak.
-Dec 16 15:46:05 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 16 15:46:07 ubuntu-1gb-fsn1-1 python[710013]: 2026-12-16 15:46:07 Bot basladi | DEMO (VST) | bakiye 29455.98 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
 Dec 16 15:56:07 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 16 15:56:08 ubuntu-1gb-fsn1-1 python[710013]: 2026-12-16 15:56:08 Bot durduruldu (guvenli kapanis)
@@ -798,3 +795,6 @@ Dec 18 00:31:00 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 00:31:00 [U] PENDLE
 Dec 18 00:31:13 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 65 istek (son 10 sn 11): quote/klines 46, user/positions 11, quote/ticker 6, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 18 00:34:10 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 00:34:10 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: bot DURDU: kendi sonucu tepeden 3,000 USDT düştü (hesabın %11.2'i, sınır %10); yeniden başlatmak için Claude'a söyle
 Dec 18 00:35:09 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 00:35:09 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: bot DURDU: kendi sonucu tepeden 3,000 USDT düştü (hesabın %11.2'i, sınır %10); yeniden başlatmak için Claude'a söyle
+Dec 18 00:38:09 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 00:38:09 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.37 ATR ötede (sınır 0.35)
+Dec 18 00:42:05 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 39 istek (son 10 sn 13): quote/klines 22, user/positions 11, quote/ticker 5, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 18 00:45:11 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 00:45:11 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: bot DURDU: kendi sonucu tepeden 3,000 USDT düştü (hesabın %11.2'i, sınır %10); yeniden başlatmak için Claude'a söyle
