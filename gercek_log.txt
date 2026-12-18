@@ -1,12 +1,3 @@
-Dec 17 03:23:31 ubuntu-1gb-fsn1-1 python[716392]: 2026-12-17 03:23:31 [U] LINK-USDT SHORT: fiyat 7.274 seviyeye (7.316) geldi, 1 dk mum bekleniyor
-Dec 17 03:58:10 ubuntu-1gb-fsn1-1 python[716392]: 2026-12-17 03:58:10 [U] LINK-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.45 ATR ötede (sınır 0.35)
-Dec 17 04:00:58 ubuntu-1gb-fsn1-1 python[716392]: 2026-12-17 04:00:58 [U] tarama: 30 coine bakildi, 24 kurulum (13 coin); 4s trendi zayif (ADX < 20.0): 13
-Dec 17 04:20:49 ubuntu-1gb-fsn1-1 python[716392]: 2026-12-17 04:20:49 [U] ADA-USDT SHORT: fiyat 0.1222 seviyeye (0.12295) geldi, 1 dk mum bekleniyor
-Dec 17 04:24:20 ubuntu-1gb-fsn1-1 python[716392]: 2026-12-17 04:24:20 [U] INJ-USDT SHORT: fiyat 4.909 seviyeye (4.94644) geldi, 1 dk mum bekleniyor
-Dec 17 04:26:12 ubuntu-1gb-fsn1-1 python[716392]: 2026-12-17 04:26:12 [U] INJ-USDT SHORT: tetik geldi ama girilmedi: BTC son 4 saatte ters yönde (%+2.13)
-Dec 17 04:26:13 ubuntu-1gb-fsn1-1 python[716392]: 2026-12-17 04:26:13 [U] ADA-USDT SHORT: tetik geldi ama girilmedi: BTC son 4 saatte ters yönde (%+2.13)
-Dec 17 04:27:41 ubuntu-1gb-fsn1-1 python[716392]: 2026-12-17 04:27:41 [U] POWER-USDT LONG: fiyat 0.14122 seviyeye (0.134635) geldi, 1 dk mum bekleniyor
-Dec 17 04:29:09 ubuntu-1gb-fsn1-1 python[716392]: 2026-12-17 04:29:09 [U] POWER-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.59 ATR ötede (sınır 0.35)
 Dec 17 04:31:02 ubuntu-1gb-fsn1-1 python[716392]: 2026-12-17 04:31:02 [U] ADA-USDT SHORT: tetik geldi ama girilmedi: BTC son 4 saatte ters yönde (%+1.96)
 Dec 17 04:32:09 ubuntu-1gb-fsn1-1 python[716392]: 2026-12-17 04:32:09 [U] INJ-USDT SHORT: tetik geldi ama girilmedi: BTC son 4 saatte ters yönde (%+1.96)
 Dec 17 04:43:06 ubuntu-1gb-fsn1-1 python[716392]: 2026-12-17 04:43:06 [U] ETH-USDT SHORT: fiyat 1400.89 seviyeye (1411.53) geldi, 1 dk mum bekleniyor
@@ -798,3 +789,12 @@ Dec 18 07:28:07 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 07:28:07 [U] SUI-US
 Dec 18 07:29:05 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 07:29:05 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.96 ATR ötede (sınır 0.35)
 Dec 18 07:38:09 ubuntu-1gb-fsn1-1 python[759900]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 20 istek (son 10 sn 4): user/positions 12, quote/ticker 6, user/balance 1, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 18 07:48:11 ubuntu-1gb-fsn1-1 python[759900]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 25 istek (son 10 sn 7): user/positions 13, quote/ticker 6, quote/klines 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 18 07:49:45 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz)...
+Dec 18 07:49:46 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 07:49:46 Bot durduruldu (guvenli kapanis)
+Dec 18 07:49:47 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Deactivated successfully.
+Dec 18 07:49:47 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
+Dec 18 07:49:47 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Consumed 2min 47.794s CPU time over 14h 48min 47.367s wall clock time, 84.2M memory peak, 49.9M memory swap peak.
+Dec 18 07:49:47 ubuntu-1gb-fsn1-1 systemd[1]: Started bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
+Dec 18 07:49:49 ubuntu-1gb-fsn1-1 python[782164]: 2026-12-18 07:49:49 Bot basladi | GERCEK HESAP | bakiye 0.27 USDT | risk/islem: U %0.5 | ayni anda en cok acik islem: U 3
+Dec 18 07:53:05 ubuntu-1gb-fsn1-1 python[782164]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 26 istek (son 10 sn 6): user/positions 13, quote/ticker 6, quote/klines 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 18 07:53:06 ubuntu-1gb-fsn1-1 python[782164]: 2026-12-18 07:53:06 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.00 ATR ötede (sınır 0.35)

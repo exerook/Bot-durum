@@ -1,13 +1,3 @@
-Dec 17 07:22:01 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 07:22:01 [U] XRP-USDT SHORT: fiyat 0.7564 seviyeye (0.76065) geldi, 1 dk mum bekleniyor
-Dec 17 07:31:19 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 07:31:19 ntfy bildirimi gitti: Bot işlem açtı: XRP SHORT
-Dec 17 07:31:19 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 07:31:19 ACILDI [U] XRP-USDT SHORT | giris 0.7545 stop 0.7775 hedef yok, stop iz surer | 37355 adet, 10x, risk 859.17 USDT (%2.94)
-Dec 17 07:32:15 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 07:32:15 Hata (1): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797493029288 (in 294s).
-Dec 17 07:32:26 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 07:32:26 Hata (2): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797493029288 (in 284s).
-Dec 17 07:32:41 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 07:32:41 Hata (3): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797493029289 (in 268s).
-Dec 17 07:33:02 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 07:33:02 Hata (4): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797493029289 (in 248s).
-Dec 17 07:33:27 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 07:33:27 Hata (5): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797493029288 (in 222s).
-Dec 17 07:33:27 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 07:33:27 Bot ust uste 5 hata aldi: BingX 100410: Rate limit exceeded. Please retry after 1797493029288 (in 222s).
-Dec 17 07:33:58 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 07:33:58 Hata (6): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797493029288 (in 192s).
 Dec 17 07:34:33 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 07:34:33 Hata (7): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797493029288 (in 156s).
 Dec 17 07:35:14 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 07:35:14 Hata (8): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797493029288 (in 116s).
 Dec 17 07:35:59 ubuntu-1gb-fsn1-1 python[729522]: 2026-12-17 07:35:59 Hata (9): BingXError: BingX 100410: Rate limit exceeded. Please retry after 1797493029289 (in 70s).
@@ -798,3 +788,13 @@ Dec 18 07:44:10 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 07:44:10 [U] ONDO-U
 Dec 18 07:48:06 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 29 istek (son 10 sn 7): user/positions 12, quote/klines 10, quote/ticker 6, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 18 07:49:08 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 07:49:08 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.40 ATR ötede (sınır 0.35)
 Dec 18 07:49:08 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 07:49:08 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.84 ATR ötede (sınır 0.35)
+Dec 18 07:49:43 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 18 07:49:44 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 07:49:44 Bot durduruldu (guvenli kapanis)
+Dec 18 07:49:45 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 18 07:49:45 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 18 07:49:45 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 7min 1.207s CPU time over 14h 49min 17.474s wall clock time, 87.5M memory peak, 52.5M memory swap peak.
+Dec 18 07:49:45 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 18 07:49:47 ubuntu-1gb-fsn1-1 python[782155]: 2026-12-18 07:49:47 U_DUR_SIFIR (2026-12-18-1040): durma siniri bu andan sayiliyor (eski toplam -1839.92 USDT sifirlandi)
+Dec 18 07:49:48 ubuntu-1gb-fsn1-1 python[782155]: 2026-12-18 07:49:48 Bot basladi | DEMO (VST) | bakiye 26889.77 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
+Dec 18 07:50:11 ubuntu-1gb-fsn1-1 python[782155]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 18 istek (son 10 sn 7): user/positions 6, quote/klines 4, quote/ticker 3, user/balance 2, quote/contracts 1, positionSide/dual 1, trade/openOrders 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 18 07:53:05 ubuntu-1gb-fsn1-1 python[782155]: 2026-12-18 07:53:05 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.00 ATR ötede (sınır 0.35)
