@@ -1,7 +1,3 @@
-Dec 17 10:31:23 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:31:23 [U] WLD-USDT SHORT: fiyat 0.2086 seviyeye (0.210425) geldi, 1 dk mum bekleniyor
-Dec 17 10:35:07 ubuntu-1gb-fsn1-1 python[743830]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 60 istek (son 10 sn 11): quote/depth 25, user/positions 11, trade/openOrders 9, quote/klines 7, user/balance 4, quote/ticker 4 | borsa: BingX 100410: Too many requests, please retry later
-Dec 17 10:35:08 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:35:08 [U] ETH-USDT SHORT kapatildi: yapı bozuldu: 5 dakikalık mum 1425.45 seviyenin (1420.53) ötesinde kapandı
-Dec 17 10:35:08 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:35:08 ntfy bildirimi gitti: Bot kapattı: ETH SHORT -3 USDT
 Dec 17 10:35:09 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:35:09 [U] XRP-USDT SHORT kapatildi: yapı bozuldu: 5 dakikalık mum 0.7664 seviyenin (0.764383) ötesinde kapandı
 Dec 17 10:35:09 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:35:09 ntfy bildirimi gitti: Bot kapattı: XRP SHORT -4 USDT
 Dec 17 10:35:17 ubuntu-1gb-fsn1-1 python[743830]: 2026-12-17 10:35:17 KAPANDI [U] ETH-USDT SHORT | net -0.44R (-2.97 USDT, komisyon dahil, borsa) | bugun %-3.87
@@ -798,3 +794,7 @@ Dec 18 17:10:10 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 17:10:10 [U] ZEC-US
 Dec 18 17:10:10 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 17:10:10 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.82 ATR ötede (sınır 0.35)
 Dec 18 17:17:10 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 17:17:10 [U] INJ-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.71 ATR ötede (sınır 0.35)
 Dec 18 17:18:06 ubuntu-1gb-fsn1-1 python[783373]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 27 istek (son 10 sn 8): user/positions 13, quote/ticker 6, quote/klines 6, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 18 17:21:08 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 17:21:08 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.78 ATR ötede (sınır 0.35)
+Dec 18 17:24:10 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 17:24:10 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.63 ATR ötede (sınır 0.35)
+Dec 18 17:24:10 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 17:24:10 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.85 ATR ötede (sınır 0.35)
+Dec 18 17:30:03 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-18 17:30:03 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.95 ATR ötede (sınır 0.35)
