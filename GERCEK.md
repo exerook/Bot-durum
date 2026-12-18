@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-18 21:07 UTC
+# Bot durumu — 2026-12-18 21:08 UTC
 
 Mod: GERCEK HESAP
 Bakiye (özsermaye): 0.27 USDT · kullanılabilir 0.27 USDT
@@ -13,11 +13,11 @@ USTA katlama ölçer (ölçüm, söz değil): işlem başı risk en çok %0.5 ·
 USTA piyasa hâline göre fırsat: şu an DÜŞEN + sakin piyasa · bu hâlde gerçek işleme izinli (deneme boyu): RSI dönüşü LONG, önceki gün tuzağı LONG · aday (ölçüt beklenmeden): önceki gün tuzağı LONG [DÜŞEN + sakin], RSI dönüşü LONG [DÜŞEN + sakin] · sanal ölçüm: 50 giriş bitti, 5 izleniyor · bu hâlde en iyiler: önceki gün tuzağı LONG 9 giriş -1.7R · önceki gün tuzağı SHORT 8 giriş -2.6R · RSI dönüşü SHORT 33 giriş -15.8R · izin ölçütü: >= 40 giriş, >= +6R, iki yarı artı, >= 8 gün · geçmiş sınama (2 yıl): 169 hücreden 1'i geçti; bu izin kuralı son 30 günde 61 giriş ort +0,13R, 2 yılda 543 giriş ort -0,02R
 USTA erken kesme ölçümü (7 işlem): 6 dk kuralı 0 işlemde tetiklenirdi, fark +0.00R · 45 dk kuralı 7 işlemde, fark +4.79R (artı = kural daha iyi)
 USTA gölge (süzgece takılan girişler, sanal): 77 bitti -25.97R · uzak giriş 38 giriş -18.88R · yeni: tuzak kırılım 10 giriş -1.53R · BTC 1 saat 6 giriş -0.47R · işlem sayısı 6 giriş -0.66R · günlük kâr kilidi 6 giriş +0.18R · BTC 4 saat 5 giriş -2.50R · günlük koruma 4 giriş -0.95R · gece saati 1 giriş -1.28R · aynı yön 15 dk 1 giriş +0.12R · izleniyor 5
-  Gölge açık: XRP SHORT 18.12 16:16 giriş 0.7533 · şimdi 0.7672 (-0.50R) · yapı 0.781234 · uzak giriş
-  Gölge açık: INJ SHORT 18.12 20:17 giriş 4.854 · şimdi 4.848 (+0.05R) · yapı 4.98182 · uzak giriş
-  Gölge açık: ZEC SHORT 18.12 20:21 giriş 661.99 · şimdi 663.8 (-0.07R) · yapı 686.968 · uzak giriş
-  Gölge açık: BTC SHORT 18.12 21:08 giriş 45695.8 · şimdi 45549.3 (+0.20R) · yapı 46431.5 · uzak giriş
-  Gölge açık: BNB SHORT 18.12 21:54 giriş 443.56 · şimdi 442.5 (+0.17R) · yapı 449.801 · uzak giriş
+  Gölge açık: XRP SHORT 18.12 16:16 giriş 0.7533 · şimdi 0.7674 (-0.50R) · yapı 0.781234 · uzak giriş
+  Gölge açık: INJ SHORT 18.12 20:17 giriş 4.854 · şimdi 4.851 (+0.02R) · yapı 4.98182 · uzak giriş
+  Gölge açık: ZEC SHORT 18.12 20:21 giriş 661.99 · şimdi 662.97 (-0.04R) · yapı 686.968 · uzak giriş
+  Gölge açık: BTC SHORT 18.12 21:08 giriş 45695.8 · şimdi 45521.9 (+0.24R) · yapı 46431.5 · uzak giriş
+  Gölge açık: BNB SHORT 18.12 21:54 giriş 443.56 · şimdi 442.49 (+0.17R) · yapı 449.801 · uzak giriş
   Gölge bitti: INJ SHORT 18.12 15:33 giriş 4.738 → çıkış 4.712 (18.12 16:20) · +0.11R (zirve +0.49R) · uzak giriş
   Gölge bitti: XRP SHORT 18.12 16:14 giriş 0.7542 → çıkış 0.7515 (18.12 16:40) · +0.01R (zirve +0.44R) · uzak giriş
   Gölge bitti: SOL SHORT 18.12 12:52 giriş 55.152 → çıkış 54.855 (18.12 16:46) · +0.08R (zirve +0.37R) · uzak giriş
