@@ -1,7 +1,3 @@
-Dec 18 08:26:08 ubuntu-1gb-fsn1-1 python[782164]: 2026-12-18 08:26:08 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.50 ATR ötede (sınır 0.35)
-Dec 18 08:27:05 ubuntu-1gb-fsn1-1 python[782164]: 2026-12-18 08:27:05 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.20 ATR ötede (sınır 0.35)
-Dec 18 08:29:10 ubuntu-1gb-fsn1-1 python[782164]: 2026-12-18 08:29:10 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.58 ATR ötede (sınır 0.35)
-Dec 18 08:29:10 ubuntu-1gb-fsn1-1 python[782164]: 2026-12-18 08:29:10 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.06 ATR ötede (sınır 0.35)
 Dec 18 08:30:06 ubuntu-1gb-fsn1-1 python[782164]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 25 istek (son 10 sn 6): user/positions 13, quote/ticker 6, quote/klines 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 18 08:30:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz)...
 Dec 18 08:30:16 ubuntu-1gb-fsn1-1 python[782164]: 2026-12-18 08:30:16 Bot durduruldu (guvenli kapanis)
@@ -798,3 +794,7 @@ Dec 19 16:14:08 ubuntu-1gb-fsn1-1 python[821082]: 2026-12-19 16:14:08 [U] STRK-U
 Dec 19 16:15:05 ubuntu-1gb-fsn1-1 python[821082]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 26 istek (son 10 sn 5): user/positions 13, quote/ticker 6, quote/klines 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 19 16:17:10 ubuntu-1gb-fsn1-1 python[821082]: 2026-12-19 16:17:10 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.40 ATR ötede (sınır 0.35)
 Dec 19 16:21:08 ubuntu-1gb-fsn1-1 python[821082]: 2026-12-19 16:21:08 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.38 ATR ötede (sınır 0.35)
+Dec 19 16:22:05 ubuntu-1gb-fsn1-1 python[821082]: 2026-12-19 16:22:05 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.39 ATR ötede (sınır 0.35)
+Dec 19 16:27:08 ubuntu-1gb-fsn1-1 python[821082]: 2026-12-19 16:27:08 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.41 ATR ötede (sınır 0.35)
+Dec 19 16:30:08 ubuntu-1gb-fsn1-1 python[821082]: 2026-12-19 16:30:08 [U] GALA-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.50 ATR ötede (sınır 0.35)
+Dec 19 16:32:10 ubuntu-1gb-fsn1-1 python[821082]: 2026-12-19 16:32:10 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.35 ATR ötede (sınır 0.35)
