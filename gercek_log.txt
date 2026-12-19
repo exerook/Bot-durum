@@ -1,9 +1,3 @@
-Dec 18 00:02:57 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 00:02:57 [U] SOL-USDT SHORT: fiyat 56.388 seviyeye (56.7663) geldi, 1 dk mum bekleniyor
-Dec 18 00:02:59 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 00:02:59 SOL-USDT atlandi: minimum emir tutarinin altinda
-Dec 18 00:02:59 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 00:02:59 [U] DOGE-USDT SHORT: fiyat 0.04583 seviyeye (0.0460913) geldi, 1 dk mum bekleniyor
-Dec 18 00:03:11 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 00:03:11 [U] INJ-USDT SHORT: fiyat 4.75 seviyeye (4.79077) geldi, 1 dk mum bekleniyor
-Dec 18 00:04:10 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 00:04:10 BNB-USDT atlandi: yapı girişe çok yakın (%0.95 < %1.2): masraf riske göre büyük
-Dec 18 00:05:06 ubuntu-1gb-fsn1-1 python[759900]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 39 istek (son 10 sn 9): user/positions 13, quote/klines 10, quote/ticker 6, quote/depth 5, user/balance 3, quote/premiumIndex 1, quote/fundingRate 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 18 00:09:05 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 00:09:05 DOGE-USDT atlandi: yapı girişe çok yakın (%0.83 < %1.2): masraf riske göre büyük
 Dec 18 00:14:09 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 00:14:09 SOL-USDT atlandi: yapı girişe çok yakın (%0.91 < %1.2): masraf riske göre büyük
 Dec 18 00:16:02 ubuntu-1gb-fsn1-1 python[759900]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 30 istek (son 10 sn 7): user/positions 13, quote/klines 9, quote/ticker 6, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
@@ -798,3 +792,9 @@ Dec 19 05:11:09 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-19 05:11:09 [U] LISTA-
 Dec 19 05:19:11 ubuntu-1gb-fsn1-1 python[783373]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 22 istek (son 10 sn 4): user/positions 13, quote/ticker 6, user/balance 2, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 19 05:19:11 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-19 05:19:11 [U] LISTA-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.95 ATR ötede (sınır 0.35)
 Dec 19 05:27:06 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz)...
+Dec 19 05:27:06 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-19 05:27:06 Bot durduruldu (guvenli kapanis)
+Dec 19 05:27:07 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Deactivated successfully.
+Dec 19 05:27:07 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
+Dec 19 05:27:07 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Consumed 4min 4.248s CPU time over 20h 56min 50.148s wall clock time, 85.1M memory peak, 18.7M memory swap peak.
+Dec 19 05:27:07 ubuntu-1gb-fsn1-1 systemd[1]: Started bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
+Dec 19 05:27:09 ubuntu-1gb-fsn1-1 python[808000]: 2026-12-19 05:27:09 Bot basladi | GERCEK HESAP | bakiye 0.27 USDT | risk/islem: U %0.5 | ayni anda en cok acik islem: U 3
