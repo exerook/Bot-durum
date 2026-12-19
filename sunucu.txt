@@ -1,14 +1,14 @@
-Sat Dec 19 09:20:14 PM UTC 2026
- 21:20:14 up 21 days, 23:26,  0 users,  load average: 0.21, 0.16, 0.11
+Sat Dec 19 09:30:43 PM UTC 2026
+ 21:30:43 up 21 days, 23:37,  0 users,  load average: 0.18, 0.12, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         302          52           4         597         625
+Mem:             927         305          49           4         598         622
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 21:09:15 UTC NRestarts=0 MemoryCurrent=82825216 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 21:09:15 UTC NRestarts=0 MemoryCurrent=29736960 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 21:09:15 UTC NRestarts=0 MemoryCurrent=34398208 
-heartbeat: 2026-12-19T21:20:10+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 21:09:15 UTC NRestarts=0 MemoryCurrent=83734528 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 21:09:15 UTC NRestarts=0 MemoryCurrent=29929472 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 21:09:15 UTC NRestarts=0 MemoryCurrent=34418688 
+heartbeat: 2026-12-19T21:30:42+00:00
 kod: bdab52f Canlı ekran: adım kaydı her zaman hazır; denetim için bir kez rapora eklenir
 oto guncelleme: active
 2026-12-19 19:17:33 guncellendi 6d08086 Hesabı tutmayan bekle planı fiyatı boşuna beklemez; yapay zekâ kapının hesabını bilir | yeniden baslatildi | degisen: ai_islem.py ai_trader.py tests/test_ai_islem.py

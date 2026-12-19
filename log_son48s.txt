@@ -1,7 +1,3 @@
-Dec 19 14:37:32 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:37:32 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:37:34 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:37:34 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:37:35 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:37:35 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:37:36 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:37:36 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:37:37 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:37:37 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:37:38 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:37:38 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:37:40 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:37:40 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
@@ -798,3 +794,7 @@ Dec 19 21:10:04 ubuntu-1gb-fsn1-1 python[833437]: [ISTEK SINIRI] 100410 su istek
 Dec 19 21:11:47 ubuntu-1gb-fsn1-1 python[833437]: 2026-12-19 21:11:47 [I] yapay zeka: 0 gir, 2 bekle, 10 girme; acik islem: kostur, koru
 Dec 19 21:11:54 ubuntu-1gb-fsn1-1 python[833437]: 2026-12-19 21:11:54 TAO-USDT: yapay zeka: Fiyat 178.85 seviyesinde, girişin üstünde ve güçlü. Stopu girişin masraf kadar üstüne çekip hedefi 193.6'ya uzatıyorum; , stop -> 177.2
 Dec 19 21:11:54 ubuntu-1gb-fsn1-1 python[833437]: 2026-12-19 21:11:54 TAO-USDT LONG: kazanan kosturuluyor, hedef 188.6 -> 193.61, stop 177.2 | Fiyat 178.85 seviyesinde, girişin üstünde ve güçlü. Stopu girişin masraf kadar üstüne çekip hedefi 193.6'ya uzatıyorum; önünde direnç seviye
+Dec 19 21:20:29 ubuntu-1gb-fsn1-1 python[833437]: 2026-12-19 21:20:29 [I] yapay zeka: 0 gir, 0 bekle, 12 girme; acik islem: koru, koru
+Dec 19 21:24:32 ubuntu-1gb-fsn1-1 python[833437]: 2026-12-19 21:24:32 [I] ani hareket (MMT): 15 dakika beklenmeden taraniyor
+Dec 19 21:24:44 ubuntu-1gb-fsn1-1 python[833437]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 50 istek (son 10 sn 41): quote/klines 48, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 19 21:25:48 ubuntu-1gb-fsn1-1 python[833437]: 2026-12-19 21:25:48 [I] yapay zeka: 0 gir, 1 bekle, 11 girme; acik islem: koru, koru
