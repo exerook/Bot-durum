@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-19 19:37 UTC
+# Bot durumu — 2026-12-19 19:47 UTC
 
 Mod: DEMO (VST)
 Bakiye: 26,400.35 USDT · bugün %+0.02 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri -0.00
@@ -6,7 +6,7 @@ Bot tuşu: açık
 Sorun: yok
 
 YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 21 (hata 1, yarım kalıp yeniden sorulan 0, okunamayan 0) · harcama ~0.19 USD (bugün 0.19) · SON ONAY claude-opus-5-5: çağrı 3 (hata 0, okunamayan 0, bütçeden atlanan 0), kendiliğinden fırsat bakışı 1, gir 0 / bekle 2 / girme 2, harcama ~0.17 USD (bugün 0.17) · son 31 gün toplam ~0.32 / 85 USD
-YZ tarayıcı: 30 tarama · son 4 dk önce: 42 coin, 96 sn (okunamayan / yeni 0) · günün sert hareket edenleri: LISTA, BTW · ani hareket taraması 0 · öne çıkan: GALA g- 4s- 1s- 24s-13.9% 7g-11.6% hacim x7.0, WLD g0 4s+ 1s+ 24s+12.7% 7g+29.7% hacim x5.4, ATOM g- 4s+ 1s0 24s+4.3% 7g-0.9% hacim x4.8
+YZ tarayıcı: 30 tarama · son 14 dk önce: 42 coin, 96 sn (okunamayan / yeni 0) · günün sert hareket edenleri: LISTA, BTW · ani hareket taraması 0 · öne çıkan: GALA g- 4s- 1s- 24s-13.9% 7g-11.6% hacim x7.0, WLD g0 4s+ 1s+ 24s+12.7% 7g+29.7% hacim x5.4, ATOM g- 4s+ 1s0 24s+4.3% 7g-0.9% hacim x4.8
 YZ deneyim hafızası: 324,624 durum (314,711 geçmiş 2 yıl + 9,913 canlı) · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): henüz biten işlem yok · kural: 30 işlemde eksiyse boy yarıya iner / durur
   YZ bekleyen plan: TAO LONG fiyat 176.4 olursa · stop 172.4 · hedef 188.6 · güven %30
