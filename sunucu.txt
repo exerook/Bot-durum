@@ -1,18 +1,18 @@
-Sat Dec 19 05:03:39 PM UTC 2026
- 17:03:39 up 21 days, 19:10,  1 user,  load average: 0.29, 0.19, 0.13
+Sat Dec 19 05:07:06 PM UTC 2026
+ 17:07:06 up 21 days, 19:13,  1 user,  load average: 0.45, 0.24, 0.15
                total        used        free      shared  buff/cache   available
-Mem:             927         485          50           4         416         441
+Mem:             927         474          61           4         416         452
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
 ActiveState=active
-ActiveEnterTimestamp=Sat 2026-12-19 16:53:17 UTC
+ActiveEnterTimestamp=Sat 2026-12-19 17:03:41 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-19T17:03:38+00:00
+heartbeat: 2026-12-19T17:06:59+00:00
 bgercek: ActiveState=active NRestarts=0 
 kod: ff25e8f Yapay zekâ trader: yarım kalan cevap aynı turda yeniden sorulur, cevap sınırı 32.000 token
 oto guncelleme: active
-2026-12-19 14:28:06 guncellendi 0d11287 Yapay zekâ trader (tür I, yalnız demo): tarayıcı + deneyim hafızası + karar katmanı + koddaki risk kapı | yeniden baslatildi | degisen: ai_islem.py ai_trader.py araclar/deneyim_kur.py araclar/deneyim_olc.py ayarlar.env bot.py deneyim.py deploy/ai_anahtar_kur.sh deploy/durum.py sistem.py tarayici.py tests/test_ai_islem.py tests/test_ai_trader.py tests/test_deneyim.py tests/test_roket_bot.py
 2026-12-19 14:48:56 guncellendi 6102b96 Hata düzeltmesi: canlı akışın hızlı kontrolü ile emir akışı ölçümü aynı değişken adını kulla | yeniden baslatildi | degisen: bot.py tests/test_canli_akis.py
 2026-12-19 16:53:18 guncellendi a304798 Tarayıcı düzeltmesi: seviyeler zincirleme birleşmiyor, dokunma sayısı şişmiyor | yeniden baslatildi | degisen: tarayici.py tests/test_deneyim.py
+2026-12-19 17:03:42 guncellendi ff25e8f Yapay zekâ trader: yarım kalan cevap aynı turda yeniden sorulur, cevap sınırı 32.000 token | yeniden baslatildi | degisen: ai_islem.py ayarlar.env bot.py tests/test_ai_islem.py tests/test_roket_bot.py
