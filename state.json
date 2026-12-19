@@ -16,7 +16,48 @@
   "onay": "claude-opus-5-5",
   "aylik": 85.0
  },
- "ai_plan": {},
+ "ai_plan": {
+  "TAO": {
+   "coin": "TAO",
+   "karar": "bekle",
+   "yon": "LONG",
+   "giris": 176.4,
+   "stop": 172.4,
+   "hedef": 188.6,
+   "guven": 30,
+   "plan": true,
+   "gerekce": "TAO 24 saatte BTC'den %6.5 g\u00fc\u00e7l\u00fc; %17.7'lik y\u00fckseli\u015fin ard\u0131ndan yaln\u0131z %2.3 geri \u00e7ekildi ve al\u0131c\u0131 mum pay\u0131 %63. 176.3 deste\u011fine inerse 173.1 alt\u0131nda stopla 188.6'daki 9 dokunu\u015flu dirence al\u0131m mant\u0131kl\u0131.",
+   "bozan": "Fiyat 173.1'in alt\u0131nda kapan\u0131rsa geri \u00e7ekilme d\u00fc\u015f\u00fc\u015fe d\u00f6ner. BTC'nin 46000 alt\u0131na sarkmas\u0131 da plan\u0131 bozar.",
+   "id": "o6b26d443TAO",
+   "a24": 0.015106734648139851,
+   "hafiza_p": 0.29679012345679034,
+   "t": 1797706819378,
+   "onay": true,
+   "kayma": 0.0,
+   "taraf": -1,
+   "son_ms": 1797721241982
+  },
+  "SUI": {
+   "coin": "SUI",
+   "karar": "bekle",
+   "yon": "SHORT",
+   "giris": 0.6044,
+   "stop": 0.6175,
+   "hedef": 0.562,
+   "guven": 27,
+   "plan": true,
+   "gerekce": "SUI %12.4 y\u00fckseldikten sonra %5.2 d\u00fc\u015ft\u00fc; mumlar\u0131n yaln\u0131z %15'i al\u0131c\u0131l\u0131. Buna kar\u015f\u0131n kalabal\u0131k long tarafta (1.79) ve a\u00e7\u0131k pozisyon %3.6 artt\u0131. 0.6044 direncine tepki gelirse 0.614'\u00fcn \u00fcst\u00fcnde stopla 0.562 deste\u011fine short.",
+   "bozan": "0.614 ve 0.6175 \u00fcst\u00fcnde kal\u0131c\u0131l\u0131k s\u0131k\u0131\u015fan longlar\u0131n de\u011fil shortlar\u0131n s\u0131k\u0131\u015ft\u0131\u011f\u0131n\u0131 g\u00f6sterir. Piyasan\u0131n genel y\u00fckseli\u015fi s\u00fcrerse plan zay\u0131flar.",
+   "id": "o6b26d443SUI",
+   "a24": 0.011618857015788311,
+   "hafiza_p": 0.28064684684684693,
+   "t": 1797706819378,
+   "onay": true,
+   "kayma": 0.0,
+   "taraf": 1,
+   "son_ms": 1797721241982
+  }
+ },
  "tek_bas": {
   "t": 1797702980353,
   "kasa": 26400.35
@@ -25,7 +66,7 @@
   "gun": "2026-12-19",
   "bas": 26396.2898,
   "pct": 0.02,
-  "ms": 1797706799307
+  "ms": 1797707196475
  },
  "haber_ms": 1797706826060,
  "surum": 2,
