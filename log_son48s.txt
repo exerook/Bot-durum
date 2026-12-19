@@ -1,4 +1,3 @@
-Dec 18 00:01:58 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 00:01:58 [U] AKE-USDT SHORT: yeni: sert artış short ama girilmedi: bot DURDU: kendi sonucu tepeden 3,000 USDT düştü (hesabın %11.2'i, sınır %10); yeniden başlatmak için Claude'a söyle
 Dec 18 00:02:01 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 00:02:01 [U] ATH-USDT SHORT: fiyat 0.002656 seviyeye (0.0026805) geldi, 1 dk mum bekleniyor
 Dec 18 00:02:53 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 00:02:53 [U] SOL-USDT SHORT: fiyat 56.388 seviyeye (56.7663) geldi, 1 dk mum bekleniyor
 Dec 18 00:02:54 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 00:02:54 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: bot DURDU: kendi sonucu tepeden 3,000 USDT düştü (hesabın %11.2'i, sınır %10); yeniden başlatmak için Claude'a söyle
@@ -798,3 +797,4 @@ Dec 19 02:01:28 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 02:01:28 [U] NOT-US
 Dec 19 02:01:30 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 02:01:30 [U] BCH-USDT LONG: hâl fırsatı: önceki gün tepe/dip kırılımı ama girilmedi: aynı yön 15 dk: son 0 dakikada LONG açıldı (coinler birlikte döner)
 Dec 19 02:01:30 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 02:01:30 [U] FIRSAT: 6 sanal giris (DÜŞEN sakin); izlenen 31
 Dec 19 02:01:30 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 02:01:30 [U] tarama: 35 coine bakildi, 4 kurulum (3 coin); 4s trendi zayif (ADX < 20.0): 8; evren disi 6 coinde 2 golge kurulum
+Dec 19 02:11:06 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 52 istek (son 10 sn 10): quote/depth 20, user/positions 12, trade/openOrders 10, quote/klines 4, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
