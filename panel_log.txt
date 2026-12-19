@@ -1,60 +1,3 @@
-Dec 19 07:50:23 ubuntu-1gb-fsn1-1 python[808003]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 194 istek (son 10 sn 33): quote/depth 80, user/balance 49, user/positions 49, quote/klines 12, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 08:00:26 ubuntu-1gb-fsn1-1 python[808003]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 188 istek (son 10 sn 32): quote/depth 74, user/balance 48, user/positions 48, quote/klines 15, trade/openOrders 3 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 08:01:34 ubuntu-1gb-fsn1-1 python[808003]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 6 istek (son 10 sn 6): quote/klines 4, quote/ticker 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 08:05:03 ubuntu-1gb-fsn1-1 python[808003]: gecmis teshis eski yol LINK-USDT 2026-12-18T16:00:26.580+00:00 pencere 1797609566580-1797641941816 kalem {} onbellek hayir
-Dec 19 08:08:12 ubuntu-1gb-fsn1-1 python[808003]: analiz: 314 coin, 0 hata, 0 haber
-Dec 19 08:11:01 ubuntu-1gb-fsn1-1 python[808003]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 192 istek (son 10 sn 33): quote/depth 76, user/balance 51, user/positions 51, quote/klines 11, trade/openOrders 3 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 08:21:03 ubuntu-1gb-fsn1-1 python[808003]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 192 istek (son 10 sn 33): quote/depth 76, user/positions 51, user/balance 50, quote/klines 11, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 08:23:38 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
-Dec 19 08:23:38 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
-Dec 19 08:23:38 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
-Dec 19 08:23:38 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 3min 53.142s CPU time over 2h 56min 30.620s wall clock time, 116M memory peak, 24.3M memory swap peak.
-Dec 19 08:23:38 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
-Dec 19 08:23:40 ubuntu-1gb-fsn1-1 python[812384]: positionHistory LISTA-USDT: {"positionHistory": []}
-Dec 19 08:23:45 ubuntu-1gb-fsn1-1 python[812384]: gecmis teshis: borsa yolu: 33 satir
-Dec 19 08:26:16 ubuntu-1gb-fsn1-1 python[812384]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 194 istek (son 10 sn 33): quote/depth 77, user/positions 52, user/balance 51, quote/klines 11, trade/openOrders 3 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 08:33:42 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
-Dec 19 08:33:42 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
-Dec 19 08:33:42 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
-Dec 19 08:33:42 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 12.532s CPU time over 10min 4.610s wall clock time, 84.9M memory peak, 4K memory swap peak.
-Dec 19 08:33:42 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
-Dec 19 08:33:44 ubuntu-1gb-fsn1-1 python[812935]: positionHistory LISTA-USDT: {"positionHistory": []}
-Dec 19 08:33:50 ubuntu-1gb-fsn1-1 python[812935]: gecmis teshis: borsa yolu: 33 satir
-Dec 19 08:34:13 ubuntu-1gb-fsn1-1 python[812935]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 97 istek (son 10 sn 33): quote/depth 38, user/balance 25, user/positions 25, quote/klines 6, trade/openOrders 2, quote/contracts 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 08:44:23 ubuntu-1gb-fsn1-1 python[812935]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 191 istek (son 10 sn 33): quote/depth 75, user/balance 50, user/positions 50, quote/klines 12, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 08:53:46 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
-Dec 19 08:53:46 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
-Dec 19 08:53:46 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
-Dec 19 08:53:46 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 24.301s CPU time over 20min 3.441s wall clock time, 77.4M memory peak.
-Dec 19 08:53:46 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
-Dec 19 08:53:48 ubuntu-1gb-fsn1-1 python[813779]: positionHistory LISTA-USDT: {"positionHistory": []}
-Dec 19 08:53:53 ubuntu-1gb-fsn1-1 python[813779]: gecmis teshis: borsa yolu: 33 satir
-Dec 19 08:53:59 ubuntu-1gb-fsn1-1 python[813779]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 40 istek (son 10 sn 33): quote/depth 15, user/balance 10, user/positions 10, quote/klines 3, quote/contracts 1, trade/openOrders 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 09:01:50 ubuntu-1gb-fsn1-1 python[813779]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 9 istek (son 10 sn 9): quote/klines 6, quote/ticker 1, quote/premiumIndex 1, quote/openInterest 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 09:04:09 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
-Dec 19 09:04:09 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
-Dec 19 09:04:09 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
-Dec 19 09:04:09 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 14.465s CPU time over 10min 23.378s wall clock time, 88.4M memory peak.
-Dec 19 09:04:09 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
-Dec 19 09:04:12 ubuntu-1gb-fsn1-1 python[814270]: positionHistory LISTA-USDT: {"positionHistory": []}
-Dec 19 09:04:13 ubuntu-1gb-fsn1-1 python[814270]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 7 istek (son 10 sn 7): quote/klines 5, quote/ticker 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 09:04:17 ubuntu-1gb-fsn1-1 python[814270]: gecmis teshis: borsa yolu: 33 satir
-Dec 19 09:05:03 ubuntu-1gb-fsn1-1 python[814270]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 166 istek (son 10 sn 31): quote/depth 65, user/balance 43, user/positions 43, quote/klines 10, trade/openOrders 4, quote/contracts 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 09:12:08 ubuntu-1gb-fsn1-1 python[814270]: analiz: 316 coin, 0 hata, 0 haber
-Dec 19 09:15:11 ubuntu-1gb-fsn1-1 python[814270]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 194 istek (son 10 sn 33): quote/depth 77, user/balance 51, user/positions 51, quote/klines 11, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 09:26:20 ubuntu-1gb-fsn1-1 python[814270]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 193 istek (son 10 sn 33): quote/depth 77, user/positions 51, user/balance 50, quote/klines 11, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 09:35:17 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
-Dec 19 09:35:17 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
-Dec 19 09:35:17 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
-Dec 19 09:35:17 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 46.132s CPU time over 31min 7.623s wall clock time, 107.5M memory peak.
-Dec 19 09:35:17 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
-Dec 19 09:35:19 ubuntu-1gb-fsn1-1 python[814945]: positionHistory LISTA-USDT: {"positionHistory": []}
-Dec 19 09:35:25 ubuntu-1gb-fsn1-1 python[814945]: gecmis teshis: borsa yolu: 33 satir
-Dec 19 09:35:52 ubuntu-1gb-fsn1-1 python[814945]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 109 istek (son 10 sn 33): quote/depth 42, user/balance 28, user/positions 28, quote/klines 7, trade/openOrders 3, quote/contracts 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 09:49:09 ubuntu-1gb-fsn1-1 python[814945]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 192 istek (son 10 sn 33): quote/depth 77, user/balance 50, user/positions 50, quote/klines 11, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 10:00:06 ubuntu-1gb-fsn1-1 python[814945]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 193 istek (son 10 sn 33): quote/depth 76, user/balance 51, user/positions 51, quote/klines 11, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 10:01:42 ubuntu-1gb-fsn1-1 python[814945]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 12 istek (son 10 sn 12): quote/klines 9, quote/ticker 1, quote/premiumIndex 1, quote/openInterest 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 10:09:42 ubuntu-1gb-fsn1-1 python[814945]: analiz: 314 coin, 0 hata, 0 haber
 Dec 19 10:11:19 ubuntu-1gb-fsn1-1 python[814945]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 194 istek (son 10 sn 34): quote/depth 77, user/balance 51, user/positions 51, quote/klines 11, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
 Dec 19 10:24:59 ubuntu-1gb-fsn1-1 python[814945]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 192 istek (son 10 sn 32): quote/depth 76, user/balance 51, user/positions 51, quote/klines 11, trade/openOrders 3 | borsa: BingX 100410: Too many requests, please retry later
 Dec 19 10:36:07 ubuntu-1gb-fsn1-1 python[814945]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 193 istek (son 10 sn 33): quote/depth 76, user/balance 51, user/positions 51, quote/klines 11, trade/openOrders 3, quote/contracts 1 | borsa: BingX 100410: Too many requests, please retry later
@@ -186,3 +129,72 @@ Dec 19 19:17:33 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot pan
 Dec 19 19:17:33 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
 Dec 19 19:17:33 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
 Dec 19 19:17:33 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 19 19:56:33 ubuntu-1gb-fsn1-1 python[828600]: ----------------------------------------
+Dec 19 19:56:33 ubuntu-1gb-fsn1-1 python[828600]: Exception occurred during processing of request from ('45.79.115.134', 46943)
+Dec 19 19:56:33 ubuntu-1gb-fsn1-1 python[828600]: Traceback (most recent call last):
+Dec 19 19:56:33 ubuntu-1gb-fsn1-1 python[828600]:   File "/usr/lib/python3.14/socketserver.py", line 697, in process_request_thread
+Dec 19 19:56:33 ubuntu-1gb-fsn1-1 python[828600]:     self.finish_request(request, client_address)
+Dec 19 19:56:33 ubuntu-1gb-fsn1-1 python[828600]:     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+Dec 19 19:56:33 ubuntu-1gb-fsn1-1 python[828600]:   File "/usr/lib/python3.14/socketserver.py", line 362, in finish_request
+Dec 19 19:56:33 ubuntu-1gb-fsn1-1 python[828600]:     self.RequestHandlerClass(request, client_address, self)
+Dec 19 19:56:33 ubuntu-1gb-fsn1-1 python[828600]:     ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Dec 19 19:56:33 ubuntu-1gb-fsn1-1 python[828600]:   File "/usr/lib/python3.14/socketserver.py", line 766, in __init__
+Dec 19 19:56:33 ubuntu-1gb-fsn1-1 python[828600]:     self.handle()
+Dec 19 19:56:33 ubuntu-1gb-fsn1-1 python[828600]:     ~~~~~~~~~~~^^
+Dec 19 19:56:33 ubuntu-1gb-fsn1-1 python[828600]:   File "/usr/lib/python3.14/http/server.py", line 496, in handle
+Dec 19 19:56:33 ubuntu-1gb-fsn1-1 python[828600]:     self.handle_one_request()
+Dec 19 19:56:33 ubuntu-1gb-fsn1-1 python[828600]:     ~~~~~~~~~~~~~~~~~~~~~~~^^
+Dec 19 19:56:33 ubuntu-1gb-fsn1-1 python[828600]:   File "/usr/lib/python3.14/http/server.py", line 464, in handle_one_request
+Dec 19 19:56:33 ubuntu-1gb-fsn1-1 python[828600]:     self.raw_requestline = self.rfile.readline(65537)
+Dec 19 19:56:33 ubuntu-1gb-fsn1-1 python[828600]:                            ~~~~~~~~~~~~~~~~~~~^^^^^^^
+Dec 19 19:56:33 ubuntu-1gb-fsn1-1 python[828600]:   File "/usr/lib/python3.14/socket.py", line 725, in readinto
+Dec 19 19:56:33 ubuntu-1gb-fsn1-1 python[828600]:     return self._sock.recv_into(b)
+Dec 19 19:56:33 ubuntu-1gb-fsn1-1 python[828600]:            ~~~~~~~~~~~~~~~~~~~~^^^
+Dec 19 19:56:33 ubuntu-1gb-fsn1-1 python[828600]: ConnectionResetError: [Errno 104] Connection reset by peer
+Dec 19 19:56:33 ubuntu-1gb-fsn1-1 python[828600]: ----------------------------------------
+Dec 19 19:57:02 ubuntu-1gb-fsn1-1 python[828600]: ----------------------------------------
+Dec 19 19:57:02 ubuntu-1gb-fsn1-1 python[828600]: Exception occurred during processing of request from ('45.79.115.134', 46945)
+Dec 19 19:57:02 ubuntu-1gb-fsn1-1 python[828600]: Traceback (most recent call last):
+Dec 19 19:57:02 ubuntu-1gb-fsn1-1 python[828600]:   File "/usr/lib/python3.14/socketserver.py", line 697, in process_request_thread
+Dec 19 19:57:02 ubuntu-1gb-fsn1-1 python[828600]:     self.finish_request(request, client_address)
+Dec 19 19:57:02 ubuntu-1gb-fsn1-1 python[828600]:     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+Dec 19 19:57:02 ubuntu-1gb-fsn1-1 python[828600]:   File "/usr/lib/python3.14/socketserver.py", line 362, in finish_request
+Dec 19 19:57:02 ubuntu-1gb-fsn1-1 python[828600]:     self.RequestHandlerClass(request, client_address, self)
+Dec 19 19:57:02 ubuntu-1gb-fsn1-1 python[828600]:     ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Dec 19 19:57:02 ubuntu-1gb-fsn1-1 python[828600]:   File "/usr/lib/python3.14/socketserver.py", line 766, in __init__
+Dec 19 19:57:02 ubuntu-1gb-fsn1-1 python[828600]:     self.handle()
+Dec 19 19:57:02 ubuntu-1gb-fsn1-1 python[828600]:     ~~~~~~~~~~~^^
+Dec 19 19:57:02 ubuntu-1gb-fsn1-1 python[828600]:   File "/usr/lib/python3.14/http/server.py", line 496, in handle
+Dec 19 19:57:02 ubuntu-1gb-fsn1-1 python[828600]:     self.handle_one_request()
+Dec 19 19:57:02 ubuntu-1gb-fsn1-1 python[828600]:     ~~~~~~~~~~~~~~~~~~~~~~~^^
+Dec 19 19:57:02 ubuntu-1gb-fsn1-1 python[828600]:   File "/usr/lib/python3.14/http/server.py", line 464, in handle_one_request
+Dec 19 19:57:02 ubuntu-1gb-fsn1-1 python[828600]:     self.raw_requestline = self.rfile.readline(65537)
+Dec 19 19:57:02 ubuntu-1gb-fsn1-1 python[828600]:                            ~~~~~~~~~~~~~~~~~~~^^^^^^^
+Dec 19 19:57:02 ubuntu-1gb-fsn1-1 python[828600]:   File "/usr/lib/python3.14/socket.py", line 725, in readinto
+Dec 19 19:57:02 ubuntu-1gb-fsn1-1 python[828600]:     return self._sock.recv_into(b)
+Dec 19 19:57:02 ubuntu-1gb-fsn1-1 python[828600]:            ~~~~~~~~~~~~~~~~~~~~^^^
+Dec 19 19:57:02 ubuntu-1gb-fsn1-1 python[828600]: ConnectionResetError: [Errno 104] Connection reset by peer
+Dec 19 19:57:02 ubuntu-1gb-fsn1-1 python[828600]: ----------------------------------------
+Dec 19 19:57:40 ubuntu-1gb-fsn1-1 python[828600]: ----------------------------------------
+Dec 19 19:57:40 ubuntu-1gb-fsn1-1 python[828600]: Exception occurred during processing of request from ('45.79.115.134', 46947)
+Dec 19 19:57:40 ubuntu-1gb-fsn1-1 python[828600]: Traceback (most recent call last):
+Dec 19 19:57:40 ubuntu-1gb-fsn1-1 python[828600]:   File "/usr/lib/python3.14/socketserver.py", line 697, in process_request_thread
+Dec 19 19:57:40 ubuntu-1gb-fsn1-1 python[828600]:     self.finish_request(request, client_address)
+Dec 19 19:57:40 ubuntu-1gb-fsn1-1 python[828600]:     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+Dec 19 19:57:40 ubuntu-1gb-fsn1-1 python[828600]:   File "/usr/lib/python3.14/socketserver.py", line 362, in finish_request
+Dec 19 19:57:40 ubuntu-1gb-fsn1-1 python[828600]:     self.RequestHandlerClass(request, client_address, self)
+Dec 19 19:57:40 ubuntu-1gb-fsn1-1 python[828600]:     ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Dec 19 19:57:40 ubuntu-1gb-fsn1-1 python[828600]:   File "/usr/lib/python3.14/socketserver.py", line 766, in __init__
+Dec 19 19:57:40 ubuntu-1gb-fsn1-1 python[828600]:     self.handle()
+Dec 19 19:57:40 ubuntu-1gb-fsn1-1 python[828600]:     ~~~~~~~~~~~^^
+Dec 19 19:57:40 ubuntu-1gb-fsn1-1 python[828600]:   File "/usr/lib/python3.14/http/server.py", line 496, in handle
+Dec 19 19:57:40 ubuntu-1gb-fsn1-1 python[828600]:     self.handle_one_request()
+Dec 19 19:57:40 ubuntu-1gb-fsn1-1 python[828600]:     ~~~~~~~~~~~~~~~~~~~~~~~^^
+Dec 19 19:57:40 ubuntu-1gb-fsn1-1 python[828600]:   File "/usr/lib/python3.14/http/server.py", line 464, in handle_one_request
+Dec 19 19:57:40 ubuntu-1gb-fsn1-1 python[828600]:     self.raw_requestline = self.rfile.readline(65537)
+Dec 19 19:57:40 ubuntu-1gb-fsn1-1 python[828600]:                            ~~~~~~~~~~~~~~~~~~~^^^^^^^
+Dec 19 19:57:40 ubuntu-1gb-fsn1-1 python[828600]:   File "/usr/lib/python3.14/socket.py", line 725, in readinto
+Dec 19 19:57:40 ubuntu-1gb-fsn1-1 python[828600]:     return self._sock.recv_into(b)
+Dec 19 19:57:40 ubuntu-1gb-fsn1-1 python[828600]:            ~~~~~~~~~~~~~~~~~~~~^^^
+Dec 19 19:57:40 ubuntu-1gb-fsn1-1 python[828600]: ConnectionResetError: [Errno 104] Connection reset by peer
+Dec 19 19:57:40 ubuntu-1gb-fsn1-1 python[828600]: ----------------------------------------

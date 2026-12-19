@@ -1,14 +1,14 @@
-Sat Dec 19 07:47:41 PM UTC 2026
- 19:47:41 up 21 days, 21:54,  0 users,  load average: 0.14, 0.14, 0.10
+Sat Dec 19 07:57:51 PM UTC 2026
+ 19:57:51 up 21 days, 22:04,  0 users,  load average: 0.16, 0.15, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         300          96           4         555         626
+Mem:             927         298          97           4         556         629
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 19:17:33 UTC NRestarts=0 MemoryCurrent=78561280 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 19:17:33 UTC NRestarts=0 MemoryCurrent=22507520 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 19:17:33 UTC NRestarts=0 MemoryCurrent=34394112 
-heartbeat: 2026-12-19T19:47:40+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 19:17:33 UTC NRestarts=0 MemoryCurrent=78594048 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 19:17:33 UTC NRestarts=0 MemoryCurrent=23375872 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 19:17:33 UTC NRestarts=0 MemoryCurrent=34713600 
+heartbeat: 2026-12-19T19:57:46+00:00
 kod: 6d08086 Hesabı tutmayan bekle planı fiyatı boşuna beklemez; yapay zekâ kapının hesabını bilir
 oto guncelleme: active
 2026-12-19 17:56:18 guncellendi 7ca8cf7 Yeni panel: tek sade sayfa | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py deploy/durum.sh deploy/panel.py tests/test_aday.py tests/test_ai_islem.py tests/test_analiz_bot.py tests/test_mt5.py tests/test_panel.py tests/test_panel_acik.py tests/test_panel_ana.py tests/test_panel_canli.py tests/test_r4.py tests/test_yd8.py
