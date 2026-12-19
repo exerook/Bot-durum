@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-19 18:17 UTC
+# Bot durumu — 2026-12-19 18:27 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 26,400.35 USDT · kullanılabilir 26,400.35 USDT
@@ -100,18 +100,18 @@ AI tahmin ölçümü (60 dk sonra gerçekleşen fiyatla; sonuç eşiği masrafı
 Kalibrasyon (AI; verilen olasılık -> gerçekleşen): %20-40: %28 -> %50 (12) · %40-50: %43 -> %0 (5) · %50-60: %52 -> %0 (1)
 Kalibrasyon (momentum kuralı; verilen olasılık -> gerçekleşen): %0-20: %18 -> %20 (5) · %20-40: %30 -> %12 (168) · %40-50: %40 -> %71 (94)
 AI pozisyon önerileri ölçümü (6 puanlanan; artı = öneri doğru yöndeydi): çık / azalt dediği 2: o an çıkılsaydı sonrasına göre ort -0.03R · koru dediği 4: tutmak ort +0.40R
-YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 12 (hata 1, yarım kalıp yeniden sorulan 0, okunamayan 0) · harcama ~0.10 USD (bugün 0.10) · SON ONAY claude-opus-5-5: çağrı 1 (hata 0, okunamayan 0, bütçeden atlanan 0), onayladı 0 / reddetti 0, harcama ~0.04 USD (bugün 0.04) · son 31 gün toplam ~0.09 / 85 USD
-YZ tarayıcı: 21 tarama · son 13 dk önce: 40 coin, 109 sn (okunamayan / yeni 0) · öne çıkan: WLD g0 4s+ 1s+ 24s+15.2% 7g+29.0% hacim x5.1, APT g0 4s+ 1s0 24s+3.8% 7g+9.4% hacim x5.3, STX g- 4s+ 1s+ 24s+3.5% 7g-0.9% hacim x4.3
+YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 13 (hata 1, yarım kalıp yeniden sorulan 0, okunamayan 0) · harcama ~0.10 USD (bugün 0.10) · SON ONAY claude-opus-5-5: çağrı 2 (hata 0, okunamayan 0, bütçeden atlanan 0), onayladı 0 / reddetti 1, harcama ~0.09 USD (bugün 0.09) · son 31 gün toplam ~0.15 / 85 USD
+YZ tarayıcı: 22 tarama · son 8 dk önce: 40 coin, 97 sn (okunamayan / yeni 0) · öne çıkan: WLD g0 4s+ 1s+ 24s+15.9% 7g+29.9% hacim x5.1, APT g0 4s+ 1s0 24s+4.1% 7g+9.7% hacim x5.3, STX g- 4s+ 1s+ 24s+3.8% 7g-0.7% hacim x4.3
 YZ deneyim hafızası: 324,098 durum (314,711 geçmiş 2 yıl + 9,387 canlı) · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): henüz biten işlem yok · kural: 30 işlemde eksiyse boy yarıya iner / durur
-YZ karar ölçümü (her karar sanal izlenir, masraf sonrası): açılan henüz yok · gir / bekle dedi, kod reddetti henüz yok · girme dedi (ne kaçırdı) henüz yok · taban: yalnız hafıza 1 karar, hedefe %0, ort -1.00R · izlenen 68
+YZ karar ölçümü (her karar sanal izlenir, masraf sonrası): açılan henüz yok · gir / bekle dedi, kod reddetti henüz yok · girme dedi (ne kaçırdı) henüz yok · taban: yalnız hafıza 1 karar, hedefe %0, ort -1.00R · izlenen 70
 YZ son onay ölçümü (küçük modelin planları, masraf sonrası): onayladığı henüz yok · reddettiği (ne kaçırdı) henüz yok · güçlü modelin kendi planları henüz yok
-  YZ son onay (19.12 17:27 UTC, DENEME: işlem açmaz): XRP SHORT girme %48 -> GIRME %40: Fiyat 0.7854 ile 0.7867 desteğinin altına indi, 15dk trendi aşağı, alıcı mum payı %34 ve long/short 2.2 ile kalabalık long tarafında. Ancak hemen altta 6 kez dokunulmuş 0.7808 desteği var; BTC ve piyasa 4s/1s yukarı.
-YZ son karar (19.12 18:04 UTC): Piyasa karışık: BTC günlük olarak düşüşte ama 4 saatte toparlanıyor, alt coinlerin 35'i 24 saatte artıda. Geniş bir yükseliş var ama kısa vadeli yapılar henüz net değil.
-  WLD GIRME LONG güven %35: Son 4 saatte hacim 5,1 kat ve 15 dakikada yukarı, ama 7 günde %29 çıkıp long/short oranı 1,89 ile kalabalık long tarafında. Hedef 0.273 direnci riske göre yeterli kazanç vermiyor.
-  STX GIRME LONG güven %35: Günlük aşağı ama 4 saat ve 1 saat yukarı; alıcı payı %88 güçlü. Ancak hedef 0.2092 riske göre 1,5 katın hafif altında ve 15 dakika yatay, tetik henüz yok.
-  TIA GIRME SHORT güven %35: Günlük ve 15 dakika aşağı, 4 saat yukarı; sinyaller çelişiyor. 0.2558 direncine dönüşte short düşünülebilir ama kazanç riske göre yetersiz.
-  SUI GIRME SHORT güven %33: Long/short oranı 1,79 ile kalabalık long ve 4 saatte %2,6 düşüş var; 0.6044 direncine dönüş short için uygun. Ama hedef riske göre 1,8 kat, tetik henüz oluşmadı.
+  YZ son onay (19.12 18:20 UTC): TAO LONG bekle %34 -> GIRME %28: 26 saatte %17.7 yükselişin ardından 15 dakikalık trend aşağı döndü ve BTC de geri çekiliyor. 185.9 hedefinden önce 6 kez denenen 179.9 ile 4 kez denenen 182.8 dirençleri var; 176.3 desteği ise yalnız 2 kez test edilmiş.
+YZ son karar (19.12 18:19 UTC): Piyasanın genel yönü yukarı: 40 coinin 35'i son 24 saatte artıda, medyan artış yaklaşık %2.3. BTC günlük olarak aşağı, ancak 4 saatlik yukarı ve 1 saatlik yatay.
+  TAO BEKLE LONG güven %34: Saatlik ve 4 saatlik trend yukarı, alıcı payı %63 ve hacim güçlü. 176.3 desteğine geri çekilirse 173 altına kadar küçük riskle alım düşünülebilir.
+  ATOM GIRME LONG güven %50: Son 4 saatte hacim ortalamanın 9 katı ve alıcı payı %79, ama 0.9836 direnci hemen üstte ve günlük trend aşağı. Kırılım netleşmeden girmiyorum.
+  DOGE GIRME SHORT güven %45: Fiyat 0.0499 direnci ile 0.0479 desteği arasında sıkışmış; 15 dakikalık trend aşağı ama kısa vadeli sinyal zayıf.
+  APT GIRME SHORT güven %42: Fiyat 0.3719 direncine dayanmış ve 15 dakikalık trend aşağı; alıcı payı düşük (%31). Hedef masraftan sonra riskin 1.5 katına ulaşmıyor.
 USTA kâr koruma ölçüsü (karne, komisyon dahil net): 32 işlem · kâr faktörü 0.49 · ort kazanç +142 / ort kayıp -325 USDT · kârdayken (zirve >= 0,2R) zarara dönen 8 / 25 (-8.10R) · kazanan zirvenin %73'ini aldı · zarar ort -1.15R · maks düşüş 3,739 USDT
 USTA sepet ölçümü (gerçek işlemlerin sanal kopyası; aynı çıkış, risk aynı): 26 işlem · tek giriş (şimdiki) -6.98R · kademeli giriş -9.62R · 1R'de yarı kâr -7.05R · kademeli + yarı kâr -9.62R · 2. kademesi dolan 17 · 1R'de yarı kâr alınan 6 · süren 1
 USTA emir akışı ölçümü (sanal; kural değil): 566 giriş · alıcı / satıcı farkı yönde 331 giriş -265.51R, ters 235 giriş -119.12R · açık pozisyon artan 228 giriş -117.53R, azalan 231 giriş -240.65R · defter yönde 275 giriş -163.72R, ters 288 giriş -218.73R · üçü birden yönde 81 giriş -57.84R · seviye + fib: yönde 58 giriş -30.79R, ters 42 giriş -16.05R · gerçek işlem 27 · açık pozisyonu izlenen coin 72
@@ -124,14 +124,14 @@ Kapanan işlemler bugün: %+0.29 · günlük zarar sınırı yok (kullanıcı ka
 USTA koruma: kendi sonucu -625 USDT (tepe +23; tepeden hesabın %10'i kadar düşerse durur)
 Son tarama kararı (19.12 17:04 UTC): BEKLE · STRK seviyede döndü ama girilmedi: uzak giriş: fiyat seviyeden 0.75 ATR ötede (sınır 0.35)
 ELLE AÇILANI TAKİP AÇIK (usta çıkışı: kâr zirveden geri verince alır): şu an devralınmış işlem yok
-Botun kendine sorduğu sorular (19.12 18:11 UTC):
+Botun kendine sorduğu sorular (19.12 18:26 UTC):
   ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (0 bot işlemi)
   ✅ Elle açılmış pozisyon var mı? yok
   ✅ Bot yeni işleme girebilecek kadar boş teminat var mı? evet: kullanılabilir 26,400 / hesap 26,400 USDT
   ℹ️ Günlük zarar sınırı var mı? yok (kullanıcı kararı); kapanan işlemler bugün %+0.29
-  ✅ Son tarama zamanında yapıldı mı? evet: 71 dk önce
+  ✅ Son tarama zamanında yapıldı mı? evet: 86 dk önce
   ✅ Son girişlerde fiyat ne kadar kaydı? son 5 girişte ortalama %0.10
-  ℹ️ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? evet: son 1 saatte 1 kez piyasa verisi anlık reddedildi · sonuncusu 15 dk önce
+  ℹ️ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? evet: son 1 saatte 1 kez piyasa verisi anlık reddedildi · sonuncusu 30 dk önce
   ✅ Piyasa trend takibine uygun mu? evet: BTC günlük trend aşağı, 4 saatlik trend gücü 21 (orta)
 Son tarama: 2026-12-19T17:00:23+00:00
 
