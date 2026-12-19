@@ -1,17 +1,17 @@
-Sat Dec 19 04:42:44 PM UTC 2026
- 16:42:44 up 21 days, 18:49,  1 user,  load average: 0.12, 0.15, 0.10
+Sat Dec 19 04:53:16 PM UTC 2026
+ 16:53:16 up 21 days, 18:59,  1 user,  load average: 0.13, 0.15, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         456          59           4         436         470
-Swap:           2047          84        1963
+Mem:             927         479          24           4         449         448
+Swap:           2047          94        1953
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
 ActiveState=active
 ActiveEnterTimestamp=Sat 2026-12-19 16:26:03 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-19T16:42:41+00:00
+heartbeat: 2026-12-19T16:53:12+00:00
 bgercek: ActiveState=active NRestarts=0 
-kod: 6102b96 Hata düzeltmesi: canlı akışın hızlı kontrolü ile emir akışı ölçümü aynı değişken adını kullanıyordu
+kod: a304798 Tarayıcı düzeltmesi: seviyeler zincirleme birleşmiyor, dokunma sayısı şişmiyor
 oto guncelleme: active
 2026-12-19 13:14:15 laboratuvar onay listesi guncellendi
 2026-12-19 14:28:06 guncellendi 0d11287 Yapay zekâ trader (tür I, yalnız demo): tarayıcı + deneyim hafızası + karar katmanı + koddaki risk kapı | yeniden baslatildi | degisen: ai_islem.py ai_trader.py araclar/deneyim_kur.py araclar/deneyim_olc.py ayarlar.env bot.py deneyim.py deploy/ai_anahtar_kur.sh deploy/durum.py sistem.py tarayici.py tests/test_ai_islem.py tests/test_ai_trader.py tests/test_deneyim.py tests/test_roket_bot.py

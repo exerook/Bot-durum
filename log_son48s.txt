@@ -1,7 +1,3 @@
-Dec 19 14:33:30 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:33:30 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:33:32 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:33:32 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:33:33 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:33:33 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:33:34 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:33:34 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:33:35 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:33:35 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:33:36 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:33:36 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:33:38 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:33:38 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
@@ -798,3 +794,7 @@ Dec 19 16:27:12 ubuntu-1gb-fsn1-1 python[823198]: [ISTEK SINIRI] 100410 su istek
 Dec 19 16:28:05 ubuntu-1gb-fsn1-1 python[823198]: 2026-12-19 16:28:05 [I] yapay zeka: 0 gir, 3 bekle, 7 girme
 Dec 19 16:33:05 ubuntu-1gb-fsn1-1 python[823198]: 2026-12-19 16:33:05 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.78 ATR ötede (sınır 0.35)
 Dec 19 16:34:47 ubuntu-1gb-fsn1-1 python[823198]: 2026-12-19 16:34:47 [I] yapay zeka: 0 gir, 0 bekle, 10 girme
+Dec 19 16:45:09 ubuntu-1gb-fsn1-1 python[823198]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 46 istek (son 10 sn 11): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 5, quote/klines 4, quote/price 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 19 16:49:09 ubuntu-1gb-fsn1-1 python[823198]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 38 istek (son 10 sn 38): quote/klines 37, quote/ticker 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 19 16:50:11 ubuntu-1gb-fsn1-1 python[823198]: 2026-12-19 16:50:11 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.71 ATR ötede (sınır 0.35)
+Dec 19 16:50:28 ubuntu-1gb-fsn1-1 python[823198]: 2026-12-19 16:50:28 [I] yapay zeka cagrisi: boş / yarım cevap (stop_reason=max_tokens)
