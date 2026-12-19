@@ -1,17 +1,17 @@
-Sat Dec 19 09:24:53 AM UTC 2026
- 09:24:53 up 21 days, 11:31,  0 users,  load average: 0.13, 0.11, 0.10
+Sat Dec 19 09:35:17 AM UTC 2026
+ 09:35:17 up 21 days, 11:41,  0 users,  load average: 0.32, 0.18, 0.11
                total        used        free      shared  buff/cache   available
-Mem:             927         487          24           4         441         439
+Mem:             927         418          96           4         438         508
 Swap:           2047          44        2003
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
 ActiveState=active
-ActiveEnterTimestamp=Sat 2026-12-19 09:04:08 UTC
+ActiveEnterTimestamp=Sat 2026-12-19 09:35:16 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-19T09:24:48+00:00
-bgercek: ActiveState=active NRestarts=0 
-kod: 627cfd8 Merge pull request #39 from exerook/claude/canli-akis-2
+heartbeat: 2026-12-19T09:35:14+00:00
+bgercek: ActiveState=deactivating NRestarts=0 
+kod: 34ebe8a Merge pull request #40 from exerook/claude/ai-gozlemci
 oto guncelleme: active
 2026-12-19 08:33:42 guncellendi 1712e33 Merge pull request #37 from exerook/claude/kar-koruma | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py sistem.py tests/test_bot.py tests/test_usta.py usta.py
 2026-12-19 08:53:46 guncellendi fe31170 Merge pull request #38 from exerook/claude/canli-akis | yeniden baslatildi | degisen: ayarlar.env bot.py canli_akis.py deploy/durum.py sistem.py tests/test_bot.py tests/test_canli_akis.py
