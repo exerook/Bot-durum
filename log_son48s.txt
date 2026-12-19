@@ -1,509 +1,3 @@
-Dec 18 15:53:16 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 15:53:16 ntfy bildirimi gitti: Bot işlem açtı: BNB SHORT
-Dec 18 15:53:16 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 15:53:16 ACILDI [U] BNB-USDT SHORT | giris 438.65 stop 449.27 hedef yok, stop iz surer | 73.76 adet, 10x, risk 783.33 USDT (%2.94)
-Dec 18 15:59:05 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 15:59:05 [U] PENDLE-USDT SHORT: fiyat 0.8889 seviyeye (0.896636) geldi, 1 dk mum bekleniyor
-Dec 18 16:00:40 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:00:40 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, XRP, ENA, AAVE, LINK, SUI, STRK, UNI, XAUT, TAO, LTC, BLESS, DOGE, NOT, BNB, INIT, AVAX, LISTA, RIVER, ONDO, BTW, OPENEDEN, TRX, LDO, BCH, FRAX, FIL | makasi genis / demoda yok: HYPE, 1000PEPE, NEAR, WLD, ADA, INJ, CRV, JTO, 10000SATS, ARB, GALA, APT, RENDER, OP, DYM, FARTCOIN, IMX
-Dec 18 16:01:18 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:01:18 [U] denetim: LISTA-USDT 24 saatte %+47.0 (7.6 ATR) gitti, bot LONG işlemde değildi: önünde seviye yoktu
-Dec 18 16:01:40 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:01:40 [U] hal SANAL giris: LINK-USDT LONG 7.773 · sakin trend · stop 7.40277
-Dec 18 16:01:40 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:01:40 [U] hal SANAL giris: LISTA-USDT LONG 0.12899 · sakin trend · stop 0.117181
-Dec 18 16:01:46 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:01:46 ntfy bildirimi gitti: Bot işlem açtı: LINK LONG
-Dec 18 16:01:46 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:01:46 ACILDI [U] LINK-USDT LONG | giris 7.771 stop 7.46 hedef yok, stop iz surer | 604.5 adet, 10x, risk 188.00 USDT (%0.71)
-Dec 18 16:01:47 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:01:47 [U] BCH-USDT LONG: hâl fırsatı: önceki gün tuzağı ama girilmedi: aynı yön 15 dk: son 0 dakikada LONG açıldı (coinler birlikte döner)
-Dec 18 16:01:47 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:01:47 [U] FIRSAT: 10 sanal giris (DÜŞEN sakin); izlenen 47
-Dec 18 16:01:47 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:01:47 [U] tarama: 35 coine bakildi, 8 kurulum (5 coin); 4s trendi zayif (ADX < 20.0): 7; evren disi 7 coinde 2 golge kurulum
-Dec 18 16:02:13 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:02:13 [U] TAKE-USDT SHORT: yeni: sert artış short ama girilmedi: aynı yön 15 dk: son 9 dakikada SHORT açıldı (coinler birlikte döner)
-Dec 18 16:03:14 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:03:14 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.60 ATR ötede (sınır 0.35)
-Dec 18 16:05:06 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 61 istek (son 10 sn 18): quote/depth 27, user/positions 11, trade/openOrders 9, quote/klines 8, quote/ticker 5, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 16:15:41 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 79 istek (son 10 sn 22): quote/depth 28, quote/klines 23, user/positions 10, trade/openOrders 9, quote/ticker 6, user/balance 1, quote/trades 1, quote/openInterest 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 16:19:02 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:19:02 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.56 ATR ötede (sınır 0.35)
-Dec 18 16:21:03 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:21:03 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.53 ATR ötede (sınır 0.35)
-Dec 18 16:30:05 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 62 istek (son 10 sn 12): quote/depth 29, user/positions 11, trade/openOrders 9, quote/klines 7, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 16:32:13 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:32:13 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: en çok 3 işlem
-Dec 18 16:38:51 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:38:51 ZEC-USDT: U ekleme: fren basa basa, stop -> 657.43
-Dec 18 16:38:51 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:38:51 [U] ZEC-USDT LONG EKLEME DENEMESI: 2.225 adet @ 672.611; birlesik giris 656.64, fren 657.43
-Dec 18 16:38:51 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:38:51 ntfy bildirimi gitti: Bot ekledi: ZEC LONG
-Dec 18 16:40:05 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 60 istek (son 10 sn 12): quote/depth 26, user/positions 11, trade/openOrders 9, quote/klines 7, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 16:40:13 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:40:13 [U] ZEC-USDT LONG kapatildi: hareket yavaşladı: zirve 125, şimdi 95 USDT (%20 geri verince çıkar)
-Dec 18 16:40:14 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:40:14 ntfy bildirimi gitti: Bot kapattı: ZEC LONG +95 USDT
-Dec 18 16:40:22 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:40:22 [U] ZEC-USDT ekleme denemesi sonucu: eklenen parca -12.75 USDT · toplam 1 ekleme -12.75 USDT
-Dec 18 16:40:23 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:40:23 KAPANDI [U] ZEC-USDT LONG | net +0.52R (+91.90 USDT, komisyon dahil, tahmin) | bugun %-0.84
-Dec 18 16:43:54 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:43:54 [U] BTC-USDT SHORT: fiyat 45887.4 seviyeye (46153.7) geldi, 1 dk mum bekleniyor
-Dec 18 16:45:04 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:45:04 [U] BNB-USDT SHORT kapatildi: yapı bozuldu: 5 dakikalık mum 444.06 seviyenin (443.173) ötesinde kapandı
-Dec 18 16:45:04 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:45:04 ntfy bildirimi gitti: Bot kapattı: BNB SHORT -471 USDT
-Dec 18 16:45:12 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:45:12 KAPANDI [U] BNB-USDT SHORT | net -0.60R (-472.18 USDT, komisyon dahil, tahmin) | bugun %-2.62
-Dec 18 16:45:30 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:45:30 [U] OPENEDEN-USDT SHORT: yeni: sert artış short ama girilmedi: BTC son 1 saatte ters yönde (%+1.85)
-Dec 18 16:52:04 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 45 istek (son 10 sn 8): user/positions 12, trade/openOrders 11, quote/depth 10, quote/ticker 5, quote/klines 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 16:59:05 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 16:59:05 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: BTC son 4 saatte ters yönde (%+2.89)
-Dec 18 17:00:26 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 17:00:26 [U] haber takvimi: 4 ABD yuksek etkili veri bu hafta
-Dec 18 17:01:27 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 17:01:27 ntfy bildirimi gitti: Bot işlem açtı: ZEC LONG
-Dec 18 17:01:27 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 17:01:27 ACILDI [U] ZEC-USDT LONG | giris 669.79 stop 638.4 hedef yok, stop iz surer | 3.269 adet, 10x, risk 102.61 USDT (%0.39)
-Dec 18 17:01:28 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 17:01:28 [U] AAVE-USDT LONG: hâl fırsatı: önceki gün tepe/dip kırılımı ama girilmedi: aynı yön 15 dk: son 0 dakikada LONG açıldı (coinler birlikte döner)
-Dec 18 17:01:28 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 17:01:28 [U] FIRSAT: 3 sanal giris (DÜŞEN sakin); izlenen 35
-Dec 18 17:01:28 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 17:01:28 [U] tarama: 36 coine bakildi, 11 kurulum (7 coin); 4s trendi zayif (ADX < 20.0): 7; evren disi 7 coinde 2 golge kurulum
-Dec 18 17:02:11 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 144 istek (son 10 sn 15): quote/klines 77, quote/depth 18, quote/openInterest 10, quote/price 8, user/positions 8, trade/openOrders 5, quote/ticker 5, user/balance 4 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 17:06:07 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 17:06:07 [U] BTC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.68 ATR ötede (sınır 0.35)
-Dec 18 17:08:06 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 17:08:06 [U] BTC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.71 ATR ötede (sınır 0.35)
-Dec 18 17:09:09 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 17:09:09 [U] BTC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.80 ATR ötede (sınır 0.35)
-Dec 18 17:09:10 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 17:09:10 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: BTC son 4 saatte ters yönde (%+2.59)
-Dec 18 17:13:07 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 54 istek (son 10 sn 13): quote/depth 20, user/positions 12, trade/openOrders 10, quote/ticker 5, quote/klines 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 17:21:13 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 17:21:13 [U] BTC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.73 ATR ötede (sınır 0.35)
-Dec 18 17:24:14 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 17:24:14 [U] BTC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.68 ATR ötede (sınır 0.35)
-Dec 18 17:25:12 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 59 istek (son 10 sn 17): quote/depth 20, user/positions 12, trade/openOrders 10, quote/klines 10, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 17:36:04 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 54 istek (son 10 sn 11): quote/depth 18, user/positions 11, quote/klines 9, trade/openOrders 9, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 17:42:13 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 17:42:13 [U] BTC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.43 ATR ötede (sınır 0.35)
-Dec 18 17:45:29 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 17:45:29 [U] STAR-USDT SHORT: yeni: sert artış short ama girilmedi: BTC son 4 saatte ters yönde (%+3.92)
-Dec 18 17:46:06 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 86 istek (son 10 sn 9): quote/klines 45, quote/depth 15, user/positions 8, trade/openOrders 7, quote/ticker 5, quote/trades 2, quote/openInterest 2, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 17:46:14 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 17:46:14 [U] BTC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.47 ATR ötede (sınır 0.35)
-Dec 18 17:54:04 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 17:54:04 [U] BTC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.36 ATR ötede (sınır 0.35)
-Dec 18 17:56:06 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 59 istek (son 10 sn 11): quote/depth 20, quote/klines 12, user/positions 11, trade/openOrders 9, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 18:01:29 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 18:01:29 ntfy bildirimi gitti: Bot işlem açtı: SOL LONG
-Dec 18 18:01:29 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 18:01:29 ACILDI [U] SOL-USDT LONG | giris 57.543 stop 55.241 hedef yok, stop iz surer | 52.23 adet, 10x, risk 120.23 USDT (%0.46)
-Dec 18 18:01:30 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 18:01:30 [U] FIRSAT: 2 sanal giris (DÜŞEN sakin); izlenen 31
-Dec 18 18:01:30 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 18:01:30 [U] tarama: 35 coine bakildi, 9 kurulum (6 coin); 4s trendi zayif (ADX < 20.0): 7; evren disi 7 coinde 2 golge kurulum
-Dec 18 18:07:02 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 63 istek (son 10 sn 9): quote/depth 27, user/positions 12, trade/openOrders 10, quote/klines 7, quote/ticker 4, user/balance 3 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 18:07:06 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 18:07:06 [U] BTC-USDT SHORT: tetik geldi ama girilmedi: en çok 3 işlem
-Dec 18 18:08:12 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 18:08:12 [U] BTC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.43 ATR ötede (sınır 0.35)
-Dec 18 18:19:08 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 63 istek (son 10 sn 14): quote/depth 30, user/positions 12, trade/openOrders 10, quote/ticker 5, quote/klines 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 18:19:16 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 18:19:16 [U] BTC-USDT SHORT: tetik geldi ama girilmedi: en çok 3 işlem
-Dec 18 18:28:19 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 18:28:19 [U] ONDO-USDT SHORT: fiyat 0.2168 seviyeye (0.218325) geldi, 1 dk mum bekleniyor
-Dec 18 18:30:13 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 58 istek (son 10 sn 18): quote/depth 25, user/positions 10, trade/openOrders 9, quote/klines 9, quote/ticker 4, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 18:31:48 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 18:31:48 [U] BNB-USDT SHORT: fiyat 445.28 seviyeye (447.73) geldi, 1 dk mum bekleniyor
-Dec 18 18:34:17 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 18:34:17 [U] BNB-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.38 ATR ötede (sınır 0.35)
-Dec 18 18:36:06 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 18:36:06 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.50 ATR ötede (sınır 0.35)
-Dec 18 18:41:06 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 61 istek (son 10 sn 12): quote/depth 25, user/positions 11, quote/klines 9, trade/openOrders 9, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 18:42:09 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 18:42:09 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.58 ATR ötede (sınır 0.35)
-Dec 18 18:44:21 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 18:44:21 [U] XRP-USDT SHORT: fiyat 0.7725 seviyeye (0.7773) geldi, 1 dk mum bekleniyor
-Dec 18 18:48:15 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 18:48:15 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.63 ATR ötede (sınır 0.35)
-Dec 18 18:52:03 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 59 istek (son 10 sn 9): quote/depth 25, user/positions 11, trade/openOrders 10, quote/klines 7, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 18:53:13 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 18:53:13 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.37 ATR ötede (sınır 0.35)
-Dec 18 18:54:07 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 18:54:07 [U] BNB-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.49 ATR ötede (sınır 0.35)
-Dec 18 18:55:15 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 18:55:15 [U] BTC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.39 ATR ötede (sınır 0.35)
-Dec 18 19:01:29 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:01:29 [U] BTC-USDT LONG: hâl fırsatı: EMA 20/50 kesişimi ama girilmedi: en çok 3 işlem
-Dec 18 19:01:31 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:01:31 [U] SUI-USDT LONG: hâl fırsatı: önceki gün tepe/dip kırılımı ama girilmedi: en çok 3 işlem
-Dec 18 19:01:32 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:01:32 [U] STRK-USDT LONG: hâl fırsatı: önceki gün tepe/dip kırılımı ama girilmedi: en çok 3 işlem
-Dec 18 19:01:32 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:01:32 [U] FIRSAT: 4 sanal giris (DÜŞEN sakin); izlenen 32
-Dec 18 19:01:32 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:01:32 [U] tarama: 34 coine bakildi, 9 kurulum (7 coin); 4s trendi zayif (ADX < 20.0): 6; evren disi 7 coinde 1 golge kurulum
-Dec 18 19:03:05 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 63 istek (son 10 sn 11): quote/depth 28, user/positions 11, quote/klines 9, trade/openOrders 9, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 19:09:06 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:09:06 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: kazanç/risk düşük: hedef masraftan sonra riskin 0.74 katı (en az 1)
-Dec 18 19:10:16 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:10:16 [U] BTC-USDT SHORT: tetik geldi ama girilmedi: en çok 3 işlem
-Dec 18 19:12:04 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:12:04 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.38 ATR ötede (sınır 0.35)
-Dec 18 19:12:05 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:12:05 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.69 ATR ötede (sınır 0.35)
-Dec 18 19:13:11 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 62 istek (son 10 sn 18): quote/depth 28, user/positions 11, trade/openOrders 9, quote/klines 7, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 19:15:10 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:15:10 [U] BNB-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.46 ATR ötede (sınır 0.35)
-Dec 18 19:15:41 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:15:41 [U] MMT-USDT SHORT: yeni: sert artış short ama girilmedi: en çok 3 işlem
-Dec 18 19:20:18 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:20:18 [E] OPENEDEN-USDT LONG elle acilan pozisyon devralindi: 63004 adet, giris 0.07936, zarar kes 0.055552 (acil fren: zarar hesabın %9'i)
-Dec 18 19:20:18 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:20:18 ntfy bildirimi gitti: Bot takibe aldı: OPENEDEN LONG
-Dec 18 19:20:20 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:20:20 OPENEDEN-USDT: eksik stop yeniden konuldu (0.05555)
-Dec 18 19:21:39 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:21:39 ntfy bildirimi gitti: Bot kendini kontrol etti: dikkat
-Dec 18 19:22:07 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:22:07 [U] BTC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.35 ATR ötede (sınır 0.35)
-Dec 18 19:22:07 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:22:07 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.65 ATR ötede (sınır 0.35)
-Dec 18 19:23:15 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:23:15 [U] BTC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.37 ATR ötede (sınır 0.35)
-Dec 18 19:23:15 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:23:15 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.63 ATR ötede (sınır 0.35)
-Dec 18 19:24:02 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 72 istek (son 10 sn 15): quote/depth 35, user/positions 11, quote/klines 11, trade/openOrders 9, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 19:24:30 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:24:30 [E] OPENEDEN-USDT LONG kapatildi: hareket yavaşladı: zirve 60, şimdi 46 USDT (%20 geri verince çıkar)
-Dec 18 19:24:30 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:24:30 ntfy bildirimi gitti: Bot kapattı: OPENEDEN LONG +46 USDT
-Dec 18 19:24:37 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:24:37 KAPANDI [E] OPENEDEN-USDT LONG | yaklasik +0.03R (+51.03 USDT) | bugun %-2.62
-Dec 18 19:33:10 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:33:10 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: kazanç/risk düşük: hedef masraftan sonra riskin 0.83 katı (en az 1)
-Dec 18 19:34:04 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:34:04 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: kazanç/risk düşük: hedef masraftan sonra riskin 0.85 katı (en az 1)
-Dec 18 19:34:05 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:34:05 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.58 ATR ötede (sınır 0.35)
-Dec 18 19:35:09 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 65 istek (son 10 sn 19): quote/depth 29, user/positions 12, trade/openOrders 10, quote/klines 8, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 19:36:05 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:36:05 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: kazanç/risk düşük: hedef masraftan sonra riskin 0.80 katı (en az 1)
-Dec 18 19:37:12 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:37:12 [U] BTC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.41 ATR ötede (sınır 0.35)
-Dec 18 19:37:12 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:37:12 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: kazanç/risk düşük: hedef masraftan sonra riskin 0.73 katı (en az 1)
-Dec 18 19:44:16 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:44:16 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: kazanç/risk düşük: hedef masraftan sonra riskin 0.76 katı (en az 1)
-Dec 18 19:45:10 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 68 istek (son 10 sn 21): quote/depth 28, quote/klines 14, user/positions 11, trade/openOrders 9, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 19:46:07 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:46:07 [U] BNB-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.48 ATR ötede (sınır 0.35)
-Dec 18 19:48:07 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:48:07 [U] BTC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.52 ATR ötede (sınır 0.35)
-Dec 18 19:49:14 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:49:14 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.40 ATR ötede (sınır 0.35)
-Dec 18 19:52:14 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:52:14 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.80 ATR ötede (sınır 0.35)
-Dec 18 19:53:08 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:53:08 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.46 ATR ötede (sınır 0.35)
-Dec 18 19:53:09 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:53:09 [U] BNB-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.56 ATR ötede (sınır 0.35)
-Dec 18 19:54:15 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:54:15 [U] BTC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.58 ATR ötede (sınır 0.35)
-Dec 18 19:54:16 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 19:54:16 [U] BNB-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.59 ATR ötede (sınır 0.35)
-Dec 18 19:55:12 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 70 istek (son 10 sn 19): quote/depth 27, quote/klines 16, user/positions 11, trade/openOrders 9, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 20:01:20 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 20:01:20 [U] hal SANAL giris: AAVE-USDT LONG 95.08 · sakin trend · stop 90.3428
-Dec 18 20:01:20 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 20:01:20 [U] hal SANAL giris: UNI-USDT LONG 4.239 · sakin trend · stop 4.00622
-Dec 18 20:01:23 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 20:01:23 [U] UNI-USDT LONG: hâl fırsatı: önceki gün tepe/dip kırılımı ama girilmedi: en çok 3 işlem
-Dec 18 20:01:24 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 20:01:24 [U] RIVER-USDT LONG: hâl fırsatı: önceki gün tepe/dip kırılımı ama girilmedi: en çok 3 işlem
-Dec 18 20:01:24 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 20:01:24 [U] FIRSAT: 9 sanal giris (DÜŞEN sakin); izlenen 41
-Dec 18 20:01:24 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 20:01:24 [U] tarama: 34 coine bakildi, 3 kurulum (3 coin); 4s trendi zayif (ADX < 20.0): 8; evren disi 7 coinde 2 golge kurulum
-Dec 18 20:14:03 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 56 istek (son 10 sn 12): quote/depth 26, user/positions 11, trade/openOrders 9, quote/ticker 5, quote/klines 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 20:25:02 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 57 istek (son 10 sn 11): quote/depth 27, user/positions 10, trade/openOrders 9, quote/klines 5, quote/ticker 5, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 20:37:06 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 60 istek (son 10 sn 13): quote/depth 27, user/positions 11, trade/openOrders 10, quote/klines 6, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 20:51:01 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 61 istek (son 10 sn 12): quote/depth 25, user/positions 11, quote/klines 10, trade/openOrders 9, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 21:01:02 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 192 istek (son 10 sn 43): quote/klines 108, quote/price 28, quote/openInterest 28, quote/depth 15, user/positions 6, trade/openOrders 5, quote/ticker 1, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 21:01:10 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 21:01:10 [U] FIRSAT: 4 sanal giris (DÜŞEN sakin); izlenen 43
-Dec 18 21:01:10 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 21:01:10 [U] tarama: 34 coine bakildi, 4 kurulum (3 coin); 4s trendi zayif (ADX < 20.0): 8; evren disi 7 coinde 2 golge kurulum
-Dec 18 21:12:02 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 61 istek (son 10 sn 10): quote/depth 28, user/positions 12, trade/openOrders 10, quote/ticker 5, quote/klines 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 21:29:08 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 60 istek (son 10 sn 14): quote/depth 30, user/positions 11, trade/openOrders 10, quote/ticker 5, quote/klines 3, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 21:44:07 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 58 istek (son 10 sn 12): quote/depth 28, user/positions 12, trade/openOrders 10, quote/ticker 5, user/balance 2, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 21:54:07 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 58 istek (son 10 sn 12): quote/depth 29, user/positions 11, trade/openOrders 10, quote/ticker 5, quote/klines 2, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 22:01:22 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 22:01:22 [U] ETH-USDT LONG: hâl fırsatı: önceki gün tepe/dip kırılımı ama girilmedi: ölü saat (00:00-03:00)
-Dec 18 22:01:24 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 22:01:24 [U] ENA-USDT LONG: hâl fırsatı: önceki gün tepe/dip kırılımı ama girilmedi: ölü saat (00:00-03:00)
-Dec 18 22:01:25 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 22:01:25 [U] LTC-USDT LONG: hâl fırsatı: önceki gün tepe/dip kırılımı ama girilmedi: ölü saat (00:00-03:00)
-Dec 18 22:01:26 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 22:01:26 [U] DOGE-USDT LONG: hâl fırsatı: önceki gün tepe/dip kırılımı ama girilmedi: ölü saat (00:00-03:00)
-Dec 18 22:01:28 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 22:01:28 [U] ONDO-USDT LONG: hâl fırsatı: önceki gün tepe/dip kırılımı ama girilmedi: ölü saat (00:00-03:00)
-Dec 18 22:01:28 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 22:01:28 [U] FIRSAT: 5 sanal giris (DÜŞEN sakin); izlenen 38
-Dec 18 22:01:28 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 22:01:28 [U] tarama: 34 coine bakildi, 3 kurulum (3 coin); 4s trendi zayif (ADX < 20.0): 8; evren disi 7 coinde 2 golge kurulum
-Dec 18 22:05:06 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 62 istek (son 10 sn 14): quote/depth 29, user/positions 12, trade/openOrders 10, quote/ticker 5, quote/klines 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 22:15:33 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 68 istek (son 10 sn 15): quote/depth 27, quote/klines 14, user/positions 11, trade/openOrders 9, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 22:30:07 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 63 istek (son 10 sn 17): quote/depth 30, user/positions 11, trade/openOrders 10, quote/klines 6, quote/ticker 5, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 22:40:16 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 63 istek (son 10 sn 15): quote/depth 27, user/positions 11, quote/klines 10, trade/openOrders 9, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 22:51:03 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 65 istek (son 10 sn 14): quote/depth 28, user/positions 11, quote/klines 10, trade/openOrders 9, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 23:00:34 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 23:00:34 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, UNI, XRP, ENA, STRK, LINK, AAVE, SUI, LISTA, TAO, BLESS, LTC, AVAX, BNB, DOGE, OPENEDEN, INIT, NOT, BCH, ONDO, XAUT, TRX, LDO, BTW, RIVER, OP, JASMY | makasi genis / demoda yok: HYPE, 1000PEPE, NEAR, WLD, ADA, INJ, ARB, 10000SATS, CRV, JTO, GALA, APT, RENDER, DYM, CFX, TIA, MMT, IMX, APE, PUMP
-Dec 18 23:01:03 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 202 istek (son 10 sn 40): quote/klines 78, quote/depth 72, quote/price 20, quote/openInterest 20, user/positions 5, trade/openOrders 4, quote/ticker 2, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 23:01:25 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 23:01:25 [U] FIRSAT: 7 sanal giris (DÜŞEN sakin); izlenen 38
-Dec 18 23:01:25 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-18 23:01:25 [U] tarama: 33 coine bakildi, 3 kurulum (3 coin); 4s trendi zayif (ADX < 20.0): 8; evren disi 6 coinde 2 golge kurulum
-Dec 18 23:15:02 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 63 istek (son 10 sn 12): quote/depth 29, user/positions 12, trade/openOrders 10, quote/klines 6, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 23:25:03 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 60 istek (son 10 sn 10): quote/depth 28, user/positions 11, trade/openOrders 10, quote/ticker 5, quote/klines 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 23:35:05 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 62 istek (son 10 sn 13): quote/depth 29, trade/openOrders 10, user/positions 10, quote/klines 8, quote/ticker 4, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 23:45:13 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 64 istek (son 10 sn 19): quote/depth 29, user/positions 11, trade/openOrders 9, quote/klines 9, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 00:00:04 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 57 istek (son 10 sn 13): quote/depth 26, user/positions 11, trade/openOrders 9, quote/ticker 5, quote/klines 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 00:00:14 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:00:14 [U] YARIS: lider yeni: sert artış short · olcum 0 gun, lider 0 giris ort +0.00R, obur 243 giris ort -0.70R · canli: yok
-Dec 19 00:00:27 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:00:27 [U] haber takvimi: 4 ABD yuksek etkili veri bu hafta
-Dec 19 00:00:32 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:00:32 [U] denetim: UNI-USDT 24 saatte %+9.3 (3 ATR) gitti, bot LONG işlemde değildi: günlük ve 4s yön ayrı
-Dec 19 00:00:41 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:00:41 [U] denetim: LISTA-USDT 24 saatte %+24.4 (3.1 ATR) gitti, bot LONG işlemde değildi: fiyat seviyeye dönmeden gitti
-Dec 19 00:01:27 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:01:27 [U] hal SANAL giris: ETH-USDT LONG 1514.31 · sakin trend · stop 1435.03
-Dec 19 00:01:27 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:01:27 [U] hal SANAL giris: LDO-USDT LONG 0.2144 · sakin trend · stop 0.203465
-Dec 19 00:01:28 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:01:28 [U] FIRSAT: 2 sanal giris (DÜŞEN sakin); izlenen 39
-Dec 19 00:01:28 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:01:28 [U] tarama: 33 coine bakildi, 5 kurulum (4 coin); 4s trendi zayif (ADX < 20.0): 7; evren disi 6 coinde 2 golge kurulum
-Dec 19 00:01:50 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:01:50 [U] OPENEDEN-USDT SHORT: yeni: sert artış short ama girilmedi: en çok 3 işlem (hafta sonu)
-Dec 19 00:01:52 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:01:52 [U] LISTA-USDT SHORT: yeni: sert artış short ama girilmedi: en çok 3 işlem (hafta sonu)
-Dec 19 00:01:56 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:01:56 [U] O-USDT LONG: yeni: sert düşüş long ama girilmedi: en çok 3 işlem (hafta sonu)
-Dec 19 00:14:06 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 58 istek (son 10 sn 10): quote/depth 28, user/positions 12, trade/openOrders 10, quote/ticker 5, user/balance 2, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 00:26:06 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 63 istek (son 10 sn 12): quote/depth 27, user/positions 11, quote/klines 9, trade/openOrders 9, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 00:34:38 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:34:38 SOL-USDT: U ekleme: fren basa basa, stop -> 58.098
-Dec 19 00:34:38 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:34:38 [U] SOL-USDT LONG EKLEME DENEMESI: 17.23 adet @ 59.4982; birlesik giris 58.028, fren 58.098
-Dec 19 00:34:39 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:34:39 ntfy bildirimi gitti: Bot ekledi: SOL LONG
-Dec 19 00:35:27 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:35:27 [U] SOL-USDT LONG kapatildi: kâr zirveden geri veriyordu: zirve 95, şimdi 70 USDT (%25 geri verince çıkar)
-Dec 19 00:35:27 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:35:27 ntfy bildirimi gitti: Bot kapattı: SOL LONG +70 USDT
-Dec 19 00:35:34 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:35:34 [U] SOL-USDT ekleme denemesi sonucu: eklenen parca -8.04 USDT · toplam 2 ekleme -20.79 USDT
-Dec 19 00:35:35 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:35:35 KAPANDI [U] SOL-USDT LONG | net +0.58R (+69.77 USDT, komisyon dahil, tahmin) | bugun %+0.27
-Dec 19 00:36:06 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 57 istek (son 10 sn 9): quote/depth 21, user/positions 11, trade/openOrders 10, quote/ticker 5, quote/klines 4, user/balance 3, trade/order 2, user/income 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 00:36:40 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:36:40 [U] ZEC-USDT LONG kapatildi: hareket yavaşladı: zirve 66, şimdi 53 USDT (%20 geri verince çıkar)
-Dec 19 00:36:40 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:36:40 ntfy bildirimi gitti: Bot kapattı: ZEC LONG +53 USDT
-Dec 19 00:36:48 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:36:48 KAPANDI [U] ZEC-USDT LONG | net +0.52R (+53.13 USDT, komisyon dahil, tahmin) | bugun %+0.47
-Dec 19 00:52:04 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 40 istek (son 10 sn 10): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 5, user/balance 2, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 00:57:54 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:57:54 [U] LINK-USDT LONG kapatildi: hareket yavaşladı: zirve 122, şimdi 97 USDT (%20 geri verince çıkar)
-Dec 19 00:57:55 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:57:55 ntfy bildirimi gitti: Bot kapattı: LINK LONG +97 USDT
-Dec 19 00:58:02 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:58:02 KAPANDI [U] LINK-USDT LONG | net +0.52R (+97.41 USDT, komisyon dahil, tahmin) | bugun %+0.83
-Dec 19 01:00:37 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 01:00:37 [U] denetim: AAVE-USDT 24 saatte %+7.9 (3 ATR) gitti, bot LONG işlemde değildi: günlük ve 4s yön ayrı
-Dec 19 01:01:19 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 01:01:19 ntfy bildirimi gitti: Bot işlem açtı: BTC LONG
-Dec 19 01:01:19 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 01:01:19 ACILDI [U] BTC-USDT LONG | giris 46378.4 stop 44533.4 hedef yok, stop iz surer | 0.1194 adet, 10x, risk 220.29 USDT (%0.83)
-Dec 19 01:01:20 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 01:01:20 [U] SOL-USDT LONG: hâl fırsatı: önceki gün tepe/dip kırılımı ama girilmedi: aynı yön 15 dk: son 0 dakikada LONG açıldı (coinler birlikte döner)
-Dec 19 01:01:21 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 01:01:21 [U] ZEC-USDT LONG: hâl fırsatı: önceki gün tepe/dip kırılımı ama girilmedi: aynı yön 15 dk: son 0 dakikada LONG açıldı (coinler birlikte döner)
-Dec 19 01:01:22 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 01:01:22 [U] STRK-USDT LONG: hâl fırsatı: önceki gün tepe/dip kırılımı ama girilmedi: aynı yön 15 dk: son 0 dakikada LONG açıldı (coinler birlikte döner)
-Dec 19 01:01:23 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 01:01:23 [U] AAVE-USDT LONG: hâl fırsatı: önceki gün tepe/dip kırılımı ama girilmedi: aynı yön 15 dk: son 0 dakikada LONG açıldı (coinler birlikte döner)
-Dec 19 01:01:24 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 01:01:24 [U] TAO-USDT LONG: hâl fırsatı: önceki gün tepe/dip kırılımı ama girilmedi: aynı yön 15 dk: son 0 dakikada LONG açıldı (coinler birlikte döner)
-Dec 19 01:01:26 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 01:01:26 [U] LTC-USDT LONG: hâl fırsatı: önceki gün tepe/dip kırılımı ama girilmedi: aynı yön 15 dk: son 0 dakikada LONG açıldı (coinler birlikte döner)
-Dec 19 01:01:27 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 01:01:27 [U] AVAX-USDT LONG: hâl fırsatı: önceki gün tepe/dip kırılımı ama girilmedi: aynı yön 15 dk: son 0 dakikada LONG açıldı (coinler birlikte döner)
-Dec 19 01:01:27 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 01:01:27 [U] DOGE-USDT LONG: hâl fırsatı: önceki gün tepe/dip kırılımı ama girilmedi: aynı yön 15 dk: son 0 dakikada LONG açıldı (coinler birlikte döner)
-Dec 19 01:01:28 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 01:01:28 [U] LDO-USDT LONG: hâl fırsatı: önceki gün tepe/dip kırılımı ama girilmedi: aynı yön 15 dk: son 0 dakikada LONG açıldı (coinler birlikte döner)
-Dec 19 01:01:28 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 01:01:28 [U] FIRSAT: 11 sanal giris (DÜŞEN sakin); izlenen 39
-Dec 19 01:01:28 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 01:01:28 [U] tarama: 36 coine bakildi, 7 kurulum (5 coin); 4s trendi zayif (ADX < 20.0): 8; evren disi 6 coinde 2 golge kurulum
-Dec 19 01:10:02 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 41 istek (son 10 sn 9): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 5, user/balance 2, quote/klines 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 01:17:34 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 01:17:34 [U] LISTA-USDT LONG: fiyat 0.10806 seviyeye (0.105897) geldi, 1 dk mum bekleniyor
-Dec 19 01:22:05 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 41 istek (son 10 sn 9): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 5, user/balance 2, quote/klines 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 01:35:11 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 47 istek (son 10 sn 17): user/positions 12, quote/depth 11, trade/openOrders 10, quote/klines 6, quote/ticker 5, user/balance 3 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 01:35:16 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 01:35:16 ntfy bildirimi gitti: Bot işlem açtı: LISTA LONG
-Dec 19 01:35:16 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 01:35:16 ACILDI [U] LISTA-USDT LONG | giris 0.1067 stop 0.10243 hedef yok, stop iz surer | 98754.6 adet, 10x, risk 421.68 USDT (%1.58)
-Dec 19 01:35:54 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 01:35:54 [U] BTC-USDT LONG kapatildi: hareket yavaşladı: zirve 83, şimdi 66 USDT (%20 geri verince çıkar)
-Dec 19 01:35:55 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 01:35:55 ntfy bildirimi gitti: Bot kapattı: BTC LONG +66 USDT
-Dec 19 01:36:02 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 01:36:02 KAPANDI [U] BTC-USDT LONG | net +0.30R (+65.35 USDT, komisyon dahil, tahmin) | bugun %+1.08
-Dec 19 01:45:41 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 45 istek (son 10 sn 9): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 6, quote/klines 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 02:00:14 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 42 istek (son 10 sn 8): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 4, quote/klines 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 02:00:27 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 02:00:27 [U] denetim: ETH-USDT 24 saatte %+8.7 (3.1 ATR) gitti, bot LONG işlemde değildi: günlük ve 4s yön ayrı
-Dec 19 02:00:42 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 02:00:42 [U] denetim: SUI-USDT 24 saatte %+9.1 (3.4 ATR) gitti, bot LONG işlemde değildi: bot ters yöne bakıyordu
-Dec 19 02:00:50 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 02:00:50 [U] denetim: DOGE-USDT 24 saatte %+9.1 (3.7 ATR) gitti, bot LONG işlemde değildi: bot ters yöne bakıyordu
-Dec 19 02:00:57 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 02:00:57 [U] denetim: ONDO-USDT 24 saatte %+8.9 (3.3 ATR) gitti, bot LONG işlemde değildi: bot ters yöne bakıyordu
-Dec 19 02:01:26 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 02:01:26 ntfy bildirimi gitti: Bot işlem açtı: XRP LONG
-Dec 19 02:01:26 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 02:01:26 ACILDI [U] XRP-USDT LONG | giris 0.7934 stop 0.7617 hedef yok, stop iz surer | 3793 adet, 10x, risk 120.24 USDT (%0.45)
-Dec 19 02:01:27 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 02:01:27 [U] BNB-USDT LONG: hâl fırsatı: önceki gün tepe/dip kırılımı ama girilmedi: aynı yön 15 dk: son 0 dakikada LONG açıldı (coinler birlikte döner)
-Dec 19 02:01:28 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 02:01:28 [U] NOT-USDT LONG: hâl fırsatı: önceki gün tuzağı ama girilmedi: aynı yön 15 dk: son 0 dakikada LONG açıldı (coinler birlikte döner)
-Dec 19 02:01:30 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 02:01:30 [U] BCH-USDT LONG: hâl fırsatı: önceki gün tepe/dip kırılımı ama girilmedi: aynı yön 15 dk: son 0 dakikada LONG açıldı (coinler birlikte döner)
-Dec 19 02:01:30 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 02:01:30 [U] FIRSAT: 6 sanal giris (DÜŞEN sakin); izlenen 31
-Dec 19 02:01:30 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 02:01:30 [U] tarama: 35 coine bakildi, 4 kurulum (3 coin); 4s trendi zayif (ADX < 20.0): 8; evren disi 6 coinde 2 golge kurulum
-Dec 19 02:11:06 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 52 istek (son 10 sn 10): quote/depth 20, user/positions 12, trade/openOrders 10, quote/klines 4, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 02:25:02 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 02:25:02 [U] LISTA-USDT LONG kapatildi: yapı bozuldu: 5 dakikalık mum 0.10332 seviyenin (0.103957) ötesinde kapandı
-Dec 19 02:25:03 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 02:25:03 ntfy bildirimi gitti: Bot kapattı: LISTA LONG -336 USDT
-Dec 19 02:25:11 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 02:25:11 KAPANDI [U] LISTA-USDT LONG | net -0.77R (-324.42 USDT, komisyon dahil, tahmin) | bugun %-0.14
-Dec 19 02:30:41 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 47 istek (son 10 sn 12): user/positions 12, trade/openOrders 10, quote/depth 10, quote/klines 7, quote/ticker 6, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 02:41:05 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 40 istek (son 10 sn 7): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 5, quote/klines 2, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 02:59:06 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 39 istek (son 10 sn 8): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 5, user/balance 1, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 03:01:03 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 03:01:03 [U] denetim: LDO-USDT 24 saatte %+10.5 (3.8 ATR) gitti, bot LONG işlemde değildi: günlük ve 4s yön ayrı
-Dec 19 03:01:05 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 03:01:05 [U] denetim: RIVER-USDT 24 saatte %+37.5 (4.3 ATR) gitti, bot LONG işlemde değildi: günlük ve 4s yön ayrı
-Dec 19 03:01:25 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 03:01:25 ntfy bildirimi gitti: Bot işlem açtı: BTW LONG
-Dec 19 03:01:25 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 03:01:25 ACILDI [U] BTW-USDT LONG | giris 3.6684 stop 3.4464 hedef yok, stop iz surer | 341 adet, 10x, risk 75.70 USDT (%0.29)
-Dec 19 03:01:25 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 03:01:25 [U] FIRSAT: 13 sanal giris (DÜŞEN sakin); izlenen 35
-Dec 19 03:01:25 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 03:01:25 [U] tarama: 35 coine bakildi, 6 kurulum (4 coin); 4s trendi zayif (ADX < 20.0): 8; evren disi 6 coinde 2 golge kurulum
-Dec 19 03:01:56 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 03:01:56 [U] LISTA-USDT LONG: fiyat 0.09564 seviyeye (0.09372) geldi, 1 dk mum bekleniyor
-Dec 19 03:10:10 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 54 istek (son 10 sn 14): quote/depth 20, user/positions 12, trade/openOrders 10, quote/klines 6, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 03:11:03 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 03:11:03 [U] LISTA-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.36 ATR ötede (sınır 0.35)
-Dec 19 03:15:05 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 03:15:05 [U] LISTA-USDT LONG: tetik geldi ama girilmedi: aynı yön 15 dk: son 15 dakikada LONG açıldı (coinler birlikte döner)
-Dec 19 03:18:12 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 03:18:12 ntfy bildirimi gitti: Bot işlem açtı: LISTA LONG
-Dec 19 03:18:12 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 03:18:12 ACILDI [U] LISTA-USDT LONG | giris 0.09536 stop 0.09124 hedef yok, stop iz surer | 53733.5 adet, 10x, risk 221.38 USDT (%0.84)
-Dec 19 03:22:07 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 61 istek (son 10 sn 14): quote/depth 30, user/positions 11, trade/openOrders 10, quote/ticker 5, quote/klines 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 03:30:25 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 03:30:25 [U] RIVER-USDT SHORT: yeni: sert artış short ama girilmedi: en çok 3 işlem (hafta sonu)
-Dec 19 03:34:05 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 62 istek (son 10 sn 13): quote/depth 30, user/positions 11, trade/openOrders 10, quote/klines 6, quote/ticker 4, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 03:45:39 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 70 istek (son 10 sn 18): quote/depth 27, quote/klines 17, user/positions 10, trade/openOrders 9, quote/ticker 6, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 03:57:02 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 62 istek (son 10 sn 14): quote/depth 29, user/positions 11, trade/openOrders 10, quote/klines 5, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 04:01:11 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:01:11 [U] PIYASA HALI (sanal): YATAY (oynaklık son 30 günün %56 diliminde, ADX 19, 24 saat %+4.9, fiyat EMA50'nin üstünde)
-Dec 19 04:01:11 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:01:11 [U] hal SANAL giris: BTC-USDT SHORT 46928.6 · yatay bant · stop 48578.2
-Dec 19 04:01:11 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:01:11 [U] hal SANAL giris: SOL-USDT SHORT 59.89 · yatay bant · stop 62.0044
-Dec 19 04:01:11 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:01:11 [U] hal SANAL giris: SUI-USDT SHORT 0.61 · yatay bant · stop 0.631972
-Dec 19 04:01:11 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:01:11 [U] hal SANAL giris: LTC-USDT SHORT 42.8 · yatay bant · stop 44.3656
-Dec 19 04:01:11 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:01:11 [U] hal SANAL giris: BNB-USDT SHORT 452.55 · yatay bant · stop 464.485
-Dec 19 04:01:11 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:01:11 [U] hal SANAL giris: DOGE-USDT SHORT 0.04957 · yatay bant · stop 0.0513078
-Dec 19 04:01:11 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:01:11 [U] hal SANAL giris: ONDO-USDT SHORT 0.2235 · yatay bant · stop 0.231952
-Dec 19 04:01:11 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:01:11 [U] hal SANAL giris: RIVER-USDT SHORT 1.315 · yatay bant · stop 1.46357
-Dec 19 04:01:11 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:01:11 [U] FIRSAT: piyasa hali YATAY sakin · bu halde gercek isleme izinli: yok (hepsi sanal olculuyor)
-Dec 19 04:01:12 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:01:12 [U] FIRSAT: 14 sanal giris (YATAY sakin); izlenen 43
-Dec 19 04:01:12 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:01:12 [U] tarama: 33 coine bakildi, 4 kurulum (3 coin); 4s trendi zayif (ADX < 20.0): 6; evren disi 6 coinde 2 golge kurulum
-Dec 19 04:07:07 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 60 istek (son 10 sn 12): quote/depth 29, user/positions 12, trade/openOrders 10, quote/ticker 5, user/balance 2, quote/klines 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 04:12:54 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:12:54 LISTA-USDT: U ekleme: fren basa basa, stop -> 0.09644
-Dec 19 04:12:54 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:12:54 [U] LISTA-USDT LONG EKLEME DENEMESI: 17732 adet @ 0.0992291; birlesik giris 0.09632, fren 0.09644
-Dec 19 04:12:54 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:12:54 ntfy bildirimi gitti: Bot ekledi: LISTA LONG
-Dec 19 04:13:08 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:13:08 [U] LISTA-USDT LONG kapatildi: kâr zirveden geri veriyordu: zirve 203, şimdi 114 USDT (%25 geri verince çıkar)
-Dec 19 04:13:08 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:13:08 ntfy bildirimi gitti: Bot kapattı: LISTA LONG +114 USDT
-Dec 19 04:13:15 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:13:15 [U] LISTA-USDT ekleme denemesi sonucu: eklenen parca -24.78 USDT · toplam 3 ekleme -45.57 USDT
-Dec 19 04:13:15 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:13:15 KAPANDI [U] LISTA-USDT LONG | net +0.49R (+108.12 USDT, komisyon dahil, tahmin) | bugun %+0.27
-Dec 19 04:20:11 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 53 istek (son 10 sn 13): quote/depth 19, user/positions 12, trade/openOrders 10, quote/ticker 5, quote/klines 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 04:30:22 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 59 istek (son 10 sn 13): quote/depth 20, user/positions 12, trade/openOrders 10, quote/klines 9, quote/ticker 6, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 04:41:06 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 50 istek (son 10 sn 9): quote/depth 19, user/positions 11, trade/openOrders 10, quote/ticker 5, quote/klines 4, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 04:52:04 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 50 istek (son 10 sn 10): quote/depth 20, user/positions 12, trade/openOrders 10, quote/ticker 4, user/balance 2, quote/klines 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 05:00:37 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 05:00:37 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, HYPE, UNI, XRP, ENA, STRK, LINK, AAVE, SUI, LISTA, TAO, DOGE, AVAX, LTC, RIVER, BNB, OPENEDEN, NOT, ONDO, INIT, BCH, BLESS, TRX, XAUT, MMT, LDO, BTW | makasi genis / demoda yok: 1000PEPE, NEAR, WLD, ADA, INJ, ARB, 10000SATS, JTO, CRV, GALA, APT, DYM, RENDER, TIA
-Dec 19 05:01:23 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 05:01:23 [U] denetim: MMT-USDT 24 saatte %+28.4 (3.6 ATR) gitti, bot LONG işlemde değildi: günlük ve 4s yön ayrı
-Dec 19 05:01:36 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 05:01:36 [U] FIRSAT: 3 sanal giris (YATAY sakin); izlenen 44
-Dec 19 05:01:36 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 05:01:36 [U] tarama: 36 coine bakildi, 5 kurulum (4 coin); 4s trendi zayif (ADX < 20.0): 7; evren disi 8 coinde 2 golge kurulum
-Dec 19 05:03:05 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 50 istek (son 10 sn 10): quote/depth 20, user/positions 12, trade/openOrders 10, quote/ticker 4, user/balance 2, quote/klines 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 05:03:44 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 05:03:44 [U] LISTA-USDT LONG: fiyat 0.10548 seviyeye (0.102983) geldi, 1 dk mum bekleniyor
-Dec 19 05:05:15 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 05:05:15 [U] LISTA-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.39 ATR ötede (sınır 0.35)
-Dec 19 05:07:09 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 05:07:09 [U] LISTA-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.50 ATR ötede (sınır 0.35)
-Dec 19 05:11:12 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 05:11:12 [U] LISTA-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.77 ATR ötede (sınır 0.35)
-Dec 19 05:13:06 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 51 istek (son 10 sn 11): quote/depth 20, user/positions 12, trade/openOrders 10, quote/ticker 4, quote/klines 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 05:19:03 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 05:19:03 [U] LISTA-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.92 ATR ötede (sınır 0.35)
-Dec 19 05:23:06 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 50 istek (son 10 sn 12): quote/depth 20, user/positions 12, trade/openOrders 10, quote/ticker 4, user/balance 2, quote/klines 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 05:27:05 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 19 05:27:06 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 05:27:06 Bot durduruldu (guvenli kapanis)
-Dec 19 05:27:06 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 19 05:27:06 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 19 05:27:06 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 11min 35.366s CPU time over 20h 56min 49.734s wall clock time, 87.7M memory peak, 17.9M memory swap peak.
-Dec 19 05:27:06 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 19 05:27:08 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 05:27:08 Bot basladi | DEMO (VST) | bakiye 26380.25 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
-Dec 19 05:29:04 ubuntu-1gb-fsn1-1 python[807964]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 55 istek (son 10 sn 12): quote/depth 20, user/positions 12, trade/openOrders 10, quote/klines 6, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 05:40:11 ubuntu-1gb-fsn1-1 python[807964]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 54 istek (son 10 sn 16): quote/depth 20, user/positions 12, trade/openOrders 10, quote/klines 6, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 05:40:12 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 05:40:12 [U] LISTA-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.68 ATR ötede (sınır 0.35)
-Dec 19 05:44:11 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 05:44:11 [U] LISTA-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.57 ATR ötede (sınır 0.35)
-Dec 19 05:49:08 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 05:49:08 [U] LISTA-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.78 ATR ötede (sınır 0.35)
-Dec 19 05:51:02 ubuntu-1gb-fsn1-1 python[807964]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 59 istek (son 10 sn 12): quote/depth 20, user/positions 12, trade/openOrders 10, quote/klines 10, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 05:52:05 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 05:52:05 [U] LISTA-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.66 ATR ötede (sınır 0.35)
-Dec 19 05:57:14 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 05:57:14 [U] LISTA-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.36 ATR ötede (sınır 0.35)
-Dec 19 06:00:35 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 06:00:35 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, HYPE, UNI, ENA, XRP, STRK, LINK, AAVE, SUI, LISTA, TAO, DOGE, AVAX, BNB, LTC, ONDO, INIT, RIVER, OPENEDEN, NOT, BCH, TRX, BLESS, XAUT, LDO, BTW, 1000BONK | makasi genis / demoda yok: 1000PEPE, NEAR, WLD, INJ, ARB, ADA, 10000SATS, JTO, CRV, DYM, RENDER, APT, GALA, TIA, MMT, APE, CFX, OP, IMX, PUMP
-Dec 19 06:01:02 ubuntu-1gb-fsn1-1 python[807964]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 178 istek (son 10 sn 36): quote/depth 70, quote/klines 64, quote/price 16, quote/openInterest 16, user/positions 5, trade/openOrders 4, quote/ticker 2, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 06:01:06 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 06:01:06 [U] denetim: INIT-USDT 24 saatte %+33.0 (3.6 ATR) gitti, bot LONG işlemde değildi: fiyat seviyeye dönmeden gitti
-Dec 19 06:01:30 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 06:01:30 [U] FIRSAT: 1 sanal giris (YATAY sakin); izlenen 40
-Dec 19 06:01:30 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 06:01:30 [U] tarama: 35 coine bakildi, 5 kurulum (4 coin); 4s trendi zayif (ADX < 20.0): 7; evren disi 7 coinde 2 golge kurulum
-Dec 19 06:09:11 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 06:09:11 [U] LISTA-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.77 ATR ötede (sınır 0.35)
-Dec 19 06:11:06 ubuntu-1gb-fsn1-1 python[807964]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 52 istek (son 10 sn 10): quote/depth 20, user/positions 12, trade/openOrders 10, quote/klines 4, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 06:12:09 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 06:12:09 [U] LISTA-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.68 ATR ötede (sınır 0.35)
-Dec 19 06:15:24 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 06:15:24 [U] INIT-USDT SHORT: yeni: sert artış short ama girilmedi: kalabalık zaten short (long/short 0.50, açık pozisyon %13 arttı)
-Dec 19 06:25:09 ubuntu-1gb-fsn1-1 python[807964]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 59 istek (son 10 sn 16): quote/depth 20, user/positions 13, trade/openOrders 11, quote/klines 8, quote/ticker 4, user/balance 3 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 06:39:02 ubuntu-1gb-fsn1-1 python[807964]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 51 istek (son 10 sn 8): quote/depth 19, user/positions 12, trade/openOrders 10, quote/klines 4, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 06:46:15 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 06:46:15 ntfy bildirimi gitti: Bot işlem açtı: LISTA LONG
-Dec 19 06:46:15 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 06:46:15 ACILDI [U] LISTA-USDT LONG | giris 0.10355 stop 0.09947 hedef yok, stop iz surer | 21796.9 adet, 10x, risk 88.93 USDT (%0.34)
-Dec 19 06:49:05 ubuntu-1gb-fsn1-1 python[807964]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 60 istek (son 10 sn 12): quote/depth 28, user/positions 11, trade/openOrders 9, quote/klines 5, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 07:00:03 ubuntu-1gb-fsn1-1 python[807964]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 61 istek (son 10 sn 11): quote/depth 28, user/positions 11, trade/openOrders 10, quote/klines 5, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 07:00:22 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 07:00:22 [U] haber takvimi: 4 ABD yuksek etkili veri bu hafta
-Dec 19 07:00:41 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 07:00:41 [U] denetim: TAO-USDT 24 saatte %+9.6 (3.2 ATR) gitti, bot LONG işlemde değildi: günlük ve 4s yön ayrı
-Dec 19 07:01:12 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 07:01:12 [U] FIRSAT: 3 sanal giris (YATAY sakin); izlenen 39
-Dec 19 07:01:12 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 07:01:12 [U] tarama: 34 coine bakildi, 4 kurulum (3 coin); 4s trendi zayif (ADX < 20.0): 7; evren disi 7 coinde 2 golge kurulum
-Dec 19 07:10:06 ubuntu-1gb-fsn1-1 python[807964]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 63 istek (son 10 sn 16): quote/depth 26, user/positions 12, trade/openOrders 10, quote/klines 7, quote/ticker 5, user/balance 3 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 07:15:31 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 07:15:31 [U] SKYAI-USDT SHORT: yeni: sert artış short ama girilmedi: en çok 3 işlem (hafta sonu)
-Dec 19 07:20:07 ubuntu-1gb-fsn1-1 python[807964]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 62 istek (son 10 sn 14): quote/depth 29, user/positions 12, trade/openOrders 10, quote/klines 5, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 07:30:39 ubuntu-1gb-fsn1-1 python[807964]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 77 istek (son 10 sn 24): quote/klines 29, quote/depth 24, user/positions 9, trade/openOrders 8, quote/ticker 6, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 07:35:06 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 07:35:06 [U] BTW-USDT LONG kapatildi: yapı bozuldu: 5 dakikalık mum 3.477 seviyenin (3.48277) ötesinde kapandı
-Dec 19 07:35:06 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 07:35:06 ntfy bildirimi gitti: Bot kapattı: BTW LONG -68 USDT
-Dec 19 07:35:15 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 07:35:15 KAPANDI [U] BTW-USDT LONG | net -0.92R (-69.45 USDT, komisyon dahil, tahmin) | bugun %+0.01
-Dec 19 07:41:02 ubuntu-1gb-fsn1-1 python[807964]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 53 istek (son 10 sn 9): quote/depth 19, user/positions 11, trade/openOrders 10, quote/klines 7, quote/ticker 5, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 07:47:42 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 07:47:42 [U] STRK-USDT LONG: fiyat 0.04455 seviyeye (0.0438767) geldi, 1 dk mum bekleniyor
-Dec 19 07:49:08 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 07:49:08 LISTA-USDT: U ekleme: fren basa basa, stop -> 0.10435
-Dec 19 07:49:08 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 07:49:08 [U] LISTA-USDT LONG EKLEME DENEMESI: 7192.96 adet @ 0.10625; birlesik giris 0.10422, fren 0.10435
-Dec 19 07:49:08 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 07:49:08 ntfy bildirimi gitti: Bot ekledi: LISTA LONG
-Dec 19 07:49:39 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 07:49:39 [U] LISTA-USDT LONG kapatildi: kâr zirveden geri veriyordu: zirve 63, şimdi 41 USDT (%25 geri verince çıkar)
-Dec 19 07:49:40 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 07:49:40 ntfy bildirimi gitti: Bot kapattı: LISTA LONG +41 USDT
-Dec 19 07:49:47 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 07:49:47 [U] LISTA-USDT ekleme denemesi sonucu: eklenen parca -4.43 USDT · toplam 4 ekleme -50.00 USDT
-Dec 19 07:49:47 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 07:49:47 KAPANDI [U] LISTA-USDT LONG | net +0.46R (+41.02 USDT, komisyon dahil, tahmin) | bugun %+0.16
-Dec 19 07:51:06 ubuntu-1gb-fsn1-1 python[807964]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 40 istek (son 10 sn 9): user/positions 11, trade/openOrders 10, quote/depth 10, quote/ticker 5, quote/klines 3, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 07:52:09 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 07:52:09 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.47 ATR ötede (sınır 0.35)
-Dec 19 07:54:12 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 07:54:12 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.62 ATR ötede (sınır 0.35)
-Dec 19 08:01:08 ubuntu-1gb-fsn1-1 python[807964]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 184 istek (son 10 sn 38): quote/klines 104, quote/price 30, quote/openInterest 30, user/positions 6, quote/depth 6, trade/openOrders 5, user/balance 1, quote/ticker 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 08:01:20 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 08:01:20 [U] hal SANAL giris: INIT-USDT SHORT 0.32101 · yatay bant · stop 0.356136
-Dec 19 08:01:20 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 08:01:20 [U] hal SANAL giris: BCH-USDT SHORT 187.87 · yatay bant · stop 194.129
-Dec 19 08:01:20 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 08:01:20 [U] hal SANAL giris: 1000BONK-USDT SHORT 0.002052 · yatay bant · stop 0.00211351
-Dec 19 08:01:20 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 08:01:20 [U] FIRSAT: 9 sanal giris (YATAY sakin); izlenen 39
-Dec 19 08:01:20 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 08:01:20 [U] tarama: 36 coine bakildi, 2 kurulum (2 coin); 4s trendi zayif (ADX < 20.0): 7; evren disi 7 coinde 2 golge kurulum
-Dec 19 08:06:09 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 08:06:09 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.67 ATR ötede (sınır 0.35)
-Dec 19 08:12:06 ubuntu-1gb-fsn1-1 python[807964]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 39 istek (son 10 sn 9): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 4, user/balance 2, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 08:23:35 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 19 08:23:35 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 08:23:35 Bot durduruldu (guvenli kapanis)
-Dec 19 08:23:36 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 19 08:23:36 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 19 08:23:36 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 1min 42.233s CPU time over 2h 56min 30.084s wall clock time, 84.1M memory peak, 54M memory swap peak.
-Dec 19 08:23:36 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 19 08:23:38 ubuntu-1gb-fsn1-1 python[812373]: 2026-12-19 08:23:38 Bot basladi | DEMO (VST) | bakiye 26401.31 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
-Dec 19 08:25:07 ubuntu-1gb-fsn1-1 python[812373]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 44 istek (son 10 sn 9): user/positions 13, trade/openOrders 11, quote/depth 10, quote/ticker 4, user/balance 3, quote/klines 3 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 08:33:40 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 19 08:33:41 ubuntu-1gb-fsn1-1 python[812373]: 2026-12-19 08:33:41 Bot durduruldu (guvenli kapanis)
-Dec 19 08:33:41 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 19 08:33:41 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 19 08:33:41 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 6.059s CPU time over 10min 4.827s wall clock time, 85M memory peak.
-Dec 19 08:33:41 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 19 08:33:44 ubuntu-1gb-fsn1-1 python[812924]: 2026-12-19 08:33:44 Bot basladi | DEMO (VST) | bakiye 26400.55 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
-Dec 19 08:37:13 ubuntu-1gb-fsn1-1 python[812924]: 2026-12-19 08:37:13 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.71 ATR ötede (sınır 0.35)
-Dec 19 08:45:06 ubuntu-1gb-fsn1-1 python[812924]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 42 istek (son 10 sn 9): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 5, quote/klines 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 08:45:15 ubuntu-1gb-fsn1-1 python[812924]: 2026-12-19 08:45:15 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.96 ATR ötede (sınır 0.35)
-Dec 19 08:53:45 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 19 08:53:45 ubuntu-1gb-fsn1-1 python[812924]: 2026-12-19 08:53:45 Bot durduruldu (guvenli kapanis)
-Dec 19 08:53:45 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 19 08:53:45 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 19 08:53:45 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 11.218s CPU time over 20min 4.211s wall clock time, 87.3M memory peak.
-Dec 19 08:53:45 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 19 08:53:47 ubuntu-1gb-fsn1-1 python[813768]: 2026-12-19 08:53:47 Bot basladi | DEMO (VST) | bakiye 26374.37 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
-Dec 19 08:53:47 ubuntu-1gb-fsn1-1 python[813768]: 2026-12-19 08:53:47 canli akis (WebSocket) acik: acik islemlerin coinlerinde fiyat izlenir, oynamada hemen bakilir
-Dec 19 08:53:50 ubuntu-1gb-fsn1-1 python[813768]: 2026-12-19 08:53:50 canli akis: baglandi
-Dec 19 08:59:07 ubuntu-1gb-fsn1-1 python[813768]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 41 istek (son 10 sn 11): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 5, user/balance 2, quote/klines 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 09:00:34 ubuntu-1gb-fsn1-1 python[813768]: 2026-12-19 09:00:34 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, HYPE, UNI, XRP, ENA, STRK, LINK, AAVE, LISTA, SUI, TAO, DOGE, INIT, AVAX, BNB, OPENEDEN, LTC, RIVER, ONDO, BCH, TRX, NOT, FIL, 1INCH, BLESS, XAUT, BTW | makasi genis / demoda yok: 1000PEPE, NEAR, WLD, INJ, ARB, ADA, 10000SATS, CRV, RENDER, JTO, DYM, TIA, APT, MMT, GALA, OP, APE
-Dec 19 09:01:17 ubuntu-1gb-fsn1-1 python[813768]: 2026-12-19 09:01:17 [U] denetim: 1INCH-USDT 24 saatte %+7.1 (3.3 ATR) gitti, bot LONG işlemde değildi: günlük ve 4s yön ayrı
-Dec 19 09:01:33 ubuntu-1gb-fsn1-1 python[813768]: 2026-12-19 09:01:33 [U] FIRSAT: 3 sanal giris (YATAY sakin); izlenen 35
-Dec 19 09:01:33 ubuntu-1gb-fsn1-1 python[813768]: 2026-12-19 09:01:33 [U] tarama: 35 coine bakildi, 3 kurulum (2 coin); 4s trendi zayif (ADX < 20.0): 8; evren disi 6 coinde 0 golge kurulum
-Dec 19 09:02:13 ubuntu-1gb-fsn1-1 python[813768]: 2026-12-19 09:02:13 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.94 ATR ötede (sınır 0.35)
-Dec 19 09:04:08 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 19 09:04:08 ubuntu-1gb-fsn1-1 python[813768]: 2026-12-19 09:04:08 Bot durduruldu (guvenli kapanis)
-Dec 19 09:04:08 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 19 09:04:08 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 19 09:04:08 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 7.585s CPU time over 10min 23.149s wall clock time, 85.3M memory peak.
-Dec 19 09:04:08 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 19 09:04:11 ubuntu-1gb-fsn1-1 python[814232]: 2026-12-19 09:04:11 Bot basladi | DEMO (VST) | bakiye 26386.51 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
-Dec 19 09:04:11 ubuntu-1gb-fsn1-1 python[814232]: 2026-12-19 09:04:11 canli akis (WebSocket) acik: acik islemlerin coinlerinde fiyat izlenir, oynamada hemen bakilir
-Dec 19 09:04:13 ubuntu-1gb-fsn1-1 python[814232]: 2026-12-19 09:04:13 canli akis: baglandi
-Dec 19 09:05:03 ubuntu-1gb-fsn1-1 python[814232]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 48 istek (son 10 sn 10): user/positions 11, trade/openOrders 10, quote/depth 9, quote/ticker 5, quote/klines 4, user/balance 3, quote/price 3, quote/contracts 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 09:05:04 ubuntu-1gb-fsn1-1 python[814232]: 2026-12-19 09:05:04 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.04 ATR ötede (sınır 0.35)
-Dec 19 09:15:05 ubuntu-1gb-fsn1-1 python[814232]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 44 istek (son 10 sn 8): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 5, quote/price 3, quote/klines 2, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 09:18:12 ubuntu-1gb-fsn1-1 python[814232]: 2026-12-19 09:18:12 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.07 ATR ötede (sınır 0.35)
-Dec 19 09:20:04 ubuntu-1gb-fsn1-1 python[814232]: 2026-12-19 09:20:04 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.13 ATR ötede (sınır 0.35)
-Dec 19 09:21:07 ubuntu-1gb-fsn1-1 python[814232]: 2026-12-19 09:21:07 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.18 ATR ötede (sınır 0.35)
-Dec 19 09:30:11 ubuntu-1gb-fsn1-1 python[814232]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 47 istek (son 10 sn 12): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 5, quote/price 4, quote/klines 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 09:35:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 19 09:35:16 ubuntu-1gb-fsn1-1 python[814232]: 2026-12-19 09:35:16 Bot durduruldu (guvenli kapanis)
-Dec 19 09:35:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 19 09:35:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 19 09:35:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 21.325s CPU time over 31min 7.761s wall clock time, 87.3M memory peak.
-Dec 19 09:35:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 19 09:35:19 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 09:35:19 Bot basladi | DEMO (VST) | bakiye 26382.71 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
-Dec 19 09:35:19 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 09:35:19 canli akis (WebSocket) acik: acik islemlerin coinlerinde fiyat izlenir, oynamada hemen bakilir
-Dec 19 09:35:20 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 09:35:20 canli akis: baglandi
-Dec 19 09:35:20 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 09:35:20 ai trader gozlemci: ANTHROPIC_API_KEY yok; yalniz taban tahminler olculuyor
-Dec 19 09:36:24 ubuntu-1gb-fsn1-1 python[814917]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 52 istek (son 10 sn 18): user/positions 12, trade/openOrders 10, quote/depth 10, quote/klines 5, quote/ticker 4, quote/price 3, quote/premiumIndex 3, quote/fundingRate 3 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 09:47:08 ubuntu-1gb-fsn1-1 python[814917]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 44 istek (son 10 sn 9): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 5, quote/price 3, user/balance 2, quote/klines 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 09:50:02 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 09:50:02 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.03 ATR ötede (sınır 0.35)
-Dec 19 09:56:07 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 09:56:07 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.02 ATR ötede (sınır 0.35)
-Dec 19 09:58:12 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 09:58:12 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.97 ATR ötede (sınır 0.35)
-Dec 19 10:00:36 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 10:00:36 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, UNI, XRP, ENA, STRK, AAVE, LINK, LISTA, SUI, TAO, DOGE, INIT, AVAX, BNB, OPENEDEN, RIVER, ONDO, LTC, BCH, TRX, 1INCH, NOT, FIL, BTW, STX, ETHFI, XAUT | makasi genis / demoda yok: HYPE, 1000PEPE, NEAR, WLD, INJ, ARB, ADA, 10000SATS, APT, DYM, CRV, JTO, MMT, TIA, RENDER, GALA, OP, APE, IMX, PUMP
-Dec 19 10:00:36 ubuntu-1gb-fsn1-1 python[814917]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 99 istek (son 10 sn 50): quote/depth 68, user/positions 9, trade/openOrders 8, quote/ticker 5, quote/klines 5, quote/price 3, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 10:01:26 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 10:01:26 [U] FIRSAT: 5 sanal giris (YATAY sakin); izlenen 37
-Dec 19 10:01:26 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 10:01:26 [U] tarama: 37 coine bakildi, 3 kurulum (2 coin); 4s trendi zayif (ADX < 20.0): 7; evren disi 8 coinde 0 golge kurulum
-Dec 19 10:11:08 ubuntu-1gb-fsn1-1 python[814917]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 50 istek (son 10 sn 12): user/positions 13, trade/openOrders 11, quote/depth 10, quote/klines 5, quote/ticker 5, user/balance 3, quote/price 3 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 10:22:05 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 10:22:05 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.77 ATR ötede (sınır 0.35)
-Dec 19 10:23:06 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 10:23:06 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.83 ATR ötede (sınır 0.35)
-Dec 19 10:24:08 ubuntu-1gb-fsn1-1 python[814917]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 45 istek (son 10 sn 12): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 5, quote/price 4, user/balance 2, quote/klines 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 10:28:06 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 10:28:06 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.81 ATR ötede (sınır 0.35)
-Dec 19 10:35:13 ubuntu-1gb-fsn1-1 python[814917]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 46 istek (son 10 sn 13): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 5, quote/klines 4, quote/price 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 10:42:03 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 10:42:03 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.73 ATR ötede (sınır 0.35)
-Dec 19 10:45:12 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 10:45:12 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.81 ATR ötede (sınır 0.35)
-Dec 19 10:45:38 ubuntu-1gb-fsn1-1 python[814917]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 52 istek (son 10 sn 13): user/positions 11, trade/openOrders 10, quote/depth 10, quote/klines 10, quote/ticker 6, quote/price 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 11:00:25 ubuntu-1gb-fsn1-1 python[814917]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 64 istek (son 10 sn 24): quote/klines 18, user/positions 11, trade/openOrders 9, quote/depth 9, quote/price 7, quote/ticker 4, quote/openInterest 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 11:01:16 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 11:01:16 [U] FIRSAT: 5 sanal giris (YATAY sakin); izlenen 40
-Dec 19 11:01:16 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 11:01:16 [U] tarama: 37 coine bakildi, 3 kurulum (2 coin); 4s trendi zayif (ADX < 20.0): 7; evren disi 8 coinde 0 golge kurulum
-Dec 19 11:15:04 ubuntu-1gb-fsn1-1 python[814917]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 45 istek (son 10 sn 9): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 5, quote/price 3, quote/klines 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 11:22:13 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 11:22:13 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.04 ATR ötede (sınır 0.35)
-Dec 19 11:25:12 ubuntu-1gb-fsn1-1 python[814917]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 44 istek (son 10 sn 12): user/positions 11, trade/openOrders 10, quote/depth 10, quote/ticker 5, quote/klines 4, quote/price 3, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 11:30:05 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 11:30:05 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.07 ATR ötede (sınır 0.35)
-Dec 19 11:30:33 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 11:30:33 [U] MMT-USDT SHORT: yeni: sert artış short ama girilmedi: demo defterinde alış-satış farkı şu an geniş (%0.38)
-Dec 19 11:32:03 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 11:32:03 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.15 ATR ötede (sınır 0.35)
-Dec 19 11:33:04 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 11:33:04 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.25 ATR ötede (sınır 0.35)
-Dec 19 11:34:06 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 11:34:06 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.27 ATR ötede (sınır 0.35)
-Dec 19 11:35:08 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 11:35:08 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.43 ATR ötede (sınır 0.35)
-Dec 19 11:39:03 ubuntu-1gb-fsn1-1 python[814917]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 42 istek (son 10 sn 7): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 4, quote/price 3, user/balance 2, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 11:50:02 ubuntu-1gb-fsn1-1 python[814917]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 42 istek (son 10 sn 8): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 4, quote/price 3, user/balance 2, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 11:54:09 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 11:54:09 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.18 ATR ötede (sınır 0.35)
-Dec 19 11:59:08 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 11:59:08 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.26 ATR ötede (sınır 0.35)
-Dec 19 12:00:09 ubuntu-1gb-fsn1-1 python[814917]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 44 istek (son 10 sn 11): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 4, quote/price 3, quote/klines 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 12:01:27 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 12:01:27 [U] hal SANAL giris: STRK-USDT SHORT 0.047 · yatay bant · stop 0.0505245
-Dec 19 12:01:27 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 12:01:27 [U] FIRSAT: 8 sanal giris (YATAY sakin); izlenen 44
-Dec 19 12:01:27 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 12:01:27 [U] tarama: 37 coine bakildi, 4 kurulum (2 coin); 4s trendi zayif (ADX < 20.0): 5; evren disi 8 coinde 0 golge kurulum
-Dec 19 12:10:12 ubuntu-1gb-fsn1-1 python[814917]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 48 istek (son 10 sn 13): user/positions 12, trade/openOrders 10, quote/depth 10, quote/klines 6, quote/ticker 5, quote/price 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 12:22:04 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 12:22:04 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.10 ATR ötede (sınır 0.35)
-Dec 19 12:23:05 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 12:23:05 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.12 ATR ötede (sınır 0.35)
-Dec 19 12:25:08 ubuntu-1gb-fsn1-1 python[814917]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 44 istek (son 10 sn 9): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 4, quote/price 3, quote/klines 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 12:31:02 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 12:31:02 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.13 ATR ötede (sınır 0.35)
-Dec 19 12:36:05 ubuntu-1gb-fsn1-1 python[814917]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 46 istek (son 10 sn 10): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 5, quote/klines 3, quote/price 3, user/balance 2, server/time 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 12:36:12 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 12:36:12 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.21 ATR ötede (sınır 0.35)
-Dec 19 12:37:16 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 12:37:16 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.27 ATR ötede (sınır 0.35)
-Dec 19 12:38:06 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 12:38:06 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.29 ATR ötede (sınır 0.35)
-Dec 19 12:42:14 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 12:42:14 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.37 ATR ötede (sınır 0.35)
-Dec 19 12:43:03 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 12:43:03 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.39 ATR ötede (sınır 0.35)
-Dec 19 12:49:07 ubuntu-1gb-fsn1-1 python[814917]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 44 istek (son 10 sn 11): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 5, quote/price 3, user/balance 2, quote/klines 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 12:51:13 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 12:51:13 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.59 ATR ötede (sınır 0.35)
-Dec 19 13:00:02 ubuntu-1gb-fsn1-1 python[814917]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 44 istek (son 10 sn 10): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 5, quote/price 3, quote/klines 2, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 13:00:24 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 13:00:24 [U] haber takvimi: 4 ABD yuksek etkili veri bu hafta
-Dec 19 13:01:25 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 13:01:25 [U] FIRSAT: 3 sanal giris (YATAY sakin); izlenen 41
-Dec 19 13:01:25 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 13:01:25 [U] tarama: 37 coine bakildi, 6 kurulum (3 coin); 4s trendi zayif (ADX < 20.0): 5; evren disi 8 coinde 0 golge kurulum
-Dec 19 13:02:05 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 13:02:05 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.77 ATR ötede (sınır 0.35)
-Dec 19 13:04:05 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 19 13:04:06 ubuntu-1gb-fsn1-1 python[814917]: 2026-12-19 13:04:06 Bot durduruldu (guvenli kapanis)
-Dec 19 13:04:06 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 19 13:04:06 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 19 13:04:06 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 3min 29.455s CPU time over 3h 28min 50.297s wall clock time, 100.5M memory peak.
-Dec 19 13:04:06 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 19 13:04:09 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 13:04:09 Bot basladi | DEMO (VST) | bakiye 26388.03 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
-Dec 19 13:04:09 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 13:04:09 canli akis (WebSocket) acik: acik islemlerin coinlerinde fiyat izlenir, oynamada hemen bakilir
-Dec 19 13:04:09 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 13:04:09 canli akis: baglandi
-Dec 19 13:04:10 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 13:04:10 ai trader gozlemci: ANTHROPIC_API_KEY yok; yalniz taban tahminler olculuyor
-Dec 19 13:10:02 ubuntu-1gb-fsn1-1 python[818711]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 45 istek (son 10 sn 10): user/positions 12, trade/openOrders 10, quote/depth 10, quote/klines 4, quote/ticker 4, quote/price 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 13:14:03 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 13:14:03 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.50 ATR ötede (sınır 0.35)
-Dec 19 13:20:09 ubuntu-1gb-fsn1-1 python[818711]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 44 istek (son 10 sn 10): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 4, quote/price 3, quote/klines 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 13:30:41 ubuntu-1gb-fsn1-1 python[818711]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 51 istek (son 10 sn 12): user/positions 11, quote/depth 10, quote/klines 10, trade/openOrders 9, quote/ticker 6, quote/price 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 13:41:02 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 13:41:02 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.03 ATR ötede (sınır 0.35)
-Dec 19 13:45:12 ubuntu-1gb-fsn1-1 python[818711]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 44 istek (son 10 sn 12): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 4, quote/price 3, quote/klines 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 13:45:58 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 13:45:58 KAPANDI [U] XRP-USDT LONG | net -0.03R (-3.39 USDT, komisyon dahil, tahmin) | bugun %+0.15
-Dec 19 13:46:05 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 13:46:05 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.06 ATR ötede (sınır 0.35)
-Dec 19 14:00:36 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 14:00:36 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, HYPE, UNI, XRP, AAVE, STRK, ENA, LINK, DOT, TAO, DOGE, INIT, LISTA, AVAX, SUI, OPENEDEN, BCH, BNB, ONDO, TRX, TURBO, PENDLE, 1INCH, FIL, RIVER, LTC, KAS | makasi genis / demoda yok: 1000PEPE, WLD, NEAR, INJ, ARB, ADA, MMT, GALA, 10000SATS, JUP
-Dec 19 14:00:37 ubuntu-1gb-fsn1-1 python[818711]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 84 istek (son 10 sn 47): quote/depth 60, user/positions 11, quote/ticker 5, quote/klines 4, user/balance 2, quote/price 1, quote/openInterest 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 14:01:13 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 14:01:13 [U] denetim: PENDLE-USDT 24 saatte %+11.1 (3.4 ATR) gitti, bot LONG işlemde değildi: günlük ve 4s yön ayrı
-Dec 19 14:01:30 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 14:01:30 [U] FIRSAT: 4 sanal giris (YATAY sakin); izlenen 43
-Dec 19 14:01:30 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 14:01:30 [U] LAB: demo onayli 4 fikir: H0015 (Fonlama aşırılığı), H0003 (BTC → altcoin gecikmesi), H0012 (Oynaklık patlaması), H0006 (Hacim-fiyat uyumsuzluğu)
-Dec 19 14:01:48 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 14:01:48 [U] tarama: 38 coine bakildi, 4 kurulum (2 coin); 4s trendi zayif (ADX < 20.0): 6; evren disi 8 coinde 0 golge kurulum
-Dec 19 14:02:11 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 14:02:11 [U] ZEC-USDT SHORT: fiyat 669.04 seviyeye (675.092) geldi, 1 dk mum bekleniyor
-Dec 19 14:04:16 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 14:04:16 ntfy bildirimi gitti: Bot işlem açtı: ZEC SHORT
-Dec 19 14:04:16 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 14:04:16 ACILDI [U] ZEC-USDT SHORT | giris 668.88 stop 695.64 hedef yok, stop iz surer | 6.737 adet, 10x, risk 180.28 USDT (%0.68)
-Dec 19 14:08:09 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 14:08:09 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.07 ATR ötede (sınır 0.35)
-Dec 19 14:15:39 ubuntu-1gb-fsn1-1 python[818711]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 63 istek (son 10 sn 23): quote/klines 20, user/positions 11, trade/openOrders 10, quote/depth 10, quote/ticker 6, quote/price 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 14:24:09 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 14:24:09 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.01 ATR ötede (sınır 0.35)
-Dec 19 14:26:02 ubuntu-1gb-fsn1-1 python[818711]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 49 istek (son 10 sn 11): user/positions 12, trade/openOrders 10, quote/depth 10, quote/klines 7, quote/ticker 5, quote/price 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 14:28:04 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 19 14:28:05 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 14:28:05 Bot durduruldu (guvenli kapanis)
-Dec 19 14:28:05 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 19 14:28:05 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 19 14:28:05 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 1min 23.026s CPU time over 1h 23min 58.317s wall clock time, 96.7M memory peak.
-Dec 19 14:28:05 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 19 14:28:06 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:28:06 Bot basladi | DEMO (VST) | bakiye 26392.03 USDT | risk/islem: U %1.5, I %0.5 | ayni anda en cok acik islem: U 3, I 3
-Dec 19 14:28:06 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:28:06 canli akis (WebSocket) acik: acik islemlerin coinlerinde fiyat izlenir, oynamada hemen bakilir
-Dec 19 14:28:07 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:28:07 canli akis: baglandi
-Dec 19 14:28:08 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:28:08 ai trader gozlemci: ANTHROPIC_API_KEY yok; yalniz taban tahminler olculuyor
-Dec 19 14:28:08 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:28:08 [I] yapay zeka trader acik: kip demo, model claude-haiku-5-5; ANTHROPIC_API_KEY yok: tarayici + hafiza calisir, karar verilmez
-Dec 19 14:28:53 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:28:53 [I] deneyim hafizasi: 314711 gecmis + 0 canli kayit
-Dec 19 14:29:03 ubuntu-1gb-fsn1-1 python[820574]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 50 istek (son 10 sn 8): user/positions 12, trade/openOrders 11, quote/depth 10, quote/ticker 5, user/balance 3, quote/klines 3, quote/price 3, quote/contracts 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 14:29:09 ubuntu-1gb-fsn1-1 python[820574]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 49 istek (son 10 sn 29): quote/klines 47, quote/ticker 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 14:32:09 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:32:09 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:32:11 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:32:11 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:32:12 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:32:12 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:32:13 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:32:13 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
@@ -798,3 +292,509 @@ Dec 19 14:38:11 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:11 canli akis
 Dec 19 14:38:12 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:12 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:38:13 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:13 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:38:14 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:14 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:15 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:15 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:17 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:17 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:18 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:18 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:19 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:19 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:20 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:20 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:21 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:21 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:23 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:23 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:24 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:24 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:25 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:25 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:26 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:26 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:27 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:27 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:29 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:29 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:30 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:30 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:31 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:31 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:32 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:32 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:33 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:33 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:35 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:35 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:36 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:36 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:37 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:37 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:38 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:38 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:39 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:39 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:41 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:41 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:42 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:42 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:43 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:43 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:44 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:44 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:45 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:45 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:48 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:48 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:49 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:49 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:50 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:50 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:51 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:51 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:52 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:52 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:54 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:54 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:55 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:55 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:56 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:56 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:57 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:57 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:38:58 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:58 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:00 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:00 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:01 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:01 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:02 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:02 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:03 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:03 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:04 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:04 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:06 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:06 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:07 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:07 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:08 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:08 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:09 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:09 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:10 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:10 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:12 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:12 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:13 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:13 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:14 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:14 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:15 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:15 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:16 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:16 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:19 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:19 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:20 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:20 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:21 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:21 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:22 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:22 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:23 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:23 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:25 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:25 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:26 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:26 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:27 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:27 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:28 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:28 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:29 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:29 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:30 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:30 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:31 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:31 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:32 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:32 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:33 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:33 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:34 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:34 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:37 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:37 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:38 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:38 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:39 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:39 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:40 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:40 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:41 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:41 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:43 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:43 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:44 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:44 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:45 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:45 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:46 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:46 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:47 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:47 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:50 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:50 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:51 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:51 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:52 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:52 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:53 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:53 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:54 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:54 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:56 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:56 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:57 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:57 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:58 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:58 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:39:59 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:59 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:00 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:00 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:02 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:02 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:03 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:03 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:04 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:04 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:05 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:05 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:06 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:06 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:08 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:08 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:09 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:09 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:10 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:10 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:11 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:11 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:12 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:12 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:15 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:15 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:16 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:16 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:17 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:17 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:18 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:18 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:19 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:19 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:21 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:21 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:22 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:22 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:23 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:23 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:24 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:24 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:25 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:25 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:27 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:27 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:28 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:28 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:29 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:29 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:30 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:30 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:31 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:31 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:33 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:33 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:34 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:34 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:35 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:35 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:36 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:36 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:37 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:37 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:39 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:39 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:40 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:40 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:41 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:41 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:42 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:42 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:43 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:43 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:45 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:45 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:46 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:46 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:47 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:47 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:48 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:48 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:49 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:49 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:52 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:52 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:53 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:53 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:54 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:54 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:55 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:55 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:56 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:56 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:58 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:58 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:40:59 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:40:59 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:00 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:00 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:01 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:01 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:02 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:02 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:06 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:06 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:07 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:07 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:08 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:08 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:09 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:09 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:10 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:10 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:12 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:12 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:13 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:13 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:14 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:14 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:15 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:15 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:16 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:16 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:18 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:18 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:19 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:19 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:20 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:20 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:21 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:21 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:22 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:22 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:24 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:24 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:25 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:25 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:26 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:26 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:27 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:27 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:28 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:28 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:30 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:30 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:31 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:31 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:32 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:32 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:33 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:33 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:34 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:34 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:36 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:36 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:37 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:37 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:38 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:38 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:39 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:39 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:40 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:40 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:42 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:42 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:43 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:43 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:44 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:44 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:45 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:45 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:46 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:46 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:48 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:48 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:49 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:49 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:50 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:50 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:51 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:51 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:52 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:52 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:55 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:55 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:56 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:56 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:57 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:57 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:58 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:58 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:41:59 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:59 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:01 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:01 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:02 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:02 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:03 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:03 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:04 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:04 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:05 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:05 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:07 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:07 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:08 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:08 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:09 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:09 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:10 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:10 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:11 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:11 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:13 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:13 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:14 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:14 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:15 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:15 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:16 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:16 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:17 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:17 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:19 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:19 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:20 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:20 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:21 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:21 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:22 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:22 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:23 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:23 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:26 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:26 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:27 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:27 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:28 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:28 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:29 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:29 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:30 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:30 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:32 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:32 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:33 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:33 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:34 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:34 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:35 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:35 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:36 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:36 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:38 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:38 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:39 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:39 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:40 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:40 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:41 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:41 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:42 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:42 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:44 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:44 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:45 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:45 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:46 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:46 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:47 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:47 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:48 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:48 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:50 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:50 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:51 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:51 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:52 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:52 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:53 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:53 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:54 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:54 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:56 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:56 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:57 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:57 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:58 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:58 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:42:59 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:42:59 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:00 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:00 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:02 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:02 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:03 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:03 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:04 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:04 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:05 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:05 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:06 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:06 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:09 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:09 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:10 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:10 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:11 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:11 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:12 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:12 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:13 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:13 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:15 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:14 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:16 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:16 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:17 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:17 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:18 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:18 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:19 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:19 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:21 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:21 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:22 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:22 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:23 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:23 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:24 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:24 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:25 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:25 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:28 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:28 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:29 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:29 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:30 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:30 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:31 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:31 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:32 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:32 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:34 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:34 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:35 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:35 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:36 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:36 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:37 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:37 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:38 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:38 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:40 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:40 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:41 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:41 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:42 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:42 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:43 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:43 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:44 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:44 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:46 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:46 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:47 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:47 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:48 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:48 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:49 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:49 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:50 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:50 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:52 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:52 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:53 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:53 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:54 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:54 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:55 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:55 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:56 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:56 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:58 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:58 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:43:59 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:59 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:00 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:00 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:01 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:01 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:02 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:02 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:04 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:04 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:05 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:05 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:06 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:06 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:07 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:07 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:08 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:08 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:11 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:11 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:12 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:12 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:13 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:13 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:14 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:14 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:15 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:15 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:17 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:17 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:18 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:18 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:19 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:19 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:20 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:20 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:21 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:21 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:23 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:23 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:24 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:24 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:25 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:25 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:26 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:26 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:27 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:27 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:30 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:30 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:31 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:31 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:32 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:32 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:33 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:33 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:34 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:34 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:36 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:36 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:37 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:37 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:38 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:38 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:39 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:39 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:40 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:40 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:42 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:42 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:43 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:43 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:44 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:44 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:45 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:45 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:46 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:46 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:48 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:48 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:49 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:49 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:50 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:50 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:51 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:51 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:52 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:52 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:54 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:54 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:55 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:55 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:56 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:56 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:57 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:57 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:44:58 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:58 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:00 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:00 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:01 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:01 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:02 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:02 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:03 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:03 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:04 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:04 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:06 ubuntu-1gb-fsn1-1 python[820574]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 48 istek (son 10 sn 11): user/positions 12, trade/openOrders 10, quote/depth 10, quote/klines 6, quote/ticker 5, quote/price 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 19 14:45:07 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:07 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:08 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:08 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:09 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:09 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:10 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:10 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:11 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:11 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:15 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:15 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:16 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:16 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:17 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:17 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:18 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:18 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:19 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:19 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:20 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:20 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:21 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:21 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:22 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:22 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:23 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:23 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:24 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:24 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:27 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:27 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:28 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:28 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:29 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:29 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:30 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:30 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:31 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:31 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:34 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:34 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:35 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:35 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:36 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:36 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:37 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:37 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:38 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:38 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:49 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:49 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:50 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:50 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:51 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:51 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:52 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:52 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:53 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:53 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:55 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:55 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:56 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:56 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:57 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:57 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:58 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:58 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:45:59 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:45:59 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:01 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:01 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:02 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:02 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:03 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:03 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:04 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:04 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:05 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:05 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:09 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:09 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:10 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:10 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:11 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:11 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:12 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:12 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:13 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:13 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:15 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:15 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:16 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:16 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:17 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:17 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:18 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:18 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:19 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:19 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:21 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:21 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:22 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:22 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:23 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:23 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:24 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:24 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:25 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:25 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:27 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:27 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:28 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:28 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:29 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:29 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:30 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:30 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:31 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:31 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:33 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:33 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:34 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:34 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:35 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:35 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:36 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:36 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:37 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:37 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:39 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:39 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:40 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:40 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:41 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:41 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:42 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:42 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:43 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:43 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:46 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:46 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:47 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:47 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:48 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:48 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:49 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:49 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:50 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:50 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:51 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:51 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:52 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:52 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:53 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:53 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:54 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:54 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:55 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:55 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:58 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:58 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:46:59 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:59 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:00 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:00 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:01 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:01 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:02 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:02 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:04 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:04 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:05 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:05 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:06 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:06 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:07 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:07 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:08 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:08 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:11 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:11 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:12 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:12 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:13 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:13 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:14 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:14 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:15 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:15 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:17 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:17 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:18 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:18 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:19 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:19 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:20 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:20 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:21 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:21 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:23 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:23 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:24 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:24 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:25 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:25 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:26 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:26 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:27 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:27 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:28 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:28 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:29 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:29 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:30 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:30 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:31 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:31 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:32 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:32 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:35 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:35 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:36 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:36 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:37 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:37 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:38 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:38 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:39 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:39 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:41 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:41 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:42 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:42 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:43 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:43 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:44 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:44 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:45 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:45 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:47 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:47 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:48 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:48 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:49 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:49 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:50 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:50 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:51 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:51 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:53 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:53 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:54 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:54 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:55 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:55 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:56 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:56 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:57 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:57 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:47:59 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:59 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:00 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:00 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:01 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:01 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:02 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:02 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:03 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:03 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:05 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:05 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:06 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:06 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:07 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:07 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:08 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:08 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:09 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:09 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:12 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:12 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:13 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:13 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:14 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:14 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:15 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:15 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:16 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:16 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:17 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:17 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:18 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:18 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:19 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:19 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:20 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:20 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:21 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:21 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:24 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:24 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:25 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:25 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:26 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:26 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:27 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:27 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:28 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:28 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:30 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:30 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:31 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:31 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:32 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:32 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:33 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:33 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:34 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:34 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:36 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:36 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:37 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:37 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:38 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:38 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:39 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:39 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:40 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:40 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:42 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:42 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:43 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:43 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:44 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:44 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:45 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:45 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:46 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:46 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:48 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:48 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:49 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:49 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:50 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:50 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
+Dec 19 14:48:51 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:51 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
