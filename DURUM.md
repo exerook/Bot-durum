@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-19 18:07 UTC
+# Bot durumu — 2026-12-19 18:17 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 26,400.35 USDT · kullanılabilir 26,400.35 USDT
@@ -101,7 +101,7 @@ Kalibrasyon (AI; verilen olasılık -> gerçekleşen): %20-40: %28 -> %50 (12) �
 Kalibrasyon (momentum kuralı; verilen olasılık -> gerçekleşen): %0-20: %18 -> %20 (5) · %20-40: %30 -> %12 (168) · %40-50: %40 -> %71 (94)
 AI pozisyon önerileri ölçümü (6 puanlanan; artı = öneri doğru yöndeydi): çık / azalt dediği 2: o an çıkılsaydı sonrasına göre ort -0.03R · koru dediği 4: tutmak ort +0.40R
 YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 12 (hata 1, yarım kalıp yeniden sorulan 0, okunamayan 0) · harcama ~0.10 USD (bugün 0.10) · SON ONAY claude-opus-5-5: çağrı 1 (hata 0, okunamayan 0, bütçeden atlanan 0), onayladı 0 / reddetti 0, harcama ~0.04 USD (bugün 0.04) · son 31 gün toplam ~0.09 / 85 USD
-YZ tarayıcı: 21 tarama · son 3 dk önce: 40 coin, 109 sn (okunamayan / yeni 0) · öne çıkan: WLD g0 4s+ 1s+ 24s+15.2% 7g+29.0% hacim x5.1, APT g0 4s+ 1s0 24s+3.8% 7g+9.4% hacim x5.3, STX g- 4s+ 1s+ 24s+3.5% 7g-0.9% hacim x4.3
+YZ tarayıcı: 21 tarama · son 13 dk önce: 40 coin, 109 sn (okunamayan / yeni 0) · öne çıkan: WLD g0 4s+ 1s+ 24s+15.2% 7g+29.0% hacim x5.1, APT g0 4s+ 1s0 24s+3.8% 7g+9.4% hacim x5.3, STX g- 4s+ 1s+ 24s+3.5% 7g-0.9% hacim x4.3
 YZ deneyim hafızası: 324,098 durum (314,711 geçmiş 2 yıl + 9,387 canlı) · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): henüz biten işlem yok · kural: 30 işlemde eksiyse boy yarıya iner / durur
 YZ karar ölçümü (her karar sanal izlenir, masraf sonrası): açılan henüz yok · gir / bekle dedi, kod reddetti henüz yok · girme dedi (ne kaçırdı) henüz yok · taban: yalnız hafıza 1 karar, hedefe %0, ort -1.00R · izlenen 68
@@ -124,14 +124,14 @@ Kapanan işlemler bugün: %+0.29 · günlük zarar sınırı yok (kullanıcı ka
 USTA koruma: kendi sonucu -625 USDT (tepe +23; tepeden hesabın %10'i kadar düşerse durur)
 Son tarama kararı (19.12 17:04 UTC): BEKLE · STRK seviyede döndü ama girilmedi: uzak giriş: fiyat seviyeden 0.75 ATR ötede (sınır 0.35)
 ELLE AÇILANI TAKİP AÇIK (usta çıkışı: kâr zirveden geri verince alır): şu an devralınmış işlem yok
-Botun kendine sorduğu sorular (19.12 17:56 UTC):
+Botun kendine sorduğu sorular (19.12 18:11 UTC):
   ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (0 bot işlemi)
   ✅ Elle açılmış pozisyon var mı? yok
   ✅ Bot yeni işleme girebilecek kadar boş teminat var mı? evet: kullanılabilir 26,400 / hesap 26,400 USDT
   ℹ️ Günlük zarar sınırı var mı? yok (kullanıcı kararı); kapanan işlemler bugün %+0.29
-  ✅ Son tarama zamanında yapıldı mı? evet: 56 dk önce
+  ✅ Son tarama zamanında yapıldı mı? evet: 71 dk önce
   ✅ Son girişlerde fiyat ne kadar kaydı? son 5 girişte ortalama %0.10
-  ✅ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? hayır
+  ℹ️ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? evet: son 1 saatte 1 kez piyasa verisi anlık reddedildi · sonuncusu 15 dk önce
   ✅ Piyasa trend takibine uygun mu? evet: BTC günlük trend aşağı, 4 saatlik trend gücü 21 (orta)
 Son tarama: 2026-12-19T17:00:23+00:00
 
