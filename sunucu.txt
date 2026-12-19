@@ -1,18 +1,18 @@
-Sat Dec 19 05:46:06 PM UTC 2026
- 17:46:06 up 21 days, 19:52,  1 user,  load average: 0.24, 0.14, 0.10
+Sat Dec 19 05:50:16 PM UTC 2026
+ 17:50:16 up 21 days, 19:56,  1 user,  load average: 0.18, 0.16, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         445          78           4         428         481
+Mem:             927         428          90           4         433         498
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
 ActiveState=active
-ActiveEnterTimestamp=Sat 2026-12-19 17:25:17 UTC
+ActiveEnterTimestamp=Sat 2026-12-19 17:46:07 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-19T17:46:00+00:00
+heartbeat: 2026-12-19T17:50:16+00:00
 bgercek: ActiveState=active NRestarts=0 
-kod: 2326ed7 Yapay zekâ trader: son onay Opus 5.5'te (yalnız demo)
+kod: 5676648 Tek sistem: işlem açan yalnız yapay zekâ trader; gerçek hesapta yeni işlem kapalı
 oto guncelleme: active
-2026-12-19 16:53:18 guncellendi a304798 Tarayıcı düzeltmesi: seviyeler zincirleme birleşmiyor, dokunma sayısı şişmiyor | yeniden baslatildi | degisen: tarayici.py tests/test_deneyim.py
-2026-12-19 17:03:42 guncellendi ff25e8f Yapay zekâ trader: yarım kalan cevap aynı turda yeniden sorulur, cevap sınırı 32.000 token | yeniden baslatildi | degisen: ai_islem.py ayarlar.env bot.py tests/test_ai_islem.py tests/test_roket_bot.py
 2026-12-19 17:25:18 guncellendi 2326ed7 Yapay zekâ trader: son onay Opus 5.5'te (yalnız demo) | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py sistem.py tests/test_ai_islem.py tests/test_roket_bot.py
+2026-12-19 17:46:07 gercek hesap: yeni islem acik=false (ayarlar.env GERCEK_ISLEM=0)
+2026-12-19 17:46:08 guncellendi 5676648 Tek sistem: işlem açan yalnız yapay zekâ trader; gerçek hesapta yeni işlem kapalı | yeniden baslatildi | degisen: ayarlar.env bot.py sistem.py tests/test_ai_islem.py tests/test_roket_bot.py
