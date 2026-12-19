@@ -212,3 +212,4 @@ Dec 19 08:01:34 ubuntu-1gb-fsn1-1 python[808003]: [ISTEK SINIRI] 100410 su istek
 Dec 19 08:05:03 ubuntu-1gb-fsn1-1 python[808003]: gecmis teshis eski yol LINK-USDT 2026-12-18T16:00:26.580+00:00 pencere 1797609566580-1797641941816 kalem {} onbellek hayir
 Dec 19 08:08:12 ubuntu-1gb-fsn1-1 python[808003]: analiz: 314 coin, 0 hata, 0 haber
 Dec 19 08:11:01 ubuntu-1gb-fsn1-1 python[808003]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 192 istek (son 10 sn 33): quote/depth 76, user/balance 51, user/positions 51, quote/klines 11, trade/openOrders 3 | borsa: BingX 100410: Too many requests, please retry later
+Dec 19 08:21:03 ubuntu-1gb-fsn1-1 python[808003]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 192 istek (son 10 sn 33): quote/depth 76, user/positions 51, user/balance 50, quote/klines 11, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later

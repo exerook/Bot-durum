@@ -1,17 +1,17 @@
-Sat Dec 19 08:13:31 AM UTC 2026
- 08:13:31 up 21 days, 10:20,  0 users,  load average: 0.21, 0.13, 0.10
+Sat Dec 19 08:23:36 AM UTC 2026
+ 08:23:36 up 21 days, 10:30,  0 users,  load average: 0.42, 0.18, 0.11
                total        used        free      shared  buff/cache   available
-Mem:             927         460          23           4         469         467
-Swap:           2047         176        1871
+Mem:             927         427          85           4         439         499
+Swap:           2047         175        1872
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-ActiveState=active
+ActiveState=deactivating
 ActiveEnterTimestamp=Sat 2026-12-19 05:27:06 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-19T08:13:26+00:00
+heartbeat: 2026-12-19T08:23:30+00:00
 bgercek: ActiveState=active NRestarts=0 
-kod: c754846 Merge pull request #35 from exerook/claude/cekirdek-deneme-boyu
+kod: 12ab624 Merge pull request #36 from exerook/claude/kesin-stop
 oto guncelleme: active
 2026-12-18 07:49:47 guncellendi 03458ce Merge pull request #33 from exerook/claude/demo-calistir | yeniden baslatildi | degisen: ayarlar.env
 2026-12-18 08:30:17 guncellendi 32f8ecc Merge pull request #34 from exerook/claude/artidakiler-demo | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py sistem.py tests/test_usta.py usta.py
