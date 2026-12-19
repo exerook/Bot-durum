@@ -1,5 +1,3 @@
-Dec 18 08:00:31 ubuntu-1gb-fsn1-1 python[782164]: 2026-12-18 08:00:31 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, HYPE, 1000PEPE, XRP, LTC, ENA, WLD, NEAR, TAO, AAVE, STRK, DOGE, LINK, SUI, XAUT, ADA, CLO, BNB, AVAX, ARB, NOT, INIT, BLESS, INJ, RIVER, BTW, FARTCOIN
-Dec 18 08:01:23 ubuntu-1gb-fsn1-1 python[782164]: 2026-12-18 08:01:23 [U] FIRSAT: 1 sanal giris (DÜŞEN sakin); izlenen 7
 Dec 18 08:01:23 ubuntu-1gb-fsn1-1 python[782164]: 2026-12-18 08:01:23 [U] tarama: 30 coine bakildi, 20 kurulum (11 coin); 4s trendi zayif (ADX < 20.0): 5
 Dec 18 08:01:29 ubuntu-1gb-fsn1-1 python[782164]: 2026-12-18 08:01:29 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.39 ATR ötede (sınır 0.35)
 Dec 18 08:01:30 ubuntu-1gb-fsn1-1 python[782164]: 2026-12-18 08:01:30 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.87 ATR ötede (sınır 0.35)
@@ -798,3 +796,5 @@ Dec 19 15:13:07 ubuntu-1gb-fsn1-1 python[821082]: 2026-12-19 15:13:07 ZEC-USDT a
 Dec 19 15:16:10 ubuntu-1gb-fsn1-1 python[821082]: 2026-12-19 15:16:10 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.08 ATR ötede (sınır 0.35)
 Dec 19 15:17:06 ubuntu-1gb-fsn1-1 python[821082]: 2026-12-19 15:17:06 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.16 ATR ötede (sınır 0.35)
 Dec 19 15:17:08 ubuntu-1gb-fsn1-1 python[821082]: 2026-12-19 15:17:08 GALA-USDT atlandi: minimum emir tutarinin altinda
+Dec 19 15:23:08 ubuntu-1gb-fsn1-1 python[821082]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 23 istek (son 10 sn 5): user/positions 13, quote/ticker 6, user/balance 2, quote/klines 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 19 15:26:12 ubuntu-1gb-fsn1-1 python[821082]: 2026-12-19 15:26:12 GALA-USDT atlandi: minimum emir tutarinin altinda
