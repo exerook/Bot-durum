@@ -1,18 +1,18 @@
-Sat Dec 19 05:25:16 PM UTC 2026
- 17:25:16 up 21 days, 19:31,  1 user,  load average: 0.16, 0.12, 0.12
+Sat Dec 19 05:29:16 PM UTC 2026
+ 17:29:16 up 21 days, 19:35,  1 user,  load average: 0.22, 0.15, 0.13
                total        used        free      shared  buff/cache   available
-Mem:             927         531          50           4         370         395
+Mem:             927         430          71           4         451         497
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
 ActiveState=active
-ActiveEnterTimestamp=Sat 2026-12-19 17:03:41 UTC
+ActiveEnterTimestamp=Sat 2026-12-19 17:25:17 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-19T17:25:16+00:00
+heartbeat: 2026-12-19T17:29:14+00:00
 bgercek: ActiveState=active NRestarts=0 
 kod: 2326ed7 Yapay zekâ trader: son onay Opus 5.5'te (yalnız demo)
 oto guncelleme: active
-2026-12-19 14:48:56 guncellendi 6102b96 Hata düzeltmesi: canlı akışın hızlı kontrolü ile emir akışı ölçümü aynı değişken adını kulla | yeniden baslatildi | degisen: bot.py tests/test_canli_akis.py
 2026-12-19 16:53:18 guncellendi a304798 Tarayıcı düzeltmesi: seviyeler zincirleme birleşmiyor, dokunma sayısı şişmiyor | yeniden baslatildi | degisen: tarayici.py tests/test_deneyim.py
 2026-12-19 17:03:42 guncellendi ff25e8f Yapay zekâ trader: yarım kalan cevap aynı turda yeniden sorulur, cevap sınırı 32.000 token | yeniden baslatildi | degisen: ai_islem.py ayarlar.env bot.py tests/test_ai_islem.py tests/test_roket_bot.py
+2026-12-19 17:25:18 guncellendi 2326ed7 Yapay zekâ trader: son onay Opus 5.5'te (yalnız demo) | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py sistem.py tests/test_ai_islem.py tests/test_roket_bot.py
