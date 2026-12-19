@@ -120,6 +120,27 @@
    "kayma": -1.1,
    "taraf": -1,
    "son_ms": 1797727853186
+  },
+  "1INCH": {
+   "coin": "1INCH",
+   "karar": "bekle",
+   "yon": "SHORT",
+   "giris": 0.05103,
+   "stop": 0.0518,
+   "hedef": 0.0479,
+   "guven": 31,
+   "plan": true,
+   "strateji": "aral\u0131k d\u00f6n\u00fc\u015f\u00fc",
+   "gerekce": "0.05103 direnci 3 kez denenmi\u015f, hacim \u00e7ok d\u00fc\u015f\u00fck (x0.12), al\u0131c\u0131 mum pay\u0131 yaln\u0131z %14 ve kalabal\u0131k long tarafta (2.12). Haf\u0131zada bu duruma benzeyen dar stoplu short planlar taban\u0131n \u00fcst\u00fcnde hedefe gitmi\u015f (%37'ye kar\u015f\u0131 %21).",
+   "bozan": "Fiyat 0.0518'in \u00fcst\u00fcnde kal\u0131rsa diren\u00e7 k\u0131r\u0131lm\u0131\u015f olur. BTC'nin y\u00fckseli\u015fi hacimle s\u00fcrerse short zay\u0131flar.\"}",
+   "id": "o6b26ffcc1INCH",
+   "a24": 0.007483296950453129,
+   "hafiza_p": 0.30602564102564095,
+   "t": 1797717964206,
+   "onay": true,
+   "kayma": -2.3,
+   "taraf": 1,
+   "son_ms": 1797732394149
   }
  },
  "tek_bas": {
@@ -129,8 +150,8 @@
  "gun": {
   "gun": "2026-12-19",
   "bas": 26396.2898,
-  "pct": 0.09,
-  "ms": 1797717695900
+  "pct": 0.1,
+  "ms": 1797718005495
  },
  "haber_ms": 1797706826060,
  "surum": 2,
