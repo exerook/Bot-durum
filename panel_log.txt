@@ -1,8 +1,3 @@
-Dec 19 13:15:37 ubuntu-1gb-fsn1-1 python[818718]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 193 istek (son 10 sn 33): quote/depth 77, user/balance 51, user/positions 51, quote/klines 11, trade/openOrders 3 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 13:29:16 ubuntu-1gb-fsn1-1 python[818718]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 195 istek (son 10 sn 33): quote/depth 78, user/positions 52, user/balance 51, quote/klines 11, trade/openOrders 3 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 13:39:47 ubuntu-1gb-fsn1-1 python[818718]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 193 istek (son 10 sn 33): quote/depth 77, user/balance 50, user/positions 50, quote/klines 12, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 13:45:52 ubuntu-1gb-fsn1-1 python[818718]: panel emri: kapat XRP-USDT buy  -> tamam
-Dec 19 13:51:11 ubuntu-1gb-fsn1-1 python[818718]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 176 istek (son 10 sn 30): user/positions 54, quote/depth 54, user/balance 53, quote/klines 11, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
 Dec 19 14:01:38 ubuntu-1gb-fsn1-1 python[818718]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 175 istek (son 10 sn 30): user/balance 53, user/positions 53, quote/depth 53, quote/klines 12, trade/openOrders 4 | borsa: BingX 100410: Too many requests, please retry later
 Dec 19 14:01:55 ubuntu-1gb-fsn1-1 python[818718]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 23 istek (son 10 sn 23): quote/klines 15, quote/openInterest 6, quote/ticker 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 19 14:07:33 ubuntu-1gb-fsn1-1 python[818718]: analiz: 315 coin, 0 hata, 0 haber
@@ -198,3 +193,8 @@ Dec 19 20:58:39 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated succe
 Dec 19 20:58:39 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
 Dec 19 20:58:39 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 3.101s CPU time over 50min 43.888s wall clock time, 21.9M memory peak.
 Dec 19 20:58:39 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 19 21:09:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
+Dec 19 21:09:15 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
+Dec 19 21:09:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 19 21:09:15 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 6.914s CPU time over 10min 36.565s wall clock time, 34.6M memory peak.
+Dec 19 21:09:15 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).

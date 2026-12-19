@@ -5,17 +5,17 @@
    "side": "LONG",
    "strat": "I",
    "entry": 176.46,
-   "stop": 172.4,
+   "stop": 177.2,
    "stop0": 172.4,
-   "target": 188.6,
+   "target": 193.61,
    "dist": 4.060000000000002,
    "qty": 29.61778,
    "risk_usdt": 120.24818680000007,
    "risk_pct": 0.4999998849075755,
    "opened_ms": 1797711142496,
    "best": 178.96,
-   "stop_id": "2134381361715830784",
-   "tp_id": "2134381362953150464",
+   "stop_id": "2134396325365112832",
+   "tp_id": "2134396329135792128",
    "reasons": [
     "YZ: TAO 24 saatte BTC'den %6.5 g\u00fc\u00e7l\u00fc; %17.7'lik y\u00fckseli\u015fin ard\u0131ndan yaln\u0131z %2.3 geri \u00e7ekildi ve al\u0131c\u0131 mum pay\u0131 %63. 176.3 deste\u011fine inerse 173.1 alt\u0131nda stopla 188.6'daki 9 dokunu\u015flu dirence al\u0131m mant\u0131kl\u0131."
    ],
@@ -29,7 +29,8 @@
    "ai_guven": 30,
    "ai_p": 0.298,
    "ai_bozan": "Fiyat 173.1'in alt\u0131nda kapan\u0131rsa geri \u00e7ekilme d\u00fc\u015f\u00fc\u015fe d\u00f6ner. BTC'nin 46000 alt\u0131na sarkmas\u0131 da plan\u0131 bozar.",
-   "ai_R": 138.54042390580005
+   "ai_R": 138.54042390580005,
+   "kostu": 1
   },
   "cb1I97714494SUI": {
    "symbol": "SUI-USDT",
@@ -129,7 +130,7 @@
   "gun": "2026-12-19",
   "bas": 26396.2898,
   "pct": 0.2,
-  "ms": 1797714526704
+  "ms": 1797714760969
  },
  "haber_ms": 1797706826060,
  "surum": 2,
