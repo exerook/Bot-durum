@@ -1,10 +1,3 @@
-Dec 19 08:53:46 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
-Dec 19 08:53:46 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Consumed 3.724s CPU time over 20min 3.482s wall clock time, 78.8M memory peak.
-Dec 19 08:53:46 ubuntu-1gb-fsn1-1 systemd[1]: Started bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
-Dec 19 08:53:48 ubuntu-1gb-fsn1-1 python[813776]: 2026-12-19 08:53:48 Bot basladi | GERCEK HESAP | bakiye 0.27 USDT | risk/islem: U %0.5 | ayni anda en cok acik islem: U 3
-Dec 19 08:54:12 ubuntu-1gb-fsn1-1 python[813776]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 13 istek (son 10 sn 4): user/positions 5, quote/ticker 3, quote/contracts 1, positionSide/dual 1, trade/openOrders 1, user/balance 1, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 09:00:27 ubuntu-1gb-fsn1-1 python[813776]: 2026-12-19 09:00:27 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, HYPE, 1000PEPE, UNI, NEAR, XRP, ENA, STRK, WLD, LINK, AAVE, LISTA, SUI, INJ, TAO, DOGE, INIT, AVAX, ARB, BNB, ADA, OPENEDEN, LTC, RIVER, ONDO, BCH, 10000SATS
-Dec 19 09:01:10 ubuntu-1gb-fsn1-1 python[813776]: 2026-12-19 09:01:10 [U] FIRSAT: 2 sanal giris (YATAY sakin); izlenen 8
 Dec 19 09:01:10 ubuntu-1gb-fsn1-1 python[813776]: 2026-12-19 09:01:10 [U] tarama: 30 coine bakildi, 4 kurulum (2 coin); 4s trendi zayif (ADX < 20.0): 5
 Dec 19 09:02:04 ubuntu-1gb-fsn1-1 python[813776]: 2026-12-19 09:02:04 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.96 ATR ötede (sınır 0.35)
 Dec 19 09:04:08 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz)...
@@ -298,3 +291,10 @@ Dec 19 19:17:33 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Deactivated succe
 Dec 19 19:17:33 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
 Dec 19 19:17:33 ubuntu-1gb-fsn1-1 systemd[1]: Started bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
 Dec 19 19:17:35 ubuntu-1gb-fsn1-1 python[828597]: 2026-12-19 19:17:35 Bot basladi | GERCEK HESAP | bakiye 0.27 USDT | yeni islem acan sistem YOK; yalniz acik islemler yonetilir
+Dec 19 20:07:54 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz)...
+Dec 19 20:07:55 ubuntu-1gb-fsn1-1 python[828597]: 2026-12-19 20:07:55 Bot durduruldu (guvenli kapanis)
+Dec 19 20:07:55 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Deactivated successfully.
+Dec 19 20:07:55 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
+Dec 19 20:07:55 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Consumed 1.144s CPU time over 50min 21.164s wall clock time, 34.3M memory peak.
+Dec 19 20:07:55 ubuntu-1gb-fsn1-1 systemd[1]: Started bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
+Dec 19 20:07:56 ubuntu-1gb-fsn1-1 python[830997]: 2026-12-19 20:07:56 Bot basladi | GERCEK HESAP | bakiye 0.27 USDT | yeni islem acan sistem YOK; yalniz acik islemler yonetilir
