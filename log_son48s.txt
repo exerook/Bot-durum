@@ -1,4 +1,3 @@
-Dec 18 00:16:40 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 00:16:40 [U] XRP-USDT SHORT: fiyat 0.7725 seviyeye (0.7773) geldi, 1 dk mum bekleniyor
 Dec 18 00:21:07 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 36 istek (son 10 sn 15): quote/klines 17, user/positions 12, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 18 00:31:00 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 00:31:00 [U] ONDO-USDT SHORT: fiyat 0.2099 seviyeye (0.211467) geldi, 1 dk mum bekleniyor
 Dec 18 00:31:00 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 00:31:00 [U] PENDLE-USDT SHORT: fiyat 0.8882 seviyeye (0.896636) geldi, 1 dk mum bekleniyor
@@ -798,3 +797,4 @@ Dec 19 03:01:25 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 03:01:25 ACILDI [U]
 Dec 19 03:01:25 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 03:01:25 [U] FIRSAT: 13 sanal giris (DÜŞEN sakin); izlenen 35
 Dec 19 03:01:25 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 03:01:25 [U] tarama: 35 coine bakildi, 6 kurulum (4 coin); 4s trendi zayif (ADX < 20.0): 8; evren disi 6 coinde 2 golge kurulum
 Dec 19 03:01:56 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 03:01:56 [U] LISTA-USDT LONG: fiyat 0.09564 seviyeye (0.09372) geldi, 1 dk mum bekleniyor
+Dec 19 03:10:10 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 54 istek (son 10 sn 14): quote/depth 20, user/positions 12, trade/openOrders 10, quote/klines 6, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
