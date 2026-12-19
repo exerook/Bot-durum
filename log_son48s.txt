@@ -1,6 +1,3 @@
-Dec 18 02:23:09 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 02:23:09 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.81 ATR ötede (sınır 0.35)
-Dec 18 02:24:04 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 32 istek (son 10 sn 4): user/positions 13, quote/ticker 6, quote/klines 5, user/balance 2, quote/trades 2, quote/openInterest 2, quote/depth 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 02:24:06 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 02:24:06 [U] SUI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.91 ATR ötede (sınır 0.35)
 Dec 18 02:28:04 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 02:28:04 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.87 ATR ötede (sınır 0.35)
 Dec 18 02:32:02 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 02:32:02 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.06 ATR ötede (sınır 0.35)
 Dec 18 02:33:09 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 02:33:09 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.94 ATR ötede (sınır 0.35)
@@ -798,3 +795,6 @@ Dec 19 05:27:06 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 11min 3
 Dec 19 05:27:06 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 19 05:27:08 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 05:27:08 Bot basladi | DEMO (VST) | bakiye 26380.25 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
 Dec 19 05:29:04 ubuntu-1gb-fsn1-1 python[807964]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 55 istek (son 10 sn 12): quote/depth 20, user/positions 12, trade/openOrders 10, quote/klines 6, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 19 05:40:11 ubuntu-1gb-fsn1-1 python[807964]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 54 istek (son 10 sn 16): quote/depth 20, user/positions 12, trade/openOrders 10, quote/klines 6, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 19 05:40:12 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 05:40:12 [U] LISTA-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.68 ATR ötede (sınır 0.35)
+Dec 19 05:44:11 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 05:44:11 [U] LISTA-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.57 ATR ötede (sınır 0.35)
