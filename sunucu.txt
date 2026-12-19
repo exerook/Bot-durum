@@ -1,14 +1,14 @@
-Sat Dec 19 07:07:26 PM UTC 2026
- 19:07:26 up 21 days, 21:14,  0 users,  load average: 0.13, 0.10, 0.09
+Sat Dec 19 07:17:31 PM UTC 2026
+ 19:17:31 up 21 days, 21:24,  0 users,  load average: 0.05, 0.10, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         336          79           4         536         590
+Mem:             927         343          71           4         537         583
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 18:57:25 UTC NRestarts=0 MemoryCurrent=119783424 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 18:57:25 UTC NRestarts=0 MemoryCurrent=22077440 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 18:57:25 UTC NRestarts=0 MemoryCurrent=34299904 
-heartbeat: 2026-12-19T19:07:21+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 18:57:25 UTC NRestarts=0 MemoryCurrent=119787520 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 18:57:25 UTC NRestarts=0 MemoryCurrent=22433792 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 18:57:25 UTC NRestarts=0 MemoryCurrent=34316288 
+heartbeat: 2026-12-19T19:17:29+00:00
 kod: 139e590 Baş trader Opus: geniş tarama, uzak hedef, kazananı koşturma, ani hareket ve kendini izleme
 oto guncelleme: active
 2026-12-19 17:46:08 guncellendi 5676648 Tek sistem: işlem açan yalnız yapay zekâ trader; gerçek hesapta yeni işlem kapalı | yeniden baslatildi | degisen: ayarlar.env bot.py sistem.py tests/test_ai_islem.py tests/test_roket_bot.py
