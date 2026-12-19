@@ -1,5 +1,37 @@
 {
- "trades": {},
+ "trades": {
+  "cb1I97711142TAO": {
+   "symbol": "TAO-USDT",
+   "side": "LONG",
+   "strat": "I",
+   "entry": 176.46,
+   "stop": 172.4,
+   "stop0": 172.4,
+   "target": 188.6,
+   "dist": 4.060000000000002,
+   "qty": 29.61778,
+   "risk_usdt": 120.24818680000007,
+   "risk_pct": 0.4999998849075755,
+   "opened_ms": 1797711142496,
+   "best": 176.46,
+   "stop_id": "2134381361715830784",
+   "tp_id": "2134381362953150464",
+   "reasons": [
+    "YZ: TAO 24 saatte BTC'den %6.5 g\u00fc\u00e7l\u00fc; %17.7'lik y\u00fckseli\u015fin ard\u0131ndan yaln\u0131z %2.3 geri \u00e7ekildi ve al\u0131c\u0131 mum pay\u0131 %63. 176.3 deste\u011fine inerse 173.1 alt\u0131nda stopla 188.6'daki 9 dokunu\u015flu dirence al\u0131m mant\u0131kl\u0131."
+   ],
+   "units": [
+    [
+     176.46,
+     29.61778
+    ]
+   ],
+   "ai_id": "o6b26d443TAO",
+   "ai_guven": 30,
+   "ai_p": 0.298,
+   "ai_bozan": "Fiyat 173.1'in alt\u0131nda kapan\u0131rsa geri \u00e7ekilme d\u00fc\u015f\u00fc\u015fe d\u00f6ner. BTC'nin 46000 alt\u0131na sarkmas\u0131 da plan\u0131 bozar.",
+   "ai_R": 138.54042390580005
+  }
+ },
  "giris_bek": {},
  "elle_gor": {},
  "ai_i": {
@@ -17,26 +49,6 @@
   "aylik": 85.0
  },
  "ai_plan": {
-  "TAO": {
-   "coin": "TAO",
-   "karar": "bekle",
-   "yon": "LONG",
-   "giris": 176.4,
-   "stop": 172.4,
-   "hedef": 188.6,
-   "guven": 30,
-   "plan": true,
-   "gerekce": "TAO 24 saatte BTC'den %6.5 g\u00fc\u00e7l\u00fc; %17.7'lik y\u00fckseli\u015fin ard\u0131ndan yaln\u0131z %2.3 geri \u00e7ekildi ve al\u0131c\u0131 mum pay\u0131 %63. 176.3 deste\u011fine inerse 173.1 alt\u0131nda stopla 188.6'daki 9 dokunu\u015flu dirence al\u0131m mant\u0131kl\u0131.",
-   "bozan": "Fiyat 173.1'in alt\u0131nda kapan\u0131rsa geri \u00e7ekilme d\u00fc\u015f\u00fc\u015fe d\u00f6ner. BTC'nin 46000 alt\u0131na sarkmas\u0131 da plan\u0131 bozar.",
-   "id": "o6b26d443TAO",
-   "a24": 0.015106734648139851,
-   "hafiza_p": 0.29679012345679034,
-   "t": 1797706819378,
-   "onay": true,
-   "kayma": 0.0,
-   "taraf": -1,
-   "son_ms": 1797721241982
-  },
   "SUI": {
    "coin": "SUI",
    "karar": "bekle",
@@ -56,6 +68,26 @@
    "kayma": 0.0,
    "taraf": 1,
    "son_ms": 1797721241982
+  },
+  "ONDO": {
+   "coin": "ONDO",
+   "karar": "bekle",
+   "yon": "SHORT",
+   "giris": 0.2259,
+   "stop": 0.2296,
+   "hedef": 0.2116,
+   "guven": 31,
+   "plan": true,
+   "gerekce": "G\u00fcnl\u00fck trend a\u015fa\u011f\u0131, fiyat 30 g\u00fcnde %25.6 d\u00fc\u015ft\u00fc ve long_short 1.12 ile kalabal\u0131k long tarafta. 0.2259 direncinden (10 saat \u00f6nce dokunuldu) 0.2116'daki 4 dokunu\u015flu deste\u011fe do\u011fru short plan\u0131 yakla\u015f\u0131k 3R getiriyor; haf\u0131zada short 3R planlar\u0131 taban\u0131n \u00fcst\u00fcnde \u00e7\u0131km\u0131\u015f (%28'e kar\u015f\u0131 %21).",
+   "bozan": "0.2285 ve 0.2296 \u00fcst\u00fcnde hacimli kapan\u0131\u015f aral\u0131\u011f\u0131 yukar\u0131 k\u0131rar. BTC'nin 4 saatlik y\u00fckseli\u015fi g\u00fc\u00e7lenirse fiyat diren\u00e7te durmayabilir.",
+   "id": "o6b26e4c1ONDO",
+   "a24": 0.010463886370504681,
+   "hafiza_p": 0.2575611111111119,
+   "t": 1797711041244,
+   "onay": true,
+   "kayma": 0.0,
+   "taraf": 1,
+   "son_ms": 1797725464808
   }
  },
  "tek_bas": {
@@ -65,8 +97,8 @@
  "gun": {
   "gun": "2026-12-19",
   "bas": 26396.2898,
-  "pct": 0.02,
-  "ms": 1797711042006
+  "pct": -0.02,
+  "ms": 1797711487431
  },
  "haber_ms": 1797706826060,
  "surum": 2,
