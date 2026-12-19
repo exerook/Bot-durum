@@ -1,14 +1,14 @@
-Sat Dec 19 09:02:13 PM UTC 2026
- 21:02:13 up 21 days, 23:08,  0 users,  load average: 0.29, 0.20, 0.12
+Sat Dec 19 09:07:13 PM UTC 2026
+ 21:07:13 up 21 days, 23:13,  0 users,  load average: 0.12, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         317          33           4         601         609
+Mem:             927         346          17           4         588         580
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 20:58:38 UTC NRestarts=0 MemoryCurrent=102604800 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 20:58:39 UTC NRestarts=0 MemoryCurrent=25899008 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 20:58:38 UTC NRestarts=0 MemoryCurrent=34369536 
-heartbeat: 2026-12-19T21:02:12+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 20:58:38 UTC NRestarts=0 MemoryCurrent=130166784 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 20:58:39 UTC NRestarts=0 MemoryCurrent=31780864 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 20:58:38 UTC NRestarts=0 MemoryCurrent=34385920 
+heartbeat: 2026-12-19T21:07:12+00:00
 kod: fab5c12 Canlı ekran: botun her adımı bir trader'ın bilgisayarı gibi izlenir; kararlara strateji adı
 oto guncelleme: active
 2026-12-19 18:57:25 guncellendi 139e590 Baş trader Opus: geniş tarama, uzak hedef, kazananı koşturma, ani hareket ve kendini izleme | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py deploy/panel.py sistem.py tarayici.py tests/test_ai_islem.py tests/test_bot.py tests/test_deneyim.py tests/test_env_dosya.py tests/test_panel.py
