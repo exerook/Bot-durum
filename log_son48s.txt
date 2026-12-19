@@ -1,11 +1,3 @@
-Dec 18 01:36:11 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 01:36:11 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: kazanç/risk düşük: hedef masraftan sonra riskin 0.92 katı (en az 1)
-Dec 18 01:39:02 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 29 istek (son 10 sn 8): user/positions 13, quote/klines 8, quote/ticker 6, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 01:44:08 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 01:44:08 [U] SUI-USDT SHORT: tetik geldi ama girilmedi: bot DURDU: kendi sonucu tepeden 3,000 USDT düştü (hesabın %11.2'i, sınır %10); yeniden başlatmak için Claude'a söyle
-Dec 18 01:44:08 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 01:44:08 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: bot DURDU: kendi sonucu tepeden 3,000 USDT düştü (hesabın %11.2'i, sınır %10); yeniden başlatmak için Claude'a söyle
-Dec 18 01:45:30 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 01:45:30 [U] INIT-USDT SHORT: yeni: sert artış short ama girilmedi: bot DURDU: kendi sonucu tepeden 3,000 USDT düştü (hesabın %11.2'i, sınır %10); yeniden başlatmak için Claude'a söyle
-Dec 18 01:50:10 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 23 istek (son 10 sn 5): user/positions 13, quote/ticker 6, user/balance 2, quote/klines 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 01:56:08 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 01:56:08 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.38 ATR ötede (sınır 0.35)
-Dec 18 01:56:08 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 01:56:08 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: kazanç/risk düşük: hedef masraftan sonra riskin 0.81 katı (en az 1)
 Dec 18 01:57:06 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 01:57:06 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: kazanç/risk düşük: hedef masraftan sonra riskin 0.75 katı (en az 1)
 Dec 18 01:58:03 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 01:58:03 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.44 ATR ötede (sınır 0.35)
 Dec 18 01:59:01 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 01:59:01 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.45 ATR ötede (sınır 0.35)
@@ -798,3 +790,11 @@ Dec 19 04:01:11 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:01:11 [U] hal SA
 Dec 19 04:01:11 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:01:11 [U] FIRSAT: piyasa hali YATAY sakin · bu halde gercek isleme izinli: yok (hepsi sanal olculuyor)
 Dec 19 04:01:12 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:01:12 [U] FIRSAT: 14 sanal giris (YATAY sakin); izlenen 43
 Dec 19 04:01:12 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:01:12 [U] tarama: 33 coine bakildi, 4 kurulum (3 coin); 4s trendi zayif (ADX < 20.0): 6; evren disi 6 coinde 2 golge kurulum
+Dec 19 04:07:07 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 60 istek (son 10 sn 12): quote/depth 29, user/positions 12, trade/openOrders 10, quote/ticker 5, user/balance 2, quote/klines 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 19 04:12:54 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:12:54 LISTA-USDT: U ekleme: fren basa basa, stop -> 0.09644
+Dec 19 04:12:54 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:12:54 [U] LISTA-USDT LONG EKLEME DENEMESI: 17732 adet @ 0.0992291; birlesik giris 0.09632, fren 0.09644
+Dec 19 04:12:54 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:12:54 ntfy bildirimi gitti: Bot ekledi: LISTA LONG
+Dec 19 04:13:08 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:13:08 [U] LISTA-USDT LONG kapatildi: kâr zirveden geri veriyordu: zirve 203, şimdi 114 USDT (%25 geri verince çıkar)
+Dec 19 04:13:08 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:13:08 ntfy bildirimi gitti: Bot kapattı: LISTA LONG +114 USDT
+Dec 19 04:13:15 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:13:15 [U] LISTA-USDT ekleme denemesi sonucu: eklenen parca -24.78 USDT · toplam 3 ekleme -45.57 USDT
+Dec 19 04:13:15 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 04:13:15 KAPANDI [U] LISTA-USDT LONG | net +0.49R (+108.12 USDT, komisyon dahil, tahmin) | bugun %+0.27
