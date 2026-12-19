@@ -1,18 +1,18 @@
-Sat Dec 19 08:43:42 AM UTC 2026
- 08:43:42 up 21 days, 10:50,  0 users,  load average: 0.12, 0.17, 0.14
+Sat Dec 19 08:53:46 AM UTC 2026
+ 08:53:46 up 21 days, 11:00,  0 users,  load average: 0.29, 0.15, 0.13
                total        used        free      shared  buff/cache   available
-Mem:             927         449          31           4         472         477
+Mem:             927         285         219           4         448         642
 Swap:           2047          41        2006
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
 ActiveState=active
-ActiveEnterTimestamp=Sat 2026-12-19 08:33:41 UTC
+ActiveEnterTimestamp=Sat 2026-12-19 08:53:45 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-19T08:43:40+00:00
+heartbeat: 2026-12-19T08:53:40+00:00
 bgercek: ActiveState=active NRestarts=0 
-kod: 1712e33 Merge pull request #37 from exerook/claude/kar-koruma
+kod: fe31170 Merge pull request #38 from exerook/claude/canli-akis
 oto guncelleme: active
-2026-12-19 05:27:07 guncellendi c754846 Merge pull request #35 from exerook/claude/cekirdek-deneme-boyu | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py sistem.py tests/test_usta.py usta.py
 2026-12-19 08:23:38 guncellendi 12ab624 Merge pull request #36 from exerook/claude/kesin-stop | yeniden baslatildi | degisen: ayarlar.env bot.py sistem.py tests/test_usta.py usta.py
 2026-12-19 08:33:42 guncellendi 1712e33 Merge pull request #37 from exerook/claude/kar-koruma | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py sistem.py tests/test_bot.py tests/test_usta.py usta.py
+2026-12-19 08:53:46 guncellendi fe31170 Merge pull request #38 from exerook/claude/canli-akis | yeniden baslatildi | degisen: ayarlar.env bot.py canli_akis.py deploy/durum.py sistem.py tests/test_bot.py tests/test_canli_akis.py

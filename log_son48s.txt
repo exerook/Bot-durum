@@ -1,5 +1,3 @@
-Dec 18 04:12:09 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 32 istek (son 10 sn 9): quote/klines 13, user/positions 12, quote/ticker 6, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 04:15:29 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 04:15:29 [U] BLESS-USDT SHORT: yeni: sert artış short ama girilmedi: bot DURDU: kendi sonucu tepeden 3,000 USDT düştü (hesabın %11.2'i, sınır %10); yeniden başlatmak için Claude'a söyle
 Dec 18 04:18:03 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 04:18:03 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.78 ATR ötede (sınır 0.35)
 Dec 18 04:20:11 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 04:20:11 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.82 ATR ötede (sınır 0.35)
 Dec 18 04:20:12 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 04:20:12 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.75 ATR ötede (sınır 0.35)
@@ -798,3 +796,5 @@ Dec 19 08:33:41 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 6.059s 
 Dec 19 08:33:41 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 19 08:33:44 ubuntu-1gb-fsn1-1 python[812924]: 2026-12-19 08:33:44 Bot basladi | DEMO (VST) | bakiye 26400.55 USDT | risk/islem: U %1.5 | ayni anda en cok acik islem: U 3
 Dec 19 08:37:13 ubuntu-1gb-fsn1-1 python[812924]: 2026-12-19 08:37:13 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.71 ATR ötede (sınır 0.35)
+Dec 19 08:45:06 ubuntu-1gb-fsn1-1 python[812924]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 42 istek (son 10 sn 9): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 5, quote/klines 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 19 08:45:15 ubuntu-1gb-fsn1-1 python[812924]: 2026-12-19 08:45:15 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.96 ATR ötede (sınır 0.35)
