@@ -1,4 +1,3 @@
-Dec 17 18:47:09 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-17 18:47:09 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.42 ATR ötede (sınır 0.35)
 Dec 17 18:49:01 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-17 18:49:01 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.41 ATR ötede (sınır 0.35)
 Dec 17 18:53:15 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-17 18:53:15 ntfy bildirimi gitti: Bot kendini kontrol etti: dikkat
 Dec 17 18:54:06 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-17 18:54:06 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: bugünkü kâr kilitlendi (%55.0'e çıkıp %-87.7'e indi)
@@ -798,3 +797,4 @@ Dec 19 03:11:13 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-19 03:11:13 LISTA-USDT
 Dec 19 03:12:09 ubuntu-1gb-fsn1-1 python[783373]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 33 istek (son 10 sn 4): user/positions 13, quote/ticker 6, quote/depth 5, quote/klines 4, user/balance 3, quote/premiumIndex 1, quote/fundingRate 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 19 03:15:09 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-19 03:15:09 [U] LISTA-USDT LONG: tetik geldi ama girilmedi: BTC son 1 saatte ters yönde (%-0.91)
 Dec 19 03:18:09 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-19 03:18:09 LISTA-USDT atlandi: minimum emir tutarinin altinda
+Dec 19 03:27:07 ubuntu-1gb-fsn1-1 python[783373]: 2026-12-19 03:27:07 LISTA-USDT atlandi: minimum emir tutarinin altinda
