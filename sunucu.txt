@@ -1,14 +1,14 @@
-Sat Dec 19 08:28:09 PM UTC 2026
- 20:28:09 up 21 days, 22:34,  0 users,  load average: 0.08, 0.11, 0.09
+Sat Dec 19 08:38:13 PM UTC 2026
+ 20:38:13 up 21 days, 22:44,  0 users,  load average: 0.12, 0.13, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         297          95           4         560         629
+Mem:             927         292          98           4         561         634
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 20:07:54 UTC NRestarts=0 MemoryCurrent=78454784 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 20:07:55 UTC NRestarts=0 MemoryCurrent=22663168 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 20:07:55 UTC NRestarts=0 MemoryCurrent=34304000 
-heartbeat: 2026-12-19T20:28:07+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 20:07:54 UTC NRestarts=0 MemoryCurrent=79339520 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 20:07:55 UTC NRestarts=0 MemoryCurrent=22695936 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 20:07:55 UTC NRestarts=0 MemoryCurrent=34385920 
+heartbeat: 2026-12-19T20:38:08+00:00
 kod: 2f9bc7d Yapay zekâ en dar / en geniş stopu bilir; işlem açılamayacak kadar oynak coin aday olmaz
 oto guncelleme: active
 2026-12-19 18:27:23 guncellendi 95d4d61 Temizlik: tek sistemin kodu kaldı (33 bin satır -> 4 bin) | yeniden baslatildi | degisen: .env.example .replit aday.py ai_trader.py aile_v2.py altin.py altin_sanal.py araclar/akis_olc.py araclar/ayir_olc.py araclar/buyuk_olc.py araclar/cikis_dene.py araclar/cikis_olc.py araclar/gece_kontrol.py araclar/hal_olc.py araclar/kacan_olc.py araclar/katla_olc.py araclar/kontrol8.py araclar/olcum_
