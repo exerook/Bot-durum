@@ -1,18 +1,18 @@
-Sat Dec 19 02:28:02 PM UTC 2026
- 14:28:02 up 21 days, 16:34,  0 users,  load average: 0.10, 0.11, 0.14
+Sat Dec 19 02:32:16 PM UTC 2026
+ 14:32:16 up 21 days, 16:38,  0 users,  load average: 0.18, 0.14, 0.15
                total        used        free      shared  buff/cache   available
-Mem:             927         478          36           4         438         449
+Mem:             927         461          28           4         462         465
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
 ActiveState=active
-ActiveEnterTimestamp=Sat 2026-12-19 13:04:06 UTC
+ActiveEnterTimestamp=Sat 2026-12-19 14:28:05 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-19T14:28:01+00:00
+heartbeat: 2026-12-19T14:32:11+00:00
 bgercek: ActiveState=active NRestarts=0 
-kod: 0e2798c Merge pull request #46 from exerook/claude/lab-demo-kopru
+kod: 0d11287 Yapay zekâ trader (tür I, yalnız demo): tarayıcı + deneyim hafızası + karar katmanı + koddaki risk kapısı
 oto guncelleme: active
-2026-12-19 09:35:17 guncellendi 34ebe8a Merge pull request #40 from exerook/claude/ai-gozlemci | yeniden baslatildi | degisen: ai_trader.py ayarlar.env bot.py canli_akis.py deploy/ai_anahtar_kur.sh deploy/durum.py sistem.py tests/test_ai_trader.py
 2026-12-19 13:04:08 guncellendi 0e2798c Merge pull request #46 from exerook/claude/lab-demo-kopru | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/oto_guncelle.sh lab.py sistem.py tests/test_lab.py
 2026-12-19 13:14:15 laboratuvar onay listesi guncellendi
+2026-12-19 14:28:06 guncellendi 0d11287 Yapay zekâ trader (tür I, yalnız demo): tarayıcı + deneyim hafızası + karar katmanı + koddaki risk kapı | yeniden baslatildi | degisen: ai_islem.py ai_trader.py araclar/deneyim_kur.py araclar/deneyim_olc.py ayarlar.env bot.py deneyim.py deploy/ai_anahtar_kur.sh deploy/durum.py sistem.py tarayici.py tests/test_ai_islem.py tests/test_ai_trader.py tests/test_deneyim.py tests/test_roket_bot.py
