@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-19 03:42 UTC
+# Bot durumu — 2026-12-19 03:52 UTC
 
 Mod: GERCEK HESAP
 Bakiye (özsermaye): 0.27 USDT · kullanılabilir 0.27 USDT
@@ -42,14 +42,14 @@ USTA göreceli güç ölçümü (girişte coin son 24 saatte BTC'ye göre işlem
 Kapanan işlemler bugün: %+0.00 · günlük zarar sınırı yok (kullanıcı kararı)
 USTA koruma: kendi sonucu -1 USDT (tepe +0; tepeden hesabın %10'i kadar düşerse durur)
 Son tarama kararı (19.12 03:15 UTC): BEKLE · LISTA seviyede döndü ama girilmedi: BTC son 1 saatte ters yönde (%-0.91)
-Botun kendine sorduğu sorular (19.12 03:29 UTC):
+Botun kendine sorduğu sorular (19.12 03:44 UTC):
   ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (0 bot işlemi)
   ✅ Elle açılmış pozisyon var mı? yok
   ✅ Bot yeni işleme girebilecek kadar boş teminat var mı? evet: kullanılabilir 0 / hesap 0 USDT
   ℹ️ Günlük zarar sınırı var mı? yok (kullanıcı kararı); kapanan işlemler bugün %+0.00
-  ✅ Son tarama zamanında yapıldı mı? evet: 29 dk önce
+  ✅ Son tarama zamanında yapıldı mı? evet: 44 dk önce
   ✅ Son girişlerde fiyat ne kadar kaydı? son 5 girişte ortalama %0.00
-  ℹ️ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? evet: son 1 saatte 29 kez piyasa verisi anlık reddedildi · sonuncusu 11 dk önce
+  ℹ️ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? evet: son 1 saatte 26 kez piyasa verisi anlık reddedildi · sonuncusu 26 dk önce
   ℹ️ Piyasa trend takibine uygun mu? zayıf: BTC günlük trend aşağı, 4 saatlik trend gücü 19 (zayıf (yatay)); yatay piyasada bot az işlem açar, küçük zararlar olabilir
 Son tarama: 2026-12-19T03:00:21+00:00
 
