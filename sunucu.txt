@@ -1,18 +1,18 @@
-Sat Dec 19 04:53:16 PM UTC 2026
- 16:53:16 up 21 days, 18:59,  1 user,  load average: 0.13, 0.15, 0.10
+Sat Dec 19 04:57:16 PM UTC 2026
+ 16:57:16 up 21 days, 19:03,  1 user,  load average: 0.54, 0.25, 0.14
                total        used        free      shared  buff/cache   available
-Mem:             927         479          24           4         449         448
-Swap:           2047          94        1953
+Mem:             927         433          75           4         444         493
+Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
 ActiveState=active
-ActiveEnterTimestamp=Sat 2026-12-19 16:26:03 UTC
+ActiveEnterTimestamp=Sat 2026-12-19 16:53:17 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-19T16:53:12+00:00
+heartbeat: 2026-12-19T16:57:11+00:00
 bgercek: ActiveState=active NRestarts=0 
 kod: a304798 Tarayıcı düzeltmesi: seviyeler zincirleme birleşmiyor, dokunma sayısı şişmiyor
 oto guncelleme: active
-2026-12-19 13:14:15 laboratuvar onay listesi guncellendi
 2026-12-19 14:28:06 guncellendi 0d11287 Yapay zekâ trader (tür I, yalnız demo): tarayıcı + deneyim hafızası + karar katmanı + koddaki risk kapı | yeniden baslatildi | degisen: ai_islem.py ai_trader.py araclar/deneyim_kur.py araclar/deneyim_olc.py ayarlar.env bot.py deneyim.py deploy/ai_anahtar_kur.sh deploy/durum.py sistem.py tarayici.py tests/test_ai_islem.py tests/test_ai_trader.py tests/test_deneyim.py tests/test_roket_bot.py
 2026-12-19 14:48:56 guncellendi 6102b96 Hata düzeltmesi: canlı akışın hızlı kontrolü ile emir akışı ölçümü aynı değişken adını kulla | yeniden baslatildi | degisen: bot.py tests/test_canli_akis.py
+2026-12-19 16:53:18 guncellendi a304798 Tarayıcı düzeltmesi: seviyeler zincirleme birleşmiyor, dokunma sayısı şişmiyor | yeniden baslatildi | degisen: tarayici.py tests/test_deneyim.py
