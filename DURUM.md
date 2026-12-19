@@ -1,14 +1,14 @@
-# Bot durumu — 2026-12-19 23:07 UTC
+# Bot durumu — 2026-12-19 23:15 UTC
 
 Mod: DEMO (VST)
-Bakiye: 26,398.12 USDT · bugün %+0.01 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri -2.23
+Bakiye: 26,388.34 USDT · bugün %-0.02 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri -12.01
 Bot tuşu: açık
 Sorun: yok
 Açık: [I] TAO-USDT LONG 29.6178 adet · giriş 176.46 · stop 177.2 · hedef 193.61 · 19.12 20:12 UTC
 Bitti: 19.12 22:36 [I] SUI SHORT -76.62 USDT · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
 
 YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 40 (hata 1, yarım kalıp yeniden sorulan 0, okunamayan 0) · harcama ~0.41 USD (bugün 0.41) · SON ONAY claude-opus-5-5: çağrı 12 (hata 0, okunamayan 0, bütçeden atlanan 0), kendiliğinden fırsat bakışı 5, gir 0 / bekle 6 / girme 16, harcama ~0.88 USD (bugün 0.88) · son 31 gün toplam ~1.25 / 85 USD
-YZ tarayıcı: 49 tarama · son 3 dk önce: 42 coin, 126 sn (okunamayan / yeni 0) · günün sert hareket edenleri: LISTA, BTW · ani hareket taraması 1 · öne çıkan: INIT g+ 4s+ 1s- 24s+3.3% 7g+88.0% hacim x2.5, AAVE g0 4s+ 1s0 24s-0.4% 7g+7.1% hacim x1.5, BTW g+ 4s- 1s- 24s-15.9% 7g-29.3% hacim x1.2
+YZ tarayıcı: 49 tarama · son 12 dk önce: 42 coin, 126 sn (okunamayan / yeni 0) · günün sert hareket edenleri: LISTA, BTW · ani hareket taraması 1 · öne çıkan: INIT g+ 4s+ 1s- 24s+3.3% 7g+88.0% hacim x2.5, AAVE g0 4s+ 1s0 24s-0.4% 7g+7.1% hacim x1.5, BTW g+ 4s- 1s- 24s-15.9% 7g-29.3% hacim x1.2
 YZ deneyim hafızası: 324,671 durum (314,711 geçmiş 2 yıl + 9,960 canlı) · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): 1 işlem · kazanma %0 · ort kazanç +0.00R / kayıp -0.55R · kâr faktörü 0.0 · net -0.55R (-76.62 USDT) · en büyük düşüş 0.55R · kural: 30 işlemde eksiyse boy yarıya iner / durur
   YZ bitti: SUI SHORT -0.55R (-76.62 USDT) · güven %27 · 1.5 saat · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
