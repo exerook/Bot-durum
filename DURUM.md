@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-19 18:00 UTC
+# Bot durumu — 2026-12-19 18:07 UTC
 
 Mod: DEMO (VST)
 Bakiye (özsermaye): 26,400.35 USDT · kullanılabilir 26,400.35 USDT
@@ -11,7 +11,7 @@ USTA evren dışı (yalnız gölge, 10): DYDX, ETHFI, ATH, AUCTION, MEW, RUNE, J
 USTA kurulumlar: STRK LONG 0.0438767 (seviye, seviyede, girilmedi: uzak giriş: fiyat seviyeden 0.75 ATR ötede (sınır 0.35)); STRK LONG 0.0423126 (fib)
 USTA karne: 32 işlem · 17 kazanan · -2,464.73 USDT · seviye 18 işlem -7.34R · fib 5 işlem +1.29R · ftz 2 işlem +1.27R · frs 1 işlem -1.36R · fek 3 işlem +0.32R · fot 3 işlem +1.47R
 USTA kanıt ölçer (seviye + fib, bütün dönemler): 57 işlem · işlem başı ort -0.06R · %90 aralık -0.24..+0.13R · kenarın sıfır / eksi olma olasılığı %68 · karar 100 işlemde (43 kaldı); o zamana dek kural değişmez
-USTA katlama ölçer (ölçüm, söz değil): işlem başı risk en çok %1.5 · günde ~6.6 işlem · ölçülen ort -0.06R sürerse kasa katlanmaz (küçülür) (günde ~%-0.55) · %90 aralığın alt ucunda (-0.24R) katlanmaz (küçülür), üst ucunda (+0.13R) ~55 günde katlanır
+USTA katlama ölçer (ölçüm, söz değil): işlem başı risk en çok %1.5 · günde ~6.6 işlem · ölçülen ort -0.06R sürerse kasa katlanmaz (küçülür) (günde ~%-0.54) · %90 aralığın alt ucunda (-0.24R) katlanmaz (küçülür), üst ucunda (+0.13R) ~55 günde katlanır
 USTA aday + onay (bot bulur, karar kullanıcıda): bekleyen yok · bugüne dek girilemedi 1 · son: INIT girilemedi: süzgeç (neden günlükte)
 USTA ekleme denemesi (kârdaki işleme küçük ekleme, fren başa başa): kapalı · 4 ekleme · 0 kazanan · eklenen parçaların toplamı -50.00 USDT (-0.40R)
   ZEC ek -12.75 USDT (işlem toplamı +91.90)
@@ -100,18 +100,18 @@ AI tahmin ölçümü (60 dk sonra gerçekleşen fiyatla; sonuç eşiği masrafı
 Kalibrasyon (AI; verilen olasılık -> gerçekleşen): %20-40: %28 -> %50 (12) · %40-50: %43 -> %0 (5) · %50-60: %52 -> %0 (1)
 Kalibrasyon (momentum kuralı; verilen olasılık -> gerçekleşen): %0-20: %18 -> %20 (5) · %20-40: %30 -> %12 (168) · %40-50: %40 -> %71 (94)
 AI pozisyon önerileri ölçümü (6 puanlanan; artı = öneri doğru yöndeydi): çık / azalt dediği 2: o an çıkılsaydı sonrasına göre ort -0.03R · koru dediği 4: tutmak ort +0.40R
-YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 11 (hata 1, yarım kalıp yeniden sorulan 0, okunamayan 0) · harcama ~0.09 USD (bugün 0.09) · SON ONAY claude-opus-5-5: çağrı 1 (hata 0, okunamayan 0, bütçeden atlanan 0), onayladı 0 / reddetti 0, harcama ~0.04 USD (bugün 0.04) · son 31 gün toplam ~0.08 / 85 USD
-YZ tarayıcı: 20 tarama · son 3 dk önce: 40 coin, 108 sn (okunamayan / yeni 0) · öne çıkan: TAO g0 4s+ 1s+ 24s+9.9% 7g+20.6% hacim x4.1, WLD g0 4s+ 1s+ 24s+16.6% 7g+28.4% hacim x5.6, STX g- 4s+ 1s+ 24s+5.5% 7g-0.8% hacim x4.5
-YZ deneyim hafızası: 324,085 durum (314,711 geçmiş 2 yıl + 9,374 canlı) · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
+YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 12 (hata 1, yarım kalıp yeniden sorulan 0, okunamayan 0) · harcama ~0.10 USD (bugün 0.10) · SON ONAY claude-opus-5-5: çağrı 1 (hata 0, okunamayan 0, bütçeden atlanan 0), onayladı 0 / reddetti 0, harcama ~0.04 USD (bugün 0.04) · son 31 gün toplam ~0.09 / 85 USD
+YZ tarayıcı: 21 tarama · son 3 dk önce: 40 coin, 109 sn (okunamayan / yeni 0) · öne çıkan: WLD g0 4s+ 1s+ 24s+15.2% 7g+29.0% hacim x5.1, APT g0 4s+ 1s0 24s+3.8% 7g+9.4% hacim x5.3, STX g- 4s+ 1s+ 24s+3.5% 7g-0.9% hacim x4.3
+YZ deneyim hafızası: 324,098 durum (314,711 geçmiş 2 yıl + 9,387 canlı) · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): henüz biten işlem yok · kural: 30 işlemde eksiyse boy yarıya iner / durur
-YZ karar ölçümü (her karar sanal izlenir, masraf sonrası): açılan henüz yok · gir / bekle dedi, kod reddetti henüz yok · girme dedi (ne kaçırdı) henüz yok · taban: yalnız hafıza 1 karar, hedefe %0, ort -1.00R · izlenen 61
+YZ karar ölçümü (her karar sanal izlenir, masraf sonrası): açılan henüz yok · gir / bekle dedi, kod reddetti henüz yok · girme dedi (ne kaçırdı) henüz yok · taban: yalnız hafıza 1 karar, hedefe %0, ort -1.00R · izlenen 68
 YZ son onay ölçümü (küçük modelin planları, masraf sonrası): onayladığı henüz yok · reddettiği (ne kaçırdı) henüz yok · güçlü modelin kendi planları henüz yok
   YZ son onay (19.12 17:27 UTC, DENEME: işlem açmaz): XRP SHORT girme %48 -> GIRME %40: Fiyat 0.7854 ile 0.7867 desteğinin altına indi, 15dk trendi aşağı, alıcı mum payı %34 ve long/short 2.2 ile kalabalık long tarafında. Ancak hemen altta 6 kez dokunulmuş 0.7808 desteği var; BTC ve piyasa 4s/1s yukarı.
-YZ son karar (19.12 17:57 UTC): Coinlerin çoğu son bir günde yükseldi, ama BTC günlük trendde hâlâ aşağı ve hareket karışık; kısa vadede yönsüz bir hava var.
-  JUP BEKLE SHORT güven %36: Alıcı mum payı sadece yüzde 4, hacim 6.9 kat: satıcılar baskın. Fiyat 0.2034 direncine gelirse short, hedef 0.1932 ve stop 0.2072 arasında oran 2'nin üzerinde.
-  XRP GIRME SHORT güven %50: Alıcı mum payı yüzde 34 ve long oranı 2.2 ile kalabalık long var; satış baskısı görünüyor. Ama hedef 0.7729 ile stop 0.8060 arası oran 1'in altında, bu yüzden girmiyorum.
-  DOGE GIRME SHORT güven %46: 0.0499 ve 0.0509 dirençleri üst üste; long oranı 1.83 ile kalabalık long. Hedef 0.0480 ile stop 0.0511 arasındaki oran masraftan sonra yetersiz kalıyor.
-  TAO GIRME LONG güven %45: 179.9 direnci altı kez denenmiş, 176.3 desteği yakında; 185.9 hedefi ile 172.5 stopu arasında kazanç riske yakın kalıyor. Long oranı 1.33 ile kalabalık ve son saatte satış var.
+YZ son karar (19.12 18:04 UTC): Piyasa karışık: BTC günlük olarak düşüşte ama 4 saatte toparlanıyor, alt coinlerin 35'i 24 saatte artıda. Geniş bir yükseliş var ama kısa vadeli yapılar henüz net değil.
+  WLD GIRME LONG güven %35: Son 4 saatte hacim 5,1 kat ve 15 dakikada yukarı, ama 7 günde %29 çıkıp long/short oranı 1,89 ile kalabalık long tarafında. Hedef 0.273 direnci riske göre yeterli kazanç vermiyor.
+  STX GIRME LONG güven %35: Günlük aşağı ama 4 saat ve 1 saat yukarı; alıcı payı %88 güçlü. Ancak hedef 0.2092 riske göre 1,5 katın hafif altında ve 15 dakika yatay, tetik henüz yok.
+  TIA GIRME SHORT güven %35: Günlük ve 15 dakika aşağı, 4 saat yukarı; sinyaller çelişiyor. 0.2558 direncine dönüşte short düşünülebilir ama kazanç riske göre yetersiz.
+  SUI GIRME SHORT güven %33: Long/short oranı 1,79 ile kalabalık long ve 4 saatte %2,6 düşüş var; 0.6044 direncine dönüş short için uygun. Ama hedef riske göre 1,8 kat, tetik henüz oluşmadı.
 USTA kâr koruma ölçüsü (karne, komisyon dahil net): 32 işlem · kâr faktörü 0.49 · ort kazanç +142 / ort kayıp -325 USDT · kârdayken (zirve >= 0,2R) zarara dönen 8 / 25 (-8.10R) · kazanan zirvenin %73'ini aldı · zarar ort -1.15R · maks düşüş 3,739 USDT
 USTA sepet ölçümü (gerçek işlemlerin sanal kopyası; aynı çıkış, risk aynı): 26 işlem · tek giriş (şimdiki) -6.98R · kademeli giriş -9.62R · 1R'de yarı kâr -7.05R · kademeli + yarı kâr -9.62R · 2. kademesi dolan 17 · 1R'de yarı kâr alınan 6 · süren 1
 USTA emir akışı ölçümü (sanal; kural değil): 566 giriş · alıcı / satıcı farkı yönde 331 giriş -265.51R, ters 235 giriş -119.12R · açık pozisyon artan 228 giriş -117.53R, azalan 231 giriş -240.65R · defter yönde 275 giriş -163.72R, ters 288 giriş -218.73R · üçü birden yönde 81 giriş -57.84R · seviye + fib: yönde 58 giriş -30.79R, ters 42 giriş -16.05R · gerçek işlem 27 · açık pozisyonu izlenen coin 72
