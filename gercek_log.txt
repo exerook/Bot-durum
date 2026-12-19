@@ -1,7 +1,3 @@
-Dec 18 01:56:02 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 01:56:02 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.39 ATR ötede (sınır 0.35)
-Dec 18 01:56:04 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 01:56:04 XRP-USDT atlandi: yapı girişe çok yakın (%1.19 < %1.2): masraf riske göre büyük
-Dec 18 01:57:12 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 01:57:12 XRP-USDT atlandi: minimum emir tutarinin altinda
-Dec 18 01:58:09 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 01:58:09 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.44 ATR ötede (sınır 0.35)
 Dec 18 01:59:04 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 01:59:04 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.45 ATR ötede (sınır 0.35)
 Dec 18 02:01:14 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 02:01:14 [U] FIRSAT: 1 sanal giris (DÜŞEN sakin); izlenen 5
 Dec 18 02:01:14 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 02:01:14 [U] tarama: 30 coine bakildi, 16 kurulum (10 coin); 4s trendi zayif (ADX < 20.0): 5
@@ -798,3 +794,7 @@ Dec 19 07:49:06 ubuntu-1gb-fsn1-1 python[808000]: 2026-12-19 07:49:06 [U] LISTA-
 Dec 19 07:51:10 ubuntu-1gb-fsn1-1 python[808000]: 2026-12-19 07:51:10 [U] LISTA-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.70 ATR ötede (sınır 0.35)
 Dec 19 07:52:05 ubuntu-1gb-fsn1-1 python[808000]: 2026-12-19 07:52:05 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.47 ATR ötede (sınır 0.35)
 Dec 19 07:52:05 ubuntu-1gb-fsn1-1 python[808000]: 2026-12-19 07:52:05 [U] LISTA-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.85 ATR ötede (sınır 0.35)
+Dec 19 07:54:08 ubuntu-1gb-fsn1-1 python[808000]: 2026-12-19 07:54:08 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.59 ATR ötede (sınır 0.35)
+Dec 19 07:56:11 ubuntu-1gb-fsn1-1 python[808000]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 22 istek (son 10 sn 6): user/positions 13, quote/ticker 6, user/balance 2, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 19 08:01:03 ubuntu-1gb-fsn1-1 python[808000]: 2026-12-19 08:01:03 [U] FIRSAT: 2 sanal giris (YATAY sakin); izlenen 8
+Dec 19 08:01:03 ubuntu-1gb-fsn1-1 python[808000]: 2026-12-19 08:01:03 [U] tarama: 30 coine bakildi, 3 kurulum (2 coin); 4s trendi zayif (ADX < 20.0): 4
