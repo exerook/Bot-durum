@@ -1,13 +1,3 @@
-Dec 17 19:20:49 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-17 19:20:49 [U] SOL-USDT SHORT: fiyat 58.062 seviyeye (58.44) geldi, 1 dk mum bekleniyor
-Dec 17 19:24:12 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-17 19:24:12 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.39 ATR ötede (sınır 0.35)
-Dec 17 19:29:08 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-17 19:29:08 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.45 ATR ötede (sınır 0.35)
-Dec 17 19:30:40 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 32 istek (son 10 sn 7): user/positions 13, quote/klines 10, quote/ticker 7, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 17 19:32:05 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-17 19:32:05 [U] DOGE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.35 ATR ötede (sınır 0.35)
-Dec 17 19:33:01 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-17 19:33:01 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.59 ATR ötede (sınır 0.35)
-Dec 17 19:33:01 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-17 19:33:01 [U] DOGE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.48 ATR ötede (sınır 0.35)
-Dec 17 19:40:07 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-17 19:40:07 [U] DOGE-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.41 ATR ötede (sınır 0.35)
-Dec 17 19:45:11 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 23 istek (son 10 sn 5): user/positions 13, quote/ticker 6, user/balance 2, quote/klines 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 17 19:45:26 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-17 19:45:26 [U] FRAX-USDT SHORT: yeni: sert artış short ama girilmedi: bot DURDU: kendi sonucu tepeden 3,000 USDT düştü (hesabın %11.2'i, sınır %10); yeniden başlatmak için Claude'a söyle
 Dec 17 19:55:07 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-17 19:55:07 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.55 ATR ötede (sınır 0.35)
 Dec 17 19:56:03 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 23 istek (son 10 sn 5): user/positions 12, quote/ticker 6, quote/klines 4, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 17 20:01:32 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-17 20:01:32 [U] hal SANAL giris: TAO-USDT LONG 164.77 · sakin trend · stop 154.975
@@ -798,3 +788,13 @@ Dec 19 00:01:52 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:01:52 [U] LISTA-
 Dec 19 00:01:56 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:01:56 [U] O-USDT LONG: yeni: sert düşüş long ama girilmedi: en çok 3 işlem (hafta sonu)
 Dec 19 00:14:06 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 58 istek (son 10 sn 10): quote/depth 28, user/positions 12, trade/openOrders 10, quote/ticker 5, user/balance 2, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 19 00:26:06 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 63 istek (son 10 sn 12): quote/depth 27, user/positions 11, quote/klines 9, trade/openOrders 9, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 19 00:34:38 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:34:38 SOL-USDT: U ekleme: fren basa basa, stop -> 58.098
+Dec 19 00:34:38 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:34:38 [U] SOL-USDT LONG EKLEME DENEMESI: 17.23 adet @ 59.4982; birlesik giris 58.028, fren 58.098
+Dec 19 00:34:39 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:34:39 ntfy bildirimi gitti: Bot ekledi: SOL LONG
+Dec 19 00:35:27 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:35:27 [U] SOL-USDT LONG kapatildi: kâr zirveden geri veriyordu: zirve 95, şimdi 70 USDT (%25 geri verince çıkar)
+Dec 19 00:35:27 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:35:27 ntfy bildirimi gitti: Bot kapattı: SOL LONG +70 USDT
+Dec 19 00:35:34 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:35:34 [U] SOL-USDT ekleme denemesi sonucu: eklenen parca -8.04 USDT · toplam 2 ekleme -20.79 USDT
+Dec 19 00:35:35 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:35:35 KAPANDI [U] SOL-USDT LONG | net +0.58R (+69.77 USDT, komisyon dahil, tahmin) | bugun %+0.27
+Dec 19 00:36:06 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 57 istek (son 10 sn 9): quote/depth 21, user/positions 11, trade/openOrders 10, quote/ticker 5, quote/klines 4, user/balance 3, trade/order 2, user/income 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 19 00:36:40 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:36:40 [U] ZEC-USDT LONG kapatildi: hareket yavaşladı: zirve 66, şimdi 53 USDT (%20 geri verince çıkar)
+Dec 19 00:36:40 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:36:40 ntfy bildirimi gitti: Bot kapattı: ZEC LONG +53 USDT
