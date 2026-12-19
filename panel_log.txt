@@ -222,3 +222,11 @@ Dec 19 14:28:07 ubuntu-1gb-fsn1-1 python[820581]: positionHistory XRP-USDT: {"po
 Dec 19 14:28:13 ubuntu-1gb-fsn1-1 python[820581]: gecmis teshis: borsa yolu: 34 satir
 Dec 19 14:29:57 ubuntu-1gb-fsn1-1 python[820581]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 194 istek (son 10 sn 33): quote/depth 78, user/balance 51, user/positions 51, quote/klines 11, trade/openOrders 3 | borsa: BingX 100410: Too many requests, please retry later
 Dec 19 14:40:56 ubuntu-1gb-fsn1-1 python[820581]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 193 istek (son 10 sn 33): quote/depth 77, user/balance 51, user/positions 51, quote/klines 11, trade/openOrders 3 | borsa: BingX 100410: Too many requests, please retry later
+Dec 19 14:48:56 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
+Dec 19 14:48:56 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
+Dec 19 14:48:56 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 19 14:48:56 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 26.939s CPU time over 20min 50.541s wall clock time, 79.3M memory peak.
+Dec 19 14:48:56 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 19 14:48:58 ubuntu-1gb-fsn1-1 python[821086]: positionHistory XRP-USDT: {"positionHistory": []}
+Dec 19 14:49:03 ubuntu-1gb-fsn1-1 python[821086]: gecmis teshis: borsa yolu: 34 satir
+Dec 19 14:49:31 ubuntu-1gb-fsn1-1 python[821086]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 109 istek (son 10 sn 33): quote/depth 42, user/balance 28, user/positions 28, quote/klines 7, trade/openOrders 3, quote/contracts 1 | borsa: BingX 100410: Too many requests, please retry later
