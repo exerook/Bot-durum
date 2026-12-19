@@ -1,14 +1,14 @@
-# Bot durumu — 2026-12-19 21:12 UTC
+# Bot durumu — 2026-12-19 21:20 UTC
 
 Mod: DEMO (VST)
-Bakiye: 26,452.21 USDT · bugün %+0.20 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri +51.86
+Bakiye: 26,460.91 USDT · bugün %+0.25 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri +60.56
 Bot tuşu: açık
 Sorun: yok
 Açık: [I] TAO-USDT LONG 29.6178 adet · giriş 176.46 · stop 177.2 · hedef 193.61 · 19.12 20:12 UTC
 Açık: [I] SUI-USDT SHORT 9113 adet · giriş 0.6042 · stop 0.6175 · hedef 0.562 · 19.12 21:08 UTC
 
 YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 30 (hata 1, yarım kalıp yeniden sorulan 0, okunamayan 0) · harcama ~0.29 USD (bugün 0.29) · SON ONAY claude-opus-5-5: çağrı 8 (hata 0, okunamayan 0, bütçeden atlanan 0), kendiliğinden fırsat bakışı 3, gir 0 / bekle 5 / girme 8, harcama ~0.52 USD (bugün 0.52) · son 31 gün toplam ~0.77 / 85 USD
-YZ tarayıcı: 39 tarama · son 3 dk önce: 42 coin, 105 sn (okunamayan / yeni 0) · günün sert hareket edenleri: LISTA, BTW · ani hareket taraması 0 · öne çıkan: BTW g+ 4s- 1s- 24s-14.4% 7g-31.5% hacim x1.4, APE g0 4s+ 1s- 24s-1.3% 7g+4.6% hacim x2.3, BCH g- 4s+ 1s0 24s+2.5% 7g-2.1% hacim x1.6
+YZ tarayıcı: 39 tarama · son 10 dk önce: 42 coin, 105 sn (okunamayan / yeni 0) · günün sert hareket edenleri: LISTA, BTW · ani hareket taraması 0 · öne çıkan: BTW g+ 4s- 1s- 24s-14.4% 7g-31.5% hacim x1.4, APE g0 4s+ 1s- 24s-1.3% 7g+4.6% hacim x2.3, BCH g- 4s+ 1s0 24s+2.5% 7g-2.1% hacim x1.6
 YZ deneyim hafızası: 324,646 durum (314,711 geçmiş 2 yıl + 9,935 canlı) · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): henüz biten işlem yok · kural: 30 işlemde eksiyse boy yarıya iner / durur
   YZ açık: TAO LONG giriş 176.46 · stop 177.2 · hedef 193.61 · güven %30 · YZ: TAO 24 saatte BTC'den %6.5 güçlü; %17.7'lik yükselişin ardından yalnız %2.3 geri çekildi ve alıcı mum payı %63. 176.3 desteğine inerse 173.1 altında stopla 
