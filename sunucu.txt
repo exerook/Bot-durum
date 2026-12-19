@@ -1,7 +1,7 @@
-Sat Dec 19 05:14:16 PM UTC 2026
- 17:14:16 up 21 days, 19:20,  1 user,  load average: 0.15, 0.19, 0.16
+Sat Dec 19 05:25:16 PM UTC 2026
+ 17:25:16 up 21 days, 19:31,  1 user,  load average: 0.16, 0.12, 0.12
                total        used        free      shared  buff/cache   available
-Mem:             927         494          90           4         368         433
+Mem:             927         531          50           4         370         395
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
@@ -9,9 +9,9 @@ ActiveState=active
 ActiveEnterTimestamp=Sat 2026-12-19 17:03:41 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-19T17:14:15+00:00
+heartbeat: 2026-12-19T17:25:16+00:00
 bgercek: ActiveState=active NRestarts=0 
-kod: ff25e8f Yapay zekâ trader: yarım kalan cevap aynı turda yeniden sorulur, cevap sınırı 32.000 token
+kod: 2326ed7 Yapay zekâ trader: son onay Opus 5.5'te (yalnız demo)
 oto guncelleme: active
 2026-12-19 14:48:56 guncellendi 6102b96 Hata düzeltmesi: canlı akışın hızlı kontrolü ile emir akışı ölçümü aynı değişken adını kulla | yeniden baslatildi | degisen: bot.py tests/test_canli_akis.py
 2026-12-19 16:53:18 guncellendi a304798 Tarayıcı düzeltmesi: seviyeler zincirleme birleşmiyor, dokunma sayısı şişmiyor | yeniden baslatildi | degisen: tarayici.py tests/test_deneyim.py
