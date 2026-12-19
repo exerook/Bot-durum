@@ -1,5 +1,3 @@
-Dec 19 14:37:54 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:37:54 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:37:55 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:37:55 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:37:56 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:37:56 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:37:58 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:37:58 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:37:59 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:37:59 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
@@ -798,3 +796,5 @@ Dec 19 21:33:26 ubuntu-1gb-fsn1-1 python[833877]: 2026-12-19 21:33:26 [I] yapay 
 Dec 19 21:33:48 ubuntu-1gb-fsn1-1 python[833877]: 2026-12-19 21:33:48 [I] bas trader (claude-opus-5-5): ARB LONG bekle %30 -> SHORT girme %33
 Dec 19 21:35:35 ubuntu-1gb-fsn1-1 python[833877]: 2026-12-19 21:35:35 [I] yapay zeka: 0 gir, 0 bekle, 12 girme; acik islem: koru, koru
 Dec 19 21:36:12 ubuntu-1gb-fsn1-1 python[833877]: 2026-12-19 21:36:12 [I] bas trader (claude-opus-5-5): 1000PEPE SHORT girme %31 -> SHORT girme %37; FIL SHORT girme %39 -> SHORT girme %31; APE SHORT girme %35 -> SHORT girme %30
+Dec 19 21:49:03 ubuntu-1gb-fsn1-1 python[833877]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 11 istek (son 10 sn 10): quote/klines 9, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 19 21:50:45 ubuntu-1gb-fsn1-1 python[833877]: 2026-12-19 21:50:45 [I] yapay zeka: 0 gir, 4 bekle, 8 girme; acik islem: koru, koru
