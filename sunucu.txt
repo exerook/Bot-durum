@@ -1,7 +1,7 @@
-Sat Dec 19 01:08:16 PM UTC 2026
- 13:08:16 up 21 days, 15:14,  0 users,  load average: 0.23, 0.18, 0.11
+Sat Dec 19 01:14:16 PM UTC 2026
+ 13:14:16 up 21 days, 15:20,  0 users,  load average: 0.12, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         440          60           4         452         486
+Mem:             927         458          38           4         455         469
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
@@ -9,10 +9,10 @@ ActiveState=active
 ActiveEnterTimestamp=Sat 2026-12-19 13:04:06 UTC
 NRestarts=0
 gemibot: ActiveState=inactive ActiveEnterTimestamp= NRestarts=0 
-heartbeat: 2026-12-19T13:08:10+00:00
+heartbeat: 2026-12-19T13:14:16+00:00
 bgercek: ActiveState=active NRestarts=0 
 kod: 0e2798c Merge pull request #46 from exerook/claude/lab-demo-kopru
 oto guncelleme: active
-2026-12-19 09:04:09 guncellendi 627cfd8 Merge pull request #39 from exerook/claude/canli-akis-2 | yeniden baslatildi | degisen: bot.py canli_akis.py deploy/durum.py tests/test_bot.py tests/test_canli_akis.py
 2026-12-19 09:35:17 guncellendi 34ebe8a Merge pull request #40 from exerook/claude/ai-gozlemci | yeniden baslatildi | degisen: ai_trader.py ayarlar.env bot.py canli_akis.py deploy/ai_anahtar_kur.sh deploy/durum.py sistem.py tests/test_ai_trader.py
 2026-12-19 13:04:08 guncellendi 0e2798c Merge pull request #46 from exerook/claude/lab-demo-kopru | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/oto_guncelle.sh lab.py sistem.py tests/test_lab.py
+2026-12-19 13:14:15 laboratuvar onay listesi guncellendi
