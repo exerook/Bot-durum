@@ -1,7 +1,3 @@
-Dec 18 02:44:08 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 02:44:08 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.18 ATR ötede (sınır 0.35)
-Dec 18 02:44:09 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 23 istek (son 10 sn 5): user/positions 13, quote/ticker 6, user/balance 2, quote/klines 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 02:44:09 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 02:44:09 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.04 ATR ötede (sınır 0.35)
-Dec 18 02:47:04 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 02:47:04 [U] SUI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.00 ATR ötede (sınır 0.35)
 Dec 18 02:52:10 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 02:52:10 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.06 ATR ötede (sınır 0.35)
 Dec 18 02:54:04 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 02:54:04 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.03 ATR ötede (sınır 0.35)
 Dec 18 02:57:05 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 28 istek (son 10 sn 6): user/positions 13, quote/klines 7, quote/ticker 6, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
@@ -798,3 +794,7 @@ Dec 19 06:01:02 ubuntu-1gb-fsn1-1 python[807964]: [ISTEK SINIRI] 100410 su istek
 Dec 19 06:01:06 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 06:01:06 [U] denetim: INIT-USDT 24 saatte %+33.0 (3.6 ATR) gitti, bot LONG işlemde değildi: fiyat seviyeye dönmeden gitti
 Dec 19 06:01:30 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 06:01:30 [U] FIRSAT: 1 sanal giris (YATAY sakin); izlenen 40
 Dec 19 06:01:30 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 06:01:30 [U] tarama: 35 coine bakildi, 5 kurulum (4 coin); 4s trendi zayif (ADX < 20.0): 7; evren disi 7 coinde 2 golge kurulum
+Dec 19 06:09:11 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 06:09:11 [U] LISTA-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.77 ATR ötede (sınır 0.35)
+Dec 19 06:11:06 ubuntu-1gb-fsn1-1 python[807964]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 52 istek (son 10 sn 10): quote/depth 20, user/positions 12, trade/openOrders 10, quote/klines 4, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 19 06:12:09 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 06:12:09 [U] LISTA-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.68 ATR ötede (sınır 0.35)
+Dec 19 06:15:24 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 06:15:24 [U] INIT-USDT SHORT: yeni: sert artış short ama girilmedi: kalabalık zaten short (long/short 0.50, açık pozisyon %13 arttı)
