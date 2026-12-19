@@ -1,14 +1,14 @@
-Sat Dec 19 06:37:20 PM UTC 2026
- 18:37:20 up 21 days, 20:44,  1 user,  load average: 0.10, 0.12, 0.11
+Sat Dec 19 06:47:21 PM UTC 2026
+ 18:47:21 up 21 days, 20:54,  1 user,  load average: 0.11, 0.12, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         307         114           4         531         619
+Mem:             927         307         112           4         532         620
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 18:27:22 UTC NRestarts=0 MemoryCurrent=87457792 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 18:27:23 UTC NRestarts=0 MemoryCurrent=24309760 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 18:27:23 UTC NRestarts=0 MemoryCurrent=34455552 
-heartbeat: 2026-12-19T18:37:19+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 18:27:22 UTC NRestarts=0 MemoryCurrent=87465984 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 18:27:23 UTC NRestarts=0 MemoryCurrent=24408064 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 18:27:23 UTC NRestarts=0 MemoryCurrent=34459648 
+heartbeat: 2026-12-19T18:47:18+00:00
 kod: 95d4d61 Temizlik: tek sistemin kodu kaldı (33 bin satır -> 4 bin)
 oto guncelleme: active
 2026-12-19 17:46:07 gercek hesap: yeni islem acik=false (ayarlar.env GERCEK_ISLEM=0)

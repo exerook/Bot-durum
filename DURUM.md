@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-19 18:37 UTC
+# Bot durumu — 2026-12-19 18:47 UTC
 
 Mod: DEMO (VST)
 Bakiye: 26,400.35 USDT · bugün %+0.02 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri -0.00
@@ -6,7 +6,7 @@ Bot tuşu: açık
 Sorun: yok
 
 YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 15 (hata 1, yarım kalıp yeniden sorulan 0, okunamayan 0) · harcama ~0.12 USD (bugün 0.12) · SON ONAY claude-opus-5-5: çağrı 2 (hata 0, okunamayan 0, bütçeden atlanan 0), onayladı 0 / reddetti 1, harcama ~0.09 USD (bugün 0.09) · son 31 gün toplam ~0.17 / 85 USD
-YZ tarayıcı: 24 tarama · son 3 dk önce: 40 coin, 77 sn (okunamayan / yeni 0) · öne çıkan: WLD g0 4s+ 1s+ 24s+15.8% 7g+29.8% hacim x5.1, APT g0 4s+ 1s0 24s+4.0% 7g+9.6% hacim x5.3, STX g- 4s+ 1s+ 24s+3.4% 7g-0.9% hacim x4.3
+YZ tarayıcı: 24 tarama · son 13 dk önce: 40 coin, 77 sn (okunamayan / yeni 0) · öne çıkan: WLD g0 4s+ 1s+ 24s+15.8% 7g+29.8% hacim x5.1, APT g0 4s+ 1s0 24s+4.0% 7g+9.6% hacim x5.3, STX g- 4s+ 1s+ 24s+3.4% 7g-0.9% hacim x4.3
 YZ deneyim hafızası: 324,098 durum (314,711 geçmiş 2 yıl + 9,387 canlı) · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): henüz biten işlem yok · kural: 30 işlemde eksiyse boy yarıya iner / durur
 YZ karar ölçümü (her karar sanal izlenir, masraf sonrası): açılan henüz yok · gir / bekle dedi, kod reddetti henüz yok · girme dedi (ne kaçırdı) henüz yok · taban: yalnız hafıza 1 karar, hedefe %0, ort -1.00R · izlenen 71
