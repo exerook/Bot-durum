@@ -1,4 +1,3 @@
-Dec 17 19:56:03 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 23 istek (son 10 sn 5): user/positions 12, quote/ticker 6, quote/klines 4, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 17 20:01:32 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-17 20:01:32 [U] hal SANAL giris: TAO-USDT LONG 164.77 · sakin trend · stop 154.975
 Dec 17 20:01:32 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-17 20:01:32 [U] hal SANAL giris: RIVER-USDT LONG 1.1014 · sakin trend · stop 0.941469
 Dec 17 20:01:33 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-17 20:01:33 [U] FIRSAT: 7 sanal giris (DÜŞEN sakin); izlenen 28
@@ -798,3 +797,4 @@ Dec 19 00:36:06 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istek
 Dec 19 00:36:40 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:36:40 [U] ZEC-USDT LONG kapatildi: hareket yavaşladı: zirve 66, şimdi 53 USDT (%20 geri verince çıkar)
 Dec 19 00:36:40 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:36:40 ntfy bildirimi gitti: Bot kapattı: ZEC LONG +53 USDT
 Dec 19 00:36:48 ubuntu-1gb-fsn1-1 python[783369]: 2026-12-19 00:36:48 KAPANDI [U] ZEC-USDT LONG | net +0.52R (+53.13 USDT, komisyon dahil, tahmin) | bugun %+0.47
+Dec 19 00:52:04 ubuntu-1gb-fsn1-1 python[783369]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 40 istek (son 10 sn 10): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 5, user/balance 2, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
