@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-19 09:39 UTC
+# Bot durumu — 2026-12-19 09:46 UTC
 
 Mod: GERCEK HESAP
 Bakiye (özsermaye): 0.27 USDT · kullanılabilir 0.27 USDT
@@ -13,7 +13,7 @@ USTA katlama ölçer (ölçüm, söz değil): işlem başı risk en çok %0.5 ·
 USTA piyasa hâline göre fırsat: şu an YATAY + sakin piyasa · bu hâlde gerçek işleme izinli (deneme boyu): yok · aday (ölçüt beklenmeden): önceki gün tuzağı LONG [DÜŞEN + sakin], RSI dönüşü LONG [DÜŞEN + sakin] · sanal ölçüm: 77 giriş bitti, 6 izleniyor · bu hâlde en iyiler: RSI dönüşü LONG 1 giriş +0.4R · önceki gün tuzağı SHORT 1 giriş -1.2R · RSI dönüşü SHORT 4 giriş -3.2R · izin ölçütü: >= 40 giriş, >= +6R, iki yarı artı, >= 8 gün · geçmiş sınama (2 yıl): 169 hücreden 1'i geçti; bu izin kuralı son 30 günde 61 giriş ort +0,13R, 2 yılda 543 giriş ort -0,02R
 USTA erken kesme ölçümü (7 işlem): 6 dk kuralı 0 işlemde tetiklenirdi, fark +0.00R · 45 dk kuralı 7 işlemde, fark +4.79R (artı = kural daha iyi)
 USTA gölge (süzgece takılan girişler, sanal): 91 bitti -34.60R · uzak giriş 48 giriş -26.15R · yeni: tuzak kırılım 11 giriş -2.84R · BTC 1 saat 7 giriş -0.36R · işlem sayısı 6 giriş -0.66R · günlük kâr kilidi 6 giriş +0.18R · BTC 4 saat 5 giriş -2.50R · günlük koruma 4 giriş -0.95R · gece saati 3 giriş -1.44R · aynı yön 15 dk 1 giriş +0.12R · izleniyor 1
-  Gölge açık: STRK LONG 19.12 11:37 giriş 0.04556 · şimdi 0.0468 (+0.54R) · yapı 0.0432798 · uzak giriş
+  Gölge açık: STRK LONG 19.12 11:37 giriş 0.04556 · şimdi 0.04662 (+0.46R) · yapı 0.0432798 · uzak giriş
   Gölge bitti: INJ SHORT 18.12 21:03 giriş 4.909 → çıkış 4.887 (18.12 22:03) · +0.07R (zirve +0.48R) · BTC 4 saat
   Gölge bitti: INJ SHORT 19.12 00:56 giriş 4.938 → çıkış 4.927 (19.12 01:00) · -0.15R (zirve +0.39R) · gece saati
   Gölge bitti: ZEC SHORT 19.12 00:58 giriş 676.96 → çıkış 674.75 (19.12 01:23) · -0.01R (zirve +0.35R) · gece saati
