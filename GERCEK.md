@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-19 08:07 UTC
+# Bot durumu — 2026-12-19 08:13 UTC
 
 Mod: GERCEK HESAP
 Bakiye (özsermaye): 0.27 USDT · kullanılabilir 0.27 USDT
@@ -10,7 +10,7 @@ USTA kurulumlar: STRK LONG 0.0438767 (seviye, seviyede, girilmedi: uzak giriş: 
 USTA karne: 7 işlem · 2 kazanan · -15.80 USDT · seviye 7 işlem -5.67R
 USTA kanıt ölçer (seviye + fib, bütün dönemler): 7 işlem · işlem başı ort -0.81R · %90 aralık -1.25..-0.37R · kenarın sıfır / eksi olma olasılığı %100 · karar 100 işlemde (93 kaldı); o zamana dek kural değişmez
 USTA katlama ölçer (ölçüm, söz değil): işlem başı risk en çok %0.5 · günde ~3.4 işlem · ölçülen ort -0.81R sürerse kasa katlanmaz (küçülür) (günde ~%-1.36) · %90 aralığın alt ucunda (-1.25R) katlanmaz (küçülür), üst ucunda (-0.37R) katlanmaz (küçülür)
-USTA piyasa hâline göre fırsat: şu an YATAY + sakin piyasa · bu hâlde gerçek işleme izinli (deneme boyu): yok · aday (ölçüt beklenmeden): önceki gün tuzağı LONG [DÜŞEN + sakin], RSI dönüşü LONG [DÜŞEN + sakin] · sanal ölçüm: 73 giriş bitti, 8 izleniyor · bu hâlde en iyiler: RSI dönüşü LONG 1 giriş +0.4R · önceki gün tuzağı SHORT 1 giriş -1.2R · RSI dönüşü SHORT 2 giriş -2.5R · izin ölçütü: >= 40 giriş, >= +6R, iki yarı artı, >= 8 gün · geçmiş sınama (2 yıl): 169 hücreden 1'i geçti; bu izin kuralı son 30 günde 61 giriş ort +0,13R, 2 yılda 543 giriş ort -0,02R
+USTA piyasa hâline göre fırsat: şu an YATAY + sakin piyasa · bu hâlde gerçek işleme izinli (deneme boyu): yok · aday (ölçüt beklenmeden): önceki gün tuzağı LONG [DÜŞEN + sakin], RSI dönüşü LONG [DÜŞEN + sakin] · sanal ölçüm: 74 giriş bitti, 7 izleniyor · bu hâlde en iyiler: RSI dönüşü LONG 1 giriş +0.4R · önceki gün tuzağı SHORT 1 giriş -1.2R · RSI dönüşü SHORT 2 giriş -2.5R · izin ölçütü: >= 40 giriş, >= +6R, iki yarı artı, >= 8 gün · geçmiş sınama (2 yıl): 169 hücreden 1'i geçti; bu izin kuralı son 30 günde 61 giriş ort +0,13R, 2 yılda 543 giriş ort -0,02R
 USTA erken kesme ölçümü (7 işlem): 6 dk kuralı 0 işlemde tetiklenirdi, fark +0.00R · 45 dk kuralı 7 işlemde, fark +4.79R (artı = kural daha iyi)
 USTA gölge (süzgece takılan girişler, sanal): 91 bitti -34.60R · uzak giriş 48 giriş -26.15R · yeni: tuzak kırılım 11 giriş -2.84R · BTC 1 saat 7 giriş -0.36R · işlem sayısı 6 giriş -0.66R · günlük kâr kilidi 6 giriş +0.18R · BTC 4 saat 5 giriş -2.50R · günlük koruma 4 giriş -0.95R · gece saati 3 giriş -1.44R · aynı yön 15 dk 1 giriş +0.12R · izleniyor 0
   Gölge bitti: INJ SHORT 18.12 21:03 giriş 4.909 → çıkış 4.887 (18.12 22:03) · +0.07R (zirve +0.48R) · BTC 4 saat
