@@ -1,10 +1,3 @@
-Dec 18 07:38:09 ubuntu-1gb-fsn1-1 python[759900]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 20 istek (son 10 sn 4): user/positions 12, quote/ticker 6, user/balance 1, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 07:48:11 ubuntu-1gb-fsn1-1 python[759900]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 25 istek (son 10 sn 7): user/positions 13, quote/ticker 6, quote/klines 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 07:49:45 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz)...
-Dec 18 07:49:46 ubuntu-1gb-fsn1-1 python[759900]: 2026-12-18 07:49:46 Bot durduruldu (guvenli kapanis)
-Dec 18 07:49:47 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Deactivated successfully.
-Dec 18 07:49:47 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
-Dec 18 07:49:47 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Consumed 2min 47.794s CPU time over 14h 48min 47.367s wall clock time, 84.2M memory peak, 49.9M memory swap peak.
 Dec 18 07:49:47 ubuntu-1gb-fsn1-1 systemd[1]: Started bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
 Dec 18 07:49:49 ubuntu-1gb-fsn1-1 python[782164]: 2026-12-18 07:49:49 Bot basladi | GERCEK HESAP | bakiye 0.27 USDT | risk/islem: U %0.5 | ayni anda en cok acik islem: U 3
 Dec 18 07:53:05 ubuntu-1gb-fsn1-1 python[782164]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 26 istek (son 10 sn 6): user/positions 13, quote/ticker 6, quote/klines 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
@@ -798,3 +791,10 @@ Dec 19 14:48:58 ubuntu-1gb-fsn1-1 python[821082]: 2026-12-19 14:48:58 Bot baslad
 Dec 19 14:50:05 ubuntu-1gb-fsn1-1 python[821082]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 25 istek (son 10 sn 5): user/positions 13, quote/ticker 6, quote/klines 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 19 14:52:10 ubuntu-1gb-fsn1-1 python[821082]: 2026-12-19 14:52:10 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.94 ATR ötede (sınır 0.35)
 Dec 19 14:58:10 ubuntu-1gb-fsn1-1 python[821082]: 2026-12-19 14:58:10 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.39 ATR ötede (sınır 0.35)
+Dec 19 15:00:33 ubuntu-1gb-fsn1-1 python[821082]: 2026-12-19 15:00:33 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, HYPE, 1000PEPE, UNI, XRP, WLD, AAVE, NEAR, STRK, INJ, DOGE, ENA, DOT, FIL, ARB, LINK, APE, BCH, ADA, TAO, SUI, STX, JUP, LTC, APT, PENDLE, GALA
+Dec 19 15:00:34 ubuntu-1gb-fsn1-1 python[821082]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 54 istek (son 10 sn 37): quote/depth 30, user/positions 11, quote/klines 6, quote/ticker 5, user/balance 1, quote/price 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 19 15:01:16 ubuntu-1gb-fsn1-1 python[821082]: 2026-12-19 15:01:16 [U] FIRSAT: 1 sanal giris (YATAY sakin); izlenen 15
+Dec 19 15:01:16 ubuntu-1gb-fsn1-1 python[821082]: 2026-12-19 15:01:16 [U] tarama: 30 coine bakildi, 8 kurulum (4 coin); 4s trendi zayif (ADX < 20.0): 1
+Dec 19 15:03:07 ubuntu-1gb-fsn1-1 python[821082]: 2026-12-19 15:03:07 [U] ZEC-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.38 ATR ötede (sınır 0.35)
+Dec 19 15:05:11 ubuntu-1gb-fsn1-1 python[821082]: 2026-12-19 15:05:11 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.90 ATR ötede (sınır 0.35)
+Dec 19 15:07:03 ubuntu-1gb-fsn1-1 python[821082]: 2026-12-19 15:07:03 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.04 ATR ötede (sınır 0.35)
