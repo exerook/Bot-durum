@@ -1,12 +1,3 @@
-Dec 18 07:28:08 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 07:28:08 [U] SUI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.69 ATR ötede (sınır 0.35)
-Dec 18 07:29:04 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 07:29:04 [U] XRP-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.96 ATR ötede (sınır 0.35)
-Dec 18 07:37:12 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 25 istek (son 10 sn 7): user/positions 13, quote/ticker 6, quote/klines 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 07:40:06 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 07:40:06 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: kazanç/risk düşük: hedef masraftan sonra riskin 0.65 katı (en az 1)
-Dec 18 07:40:06 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 07:40:06 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.75 ATR ötede (sınır 0.35)
-Dec 18 07:41:06 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 07:41:06 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: kazanç/risk düşük: hedef masraftan sonra riskin 0.61 katı (en az 1)
-Dec 18 07:41:06 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 07:41:06 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.78 ATR ötede (sınır 0.35)
-Dec 18 07:44:10 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 07:44:10 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.48 ATR ötede (sınır 0.35)
-Dec 18 07:44:10 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 07:44:10 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.92 ATR ötede (sınır 0.35)
 Dec 18 07:48:06 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 29 istek (son 10 sn 7): user/positions 12, quote/klines 10, quote/ticker 6, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 18 07:49:08 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 07:49:08 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.40 ATR ötede (sınır 0.35)
 Dec 18 07:49:08 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 07:49:08 [U] ONDO-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.84 ATR ötede (sınır 0.35)
@@ -798,3 +789,12 @@ Dec 19 13:41:02 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 13:41:02 [U] STRK-U
 Dec 19 13:45:12 ubuntu-1gb-fsn1-1 python[818711]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 44 istek (son 10 sn 12): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 4, quote/price 3, quote/klines 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 19 13:45:58 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 13:45:58 KAPANDI [U] XRP-USDT LONG | net -0.03R (-3.39 USDT, komisyon dahil, tahmin) | bugun %+0.15
 Dec 19 13:46:05 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 13:46:05 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.06 ATR ötede (sınır 0.35)
+Dec 19 14:00:36 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 14:00:36 [U] evren (30 coin, demo makasi <= %0.35): BTC, ETH, SOL, ZEC, HYPE, UNI, XRP, AAVE, STRK, ENA, LINK, DOT, TAO, DOGE, INIT, LISTA, AVAX, SUI, OPENEDEN, BCH, BNB, ONDO, TRX, TURBO, PENDLE, 1INCH, FIL, RIVER, LTC, KAS | makasi genis / demoda yok: 1000PEPE, WLD, NEAR, INJ, ARB, ADA, MMT, GALA, 10000SATS, JUP
+Dec 19 14:00:37 ubuntu-1gb-fsn1-1 python[818711]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 84 istek (son 10 sn 47): quote/depth 60, user/positions 11, quote/ticker 5, quote/klines 4, user/balance 2, quote/price 1, quote/openInterest 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 19 14:01:13 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 14:01:13 [U] denetim: PENDLE-USDT 24 saatte %+11.1 (3.4 ATR) gitti, bot LONG işlemde değildi: günlük ve 4s yön ayrı
+Dec 19 14:01:30 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 14:01:30 [U] FIRSAT: 4 sanal giris (YATAY sakin); izlenen 43
+Dec 19 14:01:30 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 14:01:30 [U] LAB: demo onayli 4 fikir: H0015 (Fonlama aşırılığı), H0003 (BTC → altcoin gecikmesi), H0012 (Oynaklık patlaması), H0006 (Hacim-fiyat uyumsuzluğu)
+Dec 19 14:01:48 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 14:01:48 [U] tarama: 38 coine bakildi, 4 kurulum (2 coin); 4s trendi zayif (ADX < 20.0): 6; evren disi 8 coinde 0 golge kurulum
+Dec 19 14:02:11 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 14:02:11 [U] ZEC-USDT SHORT: fiyat 669.04 seviyeye (675.092) geldi, 1 dk mum bekleniyor
+Dec 19 14:04:16 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 14:04:16 ntfy bildirimi gitti: Bot işlem açtı: ZEC SHORT
+Dec 19 14:04:16 ubuntu-1gb-fsn1-1 python[818711]: 2026-12-19 14:04:16 ACILDI [U] ZEC-USDT SHORT | giris 668.88 stop 695.64 hedef yok, stop iz surer | 6.737 adet, 10x, risk 180.28 USDT (%0.68)
