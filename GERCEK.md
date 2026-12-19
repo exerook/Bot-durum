@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-19 17:56 UTC
+# Bot durumu — 2026-12-19 18:00 UTC
 
 Mod: GERCEK HESAP
 Bakiye (özsermaye): 0.27 USDT · kullanılabilir 0.27 USDT
@@ -13,8 +13,8 @@ USTA katlama ölçer (ölçüm, söz değil): işlem başı risk en çok %0.5 ·
 USTA piyasa hâline göre fırsat: şu an YATAY + sakin piyasa · bu hâlde gerçek işleme izinli (deneme boyu): yok · aday (ölçüt beklenmeden): önceki gün tuzağı LONG [DÜŞEN + sakin], RSI dönüşü LONG [DÜŞEN + sakin] · sanal ölçüm: 97 giriş bitti, 2 izleniyor · bu hâlde en iyiler: RSI dönüşü LONG 1 giriş +0.4R · önceki gün tuzağı SHORT 4 giriş -2.1R · RSI dönüşü SHORT 18 giriş -2.3R · izin ölçütü: >= 40 giriş, >= +6R, iki yarı artı, >= 8 gün · geçmiş sınama (2 yıl): 169 hücreden 1'i geçti; bu izin kuralı son 30 günde 61 giriş ort +0,13R, 2 yılda 543 giriş ort -0,02R
 USTA erken kesme ölçümü (7 işlem): 6 dk kuralı 0 işlemde tetiklenirdi, fark +0.00R · 45 dk kuralı 7 işlemde, fark +4.79R (artı = kural daha iyi)
 USTA gölge (süzgece takılan girişler, sanal): 94 bitti -33.90R · uzak giriş 51 giriş -25.45R · yeni: tuzak kırılım 11 giriş -2.84R · BTC 1 saat 7 giriş -0.36R · işlem sayısı 6 giriş -0.66R · günlük kâr kilidi 6 giriş +0.18R · BTC 4 saat 5 giriş -2.50R · günlük koruma 4 giriş -0.95R · gece saati 3 giriş -1.44R · aynı yön 15 dk 1 giriş +0.12R · izleniyor 2
-  Gölge açık: STRK LONG 19.12 15:51 giriş 0.04768 · şimdi 0.04567 (-0.46R) · yapı 0.0432792 · uzak giriş
-  Gölge açık: GALA SHORT 19.12 19:51 giriş 0.000985 · şimdi 0.000982 (+0.06R) · yapı 0.00103247 · uzak giriş
+  Gölge açık: STRK LONG 19.12 15:51 giriş 0.04768 · şimdi 0.04574 (-0.44R) · yapı 0.0432792 · uzak giriş
+  Gölge açık: GALA SHORT 19.12 19:51 giriş 0.000985 · şimdi 0.000984 (+0.02R) · yapı 0.00103247 · uzak giriş
   Gölge bitti: XRP SHORT 18.12 16:16 giriş 0.7533 → çıkış 0.7836 (19.12 03:34) · -1.18R (zirve +0.19R) · uzak giriş
   Gölge bitti: ZEC SHORT 18.12 20:21 giriş 661.99 → çıkış 691.73 (19.12 03:34) · -1.28R (zirve +0.28R) · uzak giriş
   Gölge bitti: BNB SHORT 18.12 21:54 giriş 443.56 → çıkış 449.96 (19.12 03:34) · -1.27R (zirve +0.29R) · uzak giriş
