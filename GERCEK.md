@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-19 12:07 UTC
+# Bot durumu — 2026-12-19 12:11 UTC
 
 Mod: GERCEK HESAP
 Bakiye (özsermaye): 0.27 USDT · kullanılabilir 0.27 USDT
