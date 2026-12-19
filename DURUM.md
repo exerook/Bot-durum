@@ -1,15 +1,15 @@
-# Bot durumu — 2026-12-19 23:05 UTC
+# Bot durumu — 2026-12-19 23:07 UTC
 
 Mod: DEMO (VST)
-Bakiye: 26,407.60 USDT · bugün %+0.06 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri +7.25
+Bakiye: 26,398.12 USDT · bugün %+0.01 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri -2.23
 Bot tuşu: açık
 Sorun: yok
 Açık: [I] TAO-USDT LONG 29.6178 adet · giriş 176.46 · stop 177.2 · hedef 193.61 · 19.12 20:12 UTC
 Bitti: 19.12 22:36 [I] SUI SHORT -76.62 USDT · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
 
-YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 39 (hata 1, yarım kalıp yeniden sorulan 0, okunamayan 0) · harcama ~0.40 USD (bugün 0.40) · SON ONAY claude-opus-5-5: çağrı 12 (hata 0, okunamayan 0, bütçeden atlanan 0), kendiliğinden fırsat bakışı 5, gir 0 / bekle 6 / girme 16, harcama ~0.88 USD (bugün 0.88) · son 31 gün toplam ~1.24 / 85 USD
-YZ tarayıcı: 48 tarama · son 16 dk önce: 42 coin, 102 sn (okunamayan / yeni 0) · günün sert hareket edenleri: BTW, LISTA · ani hareket taraması 1 · öne çıkan: INIT g+ 4s+ 1s- 24s+7.1% 7g+91.0% hacim x2.6, BCH g- 4s+ 1s0 24s+1.9% 7g-2.1% hacim x2.0, BTW g+ 4s- 1s- 24s-14.1% 7g-31.5% hacim x1.4
-YZ deneyim hafızası: 324,662 durum (314,711 geçmiş 2 yıl + 9,951 canlı) · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
+YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 40 (hata 1, yarım kalıp yeniden sorulan 0, okunamayan 0) · harcama ~0.41 USD (bugün 0.41) · SON ONAY claude-opus-5-5: çağrı 12 (hata 0, okunamayan 0, bütçeden atlanan 0), kendiliğinden fırsat bakışı 5, gir 0 / bekle 6 / girme 16, harcama ~0.88 USD (bugün 0.88) · son 31 gün toplam ~1.25 / 85 USD
+YZ tarayıcı: 49 tarama · son 3 dk önce: 42 coin, 126 sn (okunamayan / yeni 0) · günün sert hareket edenleri: LISTA, BTW · ani hareket taraması 1 · öne çıkan: INIT g+ 4s+ 1s- 24s+3.3% 7g+88.0% hacim x2.5, AAVE g0 4s+ 1s0 24s-0.4% 7g+7.1% hacim x1.5, BTW g+ 4s- 1s- 24s-15.9% 7g-29.3% hacim x1.2
+YZ deneyim hafızası: 324,671 durum (314,711 geçmiş 2 yıl + 9,960 canlı) · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): 1 işlem · kazanma %0 · ort kazanç +0.00R / kayıp -0.55R · kâr faktörü 0.0 · net -0.55R (-76.62 USDT) · en büyük düşüş 0.55R · kural: 30 işlemde eksiyse boy yarıya iner / durur
   YZ bitti: SUI SHORT -0.55R (-76.62 USDT) · güven %27 · 1.5 saat · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
   YZ açık: TAO LONG giriş 176.46 · stop 177.2 · hedef 193.61 · güven %30 · YZ: TAO 24 saatte BTC'den %6.5 güçlü; %17.7'lik yükselişin ardından yalnız %2.3 geri çekildi ve alıcı mum payı %63. 176.3 desteğine inerse 173.1 altında stopla 
@@ -22,10 +22,10 @@ YZ son onay ölçümü (küçük modelin planları, masraf sonrası): onayladı�
   YZ baş trader (19.12 22:35 UTC, kendi bakışı): TURBO LONG girme %22 -> SHORT GIRME %36: Günlük trend aşağı, kalabalık güçlü biçimde alıcı tarafta (2.07) ve fiyat 5 dokunuşlu 0.00049 direncinin hemen altında. Ancak 4 saatlik yukarı ve mumların hacmi neredeyse sıfır, bu yüzden sinyal güvenilir değil.
   YZ baş trader (19.12 22:35 UTC, kendi bakışı): AAVE LONG bekle %40 -> LONG GIRME %28: AAVE 24 saatte BTC'den %2.3 zayıf, alıcılı mum payı yalnız %34 ve son 4 saatte açık pozisyon artarken kalabalık alıcı tarafta (1.44). 95.8 desteği 6 kez test edilmiş ama hafıza long planlarda tutarlı olarak eksi veriyor.
   YZ baş trader (19.12 22:35 UTC, kendi bakışı): UNI LONG girme %35 -> LONG GIRME %40: UNI 40 saatte geri çekilmeden %14.6 yükseldi ama son 4 saatin hacmi ortalamanın 0.66 katına düştü. Hemen önünde 7'şer dokunuşlu 4.638 ve 4.729 dirençleri var, buradan alım geç kalmış olur.
-YZ son karar (19.12 22:49 UTC): Bitcoin kısa vadede yukarı, son bir haftada geriledi; 42 coinin 35'i artıda, genel hava güçlü ama yön net değil.
-  UNI BEKLE LONG güven %33: Alıcı mum payı 68, 4 saat ve 1 saat yukarı; 4.509 desteğine gelirse 4.928 hedefi riskin yaklaşık 2.8 katı kazandırır. Şimdi girmek yerine bu seviyeyi bekliyorum.
-  ONDO BEKLE LONG güven %27: Günlük aşağı ama 4 saat ve 1 saat yukarı; 0.2203 desteği 4 kez test edilmiş. Fiyat bu seviyeye inerse 0.2385 hedefi riskin yaklaşık 3.6 katı kazandırır, güven 27 bu eşiği geçiyor.
-  APE GIRME LONG güven %38: Alıcı mum payı yalnız 11, yukarı tepkiler zayıf. 0.0517 desteğinden 0.0552'ye kazanç riskin yaklaşık 1.3 katı, bu kendi eşiğimin çok altında.
-  BCH GIRME LONG güven %33: Destek 183.28 dokunuşla sağlam, ama 190.4 hedefi ile kazanç riskin yaklaşık 2 katı kalıyor ve güven 33 ile 40 eşiğinin altında. Bu yüzden girmiyorum.
+YZ son karar (19.12 23:04 UTC): BTC 47144 civarında; 24 saatte artıda ama günlük trend aşağı. 42 coinin 35'i artıda, haber yok, hacimler düşük ve net bir yön yok.
+  1INCH BEKLE SHORT güven %27: Uzun tarafta çok kalabalık (2.14) ve alıcı mum payı %15; benzer durumlarda kısa 3R planları artıda kalmış. Fiyat 0.0510 direncine gelirse short; hedef 0.0470 yaklaşık 4R+ ve güven 27 bu planı geçiyor.
+  KAS GIRME LONG güven %38: Günlük trend aşağı; 0.02334 üstü kırılımın hedefi 0.02569 ama stop yaklaşık %5.6 uzakta, masraf sonrası 1.6R için güven 48 gerekir, 38 veriyorum.
+  UNI GIRME LONG güven %38: 4 saatlik ve 1 saatlik trend yukarı, alıcı mum payı %70 ve 7 günde %19 yükseliş var. Ancak 4.509 girişinden 4.93 hedefe 2.3R; güven 40 gerekir, 38 veriyorum, o yüzden girmiyorum.
+  AAVE GIRME SHORT güven %37: Fiyat 96.9-98.8 direnç bölgesine yakın, alıcı mum payı %29 ve uzun pozisyonlar kalabalık (1.44); kısa fikir mantıklı. Ama 2R için güven 40 gerekir, burada 37 veriyorum, bu yüzden girmiyorum.
 Yaklaşan ABD verisi: yok
 Durum dosyası alanları: {"trades": 1, "giris_bek": 0, "elle_gor": 0, "ai_i": 14, "ai_plan": 3, "tek_bas": 2, "gun": 4, "haber_ms": 1797706826060, "surum": 2, "haber": 0, "ai_karne": 1, "biten": 1}
