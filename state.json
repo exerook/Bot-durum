@@ -31,37 +31,6 @@
    "ai_bozan": "Fiyat 173.1'in alt\u0131nda kapan\u0131rsa geri \u00e7ekilme d\u00fc\u015f\u00fc\u015fe d\u00f6ner. BTC'nin 46000 alt\u0131na sarkmas\u0131 da plan\u0131 bozar.",
    "ai_R": 138.54042390580005,
    "kostu": 1
-  },
-  "cb1I97714494SUI": {
-   "symbol": "SUI-USDT",
-   "side": "SHORT",
-   "strat": "I",
-   "entry": 0.6042,
-   "stop": 0.6175,
-   "stop0": 0.6175,
-   "target": 0.562,
-   "dist": 0.01330000000000009,
-   "qty": 9113.0,
-   "risk_usdt": 121.20290000000081,
-   "risk_pct": 0.4999496863463154,
-   "opened_ms": 1797714494543,
-   "best": 0.6033,
-   "stop_id": "2134395421714898944",
-   "tp_id": "2134395422956412928",
-   "reasons": [
-    "YZ: SUI %12.4 y\u00fckseldikten sonra %5.2 d\u00fc\u015ft\u00fc; mumlar\u0131n yaln\u0131z %15'i al\u0131c\u0131l\u0131. Buna kar\u015f\u0131n kalabal\u0131k long tarafta (1.79) ve a\u00e7\u0131k pozisyon %3.6 artt\u0131. 0.6044 direncine tepki gelirse 0.614'\u00fcn \u00fcst\u00fcnde stopla 0.562 deste\u011fine short."
-   ],
-   "units": [
-    [
-     0.6042,
-     9113.0
-    ]
-   ],
-   "ai_id": "o6b26d443SUI",
-   "ai_guven": 27,
-   "ai_p": 0.275,
-   "ai_bozan": "0.614 ve 0.6175 \u00fcst\u00fcnde kal\u0131c\u0131l\u0131k s\u0131k\u0131\u015fan longlar\u0131n de\u011fil shortlar\u0131n s\u0131k\u0131\u015ft\u0131\u011f\u0131n\u0131 g\u00f6sterir. Piyasan\u0131n genel y\u00fckseli\u015fi s\u00fcrerse plan zay\u0131flar.",
-   "ai_R": 140.47416110000083
   }
  },
  "giris_bek": {},
@@ -74,11 +43,15 @@
   "bas": 0,
   "yarim_n": null,
   "dur": "",
-  "kum": 0.0,
+  "kum": -76.62,
   "tepe": 0.0,
-  "son_zarar": {},
+  "son_zarar": {
+   "SUI|SHORT": 1797719770183
+  },
   "onay": "claude-opus-5-5",
-  "aylik": 85.0
+  "aylik": 85.0,
+  "gun_net": -0.29,
+  "gun": "2026-12-19"
  },
  "ai_plan": {
   "ONDO": {
@@ -150,10 +123,36 @@
  "gun": {
   "gun": "2026-12-19",
   "bas": 26396.2898,
-  "pct": 0.09,
-  "ms": 1797719591804
+  "pct": 0.06,
+  "ms": 1797720243925
  },
  "haber_ms": 1797706826060,
  "surum": 2,
- "haber": []
+ "haber": [],
+ "ai_karne": [
+  [
+   1797719770183,
+   "SUI",
+   "SHORT",
+   -0.55,
+   -76.62,
+   27,
+   1.5,
+   "YZ kapatt\u0131: Fiyat 0.6044 direncinin \u00fcst\u00fcnde kald\u0131, tepki gelmedi ve 15 dakika yukar\u0131; giri\u015f gerek\u00e7esi bozuldu, fiyat stopa yakla\u015f\u0131yor.",
+   "YZ: SUI %12.4 y\u00fckseldikten sonra %5.2 d\u00fc\u015ft\u00fc; mumlar\u0131n yaln\u0131z %15'i al\u0131c\u0131l\u0131. Buna kar\u015f\u0131n kalabal\u0131k long tarafta (1.79) ve a\u00e7\u0131k pozisyon %3.6 artt\u0131. 0.6044 direnc"
+  ]
+ ],
+ "biten": [
+  {
+   "t": 1797719770183,
+   "c": "SUI",
+   "y": "SHORT",
+   "k": "I",
+   "net": -76.62,
+   "giris": 0.6042,
+   "cikis": 0.612,
+   "neden": "YZ kapatt\u0131: Fiyat 0.6044 direncinin \u00fcst\u00fcnde kald\u0131, tepki gelmedi ve 15 dakika yukar\u0131; giri\u015f gerek\u00e7esi bozuldu, fiyat stopa yakla\u015f\u0131yor.",
+   "gerekce": "SUI %12.4 y\u00fckseldikten sonra %5.2 d\u00fc\u015ft\u00fc; mumlar\u0131n yaln\u0131z %15'i al\u0131c\u0131l\u0131. Buna kar\u015f\u0131n kalabal\u0131k long tarafta (1.79) ve a\u00e7\u0131k pozisyon %3.6 artt\u0131. 0.6044 direncine tepki gelirse 0.614'\u00fcn \u00fcst\u00fcnde stopla 0.562 deste\u011fine short."
+  }
+ ]
 }
