@@ -1,6 +1,3 @@
-Dec 18 02:57:05 ubuntu-1gb-fsn1-1 python[759847]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 28 istek (son 10 sn 6): user/positions 13, quote/klines 7, quote/ticker 6, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 18 02:57:06 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 02:57:06 [U] SUI-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.98 ATR ötede (sınır 0.35)
-Dec 18 02:59:11 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 02:59:11 [U] SOL-USDT SHORT: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.02 ATR ötede (sınır 0.35)
 Dec 18 03:01:24 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 03:01:24 [U] FIRSAT: 2 sanal giris (DÜŞEN sakin); izlenen 31
 Dec 18 03:01:24 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 03:01:24 [U] tarama: 41 coine bakildi, 17 kurulum (17 coin); 4s trendi zayif (ADX < 20.0): 9; evren disi 11 coinde 13 golge kurulum
 Dec 18 03:01:26 ubuntu-1gb-fsn1-1 python[759847]: 2026-12-18 03:01:26 [U] DOGE-USDT SHORT: fiyat 0.04579 seviyeye (0.0460913) geldi, 1 dk mum bekleniyor
@@ -798,3 +795,6 @@ Dec 19 06:12:09 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 06:12:09 [U] LISTA-
 Dec 19 06:15:24 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 06:15:24 [U] INIT-USDT SHORT: yeni: sert artış short ama girilmedi: kalabalık zaten short (long/short 0.50, açık pozisyon %13 arttı)
 Dec 19 06:25:09 ubuntu-1gb-fsn1-1 python[807964]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 59 istek (son 10 sn 16): quote/depth 20, user/positions 13, trade/openOrders 11, quote/klines 8, quote/ticker 4, user/balance 3 | borsa: BingX 100410: Too many requests, please retry later
 Dec 19 06:39:02 ubuntu-1gb-fsn1-1 python[807964]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 51 istek (son 10 sn 8): quote/depth 19, user/positions 12, trade/openOrders 10, quote/klines 4, quote/ticker 4, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 19 06:46:15 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 06:46:15 ntfy bildirimi gitti: Bot işlem açtı: LISTA LONG
+Dec 19 06:46:15 ubuntu-1gb-fsn1-1 python[807964]: 2026-12-19 06:46:15 ACILDI [U] LISTA-USDT LONG | giris 0.10355 stop 0.09947 hedef yok, stop iz surer | 21796.9 adet, 10x, risk 88.93 USDT (%0.34)
+Dec 19 06:49:05 ubuntu-1gb-fsn1-1 python[807964]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 60 istek (son 10 sn 12): quote/depth 28, user/positions 11, trade/openOrders 9, quote/klines 5, quote/ticker 5, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
