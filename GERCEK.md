@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-19 07:22 UTC
+# Bot durumu — 2026-12-19 07:32 UTC
 
 Mod: GERCEK HESAP
 Bakiye (özsermaye): 0.27 USDT · kullanılabilir 0.27 USDT
@@ -6,7 +6,7 @@ Bot kasası hesaplanamadı: yalnız demo hesapta
 Çalışan sistem: U (long+short) · en çok 3 işlem · her işlemin pozisyonu bakiyenin %33.3'i · tek işlem en çok bakiyenin 1.5 katı (kaldıraç en çok 10) · acil fren: tek işlemde en çok %3, toplam %9 · canlı giriş türleri: seviye, fib
 USTA: 30 coin (demo makası dar) · günlük + 4s yön aynı, fiyat destek / direnç / Fibonacci seviyesine gelip 1 dk mum hacimle dönünce girer · her işlem bakiyenin %33.3'i · acil fren %9 · kâr zirveden geri verince çıkar · en çok 3 işlem
 USTA evren (30): BTC, ETH, SOL, ZEC, HYPE, 1000PEPE, UNI, NEAR, ENA, XRP, STRK, LINK, AAVE, WLD, SUI, LISTA, TAO, INJ, ARB, DOGE, ADA, AVAX, BNB, LTC, ONDO, INIT, RIVER, 10000SATS, OPENEDEN, NOT
-USTA kurulumlar: ZEC SHORT 727.843 (seviye); ZEC SHORT 763.47 (seviye); STRK LONG 0.0438767 (seviye); STRK LONG 0.0423126 (fib); LISTA LONG 0.09372 (seviye, seviyede, girilmedi: uzak giriş: fiyat seviyeden 1.22 ATR ötede (sınır 0.35)); LISTA LONG 0.09098 (seviye)
+USTA kurulumlar: ZEC SHORT 727.843 (seviye); ZEC SHORT 763.47 (seviye); STRK LONG 0.0438767 (seviye); STRK LONG 0.0423126 (fib); LISTA LONG 0.09372 (seviye, seviyede, girilmedi: uzak giriş: fiyat seviyeden 1.21 ATR ötede (sınır 0.35)); LISTA LONG 0.09098 (seviye)
 USTA karne: 7 işlem · 2 kazanan · -15.80 USDT · seviye 7 işlem -5.67R
 USTA kanıt ölçer (seviye + fib, bütün dönemler): 7 işlem · işlem başı ort -0.81R · %90 aralık -1.25..-0.37R · kenarın sıfır / eksi olma olasılığı %100 · karar 100 işlemde (93 kaldı); o zamana dek kural değişmez
 USTA katlama ölçer (ölçüm, söz değil): işlem başı risk en çok %0.5 · günde ~3.4 işlem · ölçülen ort -0.81R sürerse kasa katlanmaz (küçülür) (günde ~%-1.38) · %90 aralığın alt ucunda (-1.25R) katlanmaz (küçülür), üst ucunda (-0.37R) katlanmaz (küçülür)
@@ -41,15 +41,15 @@ USTA düz gün ölçümü: gerçek işlemler düz (BTC ADX<20) 0 +0.00R / trendl
 USTA göreceli güç ölçümü (girişte coin son 24 saatte BTC'ye göre işlem yönünde): gerçek güçlü 3 -3.94R / zayıf 4 -1.73R · gölge güçlü 22 -12.30R / zayıf 68 -22.41R
 Kapanan işlemler bugün: %+0.00 · günlük zarar sınırı yok (kullanıcı kararı)
 USTA koruma: kendi sonucu -1 USDT (tepe +0; tepeden hesabın %10'i kadar düşerse durur)
-Son tarama kararı (19.12 07:20 UTC): BEKLE · LISTA seviyede döndü ama girilmedi: uzak giriş: fiyat seviyeden 1.22 ATR ötede (sınır 0.35)
-Botun kendine sorduğu sorular (19.12 07:15 UTC):
+Son tarama kararı (19.12 07:31 UTC): BEKLE · LISTA seviyede döndü ama girilmedi: uzak giriş: fiyat seviyeden 1.21 ATR ötede (sınır 0.35)
+Botun kendine sorduğu sorular (19.12 07:30 UTC):
   ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (0 bot işlemi)
   ✅ Elle açılmış pozisyon var mı? yok
   ✅ Bot yeni işleme girebilecek kadar boş teminat var mı? evet: kullanılabilir 0 / hesap 0 USDT
   ℹ️ Günlük zarar sınırı var mı? yok (kullanıcı kararı); kapanan işlemler bugün %+0.00
-  ✅ Son tarama zamanında yapıldı mı? evet: 14 dk önce
+  ✅ Son tarama zamanında yapıldı mı? evet: 29 dk önce
   ✅ Son girişlerde fiyat ne kadar kaydı? son 5 girişte ortalama %0.00
-  ℹ️ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? evet: son 1 saatte 24 kez piyasa verisi anlık reddedildi · sonuncusu 2 dk önce
+  ℹ️ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? evet: son 1 saatte 23 kez piyasa verisi anlık reddedildi · sonuncusu 14 dk önce
   ℹ️ Piyasa trend takibine uygun mu? zayıf: BTC günlük trend aşağı, 4 saatlik trend gücü 19 (zayıf (yatay)); yatay piyasada bot az işlem açar, küçük zararlar olabilir
 Son tarama: 2026-12-19T07:00:22+00:00
 
