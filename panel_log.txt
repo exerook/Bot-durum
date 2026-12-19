@@ -241,3 +241,4 @@ Dec 19 09:04:12 ubuntu-1gb-fsn1-1 python[814270]: positionHistory LISTA-USDT: {"
 Dec 19 09:04:13 ubuntu-1gb-fsn1-1 python[814270]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 7 istek (son 10 sn 7): quote/klines 5, quote/ticker 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 19 09:04:17 ubuntu-1gb-fsn1-1 python[814270]: gecmis teshis: borsa yolu: 33 satir
 Dec 19 09:05:03 ubuntu-1gb-fsn1-1 python[814270]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 166 istek (son 10 sn 31): quote/depth 65, user/balance 43, user/positions 43, quote/klines 10, trade/openOrders 4, quote/contracts 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 19 09:12:08 ubuntu-1gb-fsn1-1 python[814270]: analiz: 316 coin, 0 hata, 0 haber
