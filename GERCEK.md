@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-19 13:14 UTC
+# Bot durumu — 2026-12-19 13:25 UTC
 
 Mod: GERCEK HESAP
 Bakiye (özsermaye): 0.27 USDT · kullanılabilir 0.27 USDT
@@ -9,11 +9,11 @@ USTA evren (30): BTC, ETH, SOL, ZEC, HYPE, 1000PEPE, UNI, NEAR, XRP, ENA, STRK, 
 USTA kurulumlar: ZEC SHORT 684.545 (seviye); ZEC SHORT 709.413 (seviye); NEAR SHORT 2.4995 (seviye); NEAR SHORT 2.527 (seviye); STRK LONG 0.0438767 (seviye, seviyede, girilmedi: uzak giriş: fiyat seviyeden 1.50 ATR ötede (sınır 0.35)); STRK LONG 0.0423126 (fib); LISTA LONG 0.09235 (seviye); LISTA LONG 0.0794232 (seviye)
 USTA karne: 7 işlem · 2 kazanan · -15.80 USDT · seviye 7 işlem -5.67R
 USTA kanıt ölçer (seviye + fib, bütün dönemler): 7 işlem · işlem başı ort -0.81R · %90 aralık -1.25..-0.37R · kenarın sıfır / eksi olma olasılığı %100 · karar 100 işlemde (93 kaldı); o zamana dek kural değişmez
-USTA katlama ölçer (ölçüm, söz değil): işlem başı risk en çok %0.5 · günde ~3.1 işlem · ölçülen ort -0.81R sürerse kasa katlanmaz (küçülür) (günde ~%-1.24) · %90 aralığın alt ucunda (-1.25R) katlanmaz (küçülür), üst ucunda (-0.37R) katlanmaz (küçülür)
+USTA katlama ölçer (ölçüm, söz değil): işlem başı risk en çok %0.5 · günde ~3.0 işlem · ölçülen ort -0.81R sürerse kasa katlanmaz (küçülür) (günde ~%-1.23) · %90 aralığın alt ucunda (-1.25R) katlanmaz (küçülür), üst ucunda (-0.37R) katlanmaz (küçülür)
 USTA piyasa hâline göre fırsat: şu an YATAY + sakin piyasa · bu hâlde gerçek işleme izinli (deneme boyu): yok · aday (ölçüt beklenmeden): önceki gün tuzağı LONG [DÜŞEN + sakin], RSI dönüşü LONG [DÜŞEN + sakin] · sanal ölçüm: 84 giriş bitti, 11 izleniyor · bu hâlde en iyiler: RSI dönüşü LONG 1 giriş +0.4R · önceki gün tuzağı SHORT 2 giriş -1.1R · RSI dönüşü SHORT 8 giriş -3.7R · izin ölçütü: >= 40 giriş, >= +6R, iki yarı artı, >= 8 gün · geçmiş sınama (2 yıl): 169 hücreden 1'i geçti; bu izin kuralı son 30 günde 61 giriş ort +0,13R, 2 yılda 543 giriş ort -0,02R
 USTA erken kesme ölçümü (7 işlem): 6 dk kuralı 0 işlemde tetiklenirdi, fark +0.00R · 45 dk kuralı 7 işlemde, fark +4.79R (artı = kural daha iyi)
 USTA gölge (süzgece takılan girişler, sanal): 92 bitti -34.32R · uzak giriş 49 giriş -25.87R · yeni: tuzak kırılım 11 giriş -2.84R · BTC 1 saat 7 giriş -0.36R · işlem sayısı 6 giriş -0.66R · günlük kâr kilidi 6 giriş +0.18R · BTC 4 saat 5 giriş -2.50R · günlük koruma 4 giriş -0.95R · gece saati 3 giriş -1.44R · aynı yön 15 dk 1 giriş +0.12R · izleniyor 1
-  Gölge açık: STRK LONG 19.12 15:51 giriş 0.04768 · şimdi 0.04747 (-0.05R) · yapı 0.0432792 · uzak giriş
+  Gölge açık: STRK LONG 19.12 15:51 giriş 0.04768 · şimdi 0.04678 (-0.20R) · yapı 0.0432792 · uzak giriş
   Gölge bitti: INJ SHORT 19.12 00:56 giriş 4.938 → çıkış 4.927 (19.12 01:00) · -0.15R (zirve +0.39R) · gece saati
   Gölge bitti: ZEC SHORT 19.12 00:58 giriş 676.96 → çıkış 674.75 (19.12 01:23) · -0.01R (zirve +0.35R) · gece saati
   Gölge bitti: XRP SHORT 18.12 16:16 giriş 0.7533 → çıkış 0.7836 (19.12 03:34) · -1.18R (zirve +0.19R) · uzak giriş
@@ -44,14 +44,14 @@ USTA göreceli güç ölçümü (girişte coin son 24 saatte BTC'ye göre işlem
 Kapanan işlemler bugün: %+0.00 · günlük zarar sınırı yok (kullanıcı kararı)
 USTA koruma: kendi sonucu -1 USDT (tepe +0; tepeden hesabın %10'i kadar düşerse durur)
 Son tarama kararı (19.12 13:14 UTC): BEKLE · STRK seviyede döndü ama girilmedi: uzak giriş: fiyat seviyeden 1.50 ATR ötede (sınır 0.35)
-Botun kendine sorduğu sorular (19.12 13:01 UTC):
+Botun kendine sorduğu sorular (19.12 13:17 UTC):
   ✅ Borsadaki pozisyonlar botun kaydıyla aynı mı? evet (0 bot işlemi)
   ✅ Elle açılmış pozisyon var mı? yok
   ✅ Bot yeni işleme girebilecek kadar boş teminat var mı? evet: kullanılabilir 0 / hesap 0 USDT
   ℹ️ Günlük zarar sınırı var mı? yok (kullanıcı kararı); kapanan işlemler bugün %+0.00
-  ✅ Son tarama zamanında yapıldı mı? evet: 1 dk önce
+  ✅ Son tarama zamanında yapıldı mı? evet: 16 dk önce
   ✅ Son girişlerde fiyat ne kadar kaydı? son 5 girişte ortalama %0.00
-  ℹ️ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? evet: son 1 saatte 21 kez piyasa verisi anlık reddedildi · sonuncusu 1 dk önce
+  ℹ️ Borsa botu yavaşlattı mı (meşgul / kısıtlama)? evet: son 1 saatte 2 kez piyasa verisi anlık reddedildi · sonuncusu 0 dk önce
   ✅ Piyasa trend takibine uygun mu? evet: BTC günlük trend aşağı, 4 saatlik trend gücü 20 (orta)
 Son tarama: 2026-12-19T13:00:25+00:00
 
