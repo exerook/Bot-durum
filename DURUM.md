@@ -1,17 +1,18 @@
-# Bot durumu — 2026-12-19 21:07 UTC
+# Bot durumu — 2026-12-19 21:09 UTC
 
 Mod: DEMO (VST)
-Bakiye: 26,454.60 USDT · bugün %+0.22 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri +54.25
+Bakiye: 26,448.83 USDT · bugün %+0.20 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri +48.48
 Bot tuşu: açık
 Sorun: yok
 Açık: [I] TAO-USDT LONG 29.6178 adet · giriş 176.46 · stop 172.4 · hedef 188.6 · 19.12 20:12 UTC
+Açık: [I] SUI-USDT SHORT 9113 adet · giriş 0.6042 · stop 0.6175 · hedef 0.562 · 19.12 21:08 UTC
 
 YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 29 (hata 1, yarım kalıp yeniden sorulan 0, okunamayan 0) · harcama ~0.28 USD (bugün 0.28) · SON ONAY claude-opus-5-5: çağrı 8 (hata 0, okunamayan 0, bütçeden atlanan 0), kendiliğinden fırsat bakışı 3, gir 0 / bekle 5 / girme 8, harcama ~0.52 USD (bugün 0.52) · son 31 gün toplam ~0.76 / 85 USD
-YZ tarayıcı: 38 tarama · son 3 dk önce: 42 coin, 105 sn (okunamayan / yeni 0) · günün sert hareket edenleri: LISTA, BTW · ani hareket taraması 0 · öne çıkan: APE g0 4s+ 1s- 24s-1.5% 7g+4.4% hacim x2.3, BTW g+ 4s- 1s- 24s-14.8% 7g-31.8% hacim x1.4, WLD g0 4s+ 1s+ 24s+10.7% 7g+29.5% hacim x1.8
+YZ tarayıcı: 38 tarama · son 5 dk önce: 42 coin, 105 sn (okunamayan / yeni 0) · günün sert hareket edenleri: LISTA, BTW · ani hareket taraması 0 · öne çıkan: APE g0 4s+ 1s- 24s-1.5% 7g+4.4% hacim x2.3, BTW g+ 4s- 1s- 24s-14.8% 7g-31.8% hacim x1.4, WLD g0 4s+ 1s+ 24s+10.7% 7g+29.5% hacim x1.8
 YZ deneyim hafızası: 324,646 durum (314,711 geçmiş 2 yıl + 9,935 canlı) · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): henüz biten işlem yok · kural: 30 işlemde eksiyse boy yarıya iner / durur
   YZ açık: TAO LONG giriş 176.46 · stop 172.4 · hedef 188.6 · güven %30 · YZ: TAO 24 saatte BTC'den %6.5 güçlü; %17.7'lik yükselişin ardından yalnız %2.3 geri çekildi ve alıcı mum payı %63. 176.3 desteğine inerse 173.1 altında stopla 
-  YZ bekleyen plan: SUI SHORT fiyat 0.6044 olursa · stop 0.6175 · hedef 0.562 · güven %27
+  YZ açık: SUI SHORT giriş 0.6042 · stop 0.6175 · hedef 0.562 · güven %27 · YZ: SUI %12.4 yükseldikten sonra %5.2 düştü; mumların yalnız %15'i alıcılı. Buna karşın kalabalık long tarafta (1.79) ve açık pozisyon %3.6 arttı. 0.6044 direnc
   YZ bekleyen plan: ONDO SHORT fiyat 0.2259 olursa · stop 0.2296 · hedef 0.2116 · güven %31
   YZ bekleyen plan: WLD LONG fiyat 0.2535 olursa · stop 0.2465 · hedef 0.273 · güven %35
 YZ karar ölçümü (her karar sanal izlenir, masraf sonrası): açılan henüz yok · gir / bekle dedi, kod reddetti henüz yok · girme dedi (ne kaçırdı) 4 karar, hedefe %25, ort -0.65R · taban: yalnız hafıza 1 karar, hedefe %0, ort -1.00R · izlenen 104
@@ -26,4 +27,4 @@ YZ son karar (19.12 21:04 UTC): BTC 46969 civarında; günlük trend aşağı, 4
   APT GIRME SHORT güven %40: Fiyat 0.38 direncine (10 dokunma) yakın, 15 dakikalık trend aşağı. Ancak kazanç riskin 1.6 katı kadar ve güven bunu karşılamıyor.
   APE GIRME SHORT güven %38: Fiyat 0.0527 direncine yakın, alıcı payı yalnız düşük ve 1 saatlik trend aşağı. Hedef 0.0496 (13 kez test edilmiş) desteği; kazanç-risk oranı yeterince yüksek değil.
 Yaklaşan ABD verisi: yok
-Durum dosyası alanları: {"trades": 1, "giris_bek": 0, "elle_gor": 0, "ai_i": 12, "ai_plan": 3, "tek_bas": 2, "gun": 4, "haber_ms": 1797706826060, "surum": 2, "haber": 0}
+Durum dosyası alanları: {"trades": 2, "giris_bek": 0, "elle_gor": 0, "ai_i": 12, "ai_plan": 2, "tek_bas": 2, "gun": 4, "haber_ms": 1797706826060, "surum": 2, "haber": 0}
