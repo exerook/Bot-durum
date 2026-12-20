@@ -105,6 +105,27 @@
    "kayma": 0.0,
    "taraf": 1,
    "son_ms": 1797799882710
+  },
+  "ALGO": {
+   "coin": "ALGO",
+   "karar": "bekle",
+   "yon": "LONG",
+   "giris": 0.1115,
+   "stop": 0.1076,
+   "hedef": 0.1359,
+   "guven": 18,
+   "plan": true,
+   "strateji": "geri \u00e7ekilme",
+   "gerekce": "30 g\u00fcnde %59, 24 saatte %10,5 y\u00fckselen coin 0,1082 ve 0,1056 k\u0131r\u0131l\u0131mlar\u0131n\u0131n \u00fcst\u00fcnde kapan\u0131yor. Fonlama eksi ve long/short 0,99, yani kalabal\u0131k long'a y\u0131\u011f\u0131lmam\u0131\u015f; ama son saatlik mumda 1,68'lik \u00fcst i\u011fne var, \u015fimdiden girmek kovalamak olur.",
+   "bozan": "0,1082 deste\u011finin alt\u0131nda, 0,1076 alt\u0131nda saatlik kapan\u0131\u015f k\u0131r\u0131l\u0131m\u0131n geri al\u0131nd\u0131\u011f\u0131n\u0131 g\u00f6sterir.",
+   "id": "o6b282aa9ALGO",
+   "a24": 0.01788417314353914,
+   "hafiza_p": 0.16275265017667853,
+   "t": 1797794473840,
+   "onay": true,
+   "kayma": 0.0,
+   "taraf": -1,
+   "son_ms": 1797808890777
   }
  },
  "tek_bas": {
@@ -114,8 +135,8 @@
  "gun": {
   "gun": "2026-12-20",
   "bas": 26379.4582,
-  "pct": -0.53,
-  "ms": 1797794335498
+  "pct": -0.47,
+  "ms": 1797794922071
  },
  "haber_ms": 1797793235291,
  "surum": 2,
