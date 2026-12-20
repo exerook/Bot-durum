@@ -1,14 +1,14 @@
-Sun Dec 20 05:23:25 AM UTC 2026
- 05:23:25 up 22 days,  7:30,  0 users,  load average: 0.14, 0.15, 0.10
+Sun Dec 20 05:30:54 AM UTC 2026
+ 05:30:54 up 22 days,  7:37,  0 users,  load average: 0.17, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         299          81           4         572         628
+Mem:             927         298          81           4         573         629
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 05:20:15 UTC NRestarts=0 MemoryCurrent=86499328 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 05:20:15 UTC NRestarts=0 MemoryCurrent=29466624 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 05:20:15 UTC NRestarts=0 MemoryCurrent=34373632 
-heartbeat: 2026-12-20T05:23:24+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 05:20:15 UTC NRestarts=0 MemoryCurrent=86568960 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 05:20:15 UTC NRestarts=0 MemoryCurrent=29605888 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 05:20:15 UTC NRestarts=0 MemoryCurrent=34398208 
+heartbeat: 2026-12-20T05:30:52+00:00
 kod: 52a7ab6 Ölçüm düzeltmesi: yalnız süresi dolmuş kararlardan ders çıkar; dokunulmamış planla karşılaştırma
 oto guncelleme: active
 2026-12-19 20:58:39 guncellendi fab5c12 Canlı ekran: botun her adımı bir trader'ın bilgisayarı gibi izlenir; kararlara strateji adı | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py deploy/canli.py deploy/ekran.html deploy/panel.py ekran.py tests/test_ekran.py tests/test_panel.py
