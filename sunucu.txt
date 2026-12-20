@@ -1,17 +1,17 @@
-Sun Dec 20 06:53:02 AM UTC 2026
- 06:53:02 up 22 days,  8:59,  0 users,  load average: 0.05, 0.10, 0.09
+Sun Dec 20 06:56:13 AM UTC 2026
+ 06:56:13 up 22 days,  9:02,  0 users,  load average: 0.07, 0.10, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         342          69           4         540         584
+Mem:             927         294          91           4         566         632
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 05:41:06 UTC NRestarts=0 MemoryCurrent=121122816 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 05:41:07 UTC NRestarts=0 MemoryCurrent=30015488 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 05:41:07 UTC NRestarts=0 MemoryCurrent=34910208 
-heartbeat: 2026-12-20T06:52:56+00:00
-kod: 6355cb1 Kazanana yer bırak: kâr riskin 1,5 katına ulaşmadan stop kâra çekilmez
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 06:53:03 UTC NRestarts=0 MemoryCurrent=87392256 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 06:53:03 UTC NRestarts=0 MemoryCurrent=29753344 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 06:53:03 UTC NRestarts=0 MemoryCurrent=34369536 
+heartbeat: 2026-12-20T06:56:12+00:00
+kod: 5d58c23 Stopu kâra çekme kararı yapay zekânın: kilit kalktı, ölçüm önünde, kâr 1,5R olunca Opus'a hemen sorulur (alsın ama vermesin)
 oto guncelleme: active
-2026-12-19 21:09:15 guncellendi bdab52f Canlı ekran: adım kaydı her zaman hazır; denetim için bir kez rapora eklenir | yeniden baslatildi | degisen: ayarlar.env deploy/canli.py deploy/durum.sh tests/test_ekran.py
 2026-12-19 21:30:45 guncellendi e0e9a01 Canlı ekran: uzun coin adları ve küçük fiyatlar sığar; denetim kaydı kapandı | yeniden baslatildi | degisen: ayarlar.env deploy/ekran.html
 2026-12-20 05:20:15 guncellendi 52a7ab6 Ölçüm düzeltmesi: yalnız süresi dolmuş kararlardan ders çıkar; dokunulmamış planla karşılaştırma | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py tests/test_ai_islem.py
 2026-12-20 05:41:07 guncellendi 6355cb1 Kazanana yer bırak: kâr riskin 1,5 katına ulaşmadan stop kâra çekilmez | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py tests/test_ai_islem.py tests/test_bot.py
+2026-12-20 06:53:03 guncellendi 5d58c23 Stopu kâra çekme kararı yapay zekânın: kilit kalktı, ölçüm önünde, kâr 1,5R olunca Opus'a hemen soru | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py tests/test_ai_islem.py tests/test_bot.py
