@@ -54,26 +54,6 @@
   "gun": "2026-12-19"
  },
  "ai_plan": {
-  "ONDO": {
-   "coin": "ONDO",
-   "karar": "bekle",
-   "yon": "SHORT",
-   "giris": 0.2259,
-   "stop": 0.2296,
-   "hedef": 0.2116,
-   "guven": 31,
-   "plan": true,
-   "gerekce": "G\u00fcnl\u00fck trend a\u015fa\u011f\u0131, fiyat 30 g\u00fcnde %25.6 d\u00fc\u015ft\u00fc ve long_short 1.12 ile kalabal\u0131k long tarafta. 0.2259 direncinden (10 saat \u00f6nce dokunuldu) 0.2116'daki 4 dokunu\u015flu deste\u011fe do\u011fru short plan\u0131 yakla\u015f\u0131k 3R getiriyor; haf\u0131zada short 3R planlar\u0131 taban\u0131n \u00fcst\u00fcnde \u00e7\u0131km\u0131\u015f (%28'e kar\u015f\u0131 %21).",
-   "bozan": "0.2285 ve 0.2296 \u00fcst\u00fcnde hacimli kapan\u0131\u015f aral\u0131\u011f\u0131 yukar\u0131 k\u0131rar. BTC'nin 4 saatlik y\u00fckseli\u015fi g\u00fc\u00e7lenirse fiyat diren\u00e7te durmayabilir.",
-   "id": "o6b26e4c1ONDO",
-   "a24": 0.010463886370504681,
-   "hafiza_p": 0.2575611111111119,
-   "t": 1797711041244,
-   "onay": true,
-   "kayma": 0.0,
-   "taraf": 1,
-   "son_ms": 1797725464808
-  },
   "WLD": {
    "coin": "WLD",
    "karar": "bekle",
@@ -123,8 +103,8 @@
  "gun": {
   "gun": "2026-12-20",
   "bas": 26379.4582,
-  "pct": 0.0,
-  "ms": 1797725275130
+  "pct": 0.07,
+  "ms": 1797725930027
  },
  "haber_ms": 1797706826060,
  "surum": 2,
