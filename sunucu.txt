@@ -1,17 +1,17 @@
-Sun Dec 20 07:56:22 AM UTC 2026
- 07:56:22 up 22 days, 10:03,  0 users,  load average: 0.05, 0.08, 0.08
+Sun Dec 20 08:00:13 AM UTC 2026
+ 08:00:13 up 22 days, 10:06,  0 users,  load average: 0.07, 0.10, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         314          63           4         574         613
+Mem:             927         296          81           4         575         631
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:35:15 UTC NRestarts=0 MemoryCurrent=86302720 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:35:16 UTC NRestarts=0 MemoryCurrent=34086912 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:35:16 UTC NRestarts=0 MemoryCurrent=34422784 
-heartbeat: 2026-12-20T07:56:21+00:00
-kod: 36e13ab Demoda alınıp satılamayacak (makası geniş) coin taranmaz, yerine sıradaki bakılır
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:56:23 UTC NRestarts=0 MemoryCurrent=79032320 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:56:24 UTC NRestarts=0 MemoryCurrent=29704192 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:56:24 UTC NRestarts=0 MemoryCurrent=34377728 
+heartbeat: 2026-12-20T08:00:10+00:00
+kod: f185bad Makas süzgeci yalnız açıkça geniş coini eler; sınırda oynayan taranır
 oto guncelleme: active
-2026-12-20 05:41:07 guncellendi 6355cb1 Kazanana yer bırak: kâr riskin 1,5 katına ulaşmadan stop kâra çekilmez | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py tests/test_ai_islem.py tests/test_bot.py
 2026-12-20 06:53:03 guncellendi 5d58c23 Stopu kâra çekme kararı yapay zekânın: kilit kalktı, ölçüm önünde, kâr 1,5R olunca Opus'a hemen soru | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py tests/test_ai_islem.py tests/test_bot.py
 2026-12-20 07:14:16 guncellendi 2377a63 Tek talimat: üç rol aynı özü okur, sıralı düşünme, sabit güven eşiği yok; ilk 30 işlem bitene dek  | yeniden baslatildi | degisen: ai_islem.py ai_trader.py tests/test_ai_islem.py
 2026-12-20 07:35:16 guncellendi 36e13ab Demoda alınıp satılamayacak (makası geniş) coin taranmaz, yerine sıradaki bakılır | yeniden baslatildi | degisen: ai_islem.py tests/test_ai_islem.py
+2026-12-20 07:56:24 guncellendi f185bad Makas süzgeci yalnız açıkça geniş coini eler; sınırda oynayan taranır | yeniden baslatildi | degisen: ai_islem.py tests/test_ai_islem.py
