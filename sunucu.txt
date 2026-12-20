@@ -1,17 +1,17 @@
-Sun Dec 20 07:35:14 AM UTC 2026
- 07:35:14 up 22 days,  9:41,  0 users,  load average: 0.04, 0.07, 0.08
+Sun Dec 20 07:38:26 AM UTC 2026
+ 07:38:26 up 22 days,  9:45,  0 users,  load average: 0.07, 0.08, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         304          79           4         569         622
+Mem:             927         298          84           4         569         628
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:14:15 UTC NRestarts=0 MemoryCurrent=80773120 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:14:16 UTC NRestarts=0 MemoryCurrent=32370688 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:14:16 UTC NRestarts=0 MemoryCurrent=34414592 
-heartbeat: 2026-12-20T07:35:12+00:00
-kod: 2377a63 Tek talimat: üç rol aynı özü okur, sıralı düşünme, sabit güven eşiği yok; ilk 30 işlem bitene dek donduruldu
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:35:15 UTC NRestarts=0 MemoryCurrent=78245888 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:35:16 UTC NRestarts=0 MemoryCurrent=29696000 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:35:16 UTC NRestarts=0 MemoryCurrent=34377728 
+heartbeat: 2026-12-20T07:38:23+00:00
+kod: 36e13ab Demoda alınıp satılamayacak (makası geniş) coin taranmaz, yerine sıradaki bakılır
 oto guncelleme: active
-2026-12-20 05:20:15 guncellendi 52a7ab6 Ölçüm düzeltmesi: yalnız süresi dolmuş kararlardan ders çıkar; dokunulmamış planla karşılaştırma | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py tests/test_ai_islem.py
 2026-12-20 05:41:07 guncellendi 6355cb1 Kazanana yer bırak: kâr riskin 1,5 katına ulaşmadan stop kâra çekilmez | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py tests/test_ai_islem.py tests/test_bot.py
 2026-12-20 06:53:03 guncellendi 5d58c23 Stopu kâra çekme kararı yapay zekânın: kilit kalktı, ölçüm önünde, kâr 1,5R olunca Opus'a hemen soru | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py tests/test_ai_islem.py tests/test_bot.py
 2026-12-20 07:14:16 guncellendi 2377a63 Tek talimat: üç rol aynı özü okur, sıralı düşünme, sabit güven eşiği yok; ilk 30 işlem bitene dek  | yeniden baslatildi | degisen: ai_islem.py ai_trader.py tests/test_ai_islem.py
+2026-12-20 07:35:16 guncellendi 36e13ab Demoda alınıp satılamayacak (makası geniş) coin taranmaz, yerine sıradaki bakılır | yeniden baslatildi | degisen: ai_islem.py tests/test_ai_islem.py
