@@ -1,5 +1,37 @@
 {
- "trades": {},
+ "trades": {
+  "cb1I97770394EVAA": {
+   "symbol": "EVAA-USDT",
+   "side": "SHORT",
+   "strat": "I",
+   "entry": 0.486,
+   "stop": 0.511,
+   "stop0": 0.511,
+   "target": 0.4053,
+   "dist": 0.025000000000000022,
+   "qty": 5102.48,
+   "risk_usdt": 127.5620000000001,
+   "risk_pct": 0.499999938449936,
+   "opened_ms": 1797770394612,
+   "best": 0.486,
+   "stop_id": "2134629882293477376",
+   "tp_id": "2134629883354636288",
+   "reasons": [
+    "YZ: 23 saattir 0,567 deste\u011finin alt\u0131nda kapan\u0131yor, al\u0131c\u0131 mum pay\u0131 yaln\u0131z %15, long/short 3,04 ve fonlama pozitif: y\u0131\u011f\u0131lan longlar \u00e7\u00f6z\u00fcl\u00fcrse fiyat a\u015fa\u011f\u0131 itilir. Dipte satmak yerine 4 kez dokunulmu\u015f 0,4877 direncine tepki bekleniyor; stop 0,508 \u00fcst\u00fcnde yakla\u015f\u0131k %4,8, hedef 0,405 deste\u011fi yakla\u015f\u0131k 3 kat"
+   ],
+   "units": [
+    [
+     0.486,
+     5102.48
+    ]
+   ],
+   "ai_id": "o6b27c883EVAA",
+   "ai_guven": 30,
+   "ai_p": 0.263,
+   "ai_bozan": "Fiyat\u0131n 0,508 direncinin \u00fcst\u00fcnde saatlik kapan\u0131\u015f yapmas\u0131 d\u00fc\u015f\u00fc\u015f\u00fcn bitti\u011fini g\u00f6sterir. 0,4747 deste\u011finden g\u00fc\u00e7l\u00fc hacimli bir d\u00f6n\u00fc\u015f de fikri zay\u0131flat\u0131r.",
+   "ai_R": 136.2413184800001
+  }
+ },
  "giris_bek": {},
  "elle_gor": {},
  "ai_i": {
@@ -62,27 +94,6 @@
    "kayma": 0.0,
    "taraf": 1,
    "son_ms": 1797782822961
-  },
-  "EVAA": {
-   "coin": "EVAA",
-   "karar": "bekle",
-   "yon": "SHORT",
-   "giris": 0.4875,
-   "stop": 0.511,
-   "hedef": 0.4053,
-   "guven": 30,
-   "plan": true,
-   "strateji": "kalabal\u0131k s\u0131k\u0131\u015fmas\u0131",
-   "gerekce": "23 saattir 0,567 deste\u011finin alt\u0131nda kapan\u0131yor, al\u0131c\u0131 mum pay\u0131 yaln\u0131z %15, long/short 3,04 ve fonlama pozitif: y\u0131\u011f\u0131lan longlar \u00e7\u00f6z\u00fcl\u00fcrse fiyat a\u015fa\u011f\u0131 itilir. Dipte satmak yerine 4 kez dokunulmu\u015f 0,4877 direncine tepki bekleniyor; stop 0,508 \u00fcst\u00fcnde yakla\u015f\u0131k %4,8, hedef 0,405 deste\u011fi yakla\u015f\u0131k 3 kat.",
-   "bozan": "Fiyat\u0131n 0,508 direncinin \u00fcst\u00fcnde saatlik kapan\u0131\u015f yapmas\u0131 d\u00fc\u015f\u00fc\u015f\u00fcn bitti\u011fini g\u00f6sterir. 0,4747 deste\u011finden g\u00fc\u00e7l\u00fc hacimli bir d\u00f6n\u00fc\u015f de fikri zay\u0131flat\u0131r.",
-   "id": "o6b27c883EVAA",
-   "a24": 0.027806402857927973,
-   "hafiza_p": 0.22677388836329251,
-   "t": 1797769347473,
-   "onay": true,
-   "kayma": 0.0,
-   "taraf": 1,
-   "son_ms": 1797783774559
   }
  },
  "tek_bas": {
@@ -92,8 +103,8 @@
  "gun": {
   "gun": "2026-12-20",
   "bas": 26379.4582,
-  "pct": -0.18,
-  "ms": 1797770280055
+  "pct": -0.22,
+  "ms": 1797770928770
  },
  "haber_ms": 1797750029104,
  "surum": 2,
