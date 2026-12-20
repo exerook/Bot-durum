@@ -1,14 +1,14 @@
-Sun Dec 20 08:07:02 AM UTC 2026
- 08:07:02 up 22 days, 10:13,  0 users,  load average: 0.10, 0.11, 0.09
+Sun Dec 20 08:17:13 AM UTC 2026
+ 08:17:13 up 22 days, 10:23,  0 users,  load average: 0.09, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         321          55           4         575         605
+Mem:             927         321          54           4         576         605
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:56:23 UTC NRestarts=0 MemoryCurrent=101883904 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:56:24 UTC NRestarts=0 MemoryCurrent=29724672 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:56:24 UTC NRestarts=0 MemoryCurrent=34402304 
-heartbeat: 2026-12-20T08:06:57+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:56:23 UTC NRestarts=0 MemoryCurrent=101625856 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:56:24 UTC NRestarts=0 MemoryCurrent=29728768 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:56:24 UTC NRestarts=0 MemoryCurrent=34418688 
+heartbeat: 2026-12-20T08:17:11+00:00
 kod: f185bad Makas süzgeci yalnız açıkça geniş coini eler; sınırda oynayan taranır
 oto guncelleme: active
 2026-12-20 06:53:03 guncellendi 5d58c23 Stopu kâra çekme kararı yapay zekânın: kilit kalktı, ölçüm önünde, kâr 1,5R olunca Opus'a hemen soru | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py tests/test_ai_islem.py tests/test_bot.py
