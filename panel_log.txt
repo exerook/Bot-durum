@@ -1,8 +1,3 @@
-Dec 19 21:30:45 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
-Dec 19 21:30:45 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
-Dec 19 21:30:45 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
-Dec 19 21:30:45 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 2.098s CPU time over 21min 29.586s wall clock time, 28.6M memory peak.
-Dec 19 21:30:45 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
 Dec 20 04:07:20 ubuntu-1gb-fsn1-1 python[833884]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v2/user/balance | bu surec son 60 sn 3 istek (son 10 sn 1): user/balance 2, user/positions 1 | borsa: BingX 100410: Rate limit exceeded. Please retry after 1797739934166 (in 294s).
 Dec 20 05:20:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
 Dec 20 05:20:15 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
@@ -62,3 +57,8 @@ Dec 20 09:10:10 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated succe
 Dec 20 09:10:10 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
 Dec 20 09:10:10 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 9.171s CPU time over 1h 13min 46.108s wall clock time, 37.3M memory peak.
 Dec 20 09:10:10 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 20 09:30:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
+Dec 20 09:30:16 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
+Dec 20 09:30:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 20 09:30:16 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 4.902s CPU time over 20min 5.383s wall clock time, 38.6M memory peak.
+Dec 20 09:30:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
