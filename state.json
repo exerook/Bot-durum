@@ -83,6 +83,27 @@
    "kayma": 0.0,
    "taraf": 1,
    "son_ms": 1797763877489
+  },
+  "EGLD": {
+   "coin": "EGLD",
+   "karar": "bekle",
+   "yon": "LONG",
+   "giris": 2.6,
+   "stop": 2.43,
+   "hedef": 3.08,
+   "guven": 30,
+   "plan": true,
+   "strateji": "geri \u00e7ekilme",
+   "gerekce": "23 saatte %28,5 y\u00fckseli\u015ften sonra bir saatte %12,3 d\u00fc\u015ft\u00fc; fonlama -%0,78 ile a\u00e7\u0131\u011fa satanlar a\u011f\u0131r \u00f6d\u00fcyor, 2,58 deste\u011fine d\u00f6n\u00fc\u015fte s\u0131k\u0131\u015fma tepkisi olas\u0131. 2,60'tan giri\u015fte 2,43 stopla 3,08 hedefi riskin yakla\u015f\u0131k 2,8 kat\u0131.",
+   "bozan": "2,45 deste\u011finin alt\u0131nda saatlik kapan\u0131\u015f",
+   "id": "o6b27a16aEGLD",
+   "a24": 0.02580372250423011,
+   "hafiza_p": 0.31332307692307687,
+   "t": 1797759338324,
+   "onay": true,
+   "kayma": 0.0,
+   "taraf": -1,
+   "son_ms": 1797773767583
   }
  },
  "tek_bas": {
@@ -93,7 +114,7 @@
   "gun": "2026-12-20",
   "bas": 26379.4582,
   "pct": -0.18,
-  "ms": 1797759231469
+  "ms": 1797759656818
  },
  "haber_ms": 1797750029104,
  "surum": 2,
