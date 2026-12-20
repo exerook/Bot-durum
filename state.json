@@ -41,6 +41,27 @@
    "kayma": 0.0,
    "taraf": 1,
    "son_ms": 1797758614238
+  },
+  "APE": {
+   "coin": "APE",
+   "karar": "bekle",
+   "yon": "SHORT",
+   "giris": 0.0525,
+   "stop": 0.0536,
+   "hedef": 0.0482,
+   "guven": 31,
+   "plan": true,
+   "strateji": "aral\u0131k d\u00f6n\u00fc\u015f\u00fc",
+   "gerekce": "Fiyat son g\u00fcnlerde 0.0496-0.0529 aral\u0131\u011f\u0131nda ve 30 g\u00fcnde %33 d\u00fc\u015fm\u00fc\u015f; piyasa da zay\u0131f. \u015eimdiki 0.0516 aral\u0131\u011f\u0131n ortas\u0131, burada hedef/risk oran\u0131 tutmuyor; 3 kez dokunulmu\u015f 0.0526 direncine tepki gelirse oradan short daha mant\u0131kl\u0131.",
+   "bozan": "0.0536 \u00fcst\u00fcnde kal\u0131c\u0131l\u0131k aral\u0131\u011f\u0131n yukar\u0131 k\u0131r\u0131ld\u0131\u011f\u0131n\u0131 g\u00f6sterir. Ayr\u0131ca 0.0496'daki 11 kez dokunulmu\u015f destek d\u00fc\u015f\u00fc\u015f\u00fc durdurabilir; son 4 saatte hacim ortalaman\u0131n yaln\u0131z 0.05 kat\u0131, sessizlik her iki y\u00f6ne ",
+   "id": "o6b276ccdAPE",
+   "a24": 0.011003236245954683,
+   "hafiza_p": 0.3255185185185195,
+   "t": 1797745869279,
+   "onay": true,
+   "kayma": 0.0,
+   "taraf": 1,
+   "son_ms": 1797760292131
   }
  },
  "tek_bas": {
@@ -51,7 +72,7 @@
   "gun": "2026-12-20",
   "bas": 26379.4582,
   "pct": -0.18,
-  "ms": 1797745864320
+  "ms": 1797746455362
  },
  "haber_ms": 1797728428770,
  "surum": 2,
