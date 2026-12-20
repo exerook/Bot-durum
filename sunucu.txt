@@ -1,14 +1,14 @@
-Sun Dec 20 07:17:23 AM UTC 2026
- 07:17:23 up 22 days,  9:24,  0 users,  load average: 0.03, 0.06, 0.08
+Sun Dec 20 07:24:14 AM UTC 2026
+ 07:24:14 up 22 days,  9:30,  0 users,  load average: 0.23, 0.10, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         299          84           4         568         627
+Mem:             927         307          76           4         568         619
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:14:15 UTC NRestarts=0 MemoryCurrent=78696448 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:14:16 UTC NRestarts=0 MemoryCurrent=31522816 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:14:16 UTC NRestarts=0 MemoryCurrent=34369536 
-heartbeat: 2026-12-20T07:17:19+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:14:15 UTC NRestarts=0 MemoryCurrent=79618048 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:14:16 UTC NRestarts=0 MemoryCurrent=32071680 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:14:16 UTC NRestarts=0 MemoryCurrent=34394112 
+heartbeat: 2026-12-20T07:24:09+00:00
 kod: 2377a63 Tek talimat: üç rol aynı özü okur, sıralı düşünme, sabit güven eşiği yok; ilk 30 işlem bitene dek donduruldu
 oto guncelleme: active
 2026-12-20 05:20:15 guncellendi 52a7ab6 Ölçüm düzeltmesi: yalnız süresi dolmuş kararlardan ders çıkar; dokunulmamış planla karşılaştırma | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py tests/test_ai_islem.py
