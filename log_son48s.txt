@@ -1,7 +1,3 @@
-Dec 19 15:56:04 ubuntu-1gb-fsn1-1 python[821077]: 2026-12-19 15:56:04 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.73 ATR ötede (sınır 0.35)
-Dec 19 15:57:08 ubuntu-1gb-fsn1-1 python[821077]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 50 istek (son 10 sn 10): user/positions 13, trade/openOrders 11, quote/depth 10, quote/ticker 5, quote/price 4, quote/klines 4, user/balance 3 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 16:01:23 ubuntu-1gb-fsn1-1 python[821077]: 2026-12-19 16:01:23 [U] hal SANAL giris: MMT-USDT SHORT 0.1979 · yatay bant · stop 0.220496
-Dec 19 16:01:24 ubuntu-1gb-fsn1-1 python[821077]: 2026-12-19 16:01:24 [U] FIRSAT: 6 sanal giris (YATAY sakin); izlenen 51
 Dec 19 16:01:44 ubuntu-1gb-fsn1-1 python[821077]: 2026-12-19 16:01:44 [U] tarama: 39 coine bakildi, 2 kurulum (1 coin); 4s trendi zayif (ADX < 20.0): 5; evren disi 10 coinde 0 golge kurulum
 Dec 19 16:04:16 ubuntu-1gb-fsn1-1 python[821077]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 55 istek (son 10 sn 32): quote/klines 54, quote/ticker 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 19 16:07:10 ubuntu-1gb-fsn1-1 python[821077]: 2026-12-19 16:07:10 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.79 ATR ötede (sınır 0.35)
@@ -798,3 +794,7 @@ Dec 20 21:34:07 ubuntu-1gb-fsn1-1 python[865751]: [ISTEK SINIRI] 100410 su istek
 Dec 20 21:36:19 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-20 21:36:19 [I] yapay zeka: 1 gir, 1 bekle, 10 girme; acik islem: koru, koru
 Dec 20 22:04:06 ubuntu-1gb-fsn1-1 python[865751]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 26 istek (son 10 sn 25): quote/depth 16, quote/klines 7, quote/ticker 2, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 20 22:06:24 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-20 22:06:24 [I] yapay zeka: 0 gir, 6 bekle, 6 girme; acik islem: koru, koru
+Dec 20 22:30:07 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-20 22:30:07 [I] ALGO LONG (guven %18) acilmadi: tepki gelmeden stop seviyesi geçildi
+Dec 20 22:33:38 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-20 22:33:38 [I] ani hareket (COMP): 15 dakika beklenmeden taraniyor
+Dec 20 22:33:47 ubuntu-1gb-fsn1-1 python[865751]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 38 istek (son 10 sn 38): quote/klines 29, quote/depth 7, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 20 22:36:01 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-20 22:36:01 [I] yapay zeka: 0 gir, 3 bekle, 9 girme; acik islem: koru, koru
