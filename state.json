@@ -54,26 +54,6 @@
   "gun": "2026-12-19"
  },
  "ai_plan": {
-  "WLD": {
-   "coin": "WLD",
-   "karar": "bekle",
-   "yon": "LONG",
-   "giris": 0.2535,
-   "stop": 0.2465,
-   "hedef": 0.273,
-   "guven": 35,
-   "plan": true,
-   "gerekce": "24 saatte BTC'den %8.9 g\u00fc\u00e7l\u00fc, 4 saat ve 1 saat trendi yukar\u0131; \u015fimdiki fiyattan 0.273 direnci yaln\u0131z %4.8 uzakta ve oran tutmuyor. 6 kez dokunulmu\u015f 0.2526 deste\u011fine geri \u00e7ekilmede al\u0131m 0.273'e yakla\u015f\u0131k 2.4 kat kazan\u00e7 verir.",
-   "bozan": "0.2465 alt\u0131na ini\u015f, 14 dokunu\u015flu 0.2393'e do\u011fru d\u00fc\u015f\u00fc\u015f demektir. Kalabal\u0131\u011f\u0131n 1.83 ile long a\u011f\u0131rl\u0131kl\u0131 olmas\u0131 ani bir bo\u015faltma riski ta\u015f\u0131yor.",
-   "id": "o6b26ee12WLD",
-   "a24": 0.02125752337046999,
-   "hafiza_p": 0.31301886792452827,
-   "t": 1797713426149,
-   "onay": true,
-   "kayma": -1.1,
-   "taraf": -1,
-   "son_ms": 1797727853186
-  },
   "1INCH": {
    "coin": "1INCH",
    "karar": "bekle",
@@ -103,8 +83,8 @@
  "gun": {
   "gun": "2026-12-20",
   "bas": 26379.4582,
-  "pct": 0.05,
-  "ms": 1797727804015
+  "pct": 0.06,
+  "ms": 1797728393949
  },
  "haber_ms": 1797706826060,
  "surum": 2,
