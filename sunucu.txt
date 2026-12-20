@@ -1,14 +1,14 @@
-Sun Dec 20 06:27:54 PM UTC 2026
- 18:27:54 up 22 days, 20:34,  0 users,  load average: 0.12, 0.11, 0.09
+Sun Dec 20 06:38:14 PM UTC 2026
+ 18:38:14 up 22 days, 20:44,  0 users,  load average: 0.11, 0.09, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         397          20           4         535         529
+Mem:             927         417          14           4         521         510
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 18:17:23 UTC NRestarts=0 MemoryCurrent=136794112 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 18:17:24 UTC NRestarts=0 MemoryCurrent=40857600 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 18:17:24 UTC NRestarts=0 MemoryCurrent=35717120 
-heartbeat: 2026-12-20T18:27:51+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 18:17:23 UTC NRestarts=0 MemoryCurrent=150069248 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 18:17:24 UTC NRestarts=0 MemoryCurrent=41132032 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 18:17:24 UTC NRestarts=0 MemoryCurrent=35741696 
+heartbeat: 2026-12-20T18:38:12+00:00
 kod: 131e16f Üçüncü yapay zekânın incelemesi: bozulmuş bekleyen plana girilmez, cevapsız kalan kâr koruma anı yeniden sorulur; iki fikir sunucuda ölçülüyor
 oto guncelleme: active
 2026-12-20 17:05:24 guncellendi 535cd9a Panel: açılmayan işleme "girdim" yazmaz, baş traderın gerçek kararını yazar | yeniden baslatildi | degisen: ai_islem.py ai_trader.py tests/test_ai_islem.py
