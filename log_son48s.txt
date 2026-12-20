@@ -1,4 +1,3 @@
-Dec 19 15:12:05 ubuntu-1gb-fsn1-1 python[821077]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 47 istek (son 10 sn 7): user/positions 13, trade/openOrders 11, quote/depth 10, quote/ticker 4, user/balance 3, quote/klines 3, quote/price 3 | borsa: BingX 100410: Too many requests, please retry later
 Dec 19 15:17:09 ubuntu-1gb-fsn1-1 python[821077]: 2026-12-19 15:17:09 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 1.16 ATR ötede (sınır 0.35)
 Dec 19 15:19:03 ubuntu-1gb-fsn1-1 python[821077]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 11 istek (son 10 sn 11): quote/klines 10, quote/ticker 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 19 15:25:12 ubuntu-1gb-fsn1-1 python[821077]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 44 istek (son 10 sn 9): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 4, quote/price 3, quote/klines 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
@@ -798,3 +797,4 @@ Dec 20 20:31:17 ubuntu-1gb-fsn1-1 python[865751]: [ISTEK SINIRI] 100410 su istek
 Dec 20 20:33:52 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-20 20:33:52 [I] yapay zeka: 0 gir, 2 bekle, 10 girme; acik islem: koru, koru
 Dec 20 20:34:54 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-20 20:34:54 [I] ALGO LONG: fiyat 0.1115 seviyesine geldi, tepki bekleniyor
 Dec 20 20:36:14 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-20 20:36:14 [I] yapay zeka: 1 gir, 1 bekle, 10 girme; acik islem: koru, koru
+Dec 20 20:43:36 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-20 20:43:36 [I] STRK LONG: fiyat 0.0526 seviyesine geldi, tepki bekleniyor

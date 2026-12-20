@@ -1,7 +1,7 @@
-# Bot durumu — 2026-12-20 20:41 UTC
+# Bot durumu — 2026-12-20 20:51 UTC
 
 Mod: DEMO (VST)
-Bakiye: 26,225.12 USDT · bugün %-0.58 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri -175.23
+Bakiye: 26,235.42 USDT · bugün %-0.55 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri -164.93
 Bot tuşu: açık
 Sorun: yok
 Açık: [I] APR-USDT LONG 88745.4 adet · giriş 0.02276 · stop 0.0214 · hedef 0.0273 · 20.12 15:29 UTC
@@ -11,7 +11,7 @@ Bitti: 20.12 02:00 [I] TAO LONG +9.58 USDT · stop (kârda çekilmişti)
 Bitti: 19.12 22:36 [I] SUI SHORT -76.62 USDT · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
 
 YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 159 (hata 1, yarım kalıp yeniden sorulan 1, okunamayan 0) · harcama ~1.88 USD (bugün 1.43) · SON ONAY claude-opus-5-5: çağrı 53 (hata 0, okunamayan 0, bütçeden atlanan 63), kendiliğinden fırsat bakışı 7, gir 2 / bekle 30 / girme 46, harcama ~3.95 USD (bugün 2.97 / 3.39) · son 31 gün toplam ~5.78 / 96 USD
-YZ tarayıcı: 166 tarama · son 7 dk önce: 53 coin, 134 sn (okunamayan / yeni 2) · en çok yükselen: ETCHY %+127.5 (10 günden yeni), SKYAI %+52.2, ALM %+45.1, RESOLV %+31.7 (çok oynak, stop sığmaz), INIT %+29, STRK %+21.4, USELESS %+21.1, CYS %+18.2, POWER %+15.8, PHA %+15.1 (çok az işlem görüyor) · en çok düşen: BTW %-36.8 (çok oynak, stop sığmaz), AKE %-26.6, O %-24.5, MONTRA %-23.1 (çok az işlem görüyor), MMT %-20.9, CLAWDE %-19.4, SAPIEN %-14.7 (çok az işlem görüyor), OPENEDEN %-14.4, ONDO %-11.5, GENIUS %-10.7 (çok az işlem görüyor) · ani hareket taraması 12 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: 1000PEPE, INJ, ARB, OP, APT, GALA, CRV · öne çıkan: ONDO g- 4s0 1s- 24s-11.8% 7g-9.4% hacim x2.9, BTW g0 4s- 1s- 24s-39.0% 7g-56.7% hacim x5.5, STRK g+ 4s+ 1s+ 24s+21.1% 7g+39.6% hacim x2.8
+YZ tarayıcı: 166 tarama · son 17 dk önce: 53 coin, 134 sn (okunamayan / yeni 2) · en çok yükselen: ETCHY %+127.5 (10 günden yeni), SKYAI %+52.2, ALM %+45.1, RESOLV %+31.7 (çok oynak, stop sığmaz), INIT %+29, STRK %+21.4, USELESS %+21.1, CYS %+18.2, POWER %+15.8, PHA %+15.1 (çok az işlem görüyor) · en çok düşen: BTW %-36.8 (çok oynak, stop sığmaz), AKE %-26.6, O %-24.5, MONTRA %-23.1 (çok az işlem görüyor), MMT %-20.9, CLAWDE %-19.4, SAPIEN %-14.7 (çok az işlem görüyor), OPENEDEN %-14.4, ONDO %-11.5, GENIUS %-10.7 (çok az işlem görüyor) · ani hareket taraması 12 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: 1000PEPE, INJ, ARB, OP, APT, GALA, CRV · öne çıkan: ONDO g- 4s0 1s- 24s-11.8% 7g-9.4% hacim x2.9, BTW g0 4s- 1s- 24s-39.0% 7g-56.7% hacim x5.5, STRK g+ 4s+ 1s+ 24s+21.1% 7g+39.6% hacim x2.8
 YZ deneyim hafızası: 339,116 durum (314,711 geçmiş 2 yıl + 24,405 canlı) · kalıcı karar defteri: 123 sonuç · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): 3 işlem · kazanma %33 · ort kazanç +0.07R / kayıp -0.53R · kâr faktörü 0.07 · net -0.98R (-135.37 USDT) · en büyük düşüş 0.98R · kural: 30 işlemde eksiyse boy yarıya iner / durur
   YZ bitti: SUI SHORT -0.55R (-76.62 USDT) · güven %27 · 1.5 saat · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
@@ -22,7 +22,7 @@ YZ demo işlemleri (masraf sonrası): 3 işlem · kazanma %33 · ort kazanç +0.
 YZ limit giriş ölçümü (2 giriş): limit 2 · piyasa emrine göre ort +0.161% daha iyi fiyat (geçmiş ölçümün beklediği ~+0,10%)
   YZ bekleyen plan: ETH SHORT fiyat 1556 seviyesine geldi, tepki bekleniyor · stop 1576 · hedef 1463.15 · güven %27
   YZ bekleyen plan: ALGO LONG fiyat 0.1115 seviyesine geldi, tepki bekleniyor · stop 0.1076 · hedef 0.1359 · güven %18
-  YZ bekleyen plan: STRK LONG fiyat 0.0526 seviyesine gelip dönerse · stop 0.0508 · hedef 0.0594 · güven %29
+  YZ bekleyen plan: STRK LONG fiyat 0.0526 seviyesine geldi, tepki bekleniyor · stop 0.0508 · hedef 0.0594 · güven %29
 4 SAATLİK KIRILIM (tür K): 1 kapanışa bakıldı (son 20.12 20:00 UTC, 40 coin, mumu eksik 0) · 0 sinyal · biten demo işlemi yok
   K açılış denemesi (emirsiz): tamam: STRK gir %43 (Hacim ortalamanın 2,8 katı, son 7 günde %41 yükselmiş ve fiyat kırılan seviyenin %5 üstünde tutuyor. Geçmişte en iyi sonuç veren güçlü grubu); ONDO gir %40 (Hacim ortalamanın 2,1 katı, 7 günde %9 düşmüş ve fiyat 0,2011 seviyesinin altında kalıyor. Düşüş yönlü kırılımlar geçmişte daha kârlı oldu.)
   K sanal defter (kuralla, karışılmadan; masraf sonrası): hepsi henüz yok · baş trader gir dedi henüz yok · girme dedi (ne kaçırdı) henüz yok · süren 0 · geçmiş ölçüm: 266 işlemde ort +0,23R, kazanan %35
