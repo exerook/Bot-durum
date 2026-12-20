@@ -1,5 +1,3 @@
-Dec 19 14:46:49 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:49 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:46:50 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:50 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:46:51 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:51 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:46:52 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:52 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:46:53 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:53 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
@@ -798,3 +796,5 @@ Dec 20 17:08:46 ubuntu-1gb-fsn1-1 python[861541]: 2026-12-20 17:08:46 [I] yapay 
 Dec 20 17:19:23 ubuntu-1gb-fsn1-1 python[861541]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 104 istek (son 10 sn 51): quote/klines 97, quote/depth 5, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 20 17:21:17 ubuntu-1gb-fsn1-1 python[861541]: 2026-12-20 17:21:17 [I] AAVE kapatma onerisi reddedildi: planın bozulma seviyesi 95.82: açılıştan beri üstünde saatlik kapanış YOK (oneri: 94,675 seviyesi geri alındı; aşağı kırılım tutmadı, satış fikri bozuldu. Zarar yaklaşık 0,44R, stopa uzak; kapatıyorum.)
 Dec 20 17:21:17 ubuntu-1gb-fsn1-1 python[861541]: 2026-12-20 17:21:17 [I] yapay zeka: 0 gir, 6 bekle, 6 girme; acik islem: koru, koru
+Dec 20 17:34:03 ubuntu-1gb-fsn1-1 python[861541]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 12 istek (son 10 sn 11): quote/klines 9, quote/ticker 2, quote/depth 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 20 17:36:24 ubuntu-1gb-fsn1-1 python[861541]: 2026-12-20 17:36:24 [I] yapay zeka: 1 gir, 5 bekle, 6 girme; acik islem: koru, koru

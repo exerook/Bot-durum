@@ -85,48 +85,6 @@
   "gun": "2026-12-20"
  },
  "ai_plan": {
-  "AKE": {
-   "coin": "AKE",
-   "karar": "bekle",
-   "yon": "SHORT",
-   "giris": 0.000458,
-   "stop": 0.000487,
-   "hedef": 0.000385,
-   "guven": 36,
-   "plan": true,
-   "strateji": "kalabal\u0131k s\u0131k\u0131\u015fmas\u0131",
-   "gerekce": "Coin 17 saatte %32 d\u00fc\u015ft\u00fc, buna ra\u011fmen 4 saatte a\u00e7\u0131k pozisyon %20 artt\u0131 ve long/short 2,12; yani longlar y\u0131\u011f\u0131l\u0131yor ve 3 destek k\u0131r\u0131k. Dipte satmak ge\u00e7 kalmak olur; 5 kez dokunulmu\u015f 0,00046 direncine tepki gelirse satmak daha sa\u011flam.",
-   "bozan": "Fiyat\u0131n k\u0131r\u0131lan 0,000485 seviyesinin \u00fcst\u00fcnde saatlik kapan\u0131\u015f yapmas\u0131. Bu, d\u00fc\u015f\u00fc\u015f\u00fcn yorulup tepkinin g\u00fc\u00e7lendi\u011fini g\u00f6sterir.)",
-   "id": "o6b27d99cAKE",
-   "a24": 0.049371887732005446,
-   "hafiza_p": 0.3306568627450979,
-   "t": 1797773724577,
-   "onay": true,
-   "kayma": 0.0,
-   "taraf": 1,
-   "son_ms": 1797788153478
-  },
-  "STRK": {
-   "coin": "STRK",
-   "karar": "bekle",
-   "yon": "LONG",
-   "giris": 0.0487,
-   "stop": 0.0462,
-   "hedef": 0.0594,
-   "guven": 25,
-   "plan": true,
-   "strateji": "geri \u00e7ekilme",
-   "gerekce": "Bitcoin'den 24 saatte %6,7 g\u00fc\u00e7l\u00fc, fonlama eksi ve 0,0466 alt\u0131na sarkma geri al\u0131nd\u0131. Ancak son 5 saatlik mumda 0,0519 tepesine her yakla\u015fmada uzun \u00fcst i\u011fne var, yani sat\u0131c\u0131 orada. Bu y\u00fczden almak i\u00e7in 0,0485 deste\u011fine geri \u00e7ekilmeyi bekliyorum.",
-   "bozan": "Fiyat\u0131n 0,0466 deste\u011finin alt\u0131nda saatlik kapan\u0131\u015f yapmas\u0131, sahte k\u0131r\u0131l\u0131m\u0131 bozar ve y\u00fckseli\u015f biter.",
-   "id": "o6b27d99cSTRK",
-   "a24": 0.02653482487681447,
-   "hafiza_p": 0.18390151515151526,
-   "t": 1797773724577,
-   "onay": true,
-   "kayma": 0.0,
-   "taraf": -1,
-   "son_ms": 1797788153478
-  },
   "EGLD": {
    "coin": "EGLD",
    "karar": "bekle",
@@ -177,8 +135,8 @@
  "gun": {
   "gun": "2026-12-20",
   "bas": 26379.4582,
-  "pct": -0.59,
-  "ms": 1797787540944
+  "pct": -0.79,
+  "ms": 1797788161199
  },
  "haber_ms": 1797771630235,
  "surum": 2,
