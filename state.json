@@ -147,6 +147,27 @@
    "kayma": 0.0,
    "taraf": -1,
    "son_ms": 1797792667769
+  },
+  "ETH": {
+   "coin": "ETH",
+   "karar": "bekle",
+   "yon": "SHORT",
+   "giris": 1556.0,
+   "stop": 1576.0,
+   "hedef": 1463.15,
+   "guven": 27,
+   "plan": true,
+   "strateji": "geri \u00e7ekilme",
+   "gerekce": "Bir saatte %4,1 d\u00fc\u015ft\u00fckten sonra fiyat 1516 dipten 1540'a geri geldi; piyasa zay\u0131f ve benzer durumlarda sat\u0131\u015f planlar\u0131 hafif art\u0131da. \u015eu an stop 1560'ta kal\u0131nca risk yerinde de\u011fil; 1569 direncinin alt\u0131nda, 1556 civar\u0131ndaki saatlik d\u00f6n\u00fc\u015f daha iyi giri\u015f verir.",
+   "bozan": "1569 direncinin \u00fcst\u00fcnde, 1576'y\u0131 a\u015fan saatlik kapan\u0131\u015f d\u00fc\u015f\u00fc\u015f fikrini bozar.",
+   "id": "o6b280771ETH",
+   "a24": 0.008846308785882292,
+   "hafiza_p": 0.2272042534337618,
+   "t": 1797785457859,
+   "onay": true,
+   "kayma": 0.0,
+   "taraf": 1,
+   "son_ms": 1797799882710
   }
  },
  "tek_bas": {
@@ -156,8 +177,8 @@
  "gun": {
   "gun": "2026-12-20",
   "bas": 26379.4582,
-  "pct": -0.46,
-  "ms": 1797785292118
+  "pct": -0.57,
+  "ms": 1797785707982
  },
  "haber_ms": 1797771630235,
  "surum": 2,
