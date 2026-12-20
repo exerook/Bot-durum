@@ -54,27 +54,6 @@
   "gun": "2026-12-20"
  },
  "ai_plan": {
-  "CYS": {
-   "coin": "CYS",
-   "karar": "bekle",
-   "yon": "SHORT",
-   "giris": 0.0485,
-   "stop": 0.0521,
-   "hedef": 0.0386,
-   "guven": 34,
-   "plan": true,
-   "strateji": "tepeden d\u00fc\u015f\u00fc\u015f",
-   "gerekce": "45 saatte %65 y\u00fckselip ortalaman\u0131n 26 kat\u0131 hacimle 2 saatte %24 geri verdi, a\u00e7\u0131k pozisyon 4 saatte %32 artt\u0131 ve kalabal\u0131k long taraf\u0131nda (1.38), pozitif fonlama \u00f6d\u00fcyor. \u015eimdiden satmak d\u00fc\u015f\u00fc\u015f\u00fc kovalamak olur; 0.0485 direncine (5 dokunu\u015f) tepki gelirse al\u00e7alan tepeden sat\u0131\u015f 20 dokunu\u015flu 0.0385 deste\u011fine yakla\u015f\u0131k 2.7 kat getirir.",
-   "bozan": "0.0516 direncinin \u00fcst\u00fcnde saatlik kapan\u0131\u015f, yani tepkinin yeni y\u00fckseli\u015f dalgas\u0131na d\u00f6nmesi.",
-   "id": "o6b27c4c0CYS",
-   "a24": 0.04979029905178702,
-   "hafiza_p": 0.27493333333333325,
-   "t": 1797768384257,
-   "onay": true,
-   "kayma": 0.0,
-   "taraf": 1,
-   "son_ms": 1797782822961
-  },
   "AKE": {
    "coin": "AKE",
    "karar": "bekle",
@@ -146,8 +125,8 @@
  "gun": {
   "gun": "2026-12-20",
   "bas": 26379.4582,
-  "pct": -0.31,
-  "ms": 1797782669428
+  "pct": -0.42,
+  "ms": 1797782808201
  },
  "haber_ms": 1797771630235,
  "surum": 2,
