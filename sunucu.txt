@@ -1,14 +1,14 @@
-Sun Dec 20 05:44:13 AM UTC 2026
- 05:44:13 up 22 days,  7:50,  0 users,  load average: 0.15, 0.12, 0.09
+Sun Dec 20 05:51:10 AM UTC 2026
+ 05:51:10 up 22 days,  7:57,  0 users,  load average: 0.10, 0.08, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         297          80           4         574         629
+Mem:             927         300          77           4         574         627
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 05:41:06 UTC NRestarts=0 MemoryCurrent=77299712 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 05:41:07 UTC NRestarts=0 MemoryCurrent=29601792 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 05:41:07 UTC NRestarts=0 MemoryCurrent=34394112 
-heartbeat: 2026-12-20T05:44:09+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 05:41:06 UTC NRestarts=0 MemoryCurrent=78389248 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 05:41:07 UTC NRestarts=0 MemoryCurrent=30068736 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 05:41:07 UTC NRestarts=0 MemoryCurrent=34418688 
+heartbeat: 2026-12-20T05:51:04+00:00
 kod: 6355cb1 Kazanana yer bırak: kâr riskin 1,5 katına ulaşmadan stop kâra çekilmez
 oto guncelleme: active
 2026-12-19 21:09:15 guncellendi bdab52f Canlı ekran: adım kaydı her zaman hazır; denetim için bir kez rapora eklenir | yeniden baslatildi | degisen: ayarlar.env deploy/canli.py deploy/durum.sh tests/test_ekran.py
