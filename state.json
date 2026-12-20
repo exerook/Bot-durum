@@ -62,6 +62,27 @@
    "kayma": 0.0,
    "taraf": 1,
    "son_ms": 1797760292131
+  },
+  "STX": {
+   "coin": "STX",
+   "karar": "bekle",
+   "yon": "SHORT",
+   "giris": 0.2025,
+   "stop": 0.2085,
+   "hedef": 0.1835,
+   "guven": 32,
+   "plan": true,
+   "strateji": "aral\u0131k d\u00f6n\u00fc\u015f\u00fc",
+   "gerekce": "G\u00fcnl\u00fck trend a\u015fa\u011f\u0131 ve 30 g\u00fcnde %23 d\u00fc\u015f\u00fc\u015f var; 0.2023 direnci 7 kez \u00e7al\u0131\u015fm\u0131\u015f. Fiyat oraya y\u00fckselirse sat\u0131\u015f yap\u0131l\u0131r, hedef 0.1835 civar\u0131ndaki eski dipler.",
+   "bozan": "0.205 direncinin \u00fcst\u00fcnde saatlik kapan\u0131\u015f ve hacim art\u0131\u015f\u0131 sat\u0131\u015f fikrini zay\u0131flat\u0131r; 0.2085 \u00fcst\u00fc plan\u0131 bozar.",
+   "id": "o6b277045STX",
+   "a24": 0.011786442405708464,
+   "hafiza_p": 0.24959999999999913,
+   "t": 1797746757915,
+   "onay": true,
+   "kayma": 0.0,
+   "taraf": 1,
+   "son_ms": 1797761183556
   }
  },
  "tek_bas": {
@@ -72,7 +93,7 @@
   "gun": "2026-12-20",
   "bas": 26379.4582,
   "pct": -0.18,
-  "ms": 1797746455362
+  "ms": 1797746816409
  },
  "haber_ms": 1797728428770,
  "surum": 2,
