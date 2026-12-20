@@ -1,14 +1,14 @@
-Sun Dec 20 10:01:15 AM UTC 2026
- 10:01:15 up 22 days, 12:07,  0 users,  load average: 0.10, 0.13, 0.10
+Sun Dec 20 10:07:01 AM UTC 2026
+ 10:07:01 up 22 days, 12:13,  0 users,  load average: 0.03, 0.09, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         317          51           4         583         609
+Mem:             927         361          16           4         574         565
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:51:16 UTC NRestarts=0 MemoryCurrent=87781376 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:51:16 UTC NRestarts=0 MemoryCurrent=35065856 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:51:16 UTC NRestarts=0 MemoryCurrent=137199616 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:51:16 UTC NRestarts=0 MemoryCurrent=35405824 
 bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:51:16 UTC NRestarts=0 MemoryCurrent=34406400 
-heartbeat: 2026-12-20T10:01:14+00:00
+heartbeat: 2026-12-20T10:06:59+00:00
 kod: 367e79d Opus'un payı güne yayılır (öğlene bitiyordu), harcanmayan devreder; sert oynayan coine hemen yeniden bakılır; 10-30 günlük coinler de taranır
 oto guncelleme: active
 2026-12-20 07:56:24 guncellendi f185bad Makas süzgeci yalnız açıkça geniş coini eler; sınırda oynayan taranır | yeniden baslatildi | degisen: ai_islem.py tests/test_ai_islem.py
