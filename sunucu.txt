@@ -1,14 +1,14 @@
-Sun Dec 20 11:56:13 AM UTC 2026
- 11:56:13 up 22 days, 14:02,  0 users,  load average: 0.11, 0.10, 0.09
+Sun Dec 20 12:06:25 PM UTC 2026
+ 12:06:25 up 22 days, 14:13,  0 users,  load average: 0.17, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         343          39           4         569         583
+Mem:             927         344          38           4         570         583
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 11:45:55 UTC NRestarts=0 MemoryCurrent=96006144 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 11:45:56 UTC NRestarts=0 MemoryCurrent=37519360 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 11:45:56 UTC NRestarts=0 MemoryCurrent=34406400 
-heartbeat: 2026-12-20T11:56:11+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 11:45:55 UTC NRestarts=0 MemoryCurrent=118312960 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 11:45:56 UTC NRestarts=0 MemoryCurrent=38662144 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 11:45:56 UTC NRestarts=0 MemoryCurrent=34426880 
+heartbeat: 2026-12-20T12:06:24+00:00
 kod: 62d135b Fikir defteri: 12 fikir ve 2 yıllık ölçümleri talimata; mum iğneleri ve seviyede ne olduğu artık veride
 oto guncelleme: active
 2026-12-20 09:10:10 guncellendi 7b558cc Panelde Konuş: yapay zekâ trader'a soru sorulur; emir almaz, istenen coine sonraki taramada bakar | yeniden baslatildi | degisen: ai_islem.py ayarlar.env deploy/konus.py deploy/panel.py sistem.py tests/test_ai_islem.py tests/test_env_dosya.py tests/test_konus.py tests/test_panel.py
