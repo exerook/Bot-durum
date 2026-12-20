@@ -1,14 +1,14 @@
-Sun Dec 20 08:14:13 PM UTC 2026
- 20:14:13 up 22 days, 22:20,  0 users,  load average: 0.14, 0.14, 0.10
+Sun Dec 20 08:20:25 PM UTC 2026
+ 20:20:25 up 22 days, 22:27,  0 users,  load average: 0.22, 0.15, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         380          65           4         506         546
+Mem:             927         388          57           4         507         539
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 20:10:15 UTC NRestarts=0 MemoryCurrent=107909120 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 20:10:16 UTC NRestarts=0 MemoryCurrent=41197568 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 20:10:16 UTC NRestarts=0 MemoryCurrent=36618240 
-heartbeat: 2026-12-20T20:14:13+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 20:10:15 UTC NRestarts=0 MemoryCurrent=107683840 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 20:10:16 UTC NRestarts=0 MemoryCurrent=41611264 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 20:10:16 UTC NRestarts=0 MemoryCurrent=36634624 
+heartbeat: 2026-12-20T20:20:20+00:00
 kod: e0b7828 4 saatlik kırılım (tür K): sinyali kod bulur, girişe Opus karar verir, stop peşinden gelir, en çok 20 gün; tarama 30 dk, artan bütçe Opus'a
 oto guncelleme: active
 2026-12-20 18:38:15 guncellendi 817b7b4 Panel: kabul edilmeyen plana "bekliyorum" yazmaz | yeniden baslatildi | degisen: ai_islem.py ai_trader.py tests/test_ai_islem.py
