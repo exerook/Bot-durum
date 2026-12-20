@@ -1,14 +1,14 @@
-Sun Dec 20 04:28:01 AM UTC 2026
- 04:28:01 up 22 days,  6:34,  0 users,  load average: 0.05, 0.07, 0.08
+Sun Dec 20 04:38:13 AM UTC 2026
+ 04:38:13 up 22 days,  6:44,  0 users,  load average: 0.01, 0.04, 0.07
                total        used        free      shared  buff/cache   available
-Mem:             927         346          49           4         557         580
+Mem:             927         346          48           4         557         580
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 21:30:44 UTC NRestarts=0 MemoryCurrent=123858944 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 21:30:44 UTC NRestarts=0 MemoryCurrent=124133376 
 bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 21:30:45 UTC NRestarts=0 MemoryCurrent=30838784 
 bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-19 21:30:45 UTC NRestarts=0 MemoryCurrent=36073472 
-heartbeat: 2026-12-20T04:28:00+00:00
+heartbeat: 2026-12-20T04:38:08+00:00
 kod: e0e9a01 Canlı ekran: uzun coin adları ve küçük fiyatlar sığar; denetim kaydı kapandı
 oto guncelleme: active
 2026-12-19 20:07:55 guncellendi 2f9bc7d Yapay zekâ en dar / en geniş stopu bilir; işlem açılamayacak kadar oynak coin aday olmaz | yeniden baslatildi | degisen: ai_islem.py ai_trader.py tests/test_ai_islem.py
