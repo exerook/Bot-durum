@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-20 02:54 UTC
+# Bot durumu — 2026-12-20 03:05 UTC
 
 Mod: DEMO (VST)
 Bakiye: 26,333.04 USDT · bugün %-0.18 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri -67.31
@@ -8,7 +8,7 @@ Bitti: 20.12 02:00 [I] TAO LONG +9.58 USDT · stop (kârda çekilmişti)
 Bitti: 19.12 22:36 [I] SUI SHORT -76.62 USDT · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
 
 YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 57 (hata 1, yarım kalıp yeniden sorulan 0, okunamayan 0) · harcama ~0.61 USD (bugün 0.16) · SON ONAY claude-opus-5-5: çağrı 18 (hata 0, okunamayan 0, bütçeden atlanan 0), kendiliğinden fırsat bakışı 7, gir 0 / bekle 8 / girme 26, harcama ~1.37 USD (bugün 0.40) · son 31 gün toplam ~1.94 / 85 USD
-YZ tarayıcı: 65 tarama · son 6 dk önce: 42 coin, 90 sn (okunamayan / yeni 0) · günün sert hareket edenleri: RIVER, BTW · ani hareket taraması 2 · öne çıkan: JUP g- 4s+ 1s- 24s-3.0% 7g-1.0% hacim x0.2, AAVE g0 4s+ 1s0 24s-4.0% 7g+6.8% hacim x0.4, 1000PEPE g+ 4s+ 1s- 24s-3.0% 7g+13.1% hacim x0.6
+YZ tarayıcı: 65 tarama · son 16 dk önce: 42 coin, 90 sn (okunamayan / yeni 0) · günün sert hareket edenleri: RIVER, BTW · ani hareket taraması 2 · öne çıkan: JUP g- 4s+ 1s- 24s-3.0% 7g-1.0% hacim x0.2, AAVE g0 4s+ 1s0 24s-4.0% 7g+6.8% hacim x0.4, 1000PEPE g+ 4s+ 1s- 24s-3.0% 7g+13.1% hacim x0.6
 YZ deneyim hafızası: 325,221 durum (314,711 geçmiş 2 yıl + 10,510 canlı) · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): 2 işlem · kazanma %50 · ort kazanç +0.07R / kayıp -0.55R · kâr faktörü 0.13 · net -0.48R (-67.04 USDT) · en büyük düşüş 0.55R · kural: 30 işlemde eksiyse boy yarıya iner / durur
   YZ bitti: SUI SHORT -0.55R (-76.62 USDT) · güven %27 · 1.5 saat · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
