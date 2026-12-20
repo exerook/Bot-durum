@@ -1,7 +1,38 @@
 {
  "surum": 2,
- "bitti": false,
- "adim": "19/20 HYPE: 13664 mum, istek 14154, oi var",
+ "bitti": true,
+ "gun": 730,
+ "coin": 20,
+ "taban": {
+  "LONG 3 saat": -0.0,
+  "LONG 12 saat": -0.012,
+  "SHORT 3 saat": 0.003,
+  "SHORT 12 saat": 0.026
+ },
+ "sonuc": [
+  {
+   "fikir": "fonlama kesimine 1 saat kala, açık pozisyon erirken: ödeyenin yönüne",
+   "n": 5,
+   "sonuc": "yetersiz"
+  },
+  {
+   "fikir": "aynısı: ödeyenin tersine (karşılaştırma)",
+   "n": 5,
+   "sonuc": "yetersiz"
+  },
+  {
+   "fikir": "BTC sakin, coin yatay, açık pozisyon 4 saatte %12 arttı: ilk hacimli kırılım yönüne",
+   "n": 18,
+   "sonuc": "yetersiz"
+  },
+  {
+   "fikir": "aynısı: kırılımın tersine (karşılaştırma)",
+   "n": 18,
+   "sonuc": "yetersiz"
+  }
+ ],
+ "not_": [],
+ "istek": 14899,
  "deneme": 1,
- "t": "2026-12-20 21:02:29"
+ "t": "2026-12-20 21:09:52"
 }
