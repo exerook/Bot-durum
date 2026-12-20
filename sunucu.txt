@@ -1,14 +1,14 @@
-Sun Dec 20 02:51:51 PM UTC 2026
- 14:51:51 up 22 days, 16:58,  0 users,  load average: 0.32, 0.21, 0.12
+Sun Dec 20 03:02:13 PM UTC 2026
+ 15:02:13 up 22 days, 17:08,  0 users,  load average: 0.23, 0.19, 0.15
                total        used        free      shared  buff/cache   available
-Mem:             927         472          55           4         425         454
+Mem:             927         358         172           4         422         568
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 13:09:33 UTC NRestarts=0 MemoryCurrent=117194752 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 13:09:34 UTC NRestarts=0 MemoryCurrent=47366144 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 13:09:34 UTC NRestarts=0 MemoryCurrent=36225024 
-heartbeat: 2026-12-20T14:51:51+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 13:09:33 UTC NRestarts=0 MemoryCurrent=116961280 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 13:09:34 UTC NRestarts=0 MemoryCurrent=47370240 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 13:09:34 UTC NRestarts=0 MemoryCurrent=36347904 
+heartbeat: 2026-12-20T15:02:12+00:00
 kod: c66f0ef Giriş önce limit emirle: 15 dakikada dolmazsa yeniden denetlenip piyasa emri; kısmi dolma, cevapsız emir ve bot durması kapsandı
 oto guncelleme: active
 2026-12-20 09:51:16 guncellendi 367e79d Opus'un payı güne yayılır (öğlene bitiyordu), harcanmayan devreder; sert oynayan coine hemen yeniden bakı | yeniden baslatildi | degisen: ai_islem.py ayarlar.env deploy/konus.py tarayici.py tests/test_ai_islem.py tests/test_deneyim.py tests/test_env_dosya.py tests/test_konus.py

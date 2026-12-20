@@ -1,7 +1,248 @@
 {
  "surum": 1,
- "bitti": false,
- "adim": "29/40 SEI: 17520 mum, istek 15429, oi yok",
+ "bitti": true,
+ "gun": 730,
+ "coin": 40,
+ "taban": {
+  "LONG 48 saat": -0.056,
+  "LONG 4 saat": -0.006,
+  "SHORT 48 saat": 0.075,
+  "SHORT 4 saat": 0.012
+ },
+ "sonuc": [
+  {
+   "fikir": "yeni dip ama alıcı baskın: dönüş",
+   "n": 28642,
+   "net_demo": -0.112,
+   "net_gercek": -0.039,
+   "fark": -0.007,
+   "belirsizlik": 0.038,
+   "yari": [
+    0.001,
+    -0.015
+   ],
+   "long": -0.07,
+   "short": 0.073,
+   "sonuc": "yok"
+  },
+  {
+   "fikir": "yeni dip, satıcı baskın: dönüş (karşılaştırma)",
+   "n": 38168,
+   "net_demo": -0.135,
+   "net_gercek": -0.062,
+   "fark": -0.008,
+   "belirsizlik": 0.032,
+   "yari": [
+    -0.01,
+    -0.007
+   ],
+   "long": -0.051,
+   "short": 0.051,
+   "sonuc": "yok"
+  },
+  {
+   "fikir": "alıcı baskısı uçta: aynı yöne",
+   "n": 23992,
+   "net_demo": -0.127,
+   "net_gercek": -0.05,
+   "fark": -0.002,
+   "belirsizlik": 0.038,
+   "yari": [
+    0.01,
+    -0.013
+   ],
+   "long": -0.071,
+   "short": 0.086,
+   "sonuc": "yok"
+  },
+  {
+   "fikir": "alıcı baskısı uçta: ters yöne",
+   "n": 23992,
+   "net_demo": -0.135,
+   "net_gercek": -0.058,
+   "fark": -0.009,
+   "belirsizlik": 0.027,
+   "yari": [
+    -0.018,
+    0.0
+   ],
+   "long": -0.09,
+   "short": 0.092,
+   "sonuc": "yok"
+  },
+  {
+   "fikir": "fonlama kesimi sonrası 4 saat: ödeyenin tersine",
+   "n": 110,
+   "net_demo": 0.0,
+   "net_gercek": 0.05,
+   "fark": 0.093,
+   "belirsizlik": 0.138,
+   "yari": [
+    0.171,
+    0.015
+   ],
+   "long": 0.065,
+   "short": 1.279,
+   "sonuc": "yok"
+  },
+  {
+   "fikir": "fonlama uçta: ters yöne",
+   "n": 5226,
+   "net_demo": -0.091,
+   "net_gercek": -0.026,
+   "fark": 0.064,
+   "belirsizlik": 0.085,
+   "yari": [
+    0.109,
+    0.019
+   ],
+   "long": 0.011,
+   "short": 0.122,
+   "sonuc": "yok"
+  },
+  {
+   "fikir": "fonlama uçta: aynı yöne",
+   "n": 5226,
+   "net_demo": -0.129,
+   "net_gercek": -0.063,
+   "fark": -0.074,
+   "belirsizlik": 0.091,
+   "yari": [
+    -0.134,
+    -0.014
+   ],
+   "long": -0.062,
+   "short": -0.008,
+   "sonuc": "yok"
+  },
+  {
+   "fikir": "vadeli primi yüksekken primin yönüne (yasaklanacaktı)",
+   "n": 9060,
+   "net_demo": -0.118,
+   "net_gercek": -0.052,
+   "fark": -0.043,
+   "belirsizlik": 0.072,
+   "yari": [
+    -0.087,
+    0.001
+   ],
+   "long": -0.082,
+   "short": 0.026,
+   "sonuc": "yok"
+  },
+  {
+   "fikir": "vadeli primi yüksekken tersine",
+   "n": 9060,
+   "net_demo": -0.103,
+   "net_gercek": -0.037,
+   "fark": 0.034,
+   "belirsizlik": 0.059,
+   "yari": [
+    0.057,
+    0.011
+   ],
+   "long": -0.017,
+   "short": 0.097,
+   "sonuc": "yok"
+  },
+  {
+   "fikir": "zorunlu kapanış: ters yöne (2. AI)",
+   "n": 93,
+   "net_demo": -0.356,
+   "net_gercek": -0.284,
+   "fark": -0.205,
+   "belirsizlik": 0.315,
+   "yari": [
+    -0.478,
+    0.127
+   ],
+   "long": -0.167,
+   "short": -0.45,
+   "sonuc": "yok"
+  },
+  {
+   "fikir": "zorunlu kapanış: aynı yöne (1. AI)",
+   "n": 93,
+   "net_demo": -0.331,
+   "net_gercek": -0.259,
+   "fark": -0.251,
+   "belirsizlik": 0.238,
+   "yari": [
+    -0.16,
+    -0.361
+   ],
+   "long": -0.391,
+   "short": -0.152,
+   "sonuc": "yok"
+  },
+  {
+   "fikir": "sert hareket + açık pozisyon artıyor: aynı yöne",
+   "n": 1904,
+   "net_demo": -0.115,
+   "net_gercek": -0.045,
+   "fark": 0.015,
+   "belirsizlik": 0.102,
+   "yari": [
+    0.059,
+    -0.029
+   ],
+   "long": -0.032,
+   "short": 0.075,
+   "sonuc": "yok"
+  },
+  {
+   "fikir": "sert hareket + açık pozisyon eriyor: aynı yöne",
+   "n": 1351,
+   "net_demo": -0.087,
+   "net_gercek": -0.022,
+   "fark": -0.006,
+   "belirsizlik": 0.107,
+   "yari": [
+    0.043,
+    -0.055
+   ],
+   "long": -0.007,
+   "short": 0.044,
+   "sonuc": "yok"
+  },
+  {
+   "fikir": "dar aralık + açık pozisyon şişti: kırılım yönüne",
+   "n": 1,
+   "sonuc": "yetersiz"
+  },
+  {
+   "fikir": "kalabalık uçta: ters yöne",
+   "n": 7488,
+   "net_demo": -0.1,
+   "net_gercek": -0.025,
+   "fark": 0.025,
+   "belirsizlik": 0.065,
+   "yari": [
+    0.022,
+    0.027
+   ],
+   "long": -0.004,
+   "short": 0.071,
+   "sonuc": "yok"
+  },
+  {
+   "fikir": "kalabalık uçta: aynı yöne",
+   "n": 7488,
+   "net_demo": -0.155,
+   "net_gercek": -0.079,
+   "fark": -0.034,
+   "belirsizlik": 0.052,
+   "yari": [
+    -0.048,
+    -0.02
+   ],
+   "long": -0.057,
+   "short": 0.01,
+   "sonuc": "yok"
+  }
+ ],
+ "not_": [],
+ "istek": 15767,
  "deneme": 1,
- "t": "2026-12-20 14:51:35"
+ "t": "2026-12-20 14:56:05"
 }
