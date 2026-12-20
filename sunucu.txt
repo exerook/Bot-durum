@@ -1,17 +1,17 @@
-Sun Dec 20 08:30:25 PM UTC 2026
- 20:30:25 up 22 days, 22:37,  0 users,  load average: 0.22, 0.14, 0.10
+Sun Dec 20 08:33:53 PM UTC 2026
+ 20:33:53 up 22 days, 22:40,  0 users,  load average: 0.19, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         389          53           4         509         537
+Mem:             927         385          57           4         510         541
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 20:10:15 UTC NRestarts=0 MemoryCurrent=107937792 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 20:10:16 UTC NRestarts=0 MemoryCurrent=41349120 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 20:10:16 UTC NRestarts=0 MemoryCurrent=36671488 
-heartbeat: 2026-12-20T20:30:20+00:00
-kod: e0b7828 4 saatlik kırılım (tür K): sinyali kod bulur, girişe Opus karar verir, stop peşinden gelir, en çok 20 gün; tarama 30 dk, artan bütçe Opus'a
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 20:30:27 UTC NRestarts=0 MemoryCurrent=101371904 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 20:30:27 UTC NRestarts=0 MemoryCurrent=41361408 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 20:30:27 UTC NRestarts=0 MemoryCurrent=36610048 
+heartbeat: 2026-12-20T20:33:50+00:00
+kod: fb23ccd Kısa vadeli işlem aynı anda en çok 1: ölçülmüş kırılıma ortak riskte hep yer kalsın
 oto guncelleme: active
-2026-12-20 18:38:15 guncellendi 817b7b4 Panel: kabul edilmeyen plana "bekliyorum" yazmaz | yeniden baslatildi | degisen: ai_islem.py ai_trader.py tests/test_ai_islem.py
 2026-12-20 19:29:06 guncellendi c4f718a Panel: açık işlem kaç USDT kazandırır / kaybettirir ve en geç ne zaman kapanır | yeniden baslatildi | degisen: deploy/panel.py tests/test_panel.py
 2026-12-20 19:39:16 guncellendi 4b8876e Panel: yarım kaydedilmiş giriş nedeninin asıl kısmı artık atılmıyor (APR) | yeniden baslatildi | degisen: tests/test_panel.py yardim.py
 2026-12-20 20:10:16 guncellendi e0b7828 4 saatlik kırılım (tür K): sinyali kod bulur, girişe Opus karar verir, stop peşinden gelir, en çok 20 gü | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py deploy/durum.py deploy/ekran.html deploy/konus.py deploy/panel.py kirilim.py sistem.py tests/test_ai_islem.py tests/test_env_dosya.py tests/test_kirilim.py
+2026-12-20 20:30:27 guncellendi fb23ccd Kısa vadeli işlem aynı anda en çok 1: ölçülmüş kırılıma ortak riskte hep yer kalsın | yeniden baslatildi | degisen: ayarlar.env tests/test_env_dosya.py
