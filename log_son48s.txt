@@ -1,6 +1,3 @@
-Dec 19 14:38:25 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:25 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:38:26 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:26 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:38:27 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:27 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:38:29 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:29 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:38:30 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:30 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:38:31 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:38:31 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
@@ -798,3 +795,6 @@ Dec 19 23:35:43 ubuntu-1gb-fsn1-1 python[833877]: 2026-12-19 23:35:43 [I] yapay 
 Dec 19 23:36:10 ubuntu-1gb-fsn1-1 python[833877]: 2026-12-19 23:36:10 [I] bas trader (claude-opus-5-5): BTW LONG girme %38 -> LONG girme %26; APE SHORT girme %20 -> SHORT girme %33; INJ LONG girme %24 -> LONG girme %22
 Dec 19 23:49:04 ubuntu-1gb-fsn1-1 python[833877]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 16 istek (son 10 sn 15): quote/klines 12, quote/ticker 2, quote/depth 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 19 23:50:42 ubuntu-1gb-fsn1-1 python[833877]: 2026-12-19 23:50:42 [I] yapay zeka: 0 gir, 0 bekle, 12 girme; acik islem: koru
+Dec 20 00:04:04 ubuntu-1gb-fsn1-1 python[833877]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 18 istek (son 10 sn 17): quote/klines 15, quote/ticker 2, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 20 00:06:26 ubuntu-1gb-fsn1-1 python[833877]: 2026-12-20 00:06:26 [I] yapay zeka: 0 gir, 4 bekle, 8 girme; acik islem: koru
+Dec 20 00:06:55 ubuntu-1gb-fsn1-1 python[833877]: 2026-12-20 00:06:55 [I] bas trader (claude-opus-5-5): ENA LONG bekle %38 -> LONG girme %32
