@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-20 07:38 UTC
+# Bot durumu — 2026-12-20 07:46 UTC
 
 Mod: DEMO (VST)
 Bakiye: 26,333.04 USDT · bugün %-0.18 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri -67.31
@@ -8,7 +8,7 @@ Bitti: 20.12 02:00 [I] TAO LONG +9.58 USDT · stop (kârda çekilmişti)
 Bitti: 19.12 22:36 [I] SUI SHORT -76.62 USDT · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
 
 YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 83 (hata 1, yarım kalıp yeniden sorulan 0, okunamayan 0) · harcama ~0.91 USD (bugün 0.46) · SON ONAY claude-opus-5-5: çağrı 28 (hata 0, okunamayan 0, bütçeden atlanan 0), kendiliğinden fırsat bakışı 7, gir 1 / bekle 13 / girme 35, harcama ~2.11 USD (bugün 1.13) · son 31 gün toplam ~2.97 / 85 USD
-YZ tarayıcı: 91 tarama · son 2 dk önce: 43 coin, 122 sn (okunamayan / yeni 0) · günün sert hareket edenleri: BTW, RIVER, OPENEDEN · ani hareket taraması 5 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: 1000PEPE, WLD, HYPE, NEAR · öne çıkan: BTW g0 4s- 1s- 24s-23.6% 7g-37.2% hacim x1.2, ARB g0 4s+ 1s+ 24s+1.2% 7g+12.1% hacim x1.6, OPENEDEN g0 4s0 1s- 24s-11.7% 7g-27.1% hacim x0.2
+YZ tarayıcı: 91 tarama · son 10 dk önce: 43 coin, 122 sn (okunamayan / yeni 0) · günün sert hareket edenleri: BTW, RIVER, OPENEDEN · ani hareket taraması 5 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: 1000PEPE, WLD, HYPE, NEAR · öne çıkan: BTW g0 4s- 1s- 24s-23.6% 7g-37.2% hacim x1.2, ARB g0 4s+ 1s+ 24s+1.2% 7g+12.1% hacim x1.6, OPENEDEN g0 4s0 1s- 24s-11.7% 7g-27.1% hacim x0.2
 YZ deneyim hafızası: 325,613 durum (314,711 geçmiş 2 yıl + 10,902 canlı) · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): 2 işlem · kazanma %50 · ort kazanç +0.07R / kayıp -0.55R · kâr faktörü 0.13 · net -0.48R (-67.04 USDT) · en büyük düşüş 0.55R · kural: 30 işlemde eksiyse boy yarıya iner / durur
   YZ bitti: SUI SHORT -0.55R (-76.62 USDT) · güven %27 · 1.5 saat · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.

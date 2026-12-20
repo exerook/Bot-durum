@@ -1,14 +1,14 @@
-Sun Dec 20 07:38:26 AM UTC 2026
- 07:38:26 up 22 days,  9:45,  0 users,  load average: 0.07, 0.08, 0.09
+Sun Dec 20 07:46:14 AM UTC 2026
+ 07:46:14 up 22 days,  9:52,  0 users,  load average: 0.07, 0.08, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         298          84           4         569         628
+Mem:             927         302          76           4         573         625
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:35:15 UTC NRestarts=0 MemoryCurrent=78245888 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:35:16 UTC NRestarts=0 MemoryCurrent=29696000 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:35:16 UTC NRestarts=0 MemoryCurrent=34377728 
-heartbeat: 2026-12-20T07:38:23+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:35:15 UTC NRestarts=0 MemoryCurrent=78249984 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:35:16 UTC NRestarts=0 MemoryCurrent=30117888 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 07:35:16 UTC NRestarts=0 MemoryCurrent=34402304 
+heartbeat: 2026-12-20T07:46:09+00:00
 kod: 36e13ab Demoda alınıp satılamayacak (makası geniş) coin taranmaz, yerine sıradaki bakılır
 oto guncelleme: active
 2026-12-20 05:41:07 guncellendi 6355cb1 Kazanana yer bırak: kâr riskin 1,5 katına ulaşmadan stop kâra çekilmez | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py tests/test_ai_islem.py tests/test_bot.py
