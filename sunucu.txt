@@ -1,17 +1,17 @@
-Sun Dec 20 04:15:03 PM UTC 2026
- 16:15:03 up 22 days, 18:21,  0 users,  load average: 0.11, 0.12, 0.10
+Sun Dec 20 04:18:13 PM UTC 2026
+ 16:18:13 up 22 days, 18:24,  0 users,  load average: 0.22, 0.19, 0.13
                total        used        free      shared  buff/cache   available
-Mem:             927         362          12           4         578         565
+Mem:             927         348          23           4         581         578
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 15:54:16 UTC NRestarts=0 MemoryCurrent=134664192 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 15:54:16 UTC NRestarts=0 MemoryCurrent=36483072 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 15:54:16 UTC NRestarts=0 MemoryCurrent=35459072 
-heartbeat: 2026-12-20T16:14:59+00:00
-kod: 5f4014c Kapatma kuralı: stopun ötesinde yazılmış bozulma seviyesi de tanınır
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 16:15:05 UTC NRestarts=0 MemoryCurrent=124174336 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 16:15:06 UTC NRestarts=0 MemoryCurrent=33402880 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 16:15:06 UTC NRestarts=0 MemoryCurrent=35618816 
+heartbeat: 2026-12-20T16:18:11+00:00
+kod: 9518c0d Bekleyen plan tepkiyi bekler; baş traderın her planı izlenir; yapay zekâ kendi çıkışından sonrasını görür
 oto guncelleme: active
-2026-12-20 12:16:28 guncellendi d39186e İki yapay zekânın fikirleri: mumla ölçülenler kayda geçti; alıcı baskısı, fonlama, prim, açık pozis | yeniden baslatildi | degisen: deploy/durum.sh deploy/oto_guncelle.sh gecmis_olcum.py tests/test_gecmis_olcum.py
 2026-12-20 13:09:34 guncellendi c66f0ef Giriş önce limit emirle: 15 dakikada dolmazsa yeniden denetlenip piyasa emri; kısmi dolma, cevapsız emir ve  | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py deploy/konus.py deploy/panel.py sistem.py tests/sahte.py tests/test_ai_islem.py tests/test_bot.py tests/test_env_dosya.py
 2026-12-20 15:23:16 guncellendi bcf5312 Kapatma kuralı kodda: plan bozulmadan zararda kapatma yok, yönetim baş traderda; kıl payı dar stop planı d | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py tests/test_ai_islem.py
 2026-12-20 15:54:16 guncellendi 5f4014c Kapatma kuralı: stopun ötesinde yazılmış bozulma seviyesi de tanınır | yeniden baslatildi | degisen: ai_trader.py tests/test_ai_islem.py
+2026-12-20 16:15:06 guncellendi 9518c0d Bekleyen plan tepkiyi bekler; baş traderın her planı izlenir; yapay zekâ kendi çıkışından sonrasını g | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py deploy/konus.py deploy/panel.py sistem.py tests/test_ai_islem.py tests/test_env_dosya.py
