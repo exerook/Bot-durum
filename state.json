@@ -42,27 +42,6 @@
    "taraf": -1,
    "son_ms": 1797773767583
   },
-  "CYS": {
-   "coin": "CYS",
-   "karar": "bekle",
-   "yon": "SHORT",
-   "giris": 0.051,
-   "stop": 0.0538,
-   "hedef": 0.0425,
-   "guven": 32,
-   "plan": true,
-   "strateji": "tepeden d\u00fc\u015f\u00fc\u015f",
-   "gerekce": "47 saatte %66 y\u00fckseli\u015f sonras\u0131 son saatte %14,7 d\u00fc\u015f\u00fc\u015f ve y\u00fcksek hacimli k\u0131rm\u0131z\u0131 mumlar var; y\u00fckseli\u015f yoruluyor. 0,0512 direncine (4 dokunu\u015f) d\u00f6n\u00fc\u015f, 0,0425 destek b\u00f6lgesine 3 kat \u00f6d\u00fcll\u00fc sat\u0131\u015f f\u0131rsat\u0131 verir.",
-   "bozan": "Fiyat\u0131n 0,0536 direncini a\u015f\u0131p \u00fcst\u00fcnde kalmas\u0131. A\u00e7\u0131k pozisyonun ikiye katlanmas\u0131 ve eksi fonlama, sat\u0131c\u0131lar\u0131n s\u0131k\u0131\u015f\u0131p fiyat\u0131 yukar\u0131 itebilece\u011fini g\u00f6steriyor; bu risk dikkate al\u0131nd\u0131.",
-   "id": "o6b27abfdCYS",
-   "a24": 0.038613578253263364,
-   "hafiza_p": 0.30700884955752256,
-   "t": 1797762045365,
-   "onay": true,
-   "kayma": 0.0,
-   "taraf": 1,
-   "son_ms": 1797776465553
-  },
   "EVAA": {
    "coin": "EVAA",
    "karar": "bekle",
@@ -83,6 +62,27 @@
    "kayma": 0.0,
    "taraf": 1,
    "son_ms": 1797779201362
+  },
+  "CYS": {
+   "coin": "CYS",
+   "karar": "bekle",
+   "yon": "SHORT",
+   "giris": 0.0485,
+   "stop": 0.0521,
+   "hedef": 0.0386,
+   "guven": 34,
+   "plan": true,
+   "strateji": "tepeden d\u00fc\u015f\u00fc\u015f",
+   "gerekce": "45 saatte %65 y\u00fckselip ortalaman\u0131n 26 kat\u0131 hacimle 2 saatte %24 geri verdi, a\u00e7\u0131k pozisyon 4 saatte %32 artt\u0131 ve kalabal\u0131k long taraf\u0131nda (1.38), pozitif fonlama \u00f6d\u00fcyor. \u015eimdiden satmak d\u00fc\u015f\u00fc\u015f\u00fc kovalamak olur; 0.0485 direncine (5 dokunu\u015f) tepki gelirse al\u00e7alan tepeden sat\u0131\u015f 20 dokunu\u015flu 0.0385 deste\u011fine yakla\u015f\u0131k 2.7 kat getirir.",
+   "bozan": "0.0516 direncinin \u00fcst\u00fcnde saatlik kapan\u0131\u015f, yani tepkinin yeni y\u00fckseli\u015f dalgas\u0131na d\u00f6nmesi.",
+   "id": "o6b27c4c0CYS",
+   "a24": 0.04979029905178702,
+   "hafiza_p": 0.27493333333333325,
+   "t": 1797768384257,
+   "onay": true,
+   "kayma": 0.0,
+   "taraf": 1,
+   "son_ms": 1797782822961
   }
  },
  "tek_bas": {
@@ -93,7 +93,7 @@
   "gun": "2026-12-20",
   "bas": 26379.4582,
   "pct": -0.18,
-  "ms": 1797768366987
+  "ms": 1797768401129
  },
  "haber_ms": 1797750029104,
  "surum": 2,
