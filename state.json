@@ -1,38 +1,5 @@
 {
- "trades": {
-  "cb1I97711142TAO": {
-   "symbol": "TAO-USDT",
-   "side": "LONG",
-   "strat": "I",
-   "entry": 176.46,
-   "stop": 177.2,
-   "stop0": 172.4,
-   "target": 193.61,
-   "dist": 4.060000000000002,
-   "qty": 29.61778,
-   "risk_usdt": 120.24818680000007,
-   "risk_pct": 0.4999998849075755,
-   "opened_ms": 1797711142496,
-   "best": 179.92,
-   "stop_id": "2134396325365112832",
-   "tp_id": "2134396329135792128",
-   "reasons": [
-    "YZ: TAO 24 saatte BTC'den %6.5 g\u00fc\u00e7l\u00fc; %17.7'lik y\u00fckseli\u015fin ard\u0131ndan yaln\u0131z %2.3 geri \u00e7ekildi ve al\u0131c\u0131 mum pay\u0131 %63. 176.3 deste\u011fine inerse 173.1 alt\u0131nda stopla 188.6'daki 9 dokunu\u015flu dirence al\u0131m mant\u0131kl\u0131."
-   ],
-   "units": [
-    [
-     176.46,
-     29.61778
-    ]
-   ],
-   "ai_id": "o6b26d443TAO",
-   "ai_guven": 30,
-   "ai_p": 0.298,
-   "ai_bozan": "Fiyat 173.1'in alt\u0131nda kapan\u0131rsa geri \u00e7ekilme d\u00fc\u015f\u00fc\u015fe d\u00f6ner. BTC'nin 46000 alt\u0131na sarkmas\u0131 da plan\u0131 bozar.",
-   "ai_R": 138.54042390580005,
-   "kostu": 1
-  }
- },
+ "trades": {},
  "giris_bek": {},
  "elle_gor": {},
  "ai_i": {
@@ -43,15 +10,15 @@
   "bas": 0,
   "yarim_n": null,
   "dur": "",
-  "kum": -76.62,
+  "kum": -67.04,
   "tepe": 0.0,
   "son_zarar": {
    "SUI|SHORT": 1797719770183
   },
   "onay": "claude-opus-5-5",
   "aylik": 85.0,
-  "gun_net": -0.29,
-  "gun": "2026-12-19"
+  "gun_net": 0.036,
+  "gun": "2026-12-20"
  },
  "ai_plan": {
   "1INCH": {
@@ -104,8 +71,8 @@
  "gun": {
   "gun": "2026-12-20",
   "bas": 26379.4582,
-  "pct": -0.09,
-  "ms": 1797731471750
+  "pct": -0.18,
+  "ms": 1797732127998
  },
  "haber_ms": 1797728428770,
  "surum": 2,
@@ -121,6 +88,17 @@
    1.5,
    "YZ kapatt\u0131: Fiyat 0.6044 direncinin \u00fcst\u00fcnde kald\u0131, tepki gelmedi ve 15 dakika yukar\u0131; giri\u015f gerek\u00e7esi bozuldu, fiyat stopa yakla\u015f\u0131yor.",
    "YZ: SUI %12.4 y\u00fckseldikten sonra %5.2 d\u00fc\u015ft\u00fc; mumlar\u0131n yaln\u0131z %15'i al\u0131c\u0131l\u0131. Buna kar\u015f\u0131n kalabal\u0131k long tarafta (1.79) ve a\u00e7\u0131k pozisyon %3.6 artt\u0131. 0.6044 direnc"
+  ],
+  [
+   1797732022677,
+   "TAO",
+   "LONG",
+   0.07,
+   9.58,
+   30,
+   5.8,
+   "stop (k\u00e2rda \u00e7ekilmi\u015fti)",
+   "YZ: TAO 24 saatte BTC'den %6.5 g\u00fc\u00e7l\u00fc; %17.7'lik y\u00fckseli\u015fin ard\u0131ndan yaln\u0131z %2.3 geri \u00e7ekildi ve al\u0131c\u0131 mum pay\u0131 %63. 176.3 deste\u011fine inerse 173.1 alt\u0131nda stopla "
   ]
  ],
  "biten": [
@@ -134,6 +112,17 @@
    "cikis": 0.612,
    "neden": "YZ kapatt\u0131: Fiyat 0.6044 direncinin \u00fcst\u00fcnde kald\u0131, tepki gelmedi ve 15 dakika yukar\u0131; giri\u015f gerek\u00e7esi bozuldu, fiyat stopa yakla\u015f\u0131yor.",
    "gerekce": "SUI %12.4 y\u00fckseldikten sonra %5.2 d\u00fc\u015ft\u00fc; mumlar\u0131n yaln\u0131z %15'i al\u0131c\u0131l\u0131. Buna kar\u015f\u0131n kalabal\u0131k long tarafta (1.79) ve a\u00e7\u0131k pozisyon %3.6 artt\u0131. 0.6044 direncine tepki gelirse 0.614'\u00fcn \u00fcst\u00fcnde stopla 0.562 deste\u011fine short."
+  },
+  {
+   "t": 1797732022677,
+   "c": "TAO",
+   "y": "LONG",
+   "k": "I",
+   "net": 9.58,
+   "giris": 176.46,
+   "cikis": 176.96,
+   "neden": "stop (k\u00e2rda \u00e7ekilmi\u015fti)",
+   "gerekce": "TAO 24 saatte BTC'den %6.5 g\u00fc\u00e7l\u00fc; %17.7'lik y\u00fckseli\u015fin ard\u0131ndan yaln\u0131z %2.3 geri \u00e7ekildi ve al\u0131c\u0131 mum pay\u0131 %63. 176.3 deste\u011fine inerse 173.1 alt\u0131nda stopla 188.6'daki 9 dokunu\u015flu dirence al\u0131m mant\u0131kl\u0131."
   }
  ]
 }

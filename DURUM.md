@@ -1,18 +1,18 @@
-# Bot durumu — 2026-12-20 01:51 UTC
+# Bot durumu — 2026-12-20 02:02 UTC
 
 Mod: DEMO (VST)
-Bakiye: 26,357.57 USDT · bugün %-0.09 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri -42.78
+Bakiye: 26,333.04 USDT · bugün %-0.18 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri -67.31
 Bot tuşu: açık
 Sorun: yok
-Açık: [I] TAO-USDT LONG 29.6178 adet · giriş 176.46 · stop 177.2 · hedef 193.61 · 19.12 20:12 UTC
+Bitti: 20.12 02:00 [I] TAO LONG +9.58 USDT · stop (kârda çekilmişti)
 Bitti: 19.12 22:36 [I] SUI SHORT -76.62 USDT · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
 
 YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 53 (hata 1, yarım kalıp yeniden sorulan 0, okunamayan 0) · harcama ~0.57 USD (bugün 0.12) · SON ONAY claude-opus-5-5: çağrı 18 (hata 0, okunamayan 0, bütçeden atlanan 0), kendiliğinden fırsat bakışı 7, gir 0 / bekle 8 / girme 26, harcama ~1.37 USD (bugün 0.40) · son 31 gün toplam ~1.90 / 85 USD
-YZ tarayıcı: 61 tarama · son 2 dk önce: 42 coin, 106 sn (okunamayan / yeni 0) · günün sert hareket edenleri: BTW, LISTA · ani hareket taraması 2 · öne çıkan: BTW g0 4s- 1s- 24s-13.5% 7g-26.3% hacim x1.0, GALA g- 4s- 1s+ 24s+5.3% 7g-11.4% hacim x0.5, AAVE g0 4s+ 1s0 24s-2.3% 7g+7.2% hacim x1.1
+YZ tarayıcı: 61 tarama · son 13 dk önce: 42 coin, 106 sn (okunamayan / yeni 0) · günün sert hareket edenleri: BTW, LISTA · ani hareket taraması 2 · öne çıkan: BTW g0 4s- 1s- 24s-13.5% 7g-26.3% hacim x1.0, GALA g- 4s- 1s+ 24s+5.3% 7g-11.4% hacim x0.5, AAVE g0 4s+ 1s0 24s-2.3% 7g+7.2% hacim x1.1
 YZ deneyim hafızası: 324,693 durum (314,711 geçmiş 2 yıl + 9,982 canlı) · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
-YZ demo işlemleri (masraf sonrası): 1 işlem · kazanma %0 · ort kazanç +0.00R / kayıp -0.55R · kâr faktörü 0.0 · net -0.55R (-76.62 USDT) · en büyük düşüş 0.55R · kural: 30 işlemde eksiyse boy yarıya iner / durur
+YZ demo işlemleri (masraf sonrası): 2 işlem · kazanma %50 · ort kazanç +0.07R / kayıp -0.55R · kâr faktörü 0.13 · net -0.48R (-67.04 USDT) · en büyük düşüş 0.55R · kural: 30 işlemde eksiyse boy yarıya iner / durur
   YZ bitti: SUI SHORT -0.55R (-76.62 USDT) · güven %27 · 1.5 saat · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
-  YZ açık: TAO LONG giriş 176.46 · stop 177.2 · hedef 193.61 · güven %30 · YZ: TAO 24 saatte BTC'den %6.5 güçlü; %17.7'lik yükselişin ardından yalnız %2.3 geri çekildi ve alıcı mum payı %63. 176.3 desteğine inerse 173.1 altında stopla 
+  YZ bitti: TAO LONG +0.07R (+9.58 USDT) · güven %30 · 5.8 saat · stop (kârda çekilmişti)
   YZ bekleyen plan: 1INCH SHORT fiyat 0.05103 olursa · stop 0.0518 · hedef 0.0479 · güven %31
   YZ bekleyen plan: GALA SHORT fiyat 0.00101717 olursa · stop 0.00106 · hedef 0.00087 · güven %30
 YZ karar ölçümü (her karar sanal izlenir, masraf sonrası): açılan henüz yok · gir / bekle dedi, kod reddetti henüz yok · girme dedi (ne kaçırdı) 10 karar, hedefe %10, ort -0.86R · taban: yalnız hafıza 4 karar, hedefe %0, ort -1.00R · izlenen 123
@@ -27,4 +27,4 @@ YZ son karar (20.12 01:49 UTC): BTC 46.970 civarında; günlük trend aşağı, 
   FIL GIRME SHORT güven %42: 1 saatlik ve 15 dakikalık trend aşağı, fiyat 0.4555 direncinin hemen altında. Short 1.4R'lik zayıf risk-ödül veriyor.
   BTW GIRME SHORT güven %40: 4 saatlik ve 1 saatlik trend aşağı, ama son 15 dakikada +7.7 sert tepki ve short kalabalığı var (long_short 0.74, fonlama -0.35). Tepki sürerse short riskli, plan 1.5R'nin altında kalıyor.
 Yaklaşan ABD verisi: yok
-Durum dosyası alanları: {"trades": 1, "giris_bek": 0, "elle_gor": 0, "ai_i": 14, "ai_plan": 2, "tek_bas": 2, "gun": 4, "haber_ms": 1797728428770, "surum": 2, "haber": 0, "ai_karne": 1, "biten": 1}
+Durum dosyası alanları: {"trades": 0, "giris_bek": 0, "elle_gor": 0, "ai_i": 14, "ai_plan": 2, "tek_bas": 2, "gun": 4, "haber_ms": 1797728428770, "surum": 2, "haber": 0, "ai_karne": 2, "biten": 2}
