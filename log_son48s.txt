@@ -1,5 +1,3 @@
-Dec 19 14:41:42 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:42 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:41:43 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:43 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:41:44 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:44 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:41:45 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:45 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:41:46 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:41:46 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
@@ -798,3 +796,5 @@ Dec 20 07:59:01 ubuntu-1gb-fsn1-1 python[844040]: 2026-12-20 07:59:01 [I] yapay 
 Dec 20 08:04:07 ubuntu-1gb-fsn1-1 python[844040]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 25 istek (son 10 sn 25): quote/klines 17, quote/depth 7, quote/ticker 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 20 08:05:33 ubuntu-1gb-fsn1-1 python[844040]: 2026-12-20 08:05:33 [I] yapay zeka: 0 gir, 1 bekle, 11 girme
 Dec 20 08:05:58 ubuntu-1gb-fsn1-1 python[844040]: 2026-12-20 08:05:58 [I] bas trader (claude-opus-5-5): STRK LONG bekle %32 -> LONG bekle %19
+Dec 20 08:19:03 ubuntu-1gb-fsn1-1 python[844040]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 9 istek (son 10 sn 8): quote/klines 7, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 20 08:20:47 ubuntu-1gb-fsn1-1 python[844040]: 2026-12-20 08:20:47 [I] yapay zeka: 0 gir, 0 bekle, 12 girme
