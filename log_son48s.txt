@@ -1,13 +1,3 @@
-Dec 19 14:47:25 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:25 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:47:26 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:26 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:47:27 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:27 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:47:28 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:28 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:47:29 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:29 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:47:30 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:30 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:47:31 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:31 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:47:32 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:32 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:47:35 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:35 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:47:36 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:36 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:47:37 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:37 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:47:38 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:38 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:47:39 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:47:39 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
@@ -798,3 +788,13 @@ Dec 20 17:58:07 ubuntu-1gb-fsn1-1 python[862571]: [ISTEK SINIRI] 100410 su istek
 Dec 20 18:00:52 ubuntu-1gb-fsn1-1 python[862571]: 2026-12-20 18:00:52 [I] AAVE kapatma onerisi reddedildi: planın bozulma seviyesi 95.82: açılıştan beri üstünde saatlik kapanış YOK (oneri: 94,68 desteğinin kırılması geri alındı, fiyat 1 saattir üstünde; satış fikri bozuldu, zarar küçük (yaklaşık -0,35R).)
 Dec 20 18:00:52 ubuntu-1gb-fsn1-1 python[862571]: 2026-12-20 18:00:52 [I] yapay zeka: 0 gir, 3 bekle, 9 girme; acik islem: koru, koru
 Dec 20 18:06:36 ubuntu-1gb-fsn1-1 python[862571]: 2026-12-20 18:06:36 [I] yapay zeka: 0 gir, 5 bekle, 7 girme; acik islem: koru, koru
+Dec 20 18:17:23 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 20 18:17:23 ubuntu-1gb-fsn1-1 python[862571]: 2026-12-20 18:17:23 Bot durduruldu (guvenli kapanis)
+Dec 20 18:17:23 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 20 18:17:23 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 20 18:17:23 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 9.906s CPU time over 20min 7.926s wall clock time, 140.1M memory peak.
+Dec 20 18:17:23 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 20 18:17:24 ubuntu-1gb-fsn1-1 python[862997]: 2026-12-20 18:17:24 Bot basladi | DEMO (VST) | bakiye 26226.07 USDT | yapay zeka trader (demo) | islem basi risk %0.5 | en cok 3 islem
+Dec 20 18:17:25 ubuntu-1gb-fsn1-1 python[862997]: 2026-12-20 18:17:25 [I] yapay zeka trader acik: kip demo, model claude-haiku-5-5, son onay claude-opus-5-5
+Dec 20 18:18:10 ubuntu-1gb-fsn1-1 python[862997]: 2026-12-20 18:18:10 [I] deneyim hafizasi: 314711 gecmis + 23354 canli kayit
+Dec 20 18:18:13 ubuntu-1gb-fsn1-1 python[862997]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 9 istek (son 10 sn 9): quote/klines 7, quote/ticker 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later

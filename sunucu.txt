@@ -1,17 +1,17 @@
-Sun Dec 20 06:17:21 PM UTC 2026
- 18:17:21 up 22 days, 20:24,  0 users,  load average: 0.14, 0.12, 0.09
+Sun Dec 20 06:20:46 PM UTC 2026
+ 18:20:46 up 22 days, 20:27,  0 users,  load average: 0.04, 0.10, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         377          51           4         523         549
+Mem:             927         357          60           4         534         569
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 17:57:15 UTC NRestarts=0 MemoryCurrent=143437824 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 17:57:16 UTC NRestarts=0 MemoryCurrent=42717184 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 17:57:16 UTC NRestarts=0 MemoryCurrent=35704832 
-heartbeat: 2026-12-20T18:17:17+00:00
-kod: 7b1e2ec Panel: uygulanmayan kapatmaya "kapattım" yazmaz, işlemin gerçek durumunu yazar
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 18:17:23 UTC NRestarts=0 MemoryCurrent=136626176 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 18:17:24 UTC NRestarts=0 MemoryCurrent=40697856 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 18:17:24 UTC NRestarts=0 MemoryCurrent=35692544 
+heartbeat: 2026-12-20T18:20:41+00:00
+kod: 131e16f Üçüncü yapay zekânın incelemesi: bozulmuş bekleyen plana girilmez, cevapsız kalan kâr koruma anı yeniden sorulur; iki fikir sunucuda ölçülüyor
 oto guncelleme: active
-2026-12-20 16:45:11 guncellendi 7df7bb0 Rapor: kalıcı karar defterinin boyu | yeniden baslatildi | degisen: ai_islem.py bot.py tests/test_ai_islem.py
 2026-12-20 17:05:24 guncellendi 535cd9a Panel: açılmayan işleme "girdim" yazmaz, baş traderın gerçek kararını yazar | yeniden baslatildi | degisen: ai_islem.py ai_trader.py tests/test_ai_islem.py
 2026-12-20 17:36:33 guncellendi 69f7e5b Kendi denetimim: stop gerçek saatlik harekete göre uzak durur, kapanışta USDT sonucu telefona gider, yarım  | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py deploy/ekran.html deploy/konus.py deploy/panel.py tests/test_ai_islem.py yardim.py
 2026-12-20 17:57:16 guncellendi 7b1e2ec Panel: uygulanmayan kapatmaya "kapattım" yazmaz, işlemin gerçek durumunu yazar | yeniden baslatildi | degisen: ai_islem.py ai_trader.py tests/test_ai_islem.py
+2026-12-20 18:17:24 guncellendi 131e16f Üçüncü yapay zekânın incelemesi: bozulmuş bekleyen plana girilmez, cevapsız kalan kâr koruma anı yenid | yeniden baslatildi | degisen: ai_islem.py bot.py deploy/durum.sh deploy/oto_guncelle.sh gecmis_olcum.py tests/test_ai_islem.py tests/test_gecmis_olcum.py
