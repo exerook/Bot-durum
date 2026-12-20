@@ -1,7 +1,3 @@
-Dec 19 14:48:42 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:42 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:48:43 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:43 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:48:44 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:44 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:48:45 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:45 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:48:46 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:46 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:48:48 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:48 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:48:49 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:49 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
@@ -798,3 +794,7 @@ Dec 20 19:40:03 ubuntu-1gb-fsn1-1 python[864535]: [ISTEK SINIRI] 100410 su istek
 Dec 20 19:43:05 ubuntu-1gb-fsn1-1 python[864535]: 2026-12-20 19:43:05 [I] AAVE kapatma onerisi reddedildi: planın bozulma seviyesi 95.82: açılıştan beri üstünde saatlik kapanış YOK (oneri: Destek 94,675 kırıldı ama tutmadı, fiyat 3 saattir üstünde; satış fikri bozuldu, çıkıyorum.)
 Dec 20 19:43:05 ubuntu-1gb-fsn1-1 python[864535]: 2026-12-20 19:43:05 [I] yapay zeka: 2 gir, 0 bekle, 10 girme; acik islem: koru, koru
 Dec 20 19:43:26 ubuntu-1gb-fsn1-1 python[864535]: 2026-12-20 19:43:26 [I] bas trader (claude-opus-5-5): STRK LONG gir %28 -> LONG bekle %29; POWER LONG gir %30 -> LONG girme %24
+Dec 20 19:51:22 ubuntu-1gb-fsn1-1 python[864535]: 2026-12-20 19:51:22 [I] AAVE kapatma onerisi reddedildi: planın bozulma seviyesi 95.82: açılıştan beri üstünde saatlik kapanış YOK (oneri: Kırılan 94,68 desteği 3 saattir geri üstünde; kısa fikir bozuldu. Zarar -0,47R iken çıkıyorum.)
+Dec 20 19:51:22 ubuntu-1gb-fsn1-1 python[864535]: 2026-12-20 19:51:22 [I] yapay zeka: 1 gir, 2 bekle, 9 girme; acik islem: koru, koru
+Dec 20 19:51:23 ubuntu-1gb-fsn1-1 python[864535]: 2026-12-20 19:51:23 [I] ETH SHORT: fiyat 1556 seviyesine geldi, tepki bekleniyor
+Dec 20 19:51:45 ubuntu-1gb-fsn1-1 python[864535]: 2026-12-20 19:51:45 [I] bas trader (claude-opus-5-5): JTO SHORT gir %40 -> SHORT girme %32
