@@ -83,6 +83,27 @@
    "kayma": 0.0,
    "taraf": 1,
    "son_ms": 1797761183556
+  },
+  "GALA": {
+   "coin": "GALA",
+   "karar": "bekle",
+   "yon": "SHORT",
+   "giris": 0.00101,
+   "stop": 0.001042,
+   "hedef": 0.000895,
+   "guven": 31,
+   "plan": true,
+   "strateji": "aral\u0131k d\u00f6n\u00fc\u015f\u00fc",
+   "gerekce": "G\u00fcnl\u00fck ve 4 saatlik trend a\u015fa\u011f\u0131, 30 g\u00fcnde -%26 ve al\u0131c\u0131 mum pay\u0131 %27; ama fiyat 0.000962-0.00101 aral\u0131\u011f\u0131n\u0131n ortas\u0131nda. 6 kez tutmu\u015f 0.00101717 direncine yak\u0131n short, hedef 0.000895 ile riskin yakla\u015f\u0131k 3 kat\u0131n\u0131 verir.",
+   "bozan": "0.00104 \u00fcst\u00fcnde saatlik kapan\u0131\u015f ve hacim art\u0131\u015f\u0131 d\u00fc\u015f\u00fc\u015f trendinin k\u0131r\u0131ld\u0131\u011f\u0131n\u0131 g\u00f6sterir.\u015eu an hacim 0.57 kat, tepki zay\u0131f kalmal\u0131..",
+   "id": "o6b277ac6GALA",
+   "a24": 0.017972193964055656,
+   "hafiza_p": 0.28255782312925093,
+   "t": 1797749446501,
+   "onay": true,
+   "kayma": 0.0,
+   "taraf": 1,
+   "son_ms": 1797763877489
   }
  },
  "tek_bas": {
@@ -93,7 +114,7 @@
   "gun": "2026-12-20",
   "bas": 26379.4582,
   "pct": -0.18,
-  "ms": 1797748959884
+  "ms": 1797749548816
  },
  "haber_ms": 1797728428770,
  "surum": 2,
