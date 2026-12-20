@@ -1,4 +1,3 @@
-Dec 19 14:46:13 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:13 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:46:15 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:15 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:46:16 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:16 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:46:17 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:46:17 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
@@ -798,3 +797,4 @@ Dec 20 16:25:33 ubuntu-1gb-fsn1-1 python[858568]: 2026-12-20 16:25:33 ntfy bildi
 Dec 20 16:25:33 ubuntu-1gb-fsn1-1 python[858568]: 2026-12-20 16:25:33 ACILDI [I] AAVE-USDT SHORT | giris 94.77 stop 96.1 hedef 89.1 | 72.9 adet, 5x, risk 96.96 USDT (%0.50)
 Dec 20 16:25:33 ubuntu-1gb-fsn1-1 python[858568]: 2026-12-20 16:25:33 [I] AAVE SHORT ACILDI: guven %31, stop %1.52, hedef %5.87, beklenen +0.17R · 95,82 direnci kırıldı ama tutmadı, fiyat 2 saattir altında ve 94,68 desteği de kırıldı; alıcı mum payı %39, kalabalık 1,45 long. Benzer durumlarda satış planlar
 Dec 20 16:34:09 ubuntu-1gb-fsn1-1 python[858568]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 41 istek (son 10 sn 40): quote/klines 34, quote/depth 5, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 20 16:35:50 ubuntu-1gb-fsn1-1 python[858568]: 2026-12-20 16:35:50 [I] yapay zeka: 0 gir, 0 bekle, 12 girme; acik islem: koru, koru
