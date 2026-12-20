@@ -1,14 +1,14 @@
-Sun Dec 20 04:25:03 PM UTC 2026
- 16:25:03 up 22 days, 18:31,  0 users,  load average: 0.05, 0.13, 0.10
+Sun Dec 20 04:35:07 PM UTC 2026
+ 16:35:07 up 22 days, 18:41,  0 users,  load average: 0.26, 0.15, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         349          20           4         582         577
+Mem:             927         355          13           4         584         571
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 16:15:05 UTC NRestarts=0 MemoryCurrent=124624896 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 16:15:06 UTC NRestarts=0 MemoryCurrent=33439744 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 16:15:06 UTC NRestarts=0 MemoryCurrent=35643392 
-heartbeat: 2026-12-20T16:25:03+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 16:15:05 UTC NRestarts=0 MemoryCurrent=124964864 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 16:15:06 UTC NRestarts=0 MemoryCurrent=33632256 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 16:15:06 UTC NRestarts=0 MemoryCurrent=35667968 
+heartbeat: 2026-12-20T16:35:04+00:00
 kod: 9518c0d Bekleyen plan tepkiyi bekler; baş traderın her planı izlenir; yapay zekâ kendi çıkışından sonrasını görür
 oto guncelleme: active
 2026-12-20 13:09:34 guncellendi c66f0ef Giriş önce limit emirle: 15 dakikada dolmazsa yeniden denetlenip piyasa emri; kısmi dolma, cevapsız emir ve  | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py deploy/konus.py deploy/panel.py sistem.py tests/sahte.py tests/test_ai_islem.py tests/test_bot.py tests/test_env_dosya.py

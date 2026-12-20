@@ -30,73 +30,40 @@
    "ai_p": 0.303,
    "ai_bozan": "0,0213 k\u0131r\u0131lan direncin alt\u0131na inip orada kapanmas\u0131, y\u00fckseli\u015fin bitti\u011fini g\u00f6sterir.",
    "ai_R": 127.76313058100003
-  }
- },
- "giris_bek": {
+  },
   "cb1I97783727AAVE": {
-   "sig": {
-    "symbol": "AAVE-USDT",
-    "side": "SHORT",
-    "strat": "I",
-    "entry": 94.66,
-    "dist": 1.4399999999999977,
-    "reasons": [
-     "YZ: 95,82 direnci k\u0131r\u0131ld\u0131 ama tutmad\u0131, fiyat 2 saattir alt\u0131nda ve 94,68 deste\u011fi de k\u0131r\u0131ld\u0131; al\u0131c\u0131 mum pay\u0131 %39, kalabal\u0131k 1,45 long. Benzer durumlarda sat\u0131\u015f planlar\u0131 art\u0131da kapanm\u0131\u015f, 89,05 hedefi masraftan sonra yakla\u015f\u0131k 3 kat getiriyor."
-    ],
-    "meta": {
-     "stop": 96.1,
-     "hedef": 89.1,
-     "masraf": 0.0034999999999999996,
-     "carpan": 1.0,
-     "ai_id": "o6b280093AAVE",
-     "guven": 31,
-     "p": 0.295,
-     "bozan": "96,1 \u00fcst\u00fcnde saatlik kapan\u0131\u015f, yani 95,82 direncinin geri al\u0131nmas\u0131 fikri bozar.",
-     "piyasa": false
-    }
-   },
-   "px0": 94.63,
+   "symbol": "AAVE-USDT",
+   "side": "SHORT",
+   "strat": "I",
+   "entry": 94.77,
+   "stop": 96.1,
+   "stop0": 96.1,
+   "target": 89.1,
+   "dist": 1.3299999999999983,
    "qty": 72.9,
-   "lev": 5,
-   "eq": 26280.5834,
-   "rp": 0.49963824052703465,
-   "ms": 1797783727229,
-   "lim": {
-    "px": 94.77,
-    "t": 1797783727229,
-    "son": 1797784627229,
-    "oid": "2134685800609091584",
-    "bak": 1797783892013
-   },
-   "k": {
-    "coin": "AAVE",
-    "karar": "gir",
-    "yon": "SHORT",
-    "giris": 94.73,
-    "stop": 96.1,
-    "hedef": 89.1,
-    "guven": 31,
-    "plan": true,
-    "strateji": "ba\u015far\u0131s\u0131z hareket",
-    "gerekce": "95,82 direnci k\u0131r\u0131ld\u0131 ama tutmad\u0131, fiyat 2 saattir alt\u0131nda ve 94,68 deste\u011fi de k\u0131r\u0131ld\u0131; al\u0131c\u0131 mum pay\u0131 %39, kalabal\u0131k 1,45 long. Benzer durumlarda sat\u0131\u015f planlar\u0131 art\u0131da kapanm\u0131\u015f, 89,05 hedefi masraftan sonra yakla\u015f\u0131k 3 kat getiriyor.",
-    "bozan": "96,1 \u00fcst\u00fcnde saatlik kapan\u0131\u015f, yani 95,82 direncinin geri al\u0131nmas\u0131 fikri bozar.",
-    "id": "o6b280093AAVE",
-    "a24": 0.008377401727481065,
-    "t": 1797783699176,
-    "hafiza_p": 0.28084999999999805,
-    "kayma": 0.0,
-    "onay": true
-   },
-   "olcu": {
-    "stop_yuzde": 1.52,
-    "hedef_yuzde": 5.87,
-    "kr": 2.95,
-    "p": 0.295,
-    "bek_r": 0.167,
-    "masraf_r": 0.19
-   }
+   "risk_usdt": 96.95699999999988,
+   "risk_pct": 0.49963824052703465,
+   "opened_ms": 1797783932085,
+   "best": 94.77,
+   "stop_id": "2134686649769615360",
+   "tp_id": "2134686651002740736",
+   "reasons": [
+    "YZ: 95,82 direnci k\u0131r\u0131ld\u0131 ama tutmad\u0131, fiyat 2 saattir alt\u0131nda ve 94,68 deste\u011fi de k\u0131r\u0131ld\u0131; al\u0131c\u0131 mum pay\u0131 %39, kalabal\u0131k 1,45 long. Benzer durumlarda sat\u0131\u015f planlar\u0131 art\u0131da kapanm\u0131\u015f, 89,05 hedefi masraftan sonra yakla\u015f\u0131k 3 kat getiriyor."
+   ],
+   "units": [
+    [
+     94.77,
+     72.9
+    ]
+   ],
+   "ai_id": "o6b280093AAVE",
+   "ai_guven": 31,
+   "ai_p": 0.295,
+   "ai_bozan": "96,1 \u00fcst\u00fcnde saatlik kapan\u0131\u015f, yani 95,82 direncinin geri al\u0131nmas\u0131 fikri bozar.",
+   "ai_R": 121.13756549999988
   }
  },
+ "giris_bek": {},
  "elle_gor": {},
  "ai_i": {
   "kip": "demo",
@@ -189,8 +156,8 @@
  "gun": {
   "gun": "2026-12-20",
   "bas": 26379.4582,
-  "pct": -0.43,
-  "ms": 1797783874758
+  "pct": -0.4,
+  "ms": 1797784497809
  },
  "haber_ms": 1797771630235,
  "surum": 2,
@@ -285,6 +252,16 @@
    "limit",
    0.1,
    17.5
+  ],
+  [
+   1797783932085,
+   "AAVE",
+   "SHORT",
+   94.63,
+   94.77,
+   "limit",
+   3.4,
+   14.8
   ]
  ]
 }
