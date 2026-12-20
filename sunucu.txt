@@ -1,14 +1,14 @@
-Sun Dec 20 06:00:53 PM UTC 2026
- 18:00:53 up 22 days, 20:07,  0 users,  load average: 0.09, 0.12, 0.09
+Sun Dec 20 06:07:14 PM UTC 2026
+ 18:07:14 up 22 days, 20:13,  0 users,  load average: 0.31, 0.18, 0.11
                total        used        free      shared  buff/cache   available
-Mem:             927         329          49           4         574         598
+Mem:             927         370          63           4         519         556
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 17:57:15 UTC NRestarts=0 MemoryCurrent=97832960 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 17:57:16 UTC NRestarts=0 MemoryCurrent=40759296 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 17:57:16 UTC NRestarts=0 MemoryCurrent=35659776 
-heartbeat: 2026-12-20T18:00:49+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 17:57:15 UTC NRestarts=0 MemoryCurrent=143437824 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 17:57:16 UTC NRestarts=0 MemoryCurrent=42708992 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 17:57:16 UTC NRestarts=0 MemoryCurrent=35667968 
+heartbeat: 2026-12-20T18:07:10+00:00
 kod: 7b1e2ec Panel: uygulanmayan kapatmaya "kapattım" yazmaz, işlemin gerçek durumunu yazar
 oto guncelleme: active
 2026-12-20 16:45:11 guncellendi 7df7bb0 Rapor: kalıcı karar defterinin boyu | yeniden baslatildi | degisen: ai_islem.py bot.py tests/test_ai_islem.py
