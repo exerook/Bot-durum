@@ -42,27 +42,6 @@
    "taraf": -1,
    "son_ms": 1797773767583
   },
-  "EVAA": {
-   "coin": "EVAA",
-   "karar": "bekle",
-   "yon": "SHORT",
-   "giris": 0.4875,
-   "stop": 0.5105,
-   "hedef": 0.41,
-   "guven": 31,
-   "plan": true,
-   "strateji": "aral\u0131k d\u00f6n\u00fc\u015f\u00fc",
-   "gerekce": "B\u00fct\u00fcn zaman dilimleri a\u015fa\u011f\u0131, al\u0131c\u0131 mum pay\u0131 %16 ve long/short 3.13 ile kalabal\u0131k yanl\u0131\u015f tarafta; 0.48765 direnci d\u00f6rt kez denenmi\u015f. Oraya sekip tutunamazsa 0.41 civar\u0131na, yani 2-3 dokunu\u015flu destek b\u00f6lgesine yer var.",
-   "bozan": "Fiyat\u0131n 0.508 direncinin \u00fcst\u00fcne \u00e7\u0131k\u0131p orada tutunmas\u0131 d\u00fc\u015f\u00fc\u015f fikrini bozar.",
-   "id": "o6b27b6a7EVAA",
-   "a24": 0.02925568692525753,
-   "hafiza_p": 0.251741293532338,
-   "t": 1797764775111,
-   "onay": true,
-   "kayma": 0.0,
-   "taraf": 1,
-   "son_ms": 1797779201362
-  },
   "CYS": {
    "coin": "CYS",
    "karar": "bekle",
@@ -83,6 +62,27 @@
    "kayma": 0.0,
    "taraf": 1,
    "son_ms": 1797782822961
+  },
+  "EVAA": {
+   "coin": "EVAA",
+   "karar": "bekle",
+   "yon": "SHORT",
+   "giris": 0.4875,
+   "stop": 0.511,
+   "hedef": 0.4053,
+   "guven": 30,
+   "plan": true,
+   "strateji": "kalabal\u0131k s\u0131k\u0131\u015fmas\u0131",
+   "gerekce": "23 saattir 0,567 deste\u011finin alt\u0131nda kapan\u0131yor, al\u0131c\u0131 mum pay\u0131 yaln\u0131z %15, long/short 3,04 ve fonlama pozitif: y\u0131\u011f\u0131lan longlar \u00e7\u00f6z\u00fcl\u00fcrse fiyat a\u015fa\u011f\u0131 itilir. Dipte satmak yerine 4 kez dokunulmu\u015f 0,4877 direncine tepki bekleniyor; stop 0,508 \u00fcst\u00fcnde yakla\u015f\u0131k %4,8, hedef 0,405 deste\u011fi yakla\u015f\u0131k 3 kat.",
+   "bozan": "Fiyat\u0131n 0,508 direncinin \u00fcst\u00fcnde saatlik kapan\u0131\u015f yapmas\u0131 d\u00fc\u015f\u00fc\u015f\u00fcn bitti\u011fini g\u00f6sterir. 0,4747 deste\u011finden g\u00fc\u00e7l\u00fc hacimli bir d\u00f6n\u00fc\u015f de fikri zay\u0131flat\u0131r.",
+   "id": "o6b27c883EVAA",
+   "a24": 0.027806402857927973,
+   "hafiza_p": 0.22677388836329251,
+   "t": 1797769347473,
+   "onay": true,
+   "kayma": 0.0,
+   "taraf": 1,
+   "son_ms": 1797783774559
   }
  },
  "tek_bas": {
@@ -93,7 +93,7 @@
   "gun": "2026-12-20",
   "bas": 26379.4582,
   "pct": -0.18,
-  "ms": 1797769160858
+  "ms": 1797769622205
  },
  "haber_ms": 1797750029104,
  "surum": 2,
