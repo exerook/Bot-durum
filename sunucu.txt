@@ -1,17 +1,17 @@
-Sun Dec 20 05:36:30 PM UTC 2026
- 17:36:30 up 22 days, 19:43,  0 users,  load average: 0.09, 0.12, 0.09
+Sun Dec 20 05:39:55 PM UTC 2026
+ 17:39:55 up 22 days, 19:46,  0 users,  load average: 0.12, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         355          26           4         571         571
+Mem:             927         329          51           4         572         597
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 17:05:23 UTC NRestarts=0 MemoryCurrent=125079552 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 17:05:24 UTC NRestarts=0 MemoryCurrent=38223872 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 17:05:24 UTC NRestarts=0 MemoryCurrent=35753984 
-heartbeat: 2026-12-20T17:36:25+00:00
-kod: 535cd9a Panel: açılmayan işleme "girdim" yazmaz, baş traderın gerçek kararını yazar
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 17:36:32 UTC NRestarts=0 MemoryCurrent=96272384 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 17:36:33 UTC NRestarts=0 MemoryCurrent=41701376 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 17:36:33 UTC NRestarts=0 MemoryCurrent=35663872 
+heartbeat: 2026-12-20T17:39:51+00:00
+kod: 69f7e5b Kendi denetimim: stop gerçek saatlik harekete göre uzak durur, kapanışta USDT sonucu telefona gider, yarım cümle ve kısaltma yok, öneri ile karar ayrı yazılır
 oto guncelleme: active
-2026-12-20 15:54:16 guncellendi 5f4014c Kapatma kuralı: stopun ötesinde yazılmış bozulma seviyesi de tanınır | yeniden baslatildi | degisen: ai_trader.py tests/test_ai_islem.py
 2026-12-20 16:15:06 guncellendi 9518c0d Bekleyen plan tepkiyi bekler; baş traderın her planı izlenir; yapay zekâ kendi çıkışından sonrasını g | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py deploy/konus.py deploy/panel.py sistem.py tests/test_ai_islem.py tests/test_env_dosya.py
 2026-12-20 16:45:11 guncellendi 7df7bb0 Rapor: kalıcı karar defterinin boyu | yeniden baslatildi | degisen: ai_islem.py bot.py tests/test_ai_islem.py
 2026-12-20 17:05:24 guncellendi 535cd9a Panel: açılmayan işleme "girdim" yazmaz, baş traderın gerçek kararını yazar | yeniden baslatildi | degisen: ai_islem.py ai_trader.py tests/test_ai_islem.py
+2026-12-20 17:36:33 guncellendi 69f7e5b Kendi denetimim: stop gerçek saatlik harekete göre uzak durur, kapanışta USDT sonucu telefona gider, yarım  | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py deploy/ekran.html deploy/konus.py deploy/panel.py tests/test_ai_islem.py yardim.py
