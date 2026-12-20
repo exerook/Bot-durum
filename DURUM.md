@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-20 08:06 UTC
+# Bot durumu — 2026-12-20 08:07 UTC
 
 Mod: DEMO (VST)
 Bakiye: 26,333.04 USDT · bugün %-0.18 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri -67.31
