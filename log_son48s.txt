@@ -1,13 +1,3 @@
-Dec 19 14:43:11 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:11 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:43:12 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:12 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:43:13 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:13 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:43:15 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:14 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:43:16 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:16 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:43:17 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:17 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:43:18 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:18 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:43:19 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:19 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:43:21 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:21 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:43:22 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:22 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:43:23 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:23 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:43:24 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:24 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:43:25 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:43:25 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
@@ -798,3 +788,13 @@ Dec 20 11:33:03 ubuntu-1gb-fsn1-1 python[846246]: [ISTEK SINIRI] 100410 su istek
 Dec 20 11:34:31 ubuntu-1gb-fsn1-1 python[846246]: 2026-12-20 11:34:31 [I] yapay zeka: 0 gir, 0 bekle, 12 girme
 Dec 20 11:36:45 ubuntu-1gb-fsn1-1 python[846246]: 2026-12-20 11:36:45 [I] yapay zeka: 0 gir, 5 bekle, 7 girme
 Dec 20 11:37:04 ubuntu-1gb-fsn1-1 python[846246]: 2026-12-20 11:37:04 [I] bas trader (claude-opus-5-5): USELESS LONG bekle %30 -> LONG girme %24
+Dec 20 11:45:55 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 20 11:45:55 ubuntu-1gb-fsn1-1 python[846246]: 2026-12-20 11:45:55 Bot durduruldu (guvenli kapanis)
+Dec 20 11:45:55 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 20 11:45:55 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 20 11:45:55 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 41.129s CPU time over 1h 54min 39.261s wall clock time, 141.5M memory peak.
+Dec 20 11:45:55 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 20 11:45:56 ubuntu-1gb-fsn1-1 python[848862]: 2026-12-20 11:45:56 Bot basladi | DEMO (VST) | bakiye 26333.04 USDT | yapay zeka trader (demo) | islem basi risk %0.5 | en cok 3 islem
+Dec 20 11:45:57 ubuntu-1gb-fsn1-1 python[848862]: 2026-12-20 11:45:57 [I] yapay zeka trader acik: kip demo, model claude-haiku-5-5, son onay claude-opus-5-5
+Dec 20 11:46:42 ubuntu-1gb-fsn1-1 python[848862]: 2026-12-20 11:46:42 [I] deneyim hafizasi: 314711 gecmis + 19520 canli kayit
+Dec 20 11:46:48 ubuntu-1gb-fsn1-1 python[848862]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 17 istek (son 10 sn 17): quote/klines 12, quote/depth 3, quote/ticker 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
