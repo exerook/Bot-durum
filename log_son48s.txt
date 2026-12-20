@@ -1,5 +1,3 @@
-Dec 19 14:44:27 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:27 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:44:30 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:30 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:44:31 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:31 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:44:32 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:32 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:44:33 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:33 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
@@ -798,3 +796,5 @@ Dec 20 13:35:36 ubuntu-1gb-fsn1-1 python[850512]: 2026-12-20 13:35:36 [I] EVAA S
 Dec 20 13:35:36 ubuntu-1gb-fsn1-1 python[850512]: 2026-12-20 13:35:36 KAPANDI [I] EVAA-USDT SHORT | net -68.33 USDT (komisyon dahil, tahmin) | YZ kapattı: Fiyat 0,4877 direncinin üstüne geçti; dirençten tepki beklentisi gerçekleşmedi. Fikir bozuldu, zarar yaklaşık 0,46R iken çıkıyoruz.
 Dec 20 13:35:48 ubuntu-1gb-fsn1-1 python[850512]: 2026-12-20 13:35:48 [I] bas trader (claude-opus-5-5): AKE SHORT gir %41 -> SHORT bekle %36; STRK LONG gir %40 -> LONG bekle %25
 Dec 20 13:37:28 ubuntu-1gb-fsn1-1 python[850512]: 2026-12-20 13:37:28 [I] yapay zeka: 0 gir, 3 bekle, 9 girme
+Dec 20 13:43:29 ubuntu-1gb-fsn1-1 python[850512]: 2026-12-20 13:43:29 [I] SIREN SHORT (guven %32) acilmadi: demo defterinde alış-satış farkı geniş (%0.61)
+Dec 20 13:49:07 ubuntu-1gb-fsn1-1 python[850512]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 34 istek (son 10 sn 33): quote/depth 25, quote/klines 6, quote/ticker 2, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
