@@ -1,4 +1,3 @@
-Dec 19 14:39:31 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:31 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:39:32 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:32 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:39:33 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:33 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:39:34 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:39:34 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
@@ -798,3 +797,4 @@ Dec 20 04:35:11 ubuntu-1gb-fsn1-1 python[833877]: 2026-12-20 04:35:11 [I] yapay 
 Dec 20 04:50:25 ubuntu-1gb-fsn1-1 python[833877]: 2026-12-20 04:50:25 [I] yapay zeka: 0 gir, 0 bekle, 12 girme
 Dec 20 05:04:02 ubuntu-1gb-fsn1-1 python[833877]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 9 istek (son 10 sn 8): quote/klines 7, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 20 05:05:30 ubuntu-1gb-fsn1-1 python[833877]: 2026-12-20 05:05:30 [I] yapay zeka: 0 gir, 0 bekle, 12 girme
+Dec 20 05:09:33 ubuntu-1gb-fsn1-1 python[833877]: 2026-12-20 05:09:33 [I] ani hareket (NOT): 15 dakika beklenmeden taraniyor
