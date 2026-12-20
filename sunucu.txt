@@ -1,14 +1,14 @@
-Sun Dec 20 07:42:53 PM UTC 2026
- 19:42:53 up 22 days, 21:49,  0 users,  load average: 0.05, 0.10, 0.09
+Sun Dec 20 07:49:51 PM UTC 2026
+ 19:49:51 up 22 days, 21:56,  0 users,  load average: 0.19, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         381          51           4         519         545
+Mem:             927         387          45           4         520         539
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 19:39:15 UTC NRestarts=0 MemoryCurrent=96260096 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 19:39:16 UTC NRestarts=0 MemoryCurrent=41041920 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 19:39:16 UTC NRestarts=0 MemoryCurrent=35692544 
-heartbeat: 2026-12-20T19:42:50+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 19:39:15 UTC NRestarts=0 MemoryCurrent=97652736 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 19:39:16 UTC NRestarts=0 MemoryCurrent=46211072 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 19:39:16 UTC NRestarts=0 MemoryCurrent=35713024 
+heartbeat: 2026-12-20T19:49:50+00:00
 kod: 4b8876e Panel: yarım kaydedilmiş giriş nedeninin asıl kısmı artık atılmıyor (APR)
 oto guncelleme: active
 2026-12-20 18:17:24 guncellendi 131e16f Üçüncü yapay zekânın incelemesi: bozulmuş bekleyen plana girilmez, cevapsız kalan kâr koruma anı yenid | yeniden baslatildi | degisen: ai_islem.py bot.py deploy/durum.sh deploy/oto_guncelle.sh gecmis_olcum.py tests/test_ai_islem.py tests/test_gecmis_olcum.py

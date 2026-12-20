@@ -126,6 +126,27 @@
    "kayma": 0.0,
    "taraf": -1,
    "son_ms": 1797808890777
+  },
+  "STRK": {
+   "coin": "STRK",
+   "karar": "bekle",
+   "yon": "LONG",
+   "giris": 0.0526,
+   "stop": 0.0508,
+   "hedef": 0.0594,
+   "guven": 29,
+   "plan": true,
+   "strateji": "geri \u00e7ekilme",
+   "gerekce": "Trend her zaman diliminde yukar\u0131, kalabal\u0131k \u015fi\u015fmemi\u015f (1,11) ve fonlama eksi; ama 24 saatte %21 \u00e7\u0131km\u0131\u015f, fiyat 0,05425 tepesinin dibinde, buradan almak kovalamak olur. 0,052 deste\u011fine geri \u00e7ekilmede tepki gelirse giri\u015f, hedef 0,0594 direnci.",
+   "bozan": "0,0508 alt\u0131nda saatlik kapan\u0131\u015f; 0,052 deste\u011fi kaybedilir ve y\u00fckseli\u015f yorulmu\u015f olur.",
+   "id": "o6b282fc9STRK",
+   "a24": 0.02782114866519714,
+   "hafiza_p": 0.21202325581395376,
+   "t": 1797795785956,
+   "onay": true,
+   "kayma": 0.0,
+   "taraf": -1,
+   "son_ms": 1797810209473
   }
  },
  "tek_bas": {
@@ -135,8 +156,8 @@
  "gun": {
   "gun": "2026-12-20",
   "bas": 26379.4582,
-  "pct": -0.48,
-  "ms": 1797795752262
+  "pct": -0.43,
+  "ms": 1797796166702
  },
  "haber_ms": 1797793235291,
  "surum": 2,
