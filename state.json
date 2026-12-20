@@ -83,6 +83,27 @@
    "kayma": 0.0,
    "taraf": 1,
    "son_ms": 1797763877489
+  },
+  "STRK": {
+   "coin": "STRK",
+   "karar": "bekle",
+   "yon": "LONG",
+   "giris": 0.049,
+   "stop": 0.0474,
+   "hedef": 0.0594,
+   "guven": 19,
+   "plan": true,
+   "strateji": "geri \u00e7ekilme",
+   "gerekce": "Bitcoin'e g\u00f6re 24 saatte +%13 g\u00fc\u00e7l\u00fc, hacim haftal\u0131\u011f\u0131n 1,67 kat\u0131 ve mumlar\u0131n %79'u al\u0131c\u0131; ancak son 9 saatte +%18,6 \u00e7\u0131kt\u0131, kovalamak riskli. 2 kez dokunulmu\u015f 0,04853 deste\u011fine yak\u0131n 0,049 al\u0131m\u0131, 0,0594 direncine 6 kat\u0131 a\u015fan bir oran veriyor.",
+   "bozan": "0,04853 deste\u011finin alt\u0131nda saatlik kapan\u0131\u015f ya da Bitcoin'in sert d\u00fc\u015f\u00fc\u015fle STRK'y\u0131 a\u015fa\u011f\u0131 \u00e7ekmesi.",
+   "id": "o6b278c4eSTRK",
+   "a24": 0.02566006600660065,
+   "hafiza_p": 0.130666666666667,
+   "t": 1797753934040,
+   "onay": true,
+   "kayma": 0.0,
+   "taraf": -1,
+   "son_ms": 1797768362361
   }
  },
  "tek_bas": {
@@ -93,7 +114,7 @@
   "gun": "2026-12-20",
   "bas": 26379.4582,
   "pct": -0.18,
-  "ms": 1797753593199
+  "ms": 1797753989077
  },
  "haber_ms": 1797750029104,
  "surum": 2,
