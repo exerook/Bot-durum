@@ -1,14 +1,14 @@
-Sun Dec 20 09:20:14 AM UTC 2026
- 09:20:14 up 22 days, 11:26,  0 users,  load average: 0.16, 0.12, 0.10
+Sun Dec 20 09:30:14 AM UTC 2026
+ 09:30:14 up 22 days, 11:36,  0 users,  load average: 0.07, 0.10, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         313          60           4         579         614
+Mem:             927         311          61           4         579         615
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:10:10 UTC NRestarts=0 MemoryCurrent=84099072 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:10:10 UTC NRestarts=0 MemoryCurrent=35311616 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:10:10 UTC NRestarts=0 MemoryCurrent=34394112 
-heartbeat: 2026-12-20T09:20:11+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:10:10 UTC NRestarts=0 MemoryCurrent=84107264 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:10:10 UTC NRestarts=0 MemoryCurrent=37023744 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:10:10 UTC NRestarts=0 MemoryCurrent=34402304 
+heartbeat: 2026-12-20T09:30:09+00:00
 kod: 7b558cc Panelde Konuş: yapay zekâ trader'a soru sorulur; emir almaz, istenen coine sonraki taramada bakar
 oto guncelleme: active
 2026-12-20 07:14:16 guncellendi 2377a63 Tek talimat: üç rol aynı özü okur, sıralı düşünme, sabit güven eşiği yok; ilk 30 işlem bitene dek  | yeniden baslatildi | degisen: ai_islem.py ai_trader.py tests/test_ai_islem.py
