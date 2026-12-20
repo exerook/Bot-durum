@@ -84,6 +84,27 @@
    "kayma": 0.0,
    "taraf": -1,
    "son_ms": 1797788153478
+  },
+  "APR": {
+   "coin": "APR",
+   "karar": "bekle",
+   "yon": "LONG",
+   "giris": 0.0229,
+   "stop": 0.0214,
+   "hedef": 0.0273,
+   "guven": 33,
+   "plan": true,
+   "strateji": "geri \u00e7ekilme",
+   "gerekce": "24 saatte %24 y\u00fckselen coin 30 g\u00fcnl\u00fck 0,02486 direncinin dibinde, son 15 dakikal\u0131k mum y\u00fcksek hacimle eksi ve kalabal\u0131k 2'ye 1 long; buradan girmek sert hareketi kovalamak olur. 0,0225 ve 0,0213 k\u0131r\u0131l\u0131mlar\u0131 3 saattir tutuyor, hacim 4,85 kat; 0,0229'a geri \u00e7ekilmede trend y\u00f6n\u00fcnde giri\u015f daha sa\u011flam.",
+   "bozan": "0,0213 k\u0131r\u0131lan direncin alt\u0131na inip orada kapanmas\u0131, y\u00fckseli\u015fin bitti\u011fini g\u00f6sterir.",
+   "id": "o6b27e443APR",
+   "a24": 0.0421706989247312,
+   "hafiza_p": 0.2761016949152544,
+   "t": 1797776451942,
+   "onay": true,
+   "kayma": 0.0,
+   "taraf": -1,
+   "son_ms": 1797790869817
   }
  },
  "tek_bas": {
@@ -94,7 +115,7 @@
   "gun": "2026-12-20",
   "bas": 26379.4582,
   "pct": -0.43,
-  "ms": 1797776442635
+  "ms": 1797777066519
  },
  "haber_ms": 1797771630235,
  "surum": 2,
