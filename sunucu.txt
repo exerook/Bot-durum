@@ -1,17 +1,17 @@
-Sun Dec 20 07:29:04 PM UTC 2026
- 19:29:04 up 22 days, 21:35,  0 users,  load average: 0.21, 0.17, 0.11
+Sun Dec 20 07:32:13 PM UTC 2026
+ 19:32:13 up 22 days, 21:38,  0 users,  load average: 0.25, 0.18, 0.11
                total        used        free      shared  buff/cache   available
-Mem:             927         424          21           4         506         502
+Mem:             927         377          56           4         518         549
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 18:38:15 UTC NRestarts=0 MemoryCurrent=138809344 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 18:38:15 UTC NRestarts=0 MemoryCurrent=44642304 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 18:38:15 UTC NRestarts=0 MemoryCurrent=35966976 
-heartbeat: 2026-12-20T19:29:00+00:00
-kod: 817b7b4 Panel: kabul edilmeyen plana "bekliyorum" yazmaz
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 19:29:05 UTC NRestarts=0 MemoryCurrent=108302336 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 19:29:06 UTC NRestarts=0 MemoryCurrent=40943616 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 19:29:06 UTC NRestarts=0 MemoryCurrent=35684352 
+heartbeat: 2026-12-20T19:32:08+00:00
+kod: c4f718a Panel: açık işlem kaç USDT kazandırır / kaybettirir ve en geç ne zaman kapanır
 oto guncelleme: active
-2026-12-20 17:36:33 guncellendi 69f7e5b Kendi denetimim: stop gerçek saatlik harekete göre uzak durur, kapanışta USDT sonucu telefona gider, yarım  | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py deploy/ekran.html deploy/konus.py deploy/panel.py tests/test_ai_islem.py yardim.py
 2026-12-20 17:57:16 guncellendi 7b1e2ec Panel: uygulanmayan kapatmaya "kapattım" yazmaz, işlemin gerçek durumunu yazar | yeniden baslatildi | degisen: ai_islem.py ai_trader.py tests/test_ai_islem.py
 2026-12-20 18:17:24 guncellendi 131e16f Üçüncü yapay zekânın incelemesi: bozulmuş bekleyen plana girilmez, cevapsız kalan kâr koruma anı yenid | yeniden baslatildi | degisen: ai_islem.py bot.py deploy/durum.sh deploy/oto_guncelle.sh gecmis_olcum.py tests/test_ai_islem.py tests/test_gecmis_olcum.py
 2026-12-20 18:38:15 guncellendi 817b7b4 Panel: kabul edilmeyen plana "bekliyorum" yazmaz | yeniden baslatildi | degisen: ai_islem.py ai_trader.py tests/test_ai_islem.py
+2026-12-20 19:29:06 guncellendi c4f718a Panel: açık işlem kaç USDT kazandırır / kaybettirir ve en geç ne zaman kapanır | yeniden baslatildi | degisen: deploy/panel.py tests/test_panel.py
