@@ -1,17 +1,17 @@
-Sun Dec 20 08:10:14 PM UTC 2026
- 20:10:14 up 22 days, 22:16,  0 users,  load average: 0.05, 0.09, 0.09
+Sun Dec 20 08:14:13 PM UTC 2026
+ 20:14:13 up 22 days, 22:20,  0 users,  load average: 0.14, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         437          11           4         503         489
+Mem:             927         380          65           4         506         546
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 19:39:15 UTC NRestarts=0 MemoryCurrent=144105472 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 19:39:16 UTC NRestarts=0 MemoryCurrent=49913856 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 19:39:16 UTC NRestarts=0 MemoryCurrent=35823616 
-heartbeat: 2026-12-20T20:10:13+00:00
-kod: 4b8876e Panel: yarım kaydedilmiş giriş nedeninin asıl kısmı artık atılmıyor (APR)
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 20:10:15 UTC NRestarts=0 MemoryCurrent=107909120 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 20:10:16 UTC NRestarts=0 MemoryCurrent=41197568 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 20:10:16 UTC NRestarts=0 MemoryCurrent=36618240 
+heartbeat: 2026-12-20T20:14:13+00:00
+kod: e0b7828 4 saatlik kırılım (tür K): sinyali kod bulur, girişe Opus karar verir, stop peşinden gelir, en çok 20 gün; tarama 30 dk, artan bütçe Opus'a
 oto guncelleme: active
-2026-12-20 18:17:24 guncellendi 131e16f Üçüncü yapay zekânın incelemesi: bozulmuş bekleyen plana girilmez, cevapsız kalan kâr koruma anı yenid | yeniden baslatildi | degisen: ai_islem.py bot.py deploy/durum.sh deploy/oto_guncelle.sh gecmis_olcum.py tests/test_ai_islem.py tests/test_gecmis_olcum.py
 2026-12-20 18:38:15 guncellendi 817b7b4 Panel: kabul edilmeyen plana "bekliyorum" yazmaz | yeniden baslatildi | degisen: ai_islem.py ai_trader.py tests/test_ai_islem.py
 2026-12-20 19:29:06 guncellendi c4f718a Panel: açık işlem kaç USDT kazandırır / kaybettirir ve en geç ne zaman kapanır | yeniden baslatildi | degisen: deploy/panel.py tests/test_panel.py
 2026-12-20 19:39:16 guncellendi 4b8876e Panel: yarım kaydedilmiş giriş nedeninin asıl kısmı artık atılmıyor (APR) | yeniden baslatildi | degisen: tests/test_panel.py yardim.py
+2026-12-20 20:10:16 guncellendi e0b7828 4 saatlik kırılım (tür K): sinyali kod bulur, girişe Opus karar verir, stop peşinden gelir, en çok 20 gü | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py deploy/durum.py deploy/ekran.html deploy/konus.py deploy/panel.py kirilim.py sistem.py tests/test_ai_islem.py tests/test_env_dosya.py tests/test_kirilim.py

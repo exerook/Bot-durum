@@ -1,16 +1,3 @@
-Dec 19 14:48:50 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:50 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:48:51 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:51 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:48:52 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:52 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:48:54 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:54 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:48:55 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 19 14:48:55 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:55 Bot durduruldu (guvenli kapanis)
-Dec 19 14:48:55 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 19 14:48:55 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 19 14:48:55 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 27.054s CPU time over 20min 50.686s wall clock time, 156.3M memory peak.
-Dec 19 14:48:55 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 19 14:48:58 ubuntu-1gb-fsn1-1 python[821077]: 2026-12-19 14:48:58 Bot basladi | DEMO (VST) | bakiye 26394.39 USDT | risk/islem: U %1.5, I %0.5 | ayni anda en cok acik islem: U 3, I 3
-Dec 19 14:48:58 ubuntu-1gb-fsn1-1 python[821077]: 2026-12-19 14:48:58 canli akis (WebSocket) acik: acik islemlerin coinlerinde fiyat izlenir, oynamada hemen bakilir
-Dec 19 14:48:58 ubuntu-1gb-fsn1-1 python[821077]: 2026-12-19 14:48:58 canli akis: baglandi
 Dec 19 14:48:59 ubuntu-1gb-fsn1-1 python[821077]: 2026-12-19 14:48:59 ai trader gozlemci: ANTHROPIC_API_KEY yok; yalniz taban tahminler olculuyor
 Dec 19 14:49:00 ubuntu-1gb-fsn1-1 python[821077]: 2026-12-19 14:49:00 [I] yapay zeka trader acik: kip demo, model claude-haiku-5-5; ANTHROPIC_API_KEY yok: tarayici + hafiza calisir, karar verilmez
 Dec 19 14:49:45 ubuntu-1gb-fsn1-1 python[821077]: 2026-12-19 14:49:45 [I] deneyim hafizasi: 314711 gecmis + 8061 canli kayit
@@ -798,3 +785,16 @@ Dec 20 19:51:45 ubuntu-1gb-fsn1-1 python[864535]: 2026-12-20 19:51:45 [I] bas tr
 Dec 20 20:04:06 ubuntu-1gb-fsn1-1 python[864535]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 29 istek (son 10 sn 28): quote/depth 25, quote/ticker 2, quote/klines 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 20 20:06:27 ubuntu-1gb-fsn1-1 python[864535]: 2026-12-20 20:06:27 [I] AAVE kapatma onerisi reddedildi: planın bozulma seviyesi 95.82: açılıştan beri üstünde saatlik kapanış YOK (oneri: 95.82 direncinin geri kırılması ve 94.68 desteğinin geri alınması fikri bozdu. Zarar 0.65 risk, çıkıyorum.)
 Dec 20 20:06:27 ubuntu-1gb-fsn1-1 python[864535]: 2026-12-20 20:06:27 [I] yapay zeka: 0 gir, 3 bekle, 9 girme; acik islem: koru, koru
+Dec 20 20:10:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 20 20:10:15 ubuntu-1gb-fsn1-1 python[864535]: 2026-12-20 20:10:15 Bot durduruldu (guvenli kapanis)
+Dec 20 20:10:15 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 20 20:10:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 20 20:10:15 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 14.510s CPU time over 31min 503ms wall clock time, 147.7M memory peak.
+Dec 20 20:10:15 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 20 20:10:17 ubuntu-1gb-fsn1-1 python[865242]: 2026-12-20 20:10:17 Bot basladi | DEMO (VST) | bakiye 26197.48 USDT | yapay zeka trader (demo) | islem basi risk %0.5 | en cok 3 islem
+Dec 20 20:10:17 ubuntu-1gb-fsn1-1 python[865242]: 2026-12-20 20:10:17 [I] yapay zeka trader acik: kip demo, model claude-haiku-5-5, son onay claude-opus-5-5
+Dec 20 20:11:03 ubuntu-1gb-fsn1-1 python[865242]: 2026-12-20 20:11:03 [I] deneyim hafizasi: 314711 gecmis + 24236 canli kayit
+Dec 20 20:11:08 ubuntu-1gb-fsn1-1 python[865242]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 22 istek (son 10 sn 22): quote/depth 13, quote/klines 7, quote/ticker 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 20 20:12:15 ubuntu-1gb-fsn1-1 python[865242]: 2026-12-20 20:12:15 [K] deneme sorusu (emir yok) tamam: STRK gir %43 (Hacim ortalamanın 2,8 katı, son 7 günde %41 yükselmiş ve fiyat kırılan seviyenin %5 üstünde tutuyor. Geçmişte en iyi sonuç veren güçlü grubu); ONDO gir %40 (Hacim ortalamanın 2,1 katı, 7 günde %9 düşmüş ve fiyat 0,2011 seviyesinin altında kalıyor. Düşüş yönlü kırılımlar geçmişte daha kârlı oldu.)
+Dec 20 20:12:15 ubuntu-1gb-fsn1-1 python[865242]: 2026-12-20 20:12:15 [K] 4 saatlik kapanis: 40 coin, 0 kirilim
+Dec 20 20:13:37 ubuntu-1gb-fsn1-1 python[865242]: 2026-12-20 20:13:37 [I] yapay zeka: 0 gir, 2 bekle, 10 girme; acik islem: koru, koru
