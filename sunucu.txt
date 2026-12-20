@@ -1,14 +1,14 @@
-Sun Dec 20 03:33:40 PM UTC 2026
- 15:33:40 up 22 days, 17:40,  0 users,  load average: 0.09, 0.13, 0.16
+Sun Dec 20 03:43:54 PM UTC 2026
+ 15:43:54 up 22 days, 17:50,  0 users,  load average: 0.15, 0.15, 0.14
                total        used        free      shared  buff/cache   available
-Mem:             927         331          15           4         605         595
+Mem:             927         331          37           4         584         595
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 15:23:15 UTC NRestarts=0 MemoryCurrent=108826624 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 15:23:16 UTC NRestarts=0 MemoryCurrent=33267712 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 15:23:16 UTC NRestarts=0 MemoryCurrent=35414016 
-heartbeat: 2026-12-20T15:33:37+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 15:23:15 UTC NRestarts=0 MemoryCurrent=125677568 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 15:23:16 UTC NRestarts=0 MemoryCurrent=36696064 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 15:23:16 UTC NRestarts=0 MemoryCurrent=35438592 
+heartbeat: 2026-12-20T15:43:53+00:00
 kod: bcf5312 Kapatma kuralı kodda: plan bozulmadan zararda kapatma yok, yönetim baş traderda; kıl payı dar stop planı düşürmez
 oto guncelleme: active
 2026-12-20 11:45:56 guncellendi 62d135b Fikir defteri: 12 fikir ve 2 yıllık ölçümleri talimata; mum iğneleri ve seviyede ne olduğu artık veride | yeniden baslatildi | degisen: ai_trader.py tarayici.py tests/test_ai_islem.py tests/test_deneyim.py
