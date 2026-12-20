@@ -1,14 +1,14 @@
-Sun Dec 20 08:51:14 PM UTC 2026
- 20:51:14 up 22 days, 22:57,  0 users,  load average: 0.23, 0.15, 0.10
+Sun Dec 20 09:02:13 PM UTC 2026
+ 21:02:13 up 22 days, 23:08,  0 users,  load average: 0.15, 0.16, 0.11
                total        used        free      shared  buff/cache   available
-Mem:             927         420          31           4         500         506
+Mem:             927         419          32           4         501         508
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 20:30:27 UTC NRestarts=0 MemoryCurrent=130375680 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 20:30:27 UTC NRestarts=0 MemoryCurrent=130383872 
 bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 20:30:27 UTC NRestarts=0 MemoryCurrent=44400640 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 20:30:27 UTC NRestarts=0 MemoryCurrent=36671488 
-heartbeat: 2026-12-20T20:51:12+00:00
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 20:30:27 UTC NRestarts=0 MemoryCurrent=36761600 
+heartbeat: 2026-12-20T21:02:09+00:00
 kod: fb23ccd Kısa vadeli işlem aynı anda en çok 1: ölçülmüş kırılıma ortak riskte hep yer kalsın
 oto guncelleme: active
 2026-12-20 19:29:06 guncellendi c4f718a Panel: açık işlem kaç USDT kazandırır / kaybettirir ve en geç ne zaman kapanır | yeniden baslatildi | degisen: deploy/panel.py tests/test_panel.py
