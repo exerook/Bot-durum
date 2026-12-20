@@ -1,14 +1,14 @@
-Sun Dec 20 07:32:13 PM UTC 2026
- 19:32:13 up 22 days, 21:38,  0 users,  load average: 0.25, 0.18, 0.11
+Sun Dec 20 07:39:13 PM UTC 2026
+ 19:39:13 up 22 days, 21:45,  0 users,  load average: 0.05, 0.10, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         377          56           4         518         549
+Mem:             927         382          51           4         518         545
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 19:29:05 UTC NRestarts=0 MemoryCurrent=108302336 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 19:29:06 UTC NRestarts=0 MemoryCurrent=40943616 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 19:29:06 UTC NRestarts=0 MemoryCurrent=35684352 
-heartbeat: 2026-12-20T19:32:08+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 19:29:05 UTC NRestarts=0 MemoryCurrent=108474368 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 19:29:06 UTC NRestarts=0 MemoryCurrent=43962368 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 19:29:06 UTC NRestarts=0 MemoryCurrent=35704832 
+heartbeat: 2026-12-20T19:39:13+00:00
 kod: c4f718a Panel: açık işlem kaç USDT kazandırır / kaybettirir ve en geç ne zaman kapanır
 oto guncelleme: active
 2026-12-20 17:57:16 guncellendi 7b1e2ec Panel: uygulanmayan kapatmaya "kapattım" yazmaz, işlemin gerçek durumunu yazar | yeniden baslatildi | degisen: ai_islem.py ai_trader.py tests/test_ai_islem.py
