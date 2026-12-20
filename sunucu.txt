@@ -1,14 +1,14 @@
-Sun Dec 20 01:07:03 PM UTC 2026
- 13:07:03 up 22 days, 15:13,  0 users,  load average: 0.17, 0.11, 0.09
+Sun Dec 20 01:09:32 PM UTC 2026
+ 13:09:32 up 22 days, 15:16,  0 users,  load average: 0.10, 0.10, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         446          20           4         485         481
+Mem:             927         444          62           4         446         482
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 12:16:28 UTC NRestarts=0 MemoryCurrent=141922304 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 12:16:28 UTC NRestarts=0 MemoryCurrent=37580800 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 12:16:28 UTC NRestarts=0 MemoryCurrent=34676736 
-heartbeat: 2026-12-20T13:07:03+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 12:16:28 UTC NRestarts=0 MemoryCurrent=142143488 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 12:16:28 UTC NRestarts=0 MemoryCurrent=37568512 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 12:16:28 UTC NRestarts=0 MemoryCurrent=34951168 
+heartbeat: 2026-12-20T13:09:26+00:00
 kod: d39186e İki yapay zekânın fikirleri: mumla ölçülenler kayda geçti; alıcı baskısı, fonlama, prim, açık pozisyon için tek seferlik geçmiş ölçümü
 oto guncelleme: active
 2026-12-20 09:30:16 guncellendi 77d5492 Günün en çok yükselen 10 ve düşen 10 coinine bakılır; bakılmayanın nedeni raporda | yeniden baslatildi | degisen: ai_islem.py ayarlar.env deploy/konus.py tests/test_ai_islem.py
