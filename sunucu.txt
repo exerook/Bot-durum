@@ -1,14 +1,14 @@
-Sun Dec 20 10:21:23 AM UTC 2026
- 10:21:23 up 22 days, 12:28,  0 users,  load average: 0.29, 0.15, 0.10
+Sun Dec 20 10:31:28 AM UTC 2026
+ 10:31:28 up 22 days, 12:38,  0 users,  load average: 0.10, 0.10, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         365          10           4         576         561
+Mem:             927         368          25           4         558         558
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:51:16 UTC NRestarts=0 MemoryCurrent=137211904 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:51:16 UTC NRestarts=0 MemoryCurrent=35500032 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:51:16 UTC NRestarts=0 MemoryCurrent=34496512 
-heartbeat: 2026-12-20T10:21:22+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:51:16 UTC NRestarts=0 MemoryCurrent=136056832 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:51:16 UTC NRestarts=0 MemoryCurrent=39305216 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:51:16 UTC NRestarts=0 MemoryCurrent=34557952 
+heartbeat: 2026-12-20T10:31:27+00:00
 kod: b296045 Hafıza: akşam kontrolü görevi
 oto guncelleme: active
 2026-12-20 07:56:24 guncellendi f185bad Makas süzgeci yalnız açıkça geniş coini eler; sınırda oynayan taranır | yeniden baslatildi | degisen: ai_islem.py tests/test_ai_islem.py
