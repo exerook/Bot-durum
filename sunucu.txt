@@ -1,15 +1,15 @@
-Sun Dec 20 10:11:19 AM UTC 2026
- 10:11:19 up 22 days, 12:18,  0 users,  load average: 0.08, 0.09, 0.09
+Sun Dec 20 10:21:23 AM UTC 2026
+ 10:21:23 up 22 days, 12:28,  0 users,  load average: 0.29, 0.15, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         365          11           4         576         561
+Mem:             927         365          10           4         576         561
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:51:16 UTC NRestarts=0 MemoryCurrent=137203712 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:51:16 UTC NRestarts=0 MemoryCurrent=35409920 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:51:16 UTC NRestarts=0 MemoryCurrent=34414592 
-heartbeat: 2026-12-20T10:11:17+00:00
-kod: 367e79d Opus'un payı güne yayılır (öğlene bitiyordu), harcanmayan devreder; sert oynayan coine hemen yeniden bakılır; 10-30 günlük coinler de taranır
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:51:16 UTC NRestarts=0 MemoryCurrent=137211904 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:51:16 UTC NRestarts=0 MemoryCurrent=35500032 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:51:16 UTC NRestarts=0 MemoryCurrent=34496512 
+heartbeat: 2026-12-20T10:21:22+00:00
+kod: b296045 Hafıza: akşam kontrolü görevi
 oto guncelleme: active
 2026-12-20 07:56:24 guncellendi f185bad Makas süzgeci yalnız açıkça geniş coini eler; sınırda oynayan taranır | yeniden baslatildi | degisen: ai_islem.py tests/test_ai_islem.py
 2026-12-20 09:10:10 guncellendi 7b558cc Panelde Konuş: yapay zekâ trader'a soru sorulur; emir almaz, istenen coine sonraki taramada bakar | yeniden baslatildi | degisen: ai_islem.py ayarlar.env deploy/konus.py deploy/panel.py sistem.py tests/test_ai_islem.py tests/test_env_dosya.py tests/test_konus.py tests/test_panel.py
