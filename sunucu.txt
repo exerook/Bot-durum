@@ -1,14 +1,14 @@
-Sun Dec 20 06:58:44 PM UTC 2026
- 18:58:44 up 22 days, 21:05,  0 users,  load average: 0.08, 0.10, 0.09
+Sun Dec 20 07:07:13 PM UTC 2026
+ 19:07:13 up 22 days, 21:13,  0 users,  load average: 0.18, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         379          30           4         542         547
+Mem:             927         411          18           4         523         515
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 18:38:15 UTC NRestarts=0 MemoryCurrent=100012032 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 18:38:15 UTC NRestarts=0 MemoryCurrent=41287680 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 18:38:15 UTC NRestarts=0 MemoryCurrent=35737600 
-heartbeat: 2026-12-20T18:58:40+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 18:38:15 UTC NRestarts=0 MemoryCurrent=138768384 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 18:38:15 UTC NRestarts=0 MemoryCurrent=41115648 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 18:38:15 UTC NRestarts=0 MemoryCurrent=35799040 
+heartbeat: 2026-12-20T19:07:08+00:00
 kod: 817b7b4 Panel: kabul edilmeyen plana "bekliyorum" yazmaz
 oto guncelleme: active
 2026-12-20 17:36:33 guncellendi 69f7e5b Kendi denetimim: stop gerçek saatlik harekete göre uzak durur, kapanışta USDT sonucu telefona gider, yarım  | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py deploy/ekran.html deploy/konus.py deploy/panel.py tests/test_ai_islem.py yardim.py
