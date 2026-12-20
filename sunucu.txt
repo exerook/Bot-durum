@@ -1,14 +1,14 @@
-Sun Dec 20 09:41:13 AM UTC 2026
- 09:41:13 up 22 days, 11:47,  0 users,  load average: 0.18, 0.12, 0.10
+Sun Dec 20 09:51:14 AM UTC 2026
+ 09:51:14 up 22 days, 11:57,  0 users,  load average: 0.13, 0.12, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         309          61           4         581         617
+Mem:             927         335          35           4         582         592
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:30:15 UTC NRestarts=0 MemoryCurrent=86282240 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:30:16 UTC NRestarts=0 MemoryCurrent=32763904 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:30:16 UTC NRestarts=0 MemoryCurrent=34394112 
-heartbeat: 2026-12-20T09:41:13+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:30:15 UTC NRestarts=0 MemoryCurrent=103768064 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:30:16 UTC NRestarts=0 MemoryCurrent=37687296 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 09:30:16 UTC NRestarts=0 MemoryCurrent=34418688 
+heartbeat: 2026-12-20T09:51:12+00:00
 kod: 77d5492 Günün en çok yükselen 10 ve düşen 10 coinine bakılır; bakılmayanın nedeni raporda
 oto guncelleme: active
 2026-12-20 07:35:16 guncellendi 36e13ab Demoda alınıp satılamayacak (makası geniş) coin taranmaz, yerine sıradaki bakılır | yeniden baslatildi | degisen: ai_islem.py tests/test_ai_islem.py
