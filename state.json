@@ -1,37 +1,5 @@
 {
- "trades": {
-  "cb1I97770394EVAA": {
-   "symbol": "EVAA-USDT",
-   "side": "SHORT",
-   "strat": "I",
-   "entry": 0.486,
-   "stop": 0.511,
-   "stop0": 0.511,
-   "target": 0.4053,
-   "dist": 0.025000000000000022,
-   "qty": 5102.48,
-   "risk_usdt": 127.5620000000001,
-   "risk_pct": 0.499999938449936,
-   "opened_ms": 1797770394612,
-   "best": 0.4844,
-   "stop_id": "2134629882293477376",
-   "tp_id": "2134629883354636288",
-   "reasons": [
-    "YZ: 23 saattir 0,567 deste\u011finin alt\u0131nda kapan\u0131yor, al\u0131c\u0131 mum pay\u0131 yaln\u0131z %15, long/short 3,04 ve fonlama pozitif: y\u0131\u011f\u0131lan longlar \u00e7\u00f6z\u00fcl\u00fcrse fiyat a\u015fa\u011f\u0131 itilir. Dipte satmak yerine 4 kez dokunulmu\u015f 0,4877 direncine tepki bekleniyor; stop 0,508 \u00fcst\u00fcnde yakla\u015f\u0131k %4,8, hedef 0,405 deste\u011fi yakla\u015f\u0131k 3 kat"
-   ],
-   "units": [
-    [
-     0.486,
-     5102.48
-    ]
-   ],
-   "ai_id": "o6b27c883EVAA",
-   "ai_guven": 30,
-   "ai_p": 0.263,
-   "ai_bozan": "Fiyat\u0131n 0,508 direncinin \u00fcst\u00fcnde saatlik kapan\u0131\u015f yapmas\u0131 d\u00fc\u015f\u00fc\u015f\u00fcn bitti\u011fini g\u00f6sterir. 0,4747 deste\u011finden g\u00fc\u00e7l\u00fc hacimli bir d\u00f6n\u00fc\u015f de fikri zay\u0131flat\u0131r.",
-   "ai_R": 136.2413184800001
-  }
- },
+ "trades": {},
  "giris_bek": {},
  "elle_gor": {},
  "ai_i": {
@@ -42,38 +10,18 @@
   "bas": 0,
   "yarim_n": null,
   "dur": "",
-  "kum": -67.04,
+  "kum": -135.37,
   "tepe": 0.0,
   "son_zarar": {
-   "SUI|SHORT": 1797719770183
+   "SUI|SHORT": 1797719770183,
+   "EVAA|SHORT": 1797773735533
   },
   "onay": "claude-opus-5-5",
   "aylik": 96.0,
-  "gun_net": 0.036,
+  "gun_net": -0.224,
   "gun": "2026-12-20"
  },
  "ai_plan": {
-  "EGLD": {
-   "coin": "EGLD",
-   "karar": "bekle",
-   "yon": "LONG",
-   "giris": 2.6,
-   "stop": 2.43,
-   "hedef": 3.08,
-   "guven": 30,
-   "plan": true,
-   "strateji": "geri \u00e7ekilme",
-   "gerekce": "23 saatte %28,5 y\u00fckseli\u015ften sonra bir saatte %12,3 d\u00fc\u015ft\u00fc; fonlama -%0,78 ile a\u00e7\u0131\u011fa satanlar a\u011f\u0131r \u00f6d\u00fcyor, 2,58 deste\u011fine d\u00f6n\u00fc\u015fte s\u0131k\u0131\u015fma tepkisi olas\u0131. 2,60'tan giri\u015fte 2,43 stopla 3,08 hedefi riskin yakla\u015f\u0131k 2,8 kat\u0131.",
-   "bozan": "2,45 deste\u011finin alt\u0131nda saatlik kapan\u0131\u015f",
-   "id": "o6b27a16aEGLD",
-   "a24": 0.02580372250423011,
-   "hafiza_p": 0.31332307692307687,
-   "t": 1797759338324,
-   "onay": true,
-   "kayma": 0.0,
-   "taraf": -1,
-   "son_ms": 1797773767583
-  },
   "CYS": {
    "coin": "CYS",
    "karar": "bekle",
@@ -115,6 +63,48 @@
    "kayma": 0.0,
    "taraf": 1,
    "son_ms": 1797785546791
+  },
+  "AKE": {
+   "coin": "AKE",
+   "karar": "bekle",
+   "yon": "SHORT",
+   "giris": 0.000458,
+   "stop": 0.000487,
+   "hedef": 0.000385,
+   "guven": 36,
+   "plan": true,
+   "strateji": "kalabal\u0131k s\u0131k\u0131\u015fmas\u0131",
+   "gerekce": "Coin 17 saatte %32 d\u00fc\u015ft\u00fc, buna ra\u011fmen 4 saatte a\u00e7\u0131k pozisyon %20 artt\u0131 ve long/short 2,12; yani longlar y\u0131\u011f\u0131l\u0131yor ve 3 destek k\u0131r\u0131k. Dipte satmak ge\u00e7 kalmak olur; 5 kez dokunulmu\u015f 0,00046 direncine tepki gelirse satmak daha sa\u011flam.",
+   "bozan": "Fiyat\u0131n k\u0131r\u0131lan 0,000485 seviyesinin \u00fcst\u00fcnde saatlik kapan\u0131\u015f yapmas\u0131. Bu, d\u00fc\u015f\u00fc\u015f\u00fcn yorulup tepkinin g\u00fc\u00e7lendi\u011fini g\u00f6sterir.)",
+   "id": "o6b27d99cAKE",
+   "a24": 0.049371887732005446,
+   "hafiza_p": 0.3306568627450979,
+   "t": 1797773724577,
+   "onay": true,
+   "kayma": 0.0,
+   "taraf": 1,
+   "son_ms": 1797788153478
+  },
+  "STRK": {
+   "coin": "STRK",
+   "karar": "bekle",
+   "yon": "LONG",
+   "giris": 0.0487,
+   "stop": 0.0462,
+   "hedef": 0.0594,
+   "guven": 25,
+   "plan": true,
+   "strateji": "geri \u00e7ekilme",
+   "gerekce": "Bitcoin'den 24 saatte %6,7 g\u00fc\u00e7l\u00fc, fonlama eksi ve 0,0466 alt\u0131na sarkma geri al\u0131nd\u0131. Ancak son 5 saatlik mumda 0,0519 tepesine her yakla\u015fmada uzun \u00fcst i\u011fne var, yani sat\u0131c\u0131 orada. Bu y\u00fczden almak i\u00e7in 0,0485 deste\u011fine geri \u00e7ekilmeyi bekliyorum.",
+   "bozan": "Fiyat\u0131n 0,0466 deste\u011finin alt\u0131nda saatlik kapan\u0131\u015f yapmas\u0131, sahte k\u0131r\u0131l\u0131m\u0131 bozar ve y\u00fckseli\u015f biter.",
+   "id": "o6b27d99cSTRK",
+   "a24": 0.02653482487681447,
+   "hafiza_p": 0.18390151515151526,
+   "t": 1797773724577,
+   "onay": true,
+   "kayma": 0.0,
+   "taraf": -1,
+   "son_ms": 1797788153478
   }
  },
  "tek_bas": {
@@ -124,8 +114,8 @@
  "gun": {
   "gun": "2026-12-20",
   "bas": 26379.4582,
-  "pct": -0.45,
-  "ms": 1797773348355
+  "pct": -0.43,
+  "ms": 1797773994351
  },
  "haber_ms": 1797771630235,
  "surum": 2,
@@ -161,6 +151,18 @@
    5.8,
    "stop (k\u00e2rda \u00e7ekilmi\u015fti)",
    "YZ: TAO 24 saatte BTC'den %6.5 g\u00fc\u00e7l\u00fc; %17.7'lik y\u00fckseli\u015fin ard\u0131ndan yaln\u0131z %2.3 geri \u00e7ekildi ve al\u0131c\u0131 mum pay\u0131 %63. 176.3 deste\u011fine inerse 173.1 alt\u0131nda stopla "
+  ],
+  [
+   1797773735533,
+   "EVAA",
+   "SHORT",
+   -0.5,
+   -68.33,
+   30,
+   0.9,
+   "YZ kapatt\u0131: Fiyat 0,4877 direncinin \u00fcst\u00fcne ge\u00e7ti; diren\u00e7ten tepki beklentisi ger\u00e7ekle\u015fmedi. Fikir bozuldu, zarar yakla\u015f\u0131k 0,46R iken \u00e7\u0131k\u0131yoruz.",
+   "YZ: 23 saattir 0,567 deste\u011finin alt\u0131nda kapan\u0131yor, al\u0131c\u0131 mum pay\u0131 yaln\u0131z %15, long/short 3,04 ve fonlama pozitif: y\u0131\u011f\u0131lan longlar \u00e7\u00f6z\u00fcl\u00fcrse fiyat a\u015fa\u011f\u0131 itilir. ",
+   "o6b27c883EVAA"
   ]
  ],
  "biten": [
@@ -185,6 +187,17 @@
    "cikis": 176.96,
    "neden": "stop (k\u00e2rda \u00e7ekilmi\u015fti)",
    "gerekce": "TAO 24 saatte BTC'den %6.5 g\u00fc\u00e7l\u00fc; %17.7'lik y\u00fckseli\u015fin ard\u0131ndan yaln\u0131z %2.3 geri \u00e7ekildi ve al\u0131c\u0131 mum pay\u0131 %63. 176.3 deste\u011fine inerse 173.1 alt\u0131nda stopla 188.6'daki 9 dokunu\u015flu dirence al\u0131m mant\u0131kl\u0131."
+  },
+  {
+   "t": 1797773735533,
+   "c": "EVAA",
+   "y": "SHORT",
+   "k": "I",
+   "net": -68.33,
+   "giris": 0.486,
+   "cikis": 0.4989,
+   "neden": "YZ kapatt\u0131: Fiyat 0,4877 direncinin \u00fcst\u00fcne ge\u00e7ti; diren\u00e7ten tepki beklentisi ger\u00e7ekle\u015fmedi. Fikir bozuldu, zarar yakla\u015f\u0131k 0,46R iken \u00e7\u0131k\u0131yoruz.",
+   "gerekce": "23 saattir 0,567 deste\u011finin alt\u0131nda kapan\u0131yor, al\u0131c\u0131 mum pay\u0131 yaln\u0131z %15, long/short 3,04 ve fonlama pozitif: y\u0131\u011f\u0131lan longlar \u00e7\u00f6z\u00fcl\u00fcrse fiyat a\u015fa\u011f\u0131 itilir. Dipte satmak yerine 4 kez dokunulmu\u015f 0,4877 direncine tepki bekleniyor; stop 0,508 \u00fc"
   }
  ]
 }

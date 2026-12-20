@@ -1,12 +1,3 @@
-Dec 19 14:44:17 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:17 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:44:18 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:18 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:44:19 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:19 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:44:20 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:20 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:44:21 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:21 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:44:23 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:23 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:44:24 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:24 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:44:25 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:25 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:44:26 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:26 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:44:27 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:27 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:44:30 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:30 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:44:31 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:44:31 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
@@ -798,3 +789,12 @@ Dec 20 13:10:20 ubuntu-1gb-fsn1-1 python[850512]: 2026-12-20 13:10:20 [I] deneyi
 Dec 20 13:10:24 ubuntu-1gb-fsn1-1 python[850512]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 13 istek (son 10 sn 13): quote/depth 6, quote/klines 5, quote/ticker 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 20 13:13:17 ubuntu-1gb-fsn1-1 python[850512]: 2026-12-20 13:13:17 [I] yapay zeka: 0 gir, 5 bekle, 7 girme; acik islem: koru
 Dec 20 13:21:17 ubuntu-1gb-fsn1-1 python[850512]: 2026-12-20 13:21:17 [I] yapay zeka: 0 gir, 4 bekle, 8 girme; acik islem: koru
+Dec 20 13:33:25 ubuntu-1gb-fsn1-1 python[850512]: 2026-12-20 13:33:25 [I] ani hareket (RIVER): 15 dakika beklenmeden taraniyor
+Dec 20 13:33:28 ubuntu-1gb-fsn1-1 python[850512]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 12 istek (son 10 sn 12): quote/klines 6, quote/depth 4, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 20 13:35:24 ubuntu-1gb-fsn1-1 python[850512]: 2026-12-20 13:35:24 [I] yapay zeka: 2 gir, 0 bekle, 10 girme; acik islem: kapat
+Dec 20 13:35:30 ubuntu-1gb-fsn1-1 python[850512]: 2026-12-20 13:35:30 [I] EVAA-USDT SHORT yapay zeka kapatti: Fiyat 0,4877 direncinin üstüne geçti; dirençten tepki beklentisi gerçekleşmedi. Fikir bozuldu, zarar yaklaşık 0,46R iken çıkıyoruz.
+Dec 20 13:35:30 ubuntu-1gb-fsn1-1 python[850512]: 2026-12-20 13:35:30 ntfy bildirimi gitti: Yapay zekâ kapattı: EVAA SHORT
+Dec 20 13:35:36 ubuntu-1gb-fsn1-1 python[850512]: 2026-12-20 13:35:36 [I] EVAA SHORT bitti: -0.50R (-68.33 USDT) · YZ kapattı: Fiyat 0,4877 direncinin üstüne geçti; dirençten tepki beklentisi gerçekleşmedi. Fikir bozuldu, zarar yaklaşık 0,46R iken çıkıyoruz.
+Dec 20 13:35:36 ubuntu-1gb-fsn1-1 python[850512]: 2026-12-20 13:35:36 KAPANDI [I] EVAA-USDT SHORT | net -68.33 USDT (komisyon dahil, tahmin) | YZ kapattı: Fiyat 0,4877 direncinin üstüne geçti; dirençten tepki beklentisi gerçekleşmedi. Fikir bozuldu, zarar yaklaşık 0,46R iken çıkıyoruz.
+Dec 20 13:35:48 ubuntu-1gb-fsn1-1 python[850512]: 2026-12-20 13:35:48 [I] bas trader (claude-opus-5-5): AKE SHORT gir %41 -> SHORT bekle %36; STRK LONG gir %40 -> LONG bekle %25
+Dec 20 13:37:28 ubuntu-1gb-fsn1-1 python[850512]: 2026-12-20 13:37:28 [I] yapay zeka: 0 gir, 3 bekle, 9 girme
