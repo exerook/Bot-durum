@@ -1,14 +1,14 @@
-Sun Dec 20 04:07:13 PM UTC 2026
- 16:07:13 up 22 days, 18:13,  0 users,  load average: 0.12, 0.18, 0.13
+Sun Dec 20 04:15:03 PM UTC 2026
+ 16:15:03 up 22 days, 18:21,  0 users,  load average: 0.11, 0.12, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         349          26           4         576         577
+Mem:             927         362          12           4         578         565
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
 bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 15:54:16 UTC NRestarts=0 MemoryCurrent=134664192 
 bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 15:54:16 UTC NRestarts=0 MemoryCurrent=36483072 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 15:54:16 UTC NRestarts=0 MemoryCurrent=35434496 
-heartbeat: 2026-12-20T16:07:12+00:00
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 15:54:16 UTC NRestarts=0 MemoryCurrent=35459072 
+heartbeat: 2026-12-20T16:14:59+00:00
 kod: 5f4014c Kapatma kuralı: stopun ötesinde yazılmış bozulma seviyesi de tanınır
 oto guncelleme: active
 2026-12-20 12:16:28 guncellendi d39186e İki yapay zekânın fikirleri: mumla ölçülenler kayda geçti; alıcı baskısı, fonlama, prim, açık pozis | yeniden baslatildi | degisen: deploy/durum.sh deploy/oto_guncelle.sh gecmis_olcum.py tests/test_gecmis_olcum.py
