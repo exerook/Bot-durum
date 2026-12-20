@@ -1,14 +1,14 @@
-Sun Dec 20 05:08:25 PM UTC 2026
- 17:08:25 up 22 days, 19:15,  0 users,  load average: 0.11, 0.09, 0.09
+Sun Dec 20 05:15:22 PM UTC 2026
+ 17:15:22 up 22 days, 19:22,  0 users,  load average: 0.11, 0.08, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         319          64           4         568         607
+Mem:             927         326          57           4         569         601
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  28% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 17:05:23 UTC NRestarts=0 MemoryCurrent=96378880 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 17:05:24 UTC NRestarts=0 MemoryCurrent=33509376 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 17:05:24 UTC NRestarts=0 MemoryCurrent=35618816 
-heartbeat: 2026-12-20T17:08:23+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 17:05:23 UTC NRestarts=0 MemoryCurrent=96514048 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 17:05:24 UTC NRestarts=0 MemoryCurrent=33550336 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 17:05:24 UTC NRestarts=0 MemoryCurrent=35647488 
+heartbeat: 2026-12-20T17:15:18+00:00
 kod: 535cd9a Panel: açılmayan işleme "girdim" yazmaz, baş traderın gerçek kararını yazar
 oto guncelleme: active
 2026-12-20 15:54:16 guncellendi 5f4014c Kapatma kuralı: stopun ötesinde yazılmış bozulma seviyesi de tanınır | yeniden baslatildi | degisen: ai_trader.py tests/test_ai_islem.py
