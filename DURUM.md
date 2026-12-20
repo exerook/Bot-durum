@@ -1,7 +1,7 @@
-# Bot durumu — 2026-12-20 19:07 UTC
+# Bot durumu — 2026-12-20 19:08 UTC
 
 Mod: DEMO (VST)
-Bakiye: 26,216.48 USDT · bugün %-0.66 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri -183.87
+Bakiye: 26,231.98 USDT · bugün %-0.57 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri -168.37
 Bot tuşu: açık
 Sorun: yok
 Açık: [I] APR-USDT LONG 88745.4 adet · giriş 0.02276 · stop 0.0214 · hedef 0.0273 · 20.12 15:29 UTC
@@ -10,9 +10,9 @@ Bitti: 20.12 13:35 [I] EVAA SHORT -68.33 USDT · YZ kapattı: Fiyat 0,4877 diren
 Bitti: 20.12 02:00 [I] TAO LONG +9.58 USDT · stop (kârda çekilmişti)
 Bitti: 19.12 22:36 [I] SUI SHORT -76.62 USDT · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
 
-YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 148 (hata 1, yarım kalıp yeniden sorulan 0, okunamayan 0) · harcama ~1.73 USD (bugün 1.28) · SON ONAY claude-opus-5-5: çağrı 49 (hata 0, okunamayan 0, bütçeden atlanan 54), kendiliğinden fırsat bakışı 7, gir 2 / bekle 28 / girme 44, harcama ~3.62 USD (bugün 2.65 / 3.37) · son 31 gün toplam ~5.31 / 96 USD
-YZ tarayıcı: 156 tarama · son 18 dk önce: 52 coin, 126 sn (okunamayan / yeni 2) · en çok yükselen: ETCHY %+130.9 (10 günden yeni), SKYAI %+51.6, ALM %+37.3 (demoda alış-satış farkı geniş), RESOLV %+33.7 (çok oynak, stop sığmaz), VRAX %+21.3 (çok az işlem görüyor), INIT %+19.4, USELESS %+17.5, POWER %+16.5, STRK %+16.5, LUNA %+15.2 (çok az işlem görüyor) · en çok düşen: BTW %-39.3 (çok oynak, stop sığmaz), AKE %-30.9, MMT %-29.1 (çok oynak, stop sığmaz), O %-28.8, CLAWDE %-21.8, BROK %-19.4 (10 günden yeni), OPENEDEN %-17.1, GENIUS %-16.7 (çok az işlem görüyor), MONTRA %-14.7 (çok az işlem görüyor), SAPIEN %-13.9 (çok az işlem görüyor) · ani hareket taraması 12 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: 1000PEPE, INJ, ARB, ADA, APT, GALA, DYM · öne çıkan: AKE g- 4s0 1s- 24s-32.4% 7g-24.1% hacim x2.4, BTW g0 4s- 1s- 24s-40.2% 7g-52.9% hacim x6.1, BANANA g0 4s+ 1s0 24s-1.4% 7g+3.6% hacim x2.1
-YZ deneyim hafızası: 338,068 durum (314,711 geçmiş 2 yıl + 23,357 canlı) · kalıcı karar defteri: 119 sonuç · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
+YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 150 (hata 1, yarım kalıp yeniden sorulan 1, okunamayan 0) · harcama ~1.75 USD (bugün 1.31) · SON ONAY claude-opus-5-5: çağrı 49 (hata 0, okunamayan 0, bütçeden atlanan 54), kendiliğinden fırsat bakışı 7, gir 2 / bekle 28 / girme 44, harcama ~3.62 USD (bugün 2.65 / 3.37) · son 31 gün toplam ~5.33 / 96 USD
+YZ tarayıcı: 157 tarama · son 5 dk önce: 53 coin, 203 sn (okunamayan / yeni 2) · en çok yükselen: ETCHY %+127.1 (10 günden yeni), SKYAI %+50.4, ALM %+44 (demoda alış-satış farkı geniş), RESOLV %+35.5 (çok oynak, stop sığmaz), STRK %+19.2, NAIWA %+18.5, INIT %+18.3, VRAX %+18 (çok az işlem görüyor), LUNA %+17.1 (çok az işlem görüyor), USELESS %+17 · en çok düşen: BTW %-42.5 (çok oynak, stop sığmaz), AKE %-30.4, O %-28.9, MMT %-27.4 (çok oynak, stop sığmaz), CLAWDE %-20.8, GENIUS %-16.6 (çok az işlem görüyor), BROK %-16.4 (10 günden yeni), MONTRA %-15.4 (çok az işlem görüyor), OPENEDEN %-15, SAPIEN %-13.7 (çok az işlem görüyor) · ani hareket taraması 12 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: 1000PEPE, INJ, ARB, ADA, APT, GALA, DYM · öne çıkan: ETC g0 4s+ 1s+ 24s+2.3% 7g-1.3% hacim x2.1, AKE g- 4s0 1s- 24s-30.9% 7g-24.9% hacim x1.0, RESOLV g0 4s+ 1s+ 24s+35.5% 7g+21.4% hacim x10.5
+YZ deneyim hafızası: 338,079 durum (314,711 geçmiş 2 yıl + 23,368 canlı) · kalıcı karar defteri: 119 sonuç · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): 3 işlem · kazanma %33 · ort kazanç +0.07R / kayıp -0.53R · kâr faktörü 0.07 · net -0.98R (-135.37 USDT) · en büyük düşüş 0.98R · kural: 30 işlemde eksiyse boy yarıya iner / durur
   YZ bitti: SUI SHORT -0.55R (-76.62 USDT) · güven %27 · 1.5 saat · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
   YZ bitti: TAO LONG +0.07R (+9.58 USDT) · güven %30 · 5.8 saat · stop (kârda çekilmişti)
@@ -24,10 +24,9 @@ YZ limit giriş ölçümü (2 giriş): limit 2 · piyasa emrine göre ort +0.161
 YZ karar ölçümü (her karar sanal izlenir, masraf sonrası; yalnız 48 saati dolanlar sayılır): açılan henüz yok · gir / bekle dedi, kod reddetti henüz yok · girme dedi (ne kaçırdı) henüz yok · taban: yalnız hafıza henüz yok · süresi dolmamış 328
 YZ son onay ölçümü (küçük modelin planları, masraf sonrası): onayladığı henüz yok · reddettiği (ne kaçırdı) henüz yok · güçlü modelin kendi planları henüz yok
   YZ baş trader (20.12 16:50 UTC): ETH SHORT gir %32 -> SHORT BEKLE %27: Bir saatte %4,1 düştükten sonra fiyat 1516 dipten 1540'a geri geldi; piyasa zayıf ve benzer durumlarda satış planları hafif artıda. Şu an stop 1560'ta kalınca risk yerinde değil; 1569 direncinin altında, 1556 civarındaki saatlik dönüş daha 
-YZ son karar (20.12 18:49 UTC): Genel tablo zayıf ve karışık: BTC günlük aşağı, 52 coinin 26'sı artıda, ortanca değişim -0,11. Haber yok, rüzgâr güçlü değil.
-  EVAA BEKLE SHORT güven %37: Her zaman aşağı, 0,48765 desteği 3 saattir altında kapanıyor. Kalabalık uzun 3,1'e 1; dönüşte 0,48765 civarından satış, hedef 0,4347.
-  STRK BEKLE LONG güven %30: Yukarı trend sürüyor, 0,046555 direnci 13 saattir üstünde kapanıyor. Hemen girmek yerine 0,052 civarına gelmesini ve orada alıcı mumu görmeyi bekliyorum.
-  ONDO BEKLE SHORT güven %30: Düşen trend, 0,2157 desteği 4 saattir altında kapanıyor. Dönüşte 0,2076 direncinden satış arıyorum; hedef 0,1946 desteği.
-  INIT GIRME LONG güven %42: BTC düşerken yükseliyor, ayrışma güçlü; ama 24 saatte %23 koştu ve 0,3318 direnci hemen üstte. Kovalamıyorum, hesap da tutmuyor.
+YZ son karar (20.12 19:04 UTC): BTC 46850, günlük aşağı, 4 saatlik yukarı; 53 coinin 25'i artıda, ortanca -%0.04. Haber yok. Piyasa yatay ve kararsız.
+  ETC GIRME LONG güven %30: Hafıza taban farkı küçük; 0,91 bölgesinde yatay, risk-ödül yetersiz.
+  VVV GIRME SHORT güven %30: Sert yükseliş yorgun, 15 dakika aşağı; kalabalık zayıf, uzak ve oynak.
+  SKYAI GIRME SHORT güven %25: Aşırı sert yükseliş, stop için geniş ve oynaklık çok yüksek; fikir net değil.
 Yaklaşan ABD verisi: 23.12 13:30 UTC Core PCE Price Index m/m, 23.12 13:30 UTC Final GDP q/q
 Durum dosyası alanları: {"trades": 2, "giris_bek": 0, "elle_gor": 0, "ai_i": 14, "ai_plan": 1, "tek_bas": 2, "gun": 4, "haber_ms": 1797793235291, "surum": 2, "haber": 2, "ai_karne": 3, "biten": 3, "limit_olcum": 2}

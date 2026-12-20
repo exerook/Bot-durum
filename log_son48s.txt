@@ -1,5 +1,3 @@
-Dec 19 14:48:01 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:01 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
-Dec 19 14:48:02 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:02 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:48:03 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:03 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:48:05 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:05 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
 Dec 19 14:48:06 ubuntu-1gb-fsn1-1 python[820574]: 2026-12-19 14:48:06 canli akis hizli kontrol hatasi: TypeError: float() argument must be a string or a real number, not 'list'
@@ -798,3 +796,5 @@ Dec 20 18:49:19 ubuntu-1gb-fsn1-1 python[863427]: [ISTEK SINIRI] 100410 su istek
 Dec 20 18:51:06 ubuntu-1gb-fsn1-1 python[863427]: 2026-12-20 18:51:06 [I] yapay zeka: 0 gir, 3 bekle, 9 girme; acik islem: koru, koru
 Dec 20 19:00:35 ubuntu-1gb-fsn1-1 python[863427]: 2026-12-20 19:00:35 haber takvimi: bu hafta 2 yuksek etkili ABD verisi
 Dec 20 19:04:03 ubuntu-1gb-fsn1-1 python[863427]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 11 istek (son 10 sn 10): quote/klines 6, quote/depth 3, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 20 19:07:17 ubuntu-1gb-fsn1-1 python[863427]: 2026-12-20 19:07:17 [I] yapay zeka cevabi yarim kaldi (boş / yarım cevap (stop_reason=max_tokens)); az dusunerek yeniden soruluyor
+Dec 20 19:07:23 ubuntu-1gb-fsn1-1 python[863427]: 2026-12-20 19:07:23 [I] yapay zeka: 0 gir, 0 bekle, 3 girme; acik islem: koru, koru
