@@ -1,7 +1,3 @@
-Dec 20 09:04:02 ubuntu-1gb-fsn1-1 python[844040]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 10 istek (son 10 sn 9): quote/klines 5, quote/depth 3, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 20 09:05:53 ubuntu-1gb-fsn1-1 python[844040]: 2026-12-20 09:05:53 [I] yapay zeka: 0 gir, 1 bekle, 11 girme
-Dec 20 09:10:09 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 20 09:10:10 ubuntu-1gb-fsn1-1 python[844040]: 2026-12-20 09:10:10 Bot durduruldu (guvenli kapanis)
 Dec 20 09:10:10 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
 Dec 20 09:10:10 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
 Dec 20 09:10:10 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 23.584s CPU time over 1h 13min 46.432s wall clock time, 128.1M memory peak.
@@ -798,3 +794,7 @@ Dec 21 20:04:04 ubuntu-1gb-fsn1-1 python[895311]: [ISTEK SINIRI] 100410 su istek
 Dec 21 20:05:07 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 20:05:07 [K] 4 saatlik kapanis: 40 coin, 0 kirilim
 Dec 21 20:06:32 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 20:06:32 [I] yapay zeka: 1 gir, 0 bekle, 11 girme
 Dec 21 20:06:32 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 20:06:32 [I] bas tradera gitmeyen plan: bu coinde zaten açık işlem var: 1 (KAT)
+Dec 21 20:08:13 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 20:08:13 KAT-USDT: eksik stop yeniden konuldu (0.00331)
+Dec 21 20:08:27 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 20:08:27 KAT-USDT: eksik stop yeniden konuldu (0.00331)
+Dec 21 20:08:40 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 20:08:40 KAT-USDT: eksik stop yeniden konuldu (0.00331)
+Dec 21 20:09:12 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 20:09:12 KAT-USDT: eksik stop yeniden konuldu (0.00331)
