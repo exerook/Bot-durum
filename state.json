@@ -5,7 +5,7 @@
    "side": "SHORT",
    "strat": "K",
    "entry": 5.764,
-   "stop": 6.046,
+   "stop": 6.031,
    "stop0": 6.046,
    "target": 2.503,
    "dist": 0.28200000000000003,
@@ -14,7 +14,7 @@
    "risk_pct": 0.4997495484260482,
    "opened_ms": 1797857484504,
    "best": 5.723,
-   "stop_id": "2134995167483617280",
+   "stop_id": "2135103068286050304",
    "tp_id": "2134995168695771136",
    "reasons": [
     "YZ: K\u0131r\u0131l\u0131m tutuyor: fiyat 5,792 ile 5,819 seviyesinin alt\u0131nda, piyasa da zay\u0131f (52 coinden yaln\u0131z 6's\u0131 art\u0131da). Hacim 1,5 kat ile orta, son 7 g\u00fcnde de %2 ters gitmi\u015f; bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck ama girmemek i\u00e7in somut bir neden yok."
@@ -31,34 +31,34 @@
    "ai_bozan": null,
    "ai_a24": 0.0,
    "ai_R": 582.8936460000001,
-   "iz_dene": 1797868805487,
-   "iz_kap": 1797868800000
+   "iz_dene": 1797883202614,
+   "iz_kap": 1797883200000
   },
   "cb1E97881723KAT": {
    "symbol": "KAT-USDT",
    "side": "SHORT",
    "strat": "E",
-   "entry": 0.002556,
+   "entry": 0.002559,
    "stop": 0.00331,
    "stop0": 0.00331,
    "target": null,
    "dist": 0.0007637999999999998,
-   "qty": 456819538.8,
+   "qty": 446167784.3,
    "opened_ms": 1797881723444,
-   "best": 0.002536,
-   "stop_id": "2135099712054321152",
+   "best": 0.002534,
+   "stop_id": "2135103333798076416",
    "tp_id": "",
    "reasons": [
     "elle acildi, bot takipte"
    ],
    "units": [
     [
-     0.002556,
-     456819538.8
+     0.002559,
+     446167784.3
     ]
    ],
-   "net": 5688.09,
-   "tepe": 6602.18
+   "net": -1588.13,
+   "tepe": 7157.57
   }
  },
  "giris_bek": {},
@@ -123,7 +123,10 @@
    "onay": true,
    "kayma": 0.0,
    "taraf": 1,
-   "son_ms": 1797893039997
+   "son_ms": 1797894300000,
+   "dokundu": 1797883147947,
+   "dene": 1797883202614,
+   "bak": 499412
   }
  },
  "tek_bas": {
@@ -133,8 +136,8 @@
  "gun": {
   "gun": "2026-12-21",
   "bas": 113152.4321,
-  "pct": -2.33,
-  "ms": 1797882667738,
+  "pct": -12.06,
+  "ms": 1797883264042,
   "kasa_sifir": "2026-12-21"
  },
  "haber_ms": 1797879647569,
