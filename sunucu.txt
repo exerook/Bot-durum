@@ -1,14 +1,14 @@
-Mon Dec 21 06:46:04 AM UTC 2026
- 06:46:04 up 23 days,  8:52,  0 users,  load average: 0.06, 0.11, 0.09
+Mon Dec 21 06:56:13 AM UTC 2026
+ 06:56:13 up 23 days,  9:02,  0 users,  load average: 0.07, 0.06, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         389          20           4         542         537
+Mem:             927         385          23           4         543         541
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
 bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 05:55:22 UTC NRestarts=0 MemoryCurrent=166146048 
 bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 05:55:24 UTC NRestarts=0 MemoryCurrent=44949504 
-bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 05:55:24 UTC NRestarts=0 MemoryCurrent=36990976 
-heartbeat: 2026-12-21T06:46:02+00:00
+bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 05:55:24 UTC NRestarts=0 MemoryCurrent=37101568 
+heartbeat: 2026-12-21T06:56:12+00:00
 kod: ac10784 Hata düzeltmeleri: yapay zekâ açık işlemde masraf düşülmüş gerçek kârı görür; panel stop kârdayken 'kârda uzatılmazsa' yazmaz; rapor 52 saat
 oto guncelleme: active
 2026-12-20 19:39:16 guncellendi 4b8876e Panel: yarım kaydedilmiş giriş nedeninin asıl kısmı artık atılmıyor (APR) | yeniden baslatildi | degisen: tests/test_panel.py yardim.py
