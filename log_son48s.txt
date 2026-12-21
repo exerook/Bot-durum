@@ -1,6 +1,3 @@
-Dec 19 16:53:20 ubuntu-1gb-fsn1-1 python[823956]: 2026-12-19 16:53:20 canli akis (WebSocket) acik: acik islemlerin coinlerinde fiyat izlenir, oynamada hemen bakilir
-Dec 19 16:53:20 ubuntu-1gb-fsn1-1 python[823956]: 2026-12-19 16:53:20 canli akis: baglandi
-Dec 19 16:53:21 ubuntu-1gb-fsn1-1 python[823956]: 2026-12-19 16:53:21 ai trader gozlemci acik: model claude-haiku-5-5, en cok 12 / saat, 150 / gun
 Dec 19 16:53:22 ubuntu-1gb-fsn1-1 python[823956]: 2026-12-19 16:53:22 [I] yapay zeka trader acik: kip demo, model claude-haiku-5-5
 Dec 19 16:54:07 ubuntu-1gb-fsn1-1 python[823956]: 2026-12-19 16:54:07 [I] deneyim hafizasi: 314711 gecmis + 9364 canli kayit
 Dec 19 16:54:12 ubuntu-1gb-fsn1-1 python[823956]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 47 istek (son 10 sn 11): user/positions 11, trade/openOrders 10, quote/depth 9, quote/ticker 5, user/balance 3, quote/klines 3, quote/price 3, quote/contracts 1 | borsa: BingX 100410: Too many requests, please retry later
@@ -798,3 +795,6 @@ Dec 21 04:36:14 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-21 04:36:14 [I] yapay 
 Dec 21 04:36:21 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-21 04:36:21 [I] kritik an AAVE (yardımcı model 'kapat' öneriyor: Stop 94,00 fiyatın altında ve plan tutarsız; kâr yaklaşık 0,81R, hareket 92,25 desteğine yaklaşırken yoruldu. Kârı geri vermeme): koru · Bozan koşul (96,1 üstü saatlik kapanış) oluşmadı ve stop zaten 94,00'te, yaklaşık 0,58R kârı kilitliyor. BTC aşağı yönlü; bu tepki 93,82 dir
 Dec 21 05:00:33 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-21 05:00:33 [I] ani hareket (BLUR): 15 dakika beklenmeden taraniyor
 Dec 21 05:00:35 ubuntu-1gb-fsn1-1 python[865751]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 9 istek (son 10 sn 9): quote/depth 4, quote/klines 3, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 21 05:04:14 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-21 05:04:14 [I] yapay zeka cevabi yarim kaldi (boş / yarım cevap (stop_reason=max_tokens)); az dusunerek yeniden soruluyor
+Dec 21 05:04:37 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-21 05:04:37 [I] yapay zeka: 0 gir, 0 bekle, 12 girme; acik islem: koru, koru
+Dec 21 05:06:49 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-21 05:06:49 [I] yapay zeka: 0 gir, 4 bekle, 8 girme; acik islem: koru, koru
