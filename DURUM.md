@@ -1,7 +1,7 @@
-# Bot durumu — 2026-12-21 23:06 UTC
+# Bot durumu — 2026-12-21 23:07 UTC
 
 Mod: DEMO (VST)
-Bakiye: 63,414.68 USDT · bugün %+0.20 · başlangıçtan (21.12 21:22 UTC, 63,276.53) beri +138.15
+Bakiye: 63,408.61 USDT · bugün %+0.19 · başlangıçtan (21.12 21:22 UTC, 63,276.53) beri +132.08
 Bot tuşu: açık
 Sorun: yok
 Açık: [K] AVAX-USDT SHORT 1929 adet · giriş 5.764 · stop 6.031 · hedef yok, stop peşinden geliyor · 21.12 12:51 UTC
@@ -13,9 +13,9 @@ Bitti: 20.12 13:35 [I] EVAA SHORT -68.33 USDT · YZ kapattı: Fiyat 0,4877 diren
 Bitti: 20.12 02:00 [I] TAO LONG +9.58 USDT · stop (kârda çekilmişti)
 Bitti: 19.12 22:36 [I] SUI SHORT -76.62 USDT · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
 
-YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 224 (hata 1, yarım kalıp yeniden sorulan 2, okunamayan 0) · harcama ~2.72 USD (bugün 0.75) · ön bellek tarama: okunan %74 (117 bin token) · ön bellek baş trader: okunan %0 (0 bin token) · SON ONAY claude-opus-5-5: çağrı 83 (hata 0, okunamayan 0, bütçeden atlanan 65), kendiliğinden fırsat bakışı 11, gir 5 / bekle 48 / girme 60, harcama ~6.32 USD (bugün 2.35 / 2.38) · son 31 gün toplam ~9.77 / 96 USD (konuşma dahil: 0.77)
-YZ tarayıcı: 230 tarama · son 32 dk önce: 58 coin, 131 sn (okunamayan / yeni 1) · en çok yükselen: HOME %+121.6, ICEBERG %+37, KAT %+23.7, TRUST %+18.2, GWEI %+15.8, FRAX %+15.7, EDGEX %+15.4 (çok az işlem görüyor), GRIFFAIN %+13.9 (çok az işlem görüyor), XDP %+12.6, NAIWA %+10.4 · en çok düşen: SKYAI %-49.1, INIT %-48.1, TAC %-38.4, ETCHY %-28.6, CLO %-27.6, AGENC %-26.4 (10 günden yeni), CLAWDE %-23.4 (çok az işlem görüyor), FIGHTID %-20.6, ONDO %-19.1, BROK %-17.7 (çok az işlem görüyor) · ani hareket taraması 24 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: yok · öne çıkan: SKYAI g+ 4s0 1s- 24s-49.3% 7g-1.4% hacim x1.4, HOME g0 4s+ 1s+ 24s+122.4% 7g+113.7% hacim x12.3, HUMA g- 4s+ 1s0 24s+4.4% 7g+7.1% hacim x2.4
-YZ deneyim hafızası: 350,104 durum (314,711 geçmiş 2 yıl + 35,393 canlı) · kalıcı karar defteri: 360 sonuç · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
+YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 225 (hata 1, yarım kalıp yeniden sorulan 2, okunamayan 0) · harcama ~2.73 USD (bugün 0.76) · ön bellek tarama: okunan %76 (126 bin token) · ön bellek baş trader: okunan %0 (0 bin token) · SON ONAY claude-opus-5-5: çağrı 83 (hata 0, okunamayan 0, bütçeden atlanan 66), kendiliğinden fırsat bakışı 11, gir 5 / bekle 48 / girme 60, harcama ~6.32 USD (bugün 2.35 / 2.36) · son 31 gün toplam ~9.78 / 96 USD (konuşma dahil: 0.77)
+YZ tarayıcı: 231 tarama · son 3 dk önce: 58 coin, 153 sn (okunamayan / yeni 1) · en çok yükselen: HOME %+123.8, ICEBERG %+38.2, KAT %+22.5, FRAX %+17.9, TRUST %+17.6, GRIFFAIN %+16.8 (çok az işlem görüyor), EDGEX %+16.5 (çok az işlem görüyor), NAIWA %+15.9, GWEI %+15.5, LONGXIA %+15.3 (çok az işlem görüyor) · en çok düşen: SKYAI %-51.6 (çok oynak, stop sığmaz), INIT %-44.5, TAC %-38, CLO %-29.5, CLAWDE %-24.4 (çok az işlem görüyor), TWO %-22.1, ETCHY %-21.3, AGENC %-21 (10 günden yeni), BROK %-20.8 (çok az işlem görüyor), BTW %-19.6 · ani hareket taraması 24 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: yok · öne çıkan: HOME g0 4s+ 1s+ 24s+124.2% 7g+117.3% hacim x8.4, TRUST g+ 4s+ 1s+ 24s+17.6% 7g+15.1% hacim x2.2, INIT g+ 4s- 1s- 24s-44.5% 7g+8.4% hacim x1.5
+YZ deneyim hafızası: 350,114 durum (314,711 geçmiş 2 yıl + 35,403 canlı) · kalıcı karar defteri: 362 sonuç · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): 5 işlem · kazanma %60 · ort kazanç +0.23R / kayıp -0.53R · kâr faktörü 0.67 · net -0.35R (-56.56 USDT) · en büyük düşüş 0.98R · gerçek hesap masrafıyla: hesaplanmadı, veri 5 işlemden yalnız 2 tanesinde var · kural: 30 işlemde eksiyse boy yarıya iner / durur
   YZ bitti: SUI SHORT -0.55R (-76.62 USDT) · güven %27 · 1.5 saat · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor. · plana hiç dokunulmasaydı +2.65R
   YZ bitti: TAO LONG +0.07R (+9.58 USDT) · güven %30 · 5.8 saat · stop (kârda çekilmişti)
@@ -30,14 +30,14 @@ YZ limit giriş ölçümü (5 giriş): limit 2 · piyasa (yeniden başlama) 2 ·
   K açılış denemesi (emirsiz): tamam: STRK gir %43 (Hacim ortalamanın 2,8 katı, son 7 günde %41 yükselmiş ve fiyat kırılan seviyenin %5 üstünde tutuyor. Geçmişte en iyi sonuç veren güçlü grubu); ONDO gir %40 (Hacim ortalamanın 2,1 katı, 7 günde %9 düşmüş ve fiyat 0,2011 seviyesinin altında kalıyor. Düşüş yönlü kırılımlar geçmişte daha kârlı oldu.)
   K sanal defter (kuralla, karışılmadan; masraf sonrası): hepsi henüz yok · baş trader gir dedi henüz yok · girme dedi (ne kaçırdı) henüz yok · süren 1 · geçmiş ölçüm: 266 işlemde ort +0,23R, kazanan %35
   K süren: AVAX SHORT 21.12 12:00 · gir %37 · AÇILDI · şimdi +0.04R · Kırılım tutuyor: fiyat 5,792 ile 5,819 seviyesinin altında, piyasa da zayıf (52 coinden yalnız 6'sı artıda).
-YZ karar ölçümü (her karar sanal izlenir, masraf sonrası; yalnız 56 saati dolanlar sayılır): açılan henüz yok · gir / bekle dedi, kod reddetti henüz yok · girme dedi (ne kaçırdı) henüz yok · taban: yalnız hafıza 25 karar, hedefe %51, ort +0.69R · süresi dolmamış 530
+YZ karar ölçümü (her karar sanal izlenir, masraf sonrası; yalnız 56 saati dolanlar sayılır): açılan henüz yok · gir / bekle dedi, kod reddetti henüz yok · girme dedi (ne kaçırdı) henüz yok · taban: yalnız hafıza 25 karar, hedefe %51, ort +0.69R · süresi dolmamış 534
 YZ son onay ölçümü (küçük modelin planları, masraf sonrası): onayladığı henüz yok · reddettiği (ne kaçırdı) henüz yok · güçlü modelin kendi planları henüz yok
   YZ baş trader (21.12 22:06 UTC): KAT SHORT gir %36 -> SHORT GIRME %32: Düşüşe geç kalan coin durumu var (Bitcoin %-3,2, KAT %+24, 20 günlük trend aşağı), ama fonlama saatlik %-0,255 ve bu 24 saatte yaklaşık %6, yani riskin 0,6 katı masraf demek.
 YZ yer dolu ya da kapı engeli: son 24 saatte 2 plan baş tradera gitmedi (bu coinde zaten açık işlem var: 2)
-YZ son tarama (21.12 22:34 UTC), küçük modelin piyasa özeti: BTC son 24 saatte yüzde 3,2 düştü ve günlük trendi aşağı. İzlenen 58 coinin yalnız 11'i artıda, ortanca değişim yüzde -3,06. Rüzgar aşağı ve zayıf; haber yok, gece seansı.
-  öneri (küçük model): KAT gir SHORT güven %36: BTC 24 saatte yüzde 3'ten fazla düştü, KAT ise yükseldi ve 20 günlük trendi aşağı; geç kalan coin durumu, ölçülen en güçlü hücre. · açılmadı: son onay 27 dk önce cevapladı: girme SHORT, güven %32
-  öneri (küçük model): GALA girme SHORT güven %44: Trendler aşağı ve 30 günün dibine yakın; fikir var ama hedef riskin 1,2 katı ve güven 44 hesabı tutturmuyor.
-  öneri (küçük model): TAC girme SHORT güven %44: Uzun taraf yığılmış ve fonlama yüksek; kalabalık sıkışması olası ama ölçümde kenar yok. Hedef riskin 1 katı yakın, makas 2 yüzde; hesap tutmuyor.
-  öneri (küçük model): 1000BONK girme LONG güven %38: Düşük oynaklıkta fiyat 24 saatlik aralığın ortasında, belirgin bir kenar yok. Hedef riskin 1,6 katı güven 38 yetmiyor.
+YZ son tarama (21.12 23:04 UTC), küçük modelin piyasa özeti: Zayıf ve aşağı yönlü: Bitcoin günlük trendi aşağı, 24 saatte yüzde 1,9 düştü; 58 coinin yalnız 13'ü artıda, ortanca yüzde -2,3. Gece saati, haber yok.
+  öneri (küçük model): CLO bekle SHORT güven %36: 4 saat ve 1 saatte aşağı; 0,04121 desteği kırıldı, düşük hacimle 0,0383 direncine dönüşte kısa. Hedef riskin 2,5 katı, güven 36 yeterli. · açılmadı: Opus'un bu saate düşen payı bitti; sonraki taramada yeniden bakılır
+  öneri (küçük model): RENDER bekle SHORT güven %25: Kırılan 1,031 desteği 13 saat önce kırıldı; fiyat yakın dönüşte kısa, hedef riskin 4,3 katı ve güven 25 yeterli. Hacim düşmüyor, bu yüzden güven sınırda. · açılmadı: masraftan sonra beklenen kazanç düşük (-riskin 0,02 katı; en az +riskin 0,05 katı; olasılık %22)
+  öneri (küçük model): ONDO girme SHORT güven %40: Dört zaman diliminde de trend aşağı, fiyat 30 günün dibine yakın; 0,1515 kırılırsa kısa. Stop yüzde 5,6 uzak, hedef riskin 1,4 katı, güven 40 yetmiyor.
+  öneri (küçük model): NOT girme SHORT güven %40: 0,000283 üstündeki kırılım tutmadı, kısa mantıklı; ama stop yüzde 5,2 uzak, hedef riskin 1,3 katı ve güven 40 yetmiyor.
 Yaklaşan ABD verisi: 23.12 13:30 UTC Core PCE Price Index m/m, 23.12 13:30 UTC Final GDP q/q
 Durum dosyası alanları: {"trades": 3, "giris_bek": 0, "elle_gor": 0, "ai_i": 14, "ai_plan": 0, "tek_bas": 2, "gun": 5, "haber_ms": 1797879647569, "surum": 2, "haber": 2, "ai_karne": 5, "biten": 13, "limit_olcum": 5, "k_plan": 0}
