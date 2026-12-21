@@ -1,14 +1,14 @@
-Mon Dec 21 04:07:04 PM UTC 2026
- 16:07:04 up 23 days, 18:13,  0 users,  load average: 0.19, 0.14, 0.10
+Mon Dec 21 04:13:04 PM UTC 2026
+ 16:13:04 up 23 days, 18:19,  0 users,  load average: 0.15, 0.12, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         367          37           4         548         559
+Mem:             927         370          33           4         549         557
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 15:32:37 UTC NRestarts=0 MemoryCurrent=158367744 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 15:32:38 UTC NRestarts=0 MemoryCurrent=44539904 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 15:32:37 UTC NRestarts=0 MemoryCurrent=158380032 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 15:32:38 UTC NRestarts=0 MemoryCurrent=44548096 
 bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 15:32:38 UTC NRestarts=0 MemoryCurrent=37236736 
-heartbeat: 2026-12-21T16:07:00+00:00
+heartbeat: 2026-12-21T16:12:59+00:00
 kod: 8396815 Tarama ve baş trader istemi 1 saatlik ön bellekte; girdi token'ı fatura karşılığı, okunma oranı raporda
 oto guncelleme: active
 2026-12-21 12:51:23 guncellendi 06cccaa Elle açılan işlemler panelden ve rapordan çıkarıldı; kasa eklenince panel kasası bir kez yenilenir (KASA | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/panel.py tests/test_bot.py tests/test_panel.py
