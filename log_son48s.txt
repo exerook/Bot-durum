@@ -1,12 +1,3 @@
-Dec 19 19:50:13 ubuntu-1gb-fsn1-1 python[828592]: 2026-12-19 19:50:13 [I] yapay zeka: 0 gir, 0 bekle, 12 girme
-Dec 19 19:50:47 ubuntu-1gb-fsn1-1 python[828592]: 2026-12-19 19:50:47 [I] bas trader (claude-opus-5-5): GALA SHORT girme %28 -> SHORT girme %31; TIA SHORT girme %35 -> SHORT girme %36; INIT LONG girme %30 -> LONG bekle %33 (açılmaz: stop çok dar (%7.90): masraf ve olağan dalga yer)
-Dec 19 20:04:01 ubuntu-1gb-fsn1-1 python[828592]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 3 istek (son 10 sn 3): quote/ticker 2, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 20:06:08 ubuntu-1gb-fsn1-1 python[828592]: 2026-12-19 20:06:08 [I] yapay zeka: 0 gir, 3 bekle, 9 girme
-Dec 19 20:06:27 ubuntu-1gb-fsn1-1 python[828592]: 2026-12-19 20:06:27 [I] bas trader (claude-opus-5-5): AAVE SHORT bekle %28 -> SHORT girme %27
-Dec 19 20:07:53 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 19 20:07:54 ubuntu-1gb-fsn1-1 python[828592]: 2026-12-19 20:07:54 Bot durduruldu (guvenli kapanis)
-Dec 19 20:07:54 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 19 20:07:54 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
 Dec 19 20:07:54 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 15.905s CPU time over 50min 20.705s wall clock time, 123.7M memory peak.
 Dec 19 20:07:54 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 19 20:07:55 ubuntu-1gb-fsn1-1 python[830990]: 2026-12-19 20:07:55 Bot basladi | DEMO (VST) | bakiye 26400.35 USDT | yapay zeka trader (demo) | islem basi risk %0.5 | en cok 3 islem
@@ -798,3 +789,12 @@ Dec 21 11:57:17 ubuntu-1gb-fsn1-1 python[881457]: 2026-12-21 11:57:17 ntfy bildi
 Dec 21 11:58:13 ubuntu-1gb-fsn1-1 python[881457]: 2026-12-21 11:58:13 [E] NCCOGOLD2USD-USDT SHORT elle acilan pozisyon devralindi: 602.484 adet, giris 3643.67, zarar kes 3657.77 (fiyat zaten uzaktaydı: şimdiki fiyatın 1 ATR gerisi)
 Dec 21 11:58:14 ubuntu-1gb-fsn1-1 python[881457]: 2026-12-21 11:58:14 ntfy bildirimi gitti: Bot takibe aldı: NCCOGOLD2USD SHORT
 Dec 21 11:58:16 ubuntu-1gb-fsn1-1 python[881457]: 2026-12-21 11:58:16 NCCOGOLD2USD-USDT: eksik stop yeniden konuldu (3657.77)
+Dec 21 12:00:04 ubuntu-1gb-fsn1-1 python[881457]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 41 istek (son 10 sn 7): user/positions 11, trade/openOrders 11, quote/depth 11, quote/ticker 5, quote/klines 2, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 21 12:04:08 ubuntu-1gb-fsn1-1 python[881457]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 27 istek (son 10 sn 26): quote/klines 14, quote/depth 10, quote/ticker 2, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 21 12:05:03 ubuntu-1gb-fsn1-1 python[881457]: 2026-12-21 12:05:03 [K] 4 saatlik kapanis: 40 coin, 1 kirilim (AVAX SHORT)
+Dec 21 12:05:13 ubuntu-1gb-fsn1-1 python[881457]: 2026-12-21 12:05:13 [K] bas trader: AVAX SHORT gir %37
+Dec 21 12:05:18 ubuntu-1gb-fsn1-1 python[881457]: 2026-12-21 12:05:18 AVAX-USDT atlandi: tutar en küçük emrin altında
+Dec 21 12:05:18 ubuntu-1gb-fsn1-1 python[881457]: 2026-12-21 12:05:18 [K] AVAX SHORT bekliyor: tutar en küçük emrin altında
+Dec 21 12:06:19 ubuntu-1gb-fsn1-1 python[881457]: 2026-12-21 12:06:19 AVAX-USDT atlandi: tutar en küçük emrin altında
+Dec 21 12:06:45 ubuntu-1gb-fsn1-1 python[881457]: 2026-12-21 12:06:45 [I] yapay zeka: 3 gir, 0 bekle, 9 girme
+Dec 21 12:06:57 ubuntu-1gb-fsn1-1 python[881457]: 2026-12-21 12:06:57 [I] bas trader (claude-opus-5-5): LTC SHORT gir %48 -> SHORT bekle %34

@@ -11,7 +11,7 @@
    "dist": 14.103081057294276,
    "qty": 602.4842,
    "opened_ms": 1797854293010,
-   "best": 3648.26,
+   "best": 3643.87,
    "stop_id": "2134981775205163008",
    "tp_id": "",
    "reasons": [
@@ -23,7 +23,7 @@
      602.4842
     ]
    ],
-   "net": -6655.87,
+   "net": -5799.91,
    "tepe": 0.0
   }
  },
@@ -91,27 +91,6 @@
    "taraf": 1,
    "son_ms": 1797858429975
   },
-  "LTC": {
-   "coin": "LTC",
-   "karar": "bekle",
-   "yon": "SHORT",
-   "giris": 41.95,
-   "stop": 42.78,
-   "hedef": 38.95,
-   "guven": 31,
-   "plan": true,
-   "strateji": "ba\u015far\u0131s\u0131z hareket",
-   "gerekce": "42.72 (10 dokunma) ve 43.30 k\u0131r\u0131l\u0131mlar\u0131 tutmad\u0131, 41.985 deste\u011fi k\u0131r\u0131ld\u0131 ve 2 saattir alt\u0131nda; al\u0131c\u0131lar 1.86 oranla y\u0131\u011f\u0131lm\u0131\u015f ama fiyat y\u00fckselemiyor. K\u0131r\u0131lan seviyeye d\u00f6n\u00fc\u015fte saatlik kapan\u0131\u015f a\u015fa\u011f\u0131 d\u00f6nerse 38.95'e kadar yer var.",
-   "bozan": "42.78 \u00fcst\u00fcnde saatlik kapan\u0131\u015f, yani 42.72 direncinin geri al\u0131nmas\u0131 fikri bitirir.",
-   "id": "o6b28fa16LTC",
-   "a24": 0.011858974358974369,
-   "hafiza_p": 0.3213812010443859,
-   "t": 1797847574092,
-   "onay": true,
-   "kayma": 0.0,
-   "taraf": 1,
-   "son_ms": 1797862003333
-  },
   "1000BONK": {
    "coin": "1000BONK",
    "karar": "bekle",
@@ -153,6 +132,27 @@
    "kayma": 0.0,
    "taraf": 1,
    "son_ms": 1797865801859
+  },
+  "LTC": {
+   "coin": "LTC",
+   "karar": "bekle",
+   "yon": "SHORT",
+   "giris": 41.95,
+   "stop": 42.6,
+   "hedef": 39.65,
+   "guven": 34,
+   "plan": true,
+   "strateji": "geri \u00e7ekilme",
+   "gerekce": "Fiyat 42.28 ve 41.985 desteklerinin alt\u0131nda kapan\u0131yor, kalabal\u0131k long taraf\u0131na y\u0131\u011f\u0131lm\u0131\u015f (1.84) ve piyasa zay\u0131f. Ancak fiyat 41.25 dibinin ve 8 kez dokunulmu\u015f 40.68 deste\u011finin hemen \u00fcst\u00fcnde. Buradan satmak 1.3 kat kazan\u00e7 sa\u011flar ve hesap tutmuyor. K\u0131r\u0131lan 41.985'e geri testte satmak yakla\u015f\u0131k 2.7 kat kazan\u00e7 sa\u011flar.",
+   "bozan": "42.6 \u00fcst\u00fcnde saatlik kapan\u0131\u015f, yani fiyat\u0131n k\u0131r\u0131lan 42.28 seviyesini geri almas\u0131.",
+   "id": "o6b291655LTC",
+   "a24": 0.011975383373688465,
+   "hafiza_p": 0.31354237288135495,
+   "t": 1797854805569,
+   "onay": true,
+   "kayma": 0.0,
+   "taraf": 1,
+   "son_ms": 1797869220277
   }
  },
  "tek_bas": {
@@ -162,8 +162,8 @@
  "gun": {
   "gun": "2026-12-21",
   "bas": 26320.4776,
-  "pct": -26.97,
-  "ms": 1797854338006
+  "pct": -20.42,
+  "ms": 1797854820277
  },
  "haber_ms": 1797836437450,
  "surum": 2,
@@ -350,5 +350,23 @@
    3.4,
    14.8
   ]
- ]
+ ],
+ "k_plan": {
+  "AVAX": {
+   "tur": "K",
+   "id": "k6b2914c0AVAX",
+   "coin": "AVAX",
+   "yon": "SHORT",
+   "kapanis": 5.796,
+   "atr": 0.10900069023573145,
+   "kap": 1797854400000,
+   "guven": 37,
+   "oncelik": 1,
+   "gerekce": "K\u0131r\u0131l\u0131m tutuyor: fiyat 5,792 ile 5,819 seviyesinin alt\u0131nda, piyasa da zay\u0131f (52 coinden yaln\u0131z 6's\u0131 art\u0131da). Hacim 1,5 kat ile orta, son 7 g\u00fcnde de %2 ters gitmi\u015f; bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck ama girmemek i\u00e7in somut bir neden yok.",
+   "strateji": "4 saatlik k\u0131r\u0131l\u0131m",
+   "onay": true,
+   "dene": 1797854777318,
+   "engel": "tutar en k\u00fc\u00e7\u00fck emrin alt\u0131nda"
+  }
+ }
 }
