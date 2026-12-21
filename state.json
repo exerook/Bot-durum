@@ -84,6 +84,27 @@
    "kayma": 0.0,
    "taraf": 1,
    "son_ms": 1797862003333
+  },
+  "1000BONK": {
+   "coin": "1000BONK",
+   "karar": "bekle",
+   "yon": "SHORT",
+   "giris": 0.001956,
+   "stop": 0.001992,
+   "hedef": 0.001826,
+   "guven": 32,
+   "plan": true,
+   "strateji": "geri \u00e7ekilme",
+   "gerekce": "0.0019755 ve 0.002018 destekleri k\u0131r\u0131ld\u0131, saatlerdir alt\u0131nda kapan\u0131yor. Long/short oran\u0131 1.53 ve fonlama art\u0131da, yani kalabal\u0131k y\u00fckseli\u015fte ama fiyat d\u00fc\u015f\u00fcyor. Yine de fiyat 8 kez dokunulmu\u015f 0.00191 deste\u011fine yaln\u0131z %1.5 uzak, \u015fimdiden satmak destek \u00f6n\u00fcnde k\u00f6t\u00fc bir giri\u015f olur. 0.001956 civar\u0131na geri testte diren\u00e7 tepkisi gelirse satar\u0131m.",
+   "bozan": "Fiyat 0.001992 \u00fcst\u00fcnde, yani k\u0131r\u0131lan 0.0019755 ve 0.00199675 seviyelerinin \u00fcst\u00fcnde saatlik kapan\u0131\u015f yaparsa fikir biter. 0.00191 deste\u011finden hacimli bir d\u00f6n\u00fc\u015fle y\u00fckselen dip olu\u015fursa da fikir zay\u0131flar.",
+   "id": "o6b2905221000BONK",
+   "a24": 0.010271617672339702,
+   "hafiza_p": 0.2656626506024099,
+   "t": 1797850402025,
+   "onay": true,
+   "kayma": 0.0,
+   "taraf": 1,
+   "son_ms": 1797864819688
   }
  },
  "tek_bas": {
@@ -94,7 +115,7 @@
   "gun": "2026-12-21",
   "bas": 26320.4776,
   "pct": 0.09,
-  "ms": 1797849945787
+  "ms": 1797850541996
  },
  "haber_ms": 1797836437450,
  "surum": 2,
