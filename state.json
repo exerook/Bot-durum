@@ -57,27 +57,6 @@
   "gun": "2026-12-21"
  },
  "ai_plan": {
-  "GWEI": {
-   "coin": "GWEI",
-   "karar": "bekle",
-   "yon": "LONG",
-   "giris": 0.0116,
-   "stop": 0.01125,
-   "hedef": 0.013,
-   "guven": 27,
-   "plan": true,
-   "strateji": "ayr\u0131\u015fma",
-   "gerekce": "BTC %4 d\u00fc\u015ferken GWEI 24 saatte %12.7 art\u0131da, 0.01090 ve 0.01065 diren\u00e7lerini k\u0131r\u0131p \u00fcst\u00fcnde kapand\u0131. Ancak son saat %7 s\u0131\u00e7rad\u0131 ve 10 kat hacimle uzun \u00fcst i\u011fne b\u0131rakt\u0131, bu y\u00fczden 3 kez dokunulmu\u015f 0.01156 deste\u011fine geri \u00e7ekilmeyi bekliyorum.",
-   "bozan": "Saatlik kapan\u0131\u015f 0.01125 alt\u0131na inerse k\u0131r\u0131l\u0131m bo\u015fa \u00e7\u0131kar ve s\u0131\u00e7rama geri al\u0131n\u0131yor demektir.",
-   "id": "o6b293242GWEI",
-   "a24": 0.01876218323586745,
-   "hafiza_p": 0.22599999999999978,
-   "t": 1797861954295,
-   "onay": true,
-   "kayma": 0.0,
-   "taraf": -1,
-   "son_ms": 1797876382937
-  },
   "FOGO": {
    "coin": "FOGO",
    "karar": "bekle",
@@ -107,8 +86,8 @@
  "gun": {
   "gun": "2026-12-21",
   "bas": 113152.4321,
-  "pct": 0.07,
-  "ms": 1797875869788,
+  "pct": 0.06,
+  "ms": 1797876398173,
   "kasa_sifir": "2026-12-21"
  },
  "haber_ms": 1797858041962,
