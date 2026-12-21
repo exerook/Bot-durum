@@ -30,7 +30,9 @@
    "ai_p": null,
    "ai_bozan": null,
    "ai_a24": 0.0,
-   "ai_R": 582.8936460000001
+   "ai_R": 582.8936460000001,
+   "iz_dene": 1797868805487,
+   "iz_kap": 1797868800000
   }
  },
  "giris_bek": {},
@@ -55,28 +57,6 @@
   "gun": "2026-12-21"
  },
  "ai_plan": {
-  "LTC": {
-   "coin": "LTC",
-   "karar": "bekle",
-   "yon": "SHORT",
-   "giris": 41.95,
-   "stop": 42.6,
-   "hedef": 39.65,
-   "guven": 34,
-   "plan": true,
-   "strateji": "geri \u00e7ekilme",
-   "gerekce": "Fiyat 42.28 ve 41.985 desteklerinin alt\u0131nda kapan\u0131yor, kalabal\u0131k long taraf\u0131na y\u0131\u011f\u0131lm\u0131\u015f (1.84) ve piyasa zay\u0131f. Ancak fiyat 41.25 dibinin ve 8 kez dokunulmu\u015f 40.68 deste\u011finin hemen \u00fcst\u00fcnde. Buradan satmak 1.3 kat kazan\u00e7 sa\u011flar ve hesap tutmuyor. K\u0131r\u0131lan 41.985'e geri testte satmak yakla\u015f\u0131k 2.7 kat kazan\u00e7 sa\u011flar.",
-   "bozan": "42.6 \u00fcst\u00fcnde saatlik kapan\u0131\u015f, yani fiyat\u0131n k\u0131r\u0131lan 42.28 seviyesini geri almas\u0131.",
-   "id": "o6b291655LTC",
-   "a24": 0.011975383373688465,
-   "hafiza_p": 0.31354237288135495,
-   "t": 1797854805569,
-   "onay": true,
-   "kayma": 0.0,
-   "taraf": 1,
-   "son_ms": 1797879900000,
-   "dokundu": 1797865232488
-  },
   "EIGEN": {
    "coin": "EIGEN",
    "karar": "bekle",
@@ -127,8 +107,8 @@
  "gun": {
   "gun": "2026-12-21",
   "bas": 113152.4321,
-  "pct": 0.03,
-  "ms": 1797868368816,
+  "pct": 0.04,
+  "ms": 1797868965368,
   "kasa_sifir": "2026-12-21"
  },
  "haber_ms": 1797858041962,
