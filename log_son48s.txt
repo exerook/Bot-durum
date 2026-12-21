@@ -1,4 +1,3 @@
-Dec 20 13:09:33 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 20 13:09:33 ubuntu-1gb-fsn1-1 python[849591]: 2026-12-20 13:09:33 Bot durduruldu (guvenli kapanis)
 Dec 20 13:09:33 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
 Dec 20 13:09:33 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
@@ -798,3 +797,4 @@ Dec 21 22:04:07 ubuntu-1gb-fsn1-1 python[901459]: [ISTEK SINIRI] 100410 su istek
 Dec 21 22:06:41 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-21 22:06:41 [I] yapay zeka: 1 gir, 0 bekle, 11 girme; acik islem: koru, koru
 Dec 21 22:07:00 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-21 22:07:00 [I] bas trader (claude-opus-5-5): KAT SHORT gir %36 -> SHORT girme %32
 Dec 21 22:34:01 ubuntu-1gb-fsn1-1 python[901459]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 3 istek (son 10 sn 2): quote/ticker 2, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 21 22:36:10 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-21 22:36:10 [I] yapay zeka: 1 gir, 0 bekle, 11 girme; acik islem: koru, koru
