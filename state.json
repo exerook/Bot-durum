@@ -63,6 +63,27 @@
    "kayma": 0.0,
    "taraf": 1,
    "son_ms": 1797858429975
+  },
+  "LTC": {
+   "coin": "LTC",
+   "karar": "bekle",
+   "yon": "SHORT",
+   "giris": 41.95,
+   "stop": 42.78,
+   "hedef": 38.95,
+   "guven": 31,
+   "plan": true,
+   "strateji": "ba\u015far\u0131s\u0131z hareket",
+   "gerekce": "42.72 (10 dokunma) ve 43.30 k\u0131r\u0131l\u0131mlar\u0131 tutmad\u0131, 41.985 deste\u011fi k\u0131r\u0131ld\u0131 ve 2 saattir alt\u0131nda; al\u0131c\u0131lar 1.86 oranla y\u0131\u011f\u0131lm\u0131\u015f ama fiyat y\u00fckselemiyor. K\u0131r\u0131lan seviyeye d\u00f6n\u00fc\u015fte saatlik kapan\u0131\u015f a\u015fa\u011f\u0131 d\u00f6nerse 38.95'e kadar yer var.",
+   "bozan": "42.78 \u00fcst\u00fcnde saatlik kapan\u0131\u015f, yani 42.72 direncinin geri al\u0131nmas\u0131 fikri bitirir.",
+   "id": "o6b28fa16LTC",
+   "a24": 0.011858974358974369,
+   "hafiza_p": 0.3213812010443859,
+   "t": 1797847574092,
+   "onay": true,
+   "kayma": 0.0,
+   "taraf": 1,
+   "son_ms": 1797862003333
   }
  },
  "tek_bas": {
@@ -73,7 +94,7 @@
   "gun": "2026-12-21",
   "bas": 26320.4776,
   "pct": 0.09,
-  "ms": 1797847404354
+  "ms": 1797847603333
  },
  "haber_ms": 1797836437450,
  "surum": 2,
