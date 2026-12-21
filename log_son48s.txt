@@ -1,5 +1,3 @@
-Dec 19 17:25:17 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 19 17:25:17 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 26.237s CPU time over 21min 36.156s wall clock time, 166.5M memory peak.
 Dec 19 17:25:17 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 19 17:25:19 ubuntu-1gb-fsn1-1 python[825045]: 2026-12-19 17:25:19 Bot basladi | DEMO (VST) | bakiye 26379.21 USDT | risk/islem: U %1.5, I %0.5 | ayni anda en cok acik islem: U 3, I 3
 Dec 19 17:25:19 ubuntu-1gb-fsn1-1 python[825045]: 2026-12-19 17:25:19 canli akis (WebSocket) acik: acik islemlerin coinlerinde fiyat izlenir, oynamada hemen bakilir
@@ -798,3 +796,5 @@ Dec 21 07:37:41 ubuntu-1gb-fsn1-1 python[875502]: 2026-12-21 07:37:41 [I] kritik
 Dec 21 08:04:01 ubuntu-1gb-fsn1-1 python[875502]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 7 istek (son 10 sn 6): quote/ticker 2, quote/depth 2, quote/klines 2, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 21 08:05:02 ubuntu-1gb-fsn1-1 python[875502]: 2026-12-21 08:05:02 [K] 4 saatlik kapanis: 40 coin, 0 kirilim
 Dec 21 08:06:59 ubuntu-1gb-fsn1-1 python[875502]: 2026-12-21 08:06:59 [I] yapay zeka: 0 gir, 5 bekle, 7 girme; acik islem: koru
+Dec 21 08:34:07 ubuntu-1gb-fsn1-1 python[875502]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 32 istek (son 10 sn 31): quote/depth 25, quote/klines 4, quote/ticker 2, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 21 08:36:23 ubuntu-1gb-fsn1-1 python[875502]: 2026-12-21 08:36:23 [I] yapay zeka: 1 gir, 3 bekle, 8 girme; acik islem: koru
