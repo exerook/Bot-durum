@@ -1,5 +1,32 @@
 {
- "trades": {},
+ "trades": {
+  "cb1E97851756HOME": {
+   "symbol": "HOME-USDT",
+   "side": "SHORT",
+   "strat": "E",
+   "entry": 0.005166,
+   "stop": 0.006716,
+   "stop0": 0.006716,
+   "target": null,
+   "dist": 0.0015497999999999996,
+   "qty": 962649.2,
+   "opened_ms": 1797851756122,
+   "best": 0.00517,
+   "stop_id": "2134971137728798720",
+   "tp_id": "",
+   "reasons": [
+    "elle acildi, bot takipte"
+   ],
+   "units": [
+    [
+     0.005166,
+     962649.2
+    ]
+   ],
+   "net": -197.6,
+   "tepe": 0.0
+  }
+ },
  "giris_bek": {},
  "elle_gor": {},
  "ai_i": {
@@ -105,6 +132,27 @@
    "kayma": 0.0,
    "taraf": 1,
    "son_ms": 1797864819688
+  },
+  "UNI": {
+   "coin": "UNI",
+   "karar": "bekle",
+   "yon": "SHORT",
+   "giris": 4.41,
+   "stop": 4.48,
+   "hedef": 4.17,
+   "guven": 33,
+   "plan": true,
+   "strateji": "geri \u00e7ekilme",
+   "gerekce": "4,511 ve 4,555 \u00fcst\u00fcne \u00e7\u0131k\u0131\u015flar tutmad\u0131, ard\u0131ndan 4,412 deste\u011fi k\u0131r\u0131ld\u0131 ve fiyat 1 saattir alt\u0131nda kapan\u0131yor. Longlar kalabal\u0131k (1,56) ve piyasa a\u015fa\u011f\u0131; 4,41'e geri testte saatlik d\u00f6n\u00fc\u015f gelirse 4,33 ve 4,23'\u00fc ge\u00e7ip 4,17'ye kadar yer var.",
+   "bozan": "Saatlik kapan\u0131\u015f 4,46 \u00fcst\u00fcne \u00e7\u0131k\u0131p son tepeyi a\u015farsa fikir biter.",
+   "id": "o6b2908f1UNI",
+   "a24": 0.012304761904761869,
+   "hafiza_p": 0.2698387096774201,
+   "t": 1797851377199,
+   "onay": true,
+   "kayma": 0.0,
+   "taraf": 1,
+   "son_ms": 1797865801859
   }
  },
  "tek_bas": {
@@ -114,8 +162,8 @@
  "gun": {
   "gun": "2026-12-21",
   "bas": 26320.4776,
-  "pct": 0.09,
-  "ms": 1797851344615
+  "pct": -0.57,
+  "ms": 1797851813211
  },
  "haber_ms": 1797836437450,
  "surum": 2,
