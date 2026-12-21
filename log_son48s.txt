@@ -1,4 +1,3 @@
-Dec 19 17:06:01 ubuntu-1gb-fsn1-1 python[824345]: 2026-12-19 17:06:01 [I] yapay zeka: 0 gir, 1 bekle, 9 girme
 Dec 19 17:15:04 ubuntu-1gb-fsn1-1 python[824345]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 45 istek (son 10 sn 9): user/positions 12, trade/openOrders 10, quote/depth 10, quote/ticker 5, quote/klines 3, quote/price 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 19 17:19:01 ubuntu-1gb-fsn1-1 python[824345]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 3 istek (son 10 sn 3): quote/klines 2, quote/ticker 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 19 17:20:03 ubuntu-1gb-fsn1-1 python[824345]: 2026-12-19 17:20:03 [I] yapay zeka: 0 gir, 1 bekle, 9 girme
@@ -798,3 +797,4 @@ Dec 21 06:35:48 ubuntu-1gb-fsn1-1 python[875502]: 2026-12-21 06:35:48 [I] yapay 
 Dec 21 07:00:38 ubuntu-1gb-fsn1-1 python[875502]: 2026-12-21 07:00:38 haber takvimi: bu hafta 2 yuksek etkili ABD verisi
 Dec 21 07:04:06 ubuntu-1gb-fsn1-1 python[875502]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 24 istek (son 10 sn 24): quote/depth 16, quote/klines 6, quote/ticker 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 21 07:06:29 ubuntu-1gb-fsn1-1 python[875502]: 2026-12-21 07:06:29 [I] yapay zeka: 0 gir, 1 bekle, 11 girme; acik islem: koru
+Dec 21 07:06:38 ubuntu-1gb-fsn1-1 python[875502]: 2026-12-21 07:06:38 [I] kritik an APR (yardımcı model 'stop_cek' öneriyor: Fiyat girişin üstünde ve kârda, ama kalabalık long tarafı yoğun ve 0,0261 direnci yakında. Stopu 0,0240'a çekerek kârın büyü): koru · Stop zaten 0,0232'de, kâr kilitli ve 1,5R kuralı uygulanmış durumda. 0,0240 tepenin yarısına denk geliyor; saatlik %4 oynaklıkta bu, 0,0273
