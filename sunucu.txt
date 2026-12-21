@@ -1,14 +1,14 @@
-Mon Dec 21 09:25:29 PM UTC 2026
- 21:25:29 up 23 days, 23:32,  0 users,  load average: 0.13, 0.17, 0.12
+Mon Dec 21 09:32:23 PM UTC 2026
+ 21:32:23 up 23 days, 23:39,  0 users,  load average: 0.03, 0.09, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         281         123           4         547         645
+Mem:             927         283         121           4         548         644
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 21:22:24 UTC NRestarts=0 MemoryCurrent=42577920 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 21:22:24 UTC NRestarts=0 MemoryCurrent=40312832 
-bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 21:22:24 UTC NRestarts=0 MemoryCurrent=37412864 
-heartbeat: 2026-12-21T21:25:29+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 21:22:24 UTC NRestarts=0 MemoryCurrent=42545152 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 21:22:24 UTC NRestarts=0 MemoryCurrent=40366080 
+bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 21:22:24 UTC NRestarts=0 MemoryCurrent=37179392 
+heartbeat: 2026-12-21T21:32:19+00:00
 kod: e2a9192 Panel kasası yeniden sıfır: elle açılıp kapanan işlemler yüzdeyi bozmasın
 oto guncelleme: active
 2026-12-21 18:08:17 guncellendi 477d902 Kısa vadeli işlem en çok 2; demo makası yasak değil masraf (%1'e dek), kapı ve boy onunla hesaplar | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py sistem.py tests/test_ai_islem.py tests/test_env_dosya.py tests/test_kirilim.py
