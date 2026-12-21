@@ -1,17 +1,17 @@
-Mon Dec 21 01:52:13 PM UTC 2026
- 13:52:13 up 23 days, 15:58,  0 users,  load average: 0.08, 0.09, 0.08
+Mon Dec 21 01:55:19 PM UTC 2026
+ 13:55:19 up 23 days, 16:02,  0 users,  load average: 0.02, 0.05, 0.07
                total        used        free      shared  buff/cache   available
-Mem:             927         366          36           4         550         561
+Mem:             927         283         126           4         542         643
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 12:51:23 UTC NRestarts=0 MemoryCurrent=155963392 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 12:51:23 UTC NRestarts=0 MemoryCurrent=45019136 
-bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 12:51:23 UTC NRestarts=0 MemoryCurrent=37134336 
-heartbeat: 2026-12-21T13:52:13+00:00
-kod: 7d7c9bd CLAUDE.md: ICT fractal model ölçüldü (2 yıl, 30 coin): kenar yok
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 13:52:16 UTC NRestarts=0 MemoryCurrent=42815488 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 13:52:17 UTC NRestarts=0 MemoryCurrent=43393024 
+bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 13:52:17 UTC NRestarts=0 MemoryCurrent=37117952 
+heartbeat: 2026-12-21T13:55:17+00:00
+kod: 72af87c CLAUDE.md: kaplumbağa kuralları ve kazanana ekleme ölçüldü (2 yıl, 30 coin)
 oto guncelleme: active
-2026-12-21 09:53:16 guncellendi c1cdfa0 Sunucu güvenlik ağı: içe aktarmada patlayan ya da açılınca düşen yeni kod kendiliğinden geri alınır | yeniden baslatildi | degisen: deploy/oto_guncelle.sh deploy/saglik_kontrol.sh
 2026-12-21 10:35:17 guncellendi 9a1ac21 Analiz düzeltmeleri: boş pozisyon listesi stopu silmez, stop plandan geniş konmaz, kapanmış pozisyona "kapa | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py deploy/konus.py deploy/panel.py notify.py tests/test_ai_islem.py tests/test_ai_trader.py tests/test_bot.py tests/test_konus.py tests/test_panel.py
 2026-12-21 11:06:22 guncellendi a2e8a73 Kârı kilitli YZ işlemi tek kısa vadeli yeri ve toplam riski tutmaz (en çok 2) | yeniden baslatildi | degisen: bot.py tests/test_kirilim.py
 2026-12-21 12:51:23 guncellendi 06cccaa Elle açılan işlemler panelden ve rapordan çıkarıldı; kasa eklenince panel kasası bir kez yenilenir (KASA | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/panel.py tests/test_bot.py tests/test_panel.py
+2026-12-21 13:52:17 guncellendi 72af87c CLAUDE.md: kaplumbağa kuralları ve kazanana ekleme ölçüldü (2 yıl, 30 coin) | yeniden baslatildi | degisen: ai_islem.py tests/test_ai_islem.py
