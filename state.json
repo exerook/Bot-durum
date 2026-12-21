@@ -1,37 +1,5 @@
 {
- "trades": {
-  "cb1I97780581APR": {
-   "symbol": "APR-USDT",
-   "side": "LONG",
-   "strat": "I",
-   "entry": 0.02276,
-   "stop": 0.0232,
-   "stop0": 0.0214,
-   "target": 0.0273,
-   "dist": 0.00136,
-   "qty": 88745.35,
-   "risk_usdt": 120.69367600000001,
-   "risk_pct": 0.4999999578527783,
-   "opened_ms": 1797780589337,
-   "best": 0.02527,
-   "stop_id": "2134882486558744576",
-   "tp_id": "2134672630480461824",
-   "reasons": [
-    "YZ: 24 saatte %24 y\u00fckselen coin 30 g\u00fcnl\u00fck 0,02486 direncinin dibinde, son 15 dakikal\u0131k mum y\u00fcksek hacimle eksi ve kalabal\u0131k 2'ye 1 long; buradan girmek sert hareketi kovalamak olur. 0,0225 ve 0,0213 k\u0131r\u0131l\u0131mlar\u0131 3 saattir tutuyor, hacim 4,85 kat; 0,0229'a geri \u00e7ekilmede trend y\u00f6n\u00fcnde giri\u015f daha sa\u011fla"
-   ],
-   "units": [
-    [
-     0.02276,
-     88745.35
-    ]
-   ],
-   "ai_id": "o6b27e443APR",
-   "ai_guven": 33,
-   "ai_p": 0.303,
-   "ai_bozan": "0,0213 k\u0131r\u0131lan direncin alt\u0131na inip orada kapanmas\u0131, y\u00fckseli\u015fin bitti\u011fini g\u00f6sterir.",
-   "ai_R": 127.76313058100003
-  }
- },
+ "trades": {},
  "giris_bek": {},
  "elle_gor": {},
  "ai_i": {
@@ -42,7 +10,7 @@
   "bas": 0,
   "yarim_n": null,
   "dur": "",
-  "kum": -92.68,
+  "kum": -56.56,
   "tepe": 0.0,
   "son_zarar": {
    "SUI|SHORT": 1797719770183,
@@ -50,10 +18,53 @@
   },
   "onay": "claude-opus-5-5",
   "aylik": 96.0,
-  "gun_net": 0.161,
+  "gun_net": 0.298,
   "gun": "2026-12-21"
  },
- "ai_plan": {},
+ "ai_plan": {
+  "AAVE": {
+   "coin": "AAVE",
+   "karar": "bekle",
+   "yon": "SHORT",
+   "giris": 94.2,
+   "stop": 95.9,
+   "hedef": 89.12,
+   "guven": 38,
+   "plan": true,
+   "strateji": "ba\u015far\u0131s\u0131z hareket",
+   "gerekce": "95.82 \u00fcst\u00fc k\u0131r\u0131l\u0131m tutmad\u0131, 94.64 ve 93.83 destekleri k\u0131r\u0131ld\u0131; kalabal\u0131k long taraf\u0131na y\u0131\u011f\u0131lm\u0131\u015f (1.41) ve benzer durumlarda k\u0131sa planlar tabandan belirgin iyi \u00e7al\u0131\u015fm\u0131\u015f. Ancak 92.29'da 6 dokunu\u015flu destek \u00e7ok yak\u0131n, bu y\u00fczden 11 dokunu\u015flu 94.6 b\u00f6lgesine geri d\u00f6n\u00fc\u015fte sat\u0131\u015f daha iyi hesap veriyor.",
+   "bozan": "95.82 direncinin \u00fcst\u00fcnde saatlik kapan\u0131\u015f olursa fikir bozulur.",
+   "id": "o6b28ec1eAAVE",
+   "a24": 0.010567341690774697,
+   "hafiza_p": 0.37685840707964663,
+   "t": 1797843998580,
+   "onay": true,
+   "kayma": 0.0,
+   "taraf": 1,
+   "son_ms": 1797858429975
+  },
+  "LDO": {
+   "coin": "LDO",
+   "karar": "bekle",
+   "yon": "SHORT",
+   "giris": 0.2135,
+   "stop": 0.219,
+   "hedef": 0.1912,
+   "guven": 31,
+   "plan": true,
+   "strateji": "geri \u00e7ekilme",
+   "gerekce": "0.2145, 0.2173 ve 0.2207 destekleri saatlerdir alt\u0131nda kapan\u0131yor ve coin BTC'den %3.9 zay\u0131f, fakat son saat %-1.3 sert ve hacimli d\u00fc\u015ft\u00fc, buradan satmak pe\u015finden ko\u015fmak olur. K\u0131r\u0131lan 0.2135-0.2145 b\u00f6lgesine d\u00f6n\u00fc\u015fte sat\u0131\u015f, 0.2025'in alt\u0131ndaki 9 dokunu\u015flu 0.1912 hedefiyle yakla\u015f\u0131k 3.4 kat getiri sunuyor.",
+   "bozan": "0.2173 direncinin \u00fcst\u00fcnde saatlik kapan\u0131\u015f olursa d\u00fc\u015f\u00fc\u015f fikri bozulur.",
+   "id": "o6b28ec1eLDO",
+   "a24": 0.012420634920634947,
+   "hafiza_p": 0.2249460431654679,
+   "t": 1797843998580,
+   "onay": true,
+   "kayma": 0.0,
+   "taraf": 1,
+   "son_ms": 1797858429975
+  }
+ },
  "tek_bas": {
   "t": 1797702980353,
   "kasa": 26400.35
@@ -61,8 +72,8 @@
  "gun": {
   "gun": "2026-12-21",
   "bas": 26320.4776,
-  "pct": 0.26,
-  "ms": 1797843659526
+  "pct": 0.09,
+  "ms": 1797844014088
  },
  "haber_ms": 1797836437450,
  "surum": 2,
@@ -123,6 +134,19 @@
    "YZ: 95,82 direnci k\u0131r\u0131ld\u0131 ama tutmad\u0131, fiyat 2 saattir alt\u0131nda ve 94,68 deste\u011fi de k\u0131r\u0131ld\u0131; al\u0131c\u0131 mum pay\u0131 %39, kalabal\u0131k 1,45 long. Benzer durumlarda sat\u0131\u015f planlar\u0131 art\u0131da kapanm\u0131\u015f, 89,05 hedefi masraftan sonra yakla\u015f\u0131k 3 kat getiriyor.",
    "o6b280093AAVE",
    57.03
+  ],
+  [
+   1797843727953,
+   "APR",
+   "LONG",
+   0.28,
+   36.12,
+   33,
+   17.5,
+   "stop (k\u00e2rda \u00e7ekilmi\u015fti)",
+   "YZ: 24 saatte %24 y\u00fckselen coin 30 g\u00fcnl\u00fck 0,02486 direncinin dibinde, son 15 dakikal\u0131k mum y\u00fcksek hacimle eksi ve kalabal\u0131k 2'ye 1 long; buradan girmek sert hareketi kovalamak olur. 0,0225 ve 0,0213 k\u0131r\u0131l\u0131mlar\u0131 3 saattir tutuyor, hacim 4,85 kat; 0,0229'a geri \u00e7ekilmede trend y\u00f6n\u00fcnde giri\u015f daha sa\u011fla",
+   "o6b27e443APR",
+   15.81
   ]
  ],
  "biten": [
@@ -169,6 +193,17 @@
    "cikis": 94.09,
    "neden": "stop (k\u00e2rda \u00e7ekilmi\u015fti)",
    "gerekce": "95,82 direnci k\u0131r\u0131ld\u0131 ama tutmad\u0131, fiyat 2 saattir alt\u0131nda ve 94,68 deste\u011fi de k\u0131r\u0131ld\u0131; al\u0131c\u0131 mum pay\u0131 %39, kalabal\u0131k 1,45 long. Benzer durumlarda sat\u0131\u015f planlar\u0131 art\u0131da kapanm\u0131\u015f, 89,05 hedefi masraftan sonra yakla\u015f\u0131k 3 kat getiriyor."
+  },
+  {
+   "t": 1797843727953,
+   "c": "APR",
+   "y": "LONG",
+   "k": "I",
+   "net": 36.12,
+   "giris": 0.02276,
+   "cikis": 0.02319,
+   "neden": "stop (k\u00e2rda \u00e7ekilmi\u015fti)",
+   "gerekce": "24 saatte %24 y\u00fckselen coin 30 g\u00fcnl\u00fck 0,02486 direncinin dibinde, son 15 dakikal\u0131k mum y\u00fcksek hacimle eksi ve kalabal\u0131k 2'ye 1 long; buradan girmek sert hareketi kovalamak olur. 0,0225 ve 0,0213 k\u0131r\u0131l\u0131mlar\u0131 3 saattir tutuyor, hacim 4,85 kat; 0,0229'a geri \u00e7ekilmede trend y\u00f6n\u00fcnde giri\u015f daha sa\u011fla"
   }
  ],
  "limit_olcum": [
