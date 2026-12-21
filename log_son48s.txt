@@ -1,16 +1,3 @@
-Dec 20 09:52:03 ubuntu-1gb-fsn1-1 python[846246]: 2026-12-20 09:52:03 [I] deneyim hafizasi: 314711 gecmis + 17431 canli kayit
-Dec 20 09:52:06 ubuntu-1gb-fsn1-1 python[846246]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 13 istek (son 10 sn 13): quote/klines 6, quote/depth 5, quote/ticker 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 20 09:54:11 ubuntu-1gb-fsn1-1 python[846246]: 2026-12-20 09:54:11 [I] yapay zeka: 0 gir, 0 bekle, 12 girme
-Dec 20 10:04:10 ubuntu-1gb-fsn1-1 python[846246]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 32 istek (son 10 sn 31): quote/klines 28, quote/ticker 2, quote/depth 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 20 10:06:11 ubuntu-1gb-fsn1-1 python[846246]: 2026-12-20 10:06:11 [I] yapay zeka: 0 gir, 0 bekle, 12 girme
-Dec 20 10:19:09 ubuntu-1gb-fsn1-1 python[846246]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 34 istek (son 10 sn 33): quote/klines 30, quote/ticker 2, quote/depth 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 20 10:20:44 ubuntu-1gb-fsn1-1 python[846246]: 2026-12-20 10:20:44 [I] yapay zeka: 0 gir, 5 bekle, 7 girme
-Dec 20 10:21:02 ubuntu-1gb-fsn1-1 python[846246]: 2026-12-20 10:21:02 [I] bas trader (claude-opus-5-5): CYS SHORT bekle %35 -> SHORT bekle %32
-Dec 20 10:34:06 ubuntu-1gb-fsn1-1 python[846246]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 27 istek (son 10 sn 26): quote/klines 16, quote/depth 8, quote/ticker 2, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 20 10:35:35 ubuntu-1gb-fsn1-1 python[846246]: 2026-12-20 10:35:35 [I] yapay zeka: 0 gir, 0 bekle, 12 girme
-Dec 20 10:49:10 ubuntu-1gb-fsn1-1 python[846246]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 35 istek (son 10 sn 34): quote/klines 32, quote/ticker 2, quote/depth 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 20 10:51:26 ubuntu-1gb-fsn1-1 python[846246]: 2026-12-20 10:51:26 [I] yapay zeka: 0 gir, 1 bekle, 11 girme
-Dec 20 10:51:48 ubuntu-1gb-fsn1-1 python[846246]: 2026-12-20 10:51:48 [I] bas trader (claude-opus-5-5): STRK LONG bekle %25 -> LONG bekle %22 (açılmaz: masraftan sonra beklenen kazanç düşük (-0.00R; en az +0.05R; olasılık %20))
 Dec 20 11:04:03 ubuntu-1gb-fsn1-1 python[846246]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 13 istek (son 10 sn 13): quote/depth 8, quote/klines 3, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 20 11:06:14 ubuntu-1gb-fsn1-1 python[846246]: 2026-12-20 11:06:14 [I] yapay zeka: 0 gir, 3 bekle, 9 girme
 Dec 20 11:06:41 ubuntu-1gb-fsn1-1 python[846246]: 2026-12-20 11:06:41 [I] bas trader (claude-opus-5-5): EVAA SHORT bekle %26 -> SHORT bekle %31
@@ -798,3 +785,16 @@ Dec 21 20:44:55 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 20:44:55 [E] KAT-US
 Dec 21 20:44:56 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 20:44:56 KAT-USDT: adet degisti, stop yenilendi, stop -> 0.00331
 Dec 21 20:50:15 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 20:50:15 [E] KAT-USDT: adet 5.02078e+08 -> 5.03589e+08 (giris 0.002559); stop yeni adetle yenileniyor
 Dec 21 20:50:16 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 20:50:16 KAT-USDT: adet degisti, stop yenilendi, stop -> 0.00331
+Dec 21 20:52:06 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 20:52:06 KAT-USDT SHORT: pozisyon bu okumada yok, kapanis kaniti da yok -> islem bir tur daha bekliyor (stop ve hedef borsada)
+Dec 21 20:52:14 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 20:52:14 KAPANDI [E] KAT-USDT SHORT | net -2739.25 USDT (komisyon dahil, borsa) | elle kapatıldı
+Dec 21 20:52:14 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 20:52:14 ntfy bildirimi gitti: İşlem bitti: KAT SHORT -2.739 USDT
+Dec 21 20:54:13 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 20:54:13 [E] KAT-USDT SHORT elle acilan pozisyon devralindi: 2.76431e+06 adet, giris 0.002616, zarar kes 0.0034008 (acil fren: zarar hesabın %9'i)
+Dec 21 20:54:13 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 20:54:13 ntfy bildirimi gitti: Bot takibe aldı: KAT SHORT
+Dec 21 20:54:15 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 20:54:15 KAT-USDT: eksik stop yeniden konuldu (0.003401)
+Dec 21 20:56:47 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 20:56:47 [E] KAT-USDT: adet 2.76431e+06 -> 2.29545e+08 (giris 0.002505); stop yeni adetle yenileniyor
+Dec 21 20:56:48 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 20:56:48 KAT-USDT eski stop iptal hatasi: BingXError: BingX 109400: order not exist
+Dec 21 20:56:48 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 20:56:48 KAT-USDT: adet degisti, stop yenilendi, stop -> 0.003401
+Dec 21 20:56:55 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 20:56:55 KAT-USDT SHORT: pozisyon bu okumada yok, kapanis kaniti da yok -> islem bir tur daha bekliyor (stop ve hedef borsada)
+Dec 21 20:57:01 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 20:57:01 KAT-USDT: net TAHMIN, borsanin hesap hareketlerinde kapanis kaydi (REALIZED_PNL) yok: 0 kayit dondu (pencerede 0), turler: -; pencere 3 dk
+Dec 21 20:57:01 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 20:57:01 KAPANDI [E] KAT-USDT SHORT | net -24230.01 USDT (komisyon dahil, tahmin) | elle kapatıldı
+Dec 21 20:57:02 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 20:57:02 ntfy bildirimi gitti: İşlem bitti: KAT SHORT -24.230 USDT
