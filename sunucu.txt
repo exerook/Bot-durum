@@ -1,17 +1,17 @@
-Mon Dec 21 03:32:35 PM UTC 2026
- 15:32:35 up 23 days, 17:39,  0 users,  load average: 0.47, 0.17, 0.12
+Mon Dec 21 03:35:47 PM UTC 2026
+ 15:35:47 up 23 days, 17:42,  0 users,  load average: 0.14, 0.16, 0.11
                total        used        free      shared  buff/cache   available
-Mem:             927         355          49           4         548         571
+Mem:             927         368          35           4         549         558
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 15:12:34 UTC NRestarts=0 MemoryCurrent=127234048 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 15:12:35 UTC NRestarts=0 MemoryCurrent=42688512 
-bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 15:12:35 UTC NRestarts=0 MemoryCurrent=37212160 
-heartbeat: 2026-12-21T15:32:31+00:00
-kod: 29c9adb Sanal defter bekle planını gerçek bot gibi tepkiyle açar; K aynı coini boşuna sormaz, BTC 7 gün bilgisi; teminat nedeni; canlı ekran plan yazısı
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 15:32:37 UTC NRestarts=0 MemoryCurrent=111566848 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 15:32:38 UTC NRestarts=0 MemoryCurrent=42274816 
+bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 15:32:38 UTC NRestarts=0 MemoryCurrent=37212160 
+heartbeat: 2026-12-21T15:35:44+00:00
+kod: 8396815 Tarama ve baş trader istemi 1 saatlik ön bellekte; girdi token'ı fatura karşılığı, okunma oranı raporda
 oto guncelleme: active
-2026-12-21 11:06:22 guncellendi a2e8a73 Kârı kilitli YZ işlemi tek kısa vadeli yeri ve toplam riski tutmaz (en çok 2) | yeniden baslatildi | degisen: bot.py tests/test_kirilim.py
 2026-12-21 12:51:23 guncellendi 06cccaa Elle açılan işlemler panelden ve rapordan çıkarıldı; kasa eklenince panel kasası bir kez yenilenir (KASA | yeniden baslatildi | degisen: ayarlar.env bot.py deploy/durum.py deploy/panel.py tests/test_bot.py tests/test_panel.py
 2026-12-21 13:52:17 guncellendi 72af87c CLAUDE.md: kaplumbağa kuralları ve kazanana ekleme ölçüldü (2 yıl, 30 coin) | yeniden baslatildi | degisen: ai_islem.py tests/test_ai_islem.py
 2026-12-21 15:12:35 guncellendi 29c9adb Sanal defter bekle planını gerçek bot gibi tepkiyle açar; K aynı coini boşuna sormaz, BTC 7 gün bilgisi;  | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py deploy/ekran.html tests/test_ai_islem.py tests/test_bot.py tests/test_kirilim.py tests/test_panel.py
+2026-12-21 15:32:38 guncellendi 8396815 Tarama ve baş trader istemi 1 saatlik ön bellekte; girdi token'ı fatura karşılığı, okunma oranı raporda | yeniden baslatildi | degisen: ai_islem.py ai_trader.py tests/test_ai_islem.py tests/test_ai_trader.py
