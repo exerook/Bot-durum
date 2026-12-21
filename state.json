@@ -35,7 +35,72 @@
    "iz_kap": 1797883200000
   }
  },
- "giris_bek": {},
+ "giris_bek": {
+  "cb1I97887212FOGO": {
+   "sig": {
+    "symbol": "FOGO-USDT",
+    "side": "SHORT",
+    "strat": "I",
+    "entry": 0.001273,
+    "dist": 9.699999999999986e-05,
+    "reasons": [
+     "YZ: BTC %4 d\u00fc\u015ferken FOGO %5,3 y\u00fckseldi ve 20 g\u00fcnl\u00fck trendi a\u015fa\u011f\u0131; bu, d\u00fc\u015f\u00fc\u015fe ge\u00e7 kalan coin durumudur ve \u00f6l\u00e7\u00fclen en g\u00fc\u00e7l\u00fc h\u00fccredir. 0,0012695 k\u0131r\u0131l\u0131m\u0131 tutmad\u0131 ve kalabal\u0131k 1,88 ile al\u0131\u015f taraf\u0131na y\u0131\u011f\u0131lm\u0131\u015f."
+    ],
+    "meta": {
+     "stop": 0.00137,
+     "hedef": 0.00104,
+     "masraf": 0.004926187671770721,
+     "carpan": 1.0,
+     "ai_id": "o6b2994d9FOGO",
+     "guven": 40,
+     "p": 0.42,
+     "bozan": "Saatlik kapan\u0131\u015f 0,001364 direncinin ve 24 saatin tepesi 0,001351'in \u00fcst\u00fcne \u00e7\u0131karsa fikir bozulur. BTC toparlan\u0131p 24 saatte art\u0131ya ge\u00e7erse de bozulur.",
+     "piyasa": false,
+     "a24": 0.03391167192429022
+    }
+   },
+   "px0": 0.001273,
+   "qty": 3066706.2,
+   "lev": 5,
+   "eq": 63340.3867,
+   "rp": 0.49999999314901866,
+   "ms": 1797887212684,
+   "lim": {
+    "px": 0.001276,
+    "t": 1797887212684,
+    "son": 1797888112684,
+    "oid": "2135119851316842496",
+    "bak": 1797887212684
+   },
+   "k": {
+    "coin": "FOGO",
+    "karar": "gir",
+    "yon": "SHORT",
+    "giris": 0.00127,
+    "stop": 0.00137,
+    "hedef": 0.00104,
+    "guven": 40,
+    "plan": true,
+    "strateji": "ge\u00e7 kalan coin",
+    "gerekce": "BTC %4 d\u00fc\u015ferken FOGO %5,3 y\u00fckseldi ve 20 g\u00fcnl\u00fck trendi a\u015fa\u011f\u0131; bu, d\u00fc\u015f\u00fc\u015fe ge\u00e7 kalan coin durumudur ve \u00f6l\u00e7\u00fclen en g\u00fc\u00e7l\u00fc h\u00fccredir. 0,0012695 k\u0131r\u0131l\u0131m\u0131 tutmad\u0131 ve kalabal\u0131k 1,88 ile al\u0131\u015f taraf\u0131na y\u0131\u011f\u0131lm\u0131\u015f.",
+    "bozan": "Saatlik kapan\u0131\u015f 0,001364 direncinin ve 24 saatin tepesi 0,001351'in \u00fcst\u00fcne \u00e7\u0131karsa fikir bozulur. BTC toparlan\u0131p 24 saatte art\u0131ya ge\u00e7erse de bozulur.",
+    "id": "o6b2994d9FOGO",
+    "a24": 0.03391167192429022,
+    "t": 1797887193706,
+    "hafiza_p": 0.4393939393939386,
+    "kayma": 0.0,
+    "onay": true
+   },
+   "olcu": {
+    "stop_yuzde": 7.62,
+    "hedef_yuzde": 18.3,
+    "kr": 2.2,
+    "p": 0.42,
+    "bek_r": 0.341,
+    "masraf_r": 0.06
+   }
+  }
+ },
  "elle_gor": {},
  "ai_i": {
   "kip": "demo",
@@ -56,29 +121,7 @@
   "gun_net": 0.298,
   "gun": "2026-12-21"
  },
- "ai_plan": {
-  "FOGO": {
-   "coin": "FOGO",
-   "karar": "bekle",
-   "yon": "SHORT",
-   "giris": 0.00134,
-   "stop": 0.00143,
-   "hedef": 0.001125,
-   "guven": 36,
-   "plan": true,
-   "strateji": "ge\u00e7 kalan coin",
-   "gerekce": "BTC d\u00fc\u015ferken FOGO 4 saatte y\u00fczde 15 y\u00fckseldi ve 20 g\u00fcnl\u00fck y\u00f6n\u00fc a\u015fa\u011f\u0131; bu yakalanma durumunun ta kendisi. Ama son saat y\u00fczde 8.6 hacimli y\u00fckseldi, yeni tepe yapan\u0131n \u00f6n\u00fcne ge\u00e7memek i\u00e7in 0.00134 tepesi ile 0.00136 direncinde d\u00f6n\u00fc\u015f mumu bekliyorum.",
-   "bozan": "Saatlik kapan\u0131\u015f 11 kez dokunulmu\u015f 0.001415 direncinin \u00fcst\u00fcnde gelirse fikir biter.",
-   "id": "o6b296389FOGO",
-   "a24": 0.031417624521072794,
-   "hafiza_p": 0.3599999999999999,
-   "t": 1797874569458,
-   "onay": true,
-   "kayma": 0.0,
-   "taraf": 1,
-   "son_ms": 1797888990484
-  }
- },
+ "ai_plan": {},
  "tek_bas": {
   "t": 1797857494565,
   "kasa": 113152.43
@@ -86,8 +129,8 @@
  "gun": {
   "gun": "2026-12-21",
   "bas": 113152.4321,
-  "pct": -44.01,
-  "ms": 1797886898221,
+  "pct": -44.03,
+  "ms": 1797887212684,
   "kasa_sifir": "2026-12-21"
  },
  "haber_ms": 1797879647569,
