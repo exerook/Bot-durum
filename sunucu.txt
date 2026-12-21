@@ -1,17 +1,17 @@
-Mon Dec 21 09:53:13 AM UTC 2026
- 09:53:13 up 23 days, 11:59,  0 users,  load average: 0.10, 0.07, 0.08
+Mon Dec 21 09:56:23 AM UTC 2026
+ 09:56:23 up 23 days, 12:03,  0 users,  load average: 0.08, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         365          36           4         550         561
+Mem:             927         341          58           4         552         585
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 05:55:22 UTC NRestarts=0 MemoryCurrent=165560320 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 05:55:24 UTC NRestarts=0 MemoryCurrent=49455104 
-bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 05:55:24 UTC NRestarts=0 MemoryCurrent=38064128 
-heartbeat: 2026-12-21T09:53:09+00:00
-kod: b0a0b97 CLAUDE.md: test kuralı çıkış koduna baksın; pip / npm açık
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 09:53:15 UTC NRestarts=0 MemoryCurrent=111230976 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 09:53:16 UTC NRestarts=0 MemoryCurrent=41611264 
+bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 09:53:16 UTC NRestarts=0 MemoryCurrent=36720640 
+heartbeat: 2026-12-21T09:56:19+00:00
+kod: c1cdfa0 Sunucu güvenlik ağı: içe aktarmada patlayan ya da açılınca düşen yeni kod kendiliğinden geri alınır
 oto guncelleme: active
-2026-12-20 19:39:16 guncellendi 4b8876e Panel: yarım kaydedilmiş giriş nedeninin asıl kısmı artık atılmıyor (APR) | yeniden baslatildi | degisen: tests/test_panel.py yardim.py
 2026-12-20 20:10:16 guncellendi e0b7828 4 saatlik kırılım (tür K): sinyali kod bulur, girişe Opus karar verir, stop peşinden gelir, en çok 20 gü | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py deploy/durum.py deploy/ekran.html deploy/konus.py deploy/panel.py kirilim.py sistem.py tests/test_ai_islem.py tests/test_env_dosya.py tests/test_kirilim.py
 2026-12-20 20:30:27 guncellendi fb23ccd Kısa vadeli işlem aynı anda en çok 1: ölçülmüş kırılıma ortak riskte hep yer kalsın | yeniden baslatildi | degisen: ayarlar.env tests/test_env_dosya.py
 2026-12-21 05:55:24 guncellendi ac10784 Hata düzeltmeleri: yapay zekâ açık işlemde masraf düşülmüş gerçek kârı görür; panel stop kârdayk | yeniden baslatildi | degisen: ai_islem.py bot.py deploy/panel.py tests/test_ai_islem.py tests/test_panel.py
+2026-12-21 09:53:16 guncellendi c1cdfa0 Sunucu güvenlik ağı: içe aktarmada patlayan ya da açılınca düşen yeni kod kendiliğinden geri alınır | yeniden baslatildi | degisen: deploy/oto_guncelle.sh deploy/saglik_kontrol.sh
