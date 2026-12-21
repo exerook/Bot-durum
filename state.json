@@ -1,33 +1,61 @@
 {
- "trades": {
-  "cb1E97854293NCCOGO": {
-   "symbol": "NCCOGOLD2USD-USDT",
-   "side": "SHORT",
-   "strat": "E",
-   "entry": 3643.67,
-   "stop": 3657.77,
-   "stop0": 3657.77,
-   "target": null,
-   "dist": 14.103081057294276,
-   "qty": 602.4842,
-   "opened_ms": 1797854293010,
-   "best": 3643.04,
-   "stop_id": "2134981775205163008",
-   "tp_id": "",
-   "reasons": [
-    "elle acildi, bot takipte"
-   ],
-   "units": [
-    [
-     3643.67,
-     602.4842
-    ]
-   ],
-   "net": -5088.62,
-   "tepe": 0.0
+ "trades": {},
+ "giris_bek": {
+  "cb1K97856806AVAX": {
+   "sig": {
+    "symbol": "AVAX-USDT",
+    "side": "SHORT",
+    "strat": "K",
+    "entry": 5.794,
+    "dist": 0.2725017255893286,
+    "reasons": [
+     "YZ: K\u0131r\u0131l\u0131m tutuyor: fiyat 5,792 ile 5,819 seviyesinin alt\u0131nda, piyasa da zay\u0131f (52 coinden yaln\u0131z 6's\u0131 art\u0131da). Hacim 1,5 kat ile orta, son 7 g\u00fcnde de %2 ters gitmi\u015f; bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck ama girmemek i\u00e7in somut bir neden yok."
+    ],
+    "meta": {
+     "stop": 6.067,
+     "hedef": 2.524,
+     "masraf": 0.0034999999999999996,
+     "carpan": 1.0,
+     "ai_id": "k6b2914c0AVAX",
+     "guven": 37,
+     "p": null,
+     "bozan": null,
+     "piyasa": false,
+     "a24": 0.0
+    }
+   },
+   "px0": 5.794,
+   "qty": 224.0,
+   "lev": 5,
+   "eq": 13140.8411,
+   "rp": 0.49992611203555404,
+   "ms": 1797856806288,
+   "lim": {
+    "px": 5.802,
+    "t": 1797856806288,
+    "son": 1797857706288,
+    "oid": "2134992316457291776",
+    "bak": 1797856853064
+   },
+   "k": {
+    "tur": "K",
+    "id": "k6b2914c0AVAX",
+    "coin": "AVAX",
+    "yon": "SHORT",
+    "kapanis": 5.796,
+    "atr": 0.10900069023573145,
+    "kap": 1797854400000,
+    "guven": 37,
+    "oncelik": 1,
+    "gerekce": "K\u0131r\u0131l\u0131m tutuyor: fiyat 5,792 ile 5,819 seviyesinin alt\u0131nda, piyasa da zay\u0131f (52 coinden yaln\u0131z 6's\u0131 art\u0131da). Hacim 1,5 kat ile orta, son 7 g\u00fcnde de %2 ters gitmi\u015f; bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck ama girmemek i\u00e7in somut bir neden yok.",
+    "strateji": "4 saatlik k\u0131r\u0131l\u0131m",
+    "onay": true,
+    "dene": 1797856806288,
+    "engel": "tutar en k\u00fc\u00e7\u00fck emrin alt\u0131nda"
+   },
+   "olcu": {}
   }
  },
- "giris_bek": {},
  "elle_gor": {},
  "ai_i": {
   "kip": "demo",
@@ -153,6 +181,48 @@
    "kayma": 0.0,
    "taraf": 1,
    "son_ms": 1797869220277
+  },
+  "EIGEN": {
+   "coin": "EIGEN",
+   "karar": "bekle",
+   "yon": "SHORT",
+   "giris": 0.076,
+   "stop": 0.0788,
+   "hedef": 0.0675,
+   "guven": 32,
+   "plan": true,
+   "strateji": "geri \u00e7ekilme",
+   "gerekce": "0.0786 ve 0.0760 destekleri k\u0131r\u0131ld\u0131, saatlerdir alt\u0131nda kapan\u0131yor; al\u0131c\u0131 mum pay\u0131 yaln\u0131z %13 ve piyasa da d\u00fc\u015f\u00fc\u015fte. 0.0760'a geri testte sat\u0131\u015f, hedef 7 kez dokunulmu\u015f 0.0672 deste\u011fi.",
+   "bozan": "Saatlik kapan\u0131\u015f 0.0788 \u00fcst\u00fcne \u00e7\u0131karsa k\u0131r\u0131l\u0131m geri al\u0131nm\u0131\u015f olur, fikir bozulur.",
+   "id": "o6b291d33EIGEN",
+   "a24": 0.025449368214984853,
+   "hafiza_p": 0.3218761061946902,
+   "t": 1797856563217,
+   "onay": true,
+   "kayma": 0.0,
+   "taraf": 1,
+   "son_ms": 1797870987063
+  },
+  "ENSO": {
+   "coin": "ENSO",
+   "karar": "bekle",
+   "yon": "LONG",
+   "giris": 0.3352,
+   "stop": 0.3255,
+   "hedef": 0.382,
+   "guven": 24,
+   "plan": true,
+   "strateji": "ayr\u0131\u015fma",
+   "gerekce": "BTC %2.9 d\u00fc\u015ferken ENSO %8.6 y\u00fckseldi ve 0.3266 direncini k\u0131rd\u0131. Son saatte 0.35 civar\u0131nda %2.8'lik \u00fcst i\u011fne var; kovalamak yerine 6 kez dokunulmu\u015f 0.3352'ye geri \u00e7ekilmede al\u0131\u015f.",
+   "bozan": "0.3255 alt\u0131nda saatlik kapan\u0131\u015f olursa k\u0131r\u0131lan seviye tutmam\u0131\u015f demektir, fikir bozulur.",
+   "id": "o6b291d33ENSO",
+   "a24": 0.013990356516656945,
+   "hafiza_p": 0.18387079646017676,
+   "t": 1797856563217,
+   "onay": true,
+   "kayma": 0.0,
+   "taraf": -1,
+   "son_ms": 1797870987063
   }
  },
  "tek_bas": {
@@ -162,8 +232,8 @@
  "gun": {
   "gun": "2026-12-21",
   "bas": 26320.4776,
-  "pct": -18.46,
-  "ms": 1797856187862
+  "pct": 329.86,
+  "ms": 1797856858965
  },
  "haber_ms": 1797836437450,
  "surum": 2,
@@ -327,6 +397,17 @@
    "cikis": 0.005924,
    "neden": "elle kapat\u0131ld\u0131",
    "gerekce": ""
+  },
+  {
+   "t": 1797856777070,
+   "c": "NCCOGOLD2USD",
+   "y": "SHORT",
+   "k": "E",
+   "net": -1285.05,
+   "giris": 3643.67,
+   "cikis": 3642.16,
+   "neden": "elle kapat\u0131ld\u0131",
+   "gerekce": ""
   }
  ],
  "limit_olcum": [
@@ -351,22 +432,5 @@
    14.8
   ]
  ],
- "k_plan": {
-  "AVAX": {
-   "tur": "K",
-   "id": "k6b2914c0AVAX",
-   "coin": "AVAX",
-   "yon": "SHORT",
-   "kapanis": 5.796,
-   "atr": 0.10900069023573145,
-   "kap": 1797854400000,
-   "guven": 37,
-   "oncelik": 1,
-   "gerekce": "K\u0131r\u0131l\u0131m tutuyor: fiyat 5,792 ile 5,819 seviyesinin alt\u0131nda, piyasa da zay\u0131f (52 coinden yaln\u0131z 6's\u0131 art\u0131da). Hacim 1,5 kat ile orta, son 7 g\u00fcnde de %2 ters gitmi\u015f; bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck ama girmemek i\u00e7in somut bir neden yok.",
-   "strateji": "4 saatlik k\u0131r\u0131l\u0131m",
-   "onay": true,
-   "dene": 1797856193859,
-   "engel": "tutar en k\u00fc\u00e7\u00fck emrin alt\u0131nda"
-  }
- }
+ "k_plan": {}
 }
