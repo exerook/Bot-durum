@@ -1,7 +1,7 @@
-# Bot durumu — 2026-12-21 18:50 UTC
+# Bot durumu — 2026-12-21 19:00 UTC
 
 Mod: DEMO (VST)
-Bakiye: 113,209.16 USDT · bugün %+0.05 · başlangıçtan (21.12 12:51 UTC, 113,152.43) beri +56.73
+Bakiye: 113,243.84 USDT · bugün %+0.08 · başlangıçtan (21.12 12:51 UTC, 113,152.43) beri +91.41
 Bot tuşu: açık
 Sorun: yok
 Açık: [K] AVAX-USDT SHORT 1929 adet · giriş 5.764 · stop 6.046 · hedef yok, stop peşinden geliyor · 21.12 12:51 UTC
@@ -12,7 +12,7 @@ Bitti: 20.12 02:00 [I] TAO LONG +9.58 USDT · stop (kârda çekilmişti)
 Bitti: 19.12 22:36 [I] SUI SHORT -76.62 USDT · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
 
 YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 215 (hata 1, yarım kalıp yeniden sorulan 2, okunamayan 0) · harcama ~2.60 USD (bugün 0.63) · ön bellek tarama: okunan %70 (55 bin token) · ön bellek baş trader: okunan %0 (0 bin token) · SON ONAY claude-opus-5-5: çağrı 80 (hata 0, okunamayan 0, bütçeden atlanan 65), kendiliğinden fırsat bakışı 11, gir 3 / bekle 48 / girme 59, harcama ~5.90 USD (bugün 1.94 / 2.38) · son 31 gün toplam ~9.21 / 96 USD (konuşma dahil: 0.75)
-YZ tarayıcı: 221 tarama · son 10 dk önce: 56 coin, 197 sn (okunamayan / yeni 1) · en çok yükselen: HOME %+118, ICEBERG %+59.8 (çok oynak, stop sığmaz), XDP %+22.8, NAIWA %+22.2, GWEI %+20.3, FRAX %+20.2, TRUST %+17.4 (çok az işlem görüyor), KAT %+17, GRIFFAIN %+15.4 (çok az işlem görüyor), ARX %+8.9 (çok az işlem görüyor) · en çok düşen: INIT %-37.7 (çok oynak, stop sığmaz), SKYAI %-37.4 (çok oynak, stop sığmaz), TAC %-36.5 (çok oynak, stop sığmaz), BTW %-24.6 (çok oynak, stop sığmaz), AGENC %-23.4 (10 günden yeni), ONDO %-21.4, RESOLV %-20.8, VRAX %-20.1 (çok az işlem görüyor), O %-16.5, LUNA %-16.4 (çok az işlem görüyor) · ani hareket taraması 23 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: yok · öne çıkan: INIT g0 4s0 1s- 24s-39.1% 7g+14.0% hacim x2.0, KAT g0 4s+ 1s+ 24s+16.6% 7g+11.8% hacim x14.9, FIGHTID g+ 4s- 1s- 24s-18.0% 7g-28.0% hacim x2.9
+YZ tarayıcı: 221 tarama · son 20 dk önce: 56 coin, 197 sn (okunamayan / yeni 1) · en çok yükselen: HOME %+118, ICEBERG %+59.8 (çok oynak, stop sığmaz), XDP %+22.8, NAIWA %+22.2, GWEI %+20.3, FRAX %+20.2, TRUST %+17.4 (çok az işlem görüyor), KAT %+17, GRIFFAIN %+15.4 (çok az işlem görüyor), ARX %+8.9 (çok az işlem görüyor) · en çok düşen: INIT %-37.7 (çok oynak, stop sığmaz), SKYAI %-37.4 (çok oynak, stop sığmaz), TAC %-36.5 (çok oynak, stop sığmaz), BTW %-24.6 (çok oynak, stop sığmaz), AGENC %-23.4 (10 günden yeni), ONDO %-21.4, RESOLV %-20.8, VRAX %-20.1 (çok az işlem görüyor), O %-16.5, LUNA %-16.4 (çok az işlem görüyor) · ani hareket taraması 23 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: yok · öne çıkan: INIT g0 4s0 1s- 24s-39.1% 7g+14.0% hacim x2.0, KAT g0 4s+ 1s+ 24s+16.6% 7g+11.8% hacim x14.9, FIGHTID g+ 4s- 1s- 24s-18.0% 7g-28.0% hacim x2.9
 YZ deneyim hafızası: 349,015 durum (314,711 geçmiş 2 yıl + 34,304 canlı) · kalıcı karar defteri: 323 sonuç · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): 5 işlem · kazanma %60 · ort kazanç +0.23R / kayıp -0.53R · kâr faktörü 0.67 · net -0.35R (-56.56 USDT) · en büyük düşüş 0.98R · gerçek hesap masrafıyla: hesaplanmadı, veri 5 işlemden yalnız 2 tanesinde var · kural: 30 işlemde eksiyse boy yarıya iner / durur
   YZ bitti: SUI SHORT -0.55R (-76.62 USDT) · güven %27 · 1.5 saat · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor. · plana hiç dokunulmasaydı +2.65R
