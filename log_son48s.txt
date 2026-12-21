@@ -1,12 +1,3 @@
-Dec 19 21:11:54 ubuntu-1gb-fsn1-1 python[833437]: 2026-12-19 21:11:54 TAO-USDT: yapay zeka: Fiyat 178.85 seviyesinde, girişin üstünde ve güçlü. Stopu girişin masraf kadar üstüne çekip hedefi 193.6'ya uzatıyorum; , stop -> 177.2
-Dec 19 21:11:54 ubuntu-1gb-fsn1-1 python[833437]: 2026-12-19 21:11:54 TAO-USDT LONG: kazanan kosturuluyor, hedef 188.6 -> 193.61, stop 177.2 | Fiyat 178.85 seviyesinde, girişin üstünde ve güçlü. Stopu girişin masraf kadar üstüne çekip hedefi 193.6'ya uzatıyorum; önünde direnç seviye
-Dec 19 21:20:29 ubuntu-1gb-fsn1-1 python[833437]: 2026-12-19 21:20:29 [I] yapay zeka: 0 gir, 0 bekle, 12 girme; acik islem: koru, koru
-Dec 19 21:24:32 ubuntu-1gb-fsn1-1 python[833437]: 2026-12-19 21:24:32 [I] ani hareket (MMT): 15 dakika beklenmeden taraniyor
-Dec 19 21:24:44 ubuntu-1gb-fsn1-1 python[833437]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 50 istek (son 10 sn 41): quote/klines 48, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 19 21:25:48 ubuntu-1gb-fsn1-1 python[833437]: 2026-12-19 21:25:48 [I] yapay zeka: 0 gir, 1 bekle, 11 girme; acik islem: koru, koru
-Dec 19 21:30:44 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 19 21:30:44 ubuntu-1gb-fsn1-1 python[833437]: 2026-12-19 21:30:44 Bot durduruldu (guvenli kapanis)
-Dec 19 21:30:44 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
 Dec 19 21:30:44 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
 Dec 19 21:30:44 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 9.659s CPU time over 21min 29.556s wall clock time, 105.2M memory peak.
 Dec 19 21:30:44 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
@@ -798,3 +789,12 @@ Dec 21 12:39:38 ubuntu-1gb-fsn1-1 python[881457]: 2026-12-21 12:39:38 NCCOGOLD2U
 Dec 21 12:39:38 ubuntu-1gb-fsn1-1 python[881457]: 2026-12-21 12:39:38 KAPANDI [E] NCCOGOLD2USD-USDT SHORT | net -1285.05 USDT (komisyon dahil, tahmin) | elle kapatıldı
 Dec 21 12:39:38 ubuntu-1gb-fsn1-1 python[881457]: 2026-12-21 12:39:38 ntfy bildirimi gitti: İşlem bitti: NCCOGOLD2USD SHORT -1.285 USDT
 Dec 21 12:40:09 ubuntu-1gb-fsn1-1 python[881457]: 2026-12-21 12:40:09 [I] AVAX-USDT SHORT: limit emir 5.802 bekliyor (224 adet, en cok 15 dk; piyasa 5.794)
+Dec 21 12:47:46 ubuntu-1gb-fsn1-1 python[881457]: 2026-12-21 12:47:46 [E] HOME-USDT SHORT elle acilan pozisyon devralindi: 730994 adet, giris 0.00684, zarar kes 0.008892 (acil fren: zarar hesabın %9'i)
+Dec 21 12:47:47 ubuntu-1gb-fsn1-1 python[881457]: 2026-12-21 12:47:47 ntfy bildirimi gitti: Bot takibe aldı: HOME SHORT
+Dec 21 12:47:48 ubuntu-1gb-fsn1-1 python[881457]: 2026-12-21 12:47:48 HOME-USDT: eksik stop yeniden konuldu (0.008892)
+Dec 21 12:48:14 ubuntu-1gb-fsn1-1 python[881457]: 2026-12-21 12:48:14 HOME-USDT: eksik stop yeniden konuldu (0.008892)
+Dec 21 12:48:34 ubuntu-1gb-fsn1-1 python[881457]: 2026-12-21 12:48:34 HOME-USDT: eksik stop yeniden konuldu (0.008892)
+Dec 21 12:48:41 ubuntu-1gb-fsn1-1 python[881457]: 2026-12-21 12:48:41 [E] HOME-USDT SHORT kapatildi: kâr zirveden geri veriyordu: zirve 61, şimdi 34 USDT (%35 geri verince çıkar)
+Dec 21 12:48:41 ubuntu-1gb-fsn1-1 python[881457]: 2026-12-21 12:48:41 ntfy bildirimi gitti: Bot kapattı: HOME SHORT +34 USDT
+Dec 21 12:48:47 ubuntu-1gb-fsn1-1 python[881457]: 2026-12-21 12:48:47 HOME-USDT: net TAHMIN, borsanin hesap hareketlerinde kapanis kaydi (REALIZED_PNL) yok: 0 kayit dondu (pencerede 0), turler: -; pencere 1 dk
+Dec 21 12:48:47 ubuntu-1gb-fsn1-1 python[881457]: 2026-12-21 12:48:47 KAPANDI [E] HOME-USDT SHORT | net +33.03 USDT (komisyon dahil, tahmin) | kâr zirveden geri veriyordu: zirve 61, şimdi 34 USDT (%35 geri verince çıkar)

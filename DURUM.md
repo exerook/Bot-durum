@@ -1,10 +1,11 @@
-# Bot durumu — 2026-12-21 12:41 UTC
+# Bot durumu — 2026-12-21 12:51 UTC
 
 Mod: DEMO (VST)
-Bakiye: 113,140.84 USDT · bugün %+329.86 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri +86,740.49
+Bakiye: 113,175.37 USDT · bugün %+329.99 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri +86,775.02
 Bot tuşu: açık
 Sorun: yok
 Sonucu beklenen giriş: cb1K97856806AVAX
+Bitti: 21.12 12:48 [E] HOME SHORT +33.03 USDT · kâr zirveden geri veriyordu: zirve 61, şimdi 34 USDT (%35 geri verince çıkar)
 Bitti: 21.12 12:39 [E] NCCOGOLD2USD SHORT -1,285.05 USDT · elle kapatıldı
 Bitti: 21.12 11:57 [E] HOME SHORT -57.95 USDT · elle kapatıldı
 Bitti: 21.12 11:55 [E] HOME SHORT -2,897.67 USDT · elle kapatıldı
