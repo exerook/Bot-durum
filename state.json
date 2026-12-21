@@ -1,29 +1,29 @@
 {
  "trades": {
-  "cb1E97851909HOME": {
-   "symbol": "HOME-USDT",
+  "cb1E97854293NCCOGO": {
+   "symbol": "NCCOGOLD2USD-USDT",
    "side": "SHORT",
    "strat": "E",
-   "entry": 0.00527,
-   "stop": 0.006881,
-   "stop0": 0.006881,
+   "entry": 3643.67,
+   "stop": 3657.77,
+   "stop0": 3657.77,
    "target": null,
-   "dist": 0.0015878999999999997,
-   "qty": 4948552.3,
-   "opened_ms": 1797851909617,
-   "best": 0.005256,
-   "stop_id": "2134972190717206528",
+   "dist": 14.103081057294276,
+   "qty": 602.4842,
+   "opened_ms": 1797854293010,
+   "best": 3648.26,
+   "stop_id": "2134981775205163008",
    "tp_id": "",
    "reasons": [
     "elle acildi, bot takipte"
    ],
    "units": [
     [
-     0.00527,
-     4948552.3
+     3643.67,
+     602.4842
     ]
    ],
-   "net": -1610.41,
+   "net": -6655.87,
    "tepe": 0.0
   }
  },
@@ -162,8 +162,8 @@
  "gun": {
   "gun": "2026-12-21",
   "bas": 26320.4776,
-  "pct": -6.15,
-  "ms": 1797853733107
+  "pct": -26.97,
+  "ms": 1797854338006
  },
  "haber_ms": 1797836437450,
  "surum": 2,
@@ -303,6 +303,28 @@
    "net": -134.03,
    "giris": 0.005166,
    "cikis": 0.0053,
+   "neden": "elle kapat\u0131ld\u0131",
+   "gerekce": ""
+  },
+  {
+   "t": 1797854128353,
+   "c": "HOME",
+   "y": "SHORT",
+   "k": "E",
+   "net": -2897.67,
+   "giris": 0.00527,
+   "cikis": 0.00585,
+   "neden": "elle kapat\u0131ld\u0131",
+   "gerekce": ""
+  },
+  {
+   "t": 1797854235840,
+   "c": "HOME",
+   "y": "SHORT",
+   "k": "E",
+   "net": -57.95,
+   "giris": 0.005856,
+   "cikis": 0.005924,
    "neden": "elle kapat\u0131ld\u0131",
    "gerekce": ""
   }
