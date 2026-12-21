@@ -1,14 +1,14 @@
-Mon Dec 21 01:42:11 PM UTC 2026
- 13:42:11 up 23 days, 15:48,  0 users,  load average: 0.06, 0.11, 0.09
+Mon Dec 21 01:52:13 PM UTC 2026
+ 13:52:13 up 23 days, 15:58,  0 users,  load average: 0.08, 0.09, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         368          36           4         548         558
+Mem:             927         366          36           4         550         561
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 12:51:23 UTC NRestarts=0 MemoryCurrent=155774976 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 12:51:23 UTC NRestarts=0 MemoryCurrent=155963392 
 bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 12:51:23 UTC NRestarts=0 MemoryCurrent=45019136 
-bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 12:51:23 UTC NRestarts=0 MemoryCurrent=37122048 
-heartbeat: 2026-12-21T13:42:10+00:00
+bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 12:51:23 UTC NRestarts=0 MemoryCurrent=37134336 
+heartbeat: 2026-12-21T13:52:13+00:00
 kod: 7d7c9bd CLAUDE.md: ICT fractal model ölçüldü (2 yıl, 30 coin): kenar yok
 oto guncelleme: active
 2026-12-21 09:53:16 guncellendi c1cdfa0 Sunucu güvenlik ağı: içe aktarmada patlayan ya da açılınca düşen yeni kod kendiliğinden geri alınır | yeniden baslatildi | degisen: deploy/oto_guncelle.sh deploy/saglik_kontrol.sh
