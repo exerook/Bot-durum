@@ -1,14 +1,14 @@
-Mon Dec 21 10:38:22 AM UTC 2026
- 10:38:22 up 23 days, 12:45,  0 users,  load average: 0.10, 0.14, 0.10
+Mon Dec 21 10:45:51 AM UTC 2026
+ 10:45:51 up 23 days, 12:52,  0 users,  load average: 0.15, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         336          64           4         551         590
+Mem:             927         341          58           4         553         586
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 10:35:16 UTC NRestarts=0 MemoryCurrent=121159680 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 10:35:17 UTC NRestarts=0 MemoryCurrent=41463808 
-bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 10:35:17 UTC NRestarts=0 MemoryCurrent=37240832 
-heartbeat: 2026-12-21T10:38:20+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 10:35:16 UTC NRestarts=0 MemoryCurrent=121556992 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 10:35:17 UTC NRestarts=0 MemoryCurrent=41684992 
+bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 10:35:17 UTC NRestarts=0 MemoryCurrent=37007360 
+heartbeat: 2026-12-21T10:45:51+00:00
 kod: 9a1ac21 Analiz düzeltmeleri: boş pozisyon listesi stopu silmez, stop plandan geniş konmaz, kapanmış pozisyona "kapattım" yazılmaz
 oto guncelleme: active
 2026-12-20 20:30:27 guncellendi fb23ccd Kısa vadeli işlem aynı anda en çok 1: ölçülmüş kırılıma ortak riskte hep yer kalsın | yeniden baslatildi | degisen: ayarlar.env tests/test_env_dosya.py
