@@ -30,37 +30,6 @@
    "ai_p": 0.303,
    "ai_bozan": "0,0213 k\u0131r\u0131lan direncin alt\u0131na inip orada kapanmas\u0131, y\u00fckseli\u015fin bitti\u011fini g\u00f6sterir.",
    "ai_R": 127.76313058100003
-  },
-  "cb1I97783727AAVE": {
-   "symbol": "AAVE-USDT",
-   "side": "SHORT",
-   "strat": "I",
-   "entry": 94.77,
-   "stop": 94.0,
-   "stop0": 96.1,
-   "target": 89.1,
-   "dist": 1.3299999999999983,
-   "qty": 72.9,
-   "risk_usdt": 96.95699999999988,
-   "risk_pct": 0.49963824052703465,
-   "opened_ms": 1797783932085,
-   "best": 92.51,
-   "stop_id": "2134848040300273664",
-   "tp_id": "2134686651002740736",
-   "reasons": [
-    "YZ: 95,82 direnci k\u0131r\u0131ld\u0131 ama tutmad\u0131, fiyat 2 saattir alt\u0131nda ve 94,68 deste\u011fi de k\u0131r\u0131ld\u0131; al\u0131c\u0131 mum pay\u0131 %39, kalabal\u0131k 1,45 long. Benzer durumlarda sat\u0131\u015f planlar\u0131 art\u0131da kapanm\u0131\u015f, 89,05 hedefi masraftan sonra yakla\u015f\u0131k 3 kat getiriyor."
-   ],
-   "units": [
-    [
-     94.77,
-     72.9
-    ]
-   ],
-   "ai_id": "o6b280093AAVE",
-   "ai_guven": 31,
-   "ai_p": 0.295,
-   "ai_bozan": "96,1 \u00fcst\u00fcnde saatlik kapan\u0131\u015f, yani 95,82 direncinin geri al\u0131nmas\u0131 fikri bozar.",
-   "ai_R": 121.13756549999988
   }
  },
  "giris_bek": {},
@@ -73,7 +42,7 @@
   "bas": 0,
   "yarim_n": null,
   "dur": "",
-  "kum": -135.37,
+  "kum": -92.68,
   "tepe": 0.0,
   "son_zarar": {
    "SUI|SHORT": 1797719770183,
@@ -81,8 +50,8 @@
   },
   "onay": "claude-opus-5-5",
   "aylik": 96.0,
-  "gun_net": -0.224,
-  "gun": "2026-12-20"
+  "gun_net": 0.161,
+  "gun": "2026-12-21"
  },
  "ai_plan": {},
  "tek_bas": {
@@ -92,8 +61,8 @@
  "gun": {
   "gun": "2026-12-21",
   "bas": 26320.4776,
-  "pct": 0.51,
-  "ms": 1797831915375
+  "pct": 0.49,
+  "ms": 1797832515406
  },
  "haber_ms": 1797814836663,
  "surum": 2,
@@ -141,6 +110,19 @@
    "YZ kapatt\u0131: Fiyat 0,4877 direncinin \u00fcst\u00fcne ge\u00e7ti; diren\u00e7ten tepki beklentisi ger\u00e7ekle\u015fmedi. Fikir bozuldu, zarar yakla\u015f\u0131k 0,46R iken \u00e7\u0131k\u0131yoruz.",
    "YZ: 23 saattir 0,567 deste\u011finin alt\u0131nda kapan\u0131yor, al\u0131c\u0131 mum pay\u0131 yaln\u0131z %15, long/short 3,04 ve fonlama pozitif: y\u0131\u011f\u0131lan longlar \u00e7\u00f6z\u00fcl\u00fcrse fiyat a\u015fa\u011f\u0131 itilir. ",
    "o6b27c883EVAA"
+  ],
+  [
+   1797831998654,
+   "AAVE",
+   "SHORT",
+   0.35,
+   42.69,
+   31,
+   13.4,
+   "stop (k\u00e2rda \u00e7ekilmi\u015fti)",
+   "YZ: 95,82 direnci k\u0131r\u0131ld\u0131 ama tutmad\u0131, fiyat 2 saattir alt\u0131nda ve 94,68 deste\u011fi de k\u0131r\u0131ld\u0131; al\u0131c\u0131 mum pay\u0131 %39, kalabal\u0131k 1,45 long. Benzer durumlarda sat\u0131\u015f planlar\u0131 art\u0131da kapanm\u0131\u015f, 89,05 hedefi masraftan sonra yakla\u015f\u0131k 3 kat getiriyor.",
+   "o6b280093AAVE",
+   57.03
   ]
  ],
  "biten": [
@@ -176,6 +158,17 @@
    "cikis": 0.4989,
    "neden": "YZ kapatt\u0131: Fiyat 0,4877 direncinin \u00fcst\u00fcne ge\u00e7ti; diren\u00e7ten tepki beklentisi ger\u00e7ekle\u015fmedi. Fikir bozuldu, zarar yakla\u015f\u0131k 0,46R iken \u00e7\u0131k\u0131yoruz.",
    "gerekce": "23 saattir 0,567 deste\u011finin alt\u0131nda kapan\u0131yor, al\u0131c\u0131 mum pay\u0131 yaln\u0131z %15, long/short 3,04 ve fonlama pozitif: y\u0131\u011f\u0131lan longlar \u00e7\u00f6z\u00fcl\u00fcrse fiyat a\u015fa\u011f\u0131 itilir. Dipte satmak yerine 4 kez dokunulmu\u015f 0,4877 direncine tepki bekleniyor; stop 0,508 \u00fc"
+  },
+  {
+   "t": 1797831998654,
+   "c": "AAVE",
+   "y": "SHORT",
+   "k": "I",
+   "net": 42.69,
+   "giris": 94.77,
+   "cikis": 94.09,
+   "neden": "stop (k\u00e2rda \u00e7ekilmi\u015fti)",
+   "gerekce": "95,82 direnci k\u0131r\u0131ld\u0131 ama tutmad\u0131, fiyat 2 saattir alt\u0131nda ve 94,68 deste\u011fi de k\u0131r\u0131ld\u0131; al\u0131c\u0131 mum pay\u0131 %39, kalabal\u0131k 1,45 long. Benzer durumlarda sat\u0131\u015f planlar\u0131 art\u0131da kapanm\u0131\u015f, 89,05 hedefi masraftan sonra yakla\u015f\u0131k 3 kat getiriyor."
   }
  ],
  "limit_olcum": [
