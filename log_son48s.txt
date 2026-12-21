@@ -1,27 +1,3 @@
-Dec 20 06:53:05 ubuntu-1gb-fsn1-1 python[842895]: 2026-12-20 06:53:05 [I] yapay zeka trader acik: kip demo, model claude-haiku-5-5, son onay claude-opus-5-5
-Dec 20 06:53:50 ubuntu-1gb-fsn1-1 python[842895]: 2026-12-20 06:53:50 [I] deneyim hafizasi: 314711 gecmis + 10892 canli kayit
-Dec 20 06:54:03 ubuntu-1gb-fsn1-1 python[842895]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 48 istek (son 10 sn 37): quote/klines 44, quote/depth 2, quote/ticker 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 20 06:56:18 ubuntu-1gb-fsn1-1 python[842895]: 2026-12-20 06:56:18 [I] yapay zeka: 0 gir, 1 bekle, 11 girme
-Dec 20 07:00:29 ubuntu-1gb-fsn1-1 python[842895]: 2026-12-20 07:00:29 haber takvimi: bu hafta 2 yuksek etkili ABD verisi
-Dec 20 07:04:07 ubuntu-1gb-fsn1-1 python[842895]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 25 istek (son 10 sn 24): quote/klines 23, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 20 07:05:40 ubuntu-1gb-fsn1-1 python[842895]: 2026-12-20 07:05:40 [I] yapay zeka: 0 gir, 1 bekle, 11 girme
-Dec 20 07:09:43 ubuntu-1gb-fsn1-1 python[842895]: 2026-12-20 07:09:43 [I] ani hareket (RIVER): 15 dakika beklenmeden taraniyor
-Dec 20 07:11:18 ubuntu-1gb-fsn1-1 python[842895]: 2026-12-20 07:11:18 [I] yapay zeka: 1 gir, 0 bekle, 11 girme
-Dec 20 07:11:38 ubuntu-1gb-fsn1-1 python[842895]: 2026-12-20 07:11:38 [I] bas trader (claude-opus-5-5): 1000PEPE SHORT gir %39 -> SHORT gir %39
-Dec 20 07:11:43 ubuntu-1gb-fsn1-1 python[842895]: 2026-12-20 07:11:43 [I] 1000PEPE SHORT (guven %39) acilmadi: demo defterinde alış-satış farkı geniş (%2.45)
-Dec 20 07:14:14 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 20 07:14:15 ubuntu-1gb-fsn1-1 python[842895]: 2026-12-20 07:14:15 Bot durduruldu (guvenli kapanis)
-Dec 20 07:14:15 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 20 07:14:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 20 07:14:15 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 9.751s CPU time over 21min 12.099s wall clock time, 121.6M memory peak.
-Dec 20 07:14:15 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 20 07:14:16 ubuntu-1gb-fsn1-1 python[843358]: 2026-12-20 07:14:16 Bot basladi | DEMO (VST) | bakiye 26333.04 USDT | yapay zeka trader (demo) | islem basi risk %0.5 | en cok 3 islem
-Dec 20 07:14:17 ubuntu-1gb-fsn1-1 python[843358]: 2026-12-20 07:14:17 [I] yapay zeka trader acik: kip demo, model claude-haiku-5-5, son onay claude-opus-5-5
-Dec 20 07:15:02 ubuntu-1gb-fsn1-1 python[843358]: 2026-12-20 07:15:02 [I] deneyim hafizasi: 314711 gecmis + 10902 canli kayit
-Dec 20 07:15:04 ubuntu-1gb-fsn1-1 python[843358]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 8 istek (son 10 sn 8): quote/klines 4, quote/depth 2, quote/ticker 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 20 07:17:38 ubuntu-1gb-fsn1-1 python[843358]: 2026-12-20 07:17:38 [I] yapay zeka: 0 gir, 0 bekle, 12 girme
-Dec 20 07:20:24 ubuntu-1gb-fsn1-1 python[843358]: 2026-12-20 07:20:24 [I] yapay zeka: 3 gir, 0 bekle, 9 girme
-Dec 20 07:20:45 ubuntu-1gb-fsn1-1 python[843358]: 2026-12-20 07:20:45 [I] bas trader (claude-opus-5-5): PENDLE SHORT gir %28 -> SHORT girme %26
 Dec 20 07:34:07 ubuntu-1gb-fsn1-1 python[843358]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 30 istek (son 10 sn 29): quote/klines 27, quote/ticker 2, quote/depth 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 20 07:35:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 20 07:35:15 ubuntu-1gb-fsn1-1 python[843358]: 2026-12-20 07:35:15 Bot durduruldu (guvenli kapanis)
@@ -798,3 +774,27 @@ Dec 21 18:43:58 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 18:43:58 [I] bas tr
 Dec 21 19:00:48 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 19:00:48 haber takvimi: bu hafta 2 yuksek etkili ABD verisi
 Dec 21 19:04:01 ubuntu-1gb-fsn1-1 python[895311]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 5 istek (son 10 sn 4): quote/klines 3, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 21 19:06:51 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 19:06:51 [I] yapay zeka: 0 gir, 1 bekle, 11 girme
+Dec 21 19:31:13 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 19:31:13 [E] KAT-USDT SHORT elle acilan pozisyon devralindi: 9.30301e+06 adet, giris 0.002543, zarar kes 0.0033059 (acil fren: zarar hesabın %9'i)
+Dec 21 19:31:13 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 19:31:13 ntfy bildirimi gitti: Bot takibe aldı: KAT SHORT
+Dec 21 19:31:15 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 19:31:15 KAT-USDT: eksik stop yeniden konuldu (0.003306)
+Dec 21 19:33:16 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 19:33:16 [E] KAT-USDT: adet 9.30301e+06 -> 1.35927e+07 (giris 0.002542); stop yeni adetle yenileniyor
+Dec 21 19:33:17 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 19:33:17 KAT-USDT: adet degisti, stop yenilendi, stop -> 0.003306
+Dec 21 19:33:29 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 19:33:29 [E] KAT-USDT: adet 1.35927e+07 -> 1.61973e+07 (giris 0.002541); stop yeni adetle yenileniyor
+Dec 21 19:33:30 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 19:33:30 KAT-USDT: adet degisti, stop yenilendi, stop -> 0.003306
+Dec 21 19:34:00 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 19:34:00 KAT-USDT SHORT: pozisyon bu okumada yok, kapanis kaniti da yok -> islem bir tur daha bekliyor (stop ve hedef borsada)
+Dec 21 19:34:02 ubuntu-1gb-fsn1-1 python[895311]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 8 istek (son 10 sn 7): quote/klines 5, quote/ticker 2, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 21 19:34:06 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 19:34:06 KAT-USDT: net TAHMIN, borsanin hesap hareketlerinde kapanis kaydi (REALIZED_PNL) yok: 0 kayit dondu (pencerede 0), turler: -; pencere 3 dk
+Dec 21 19:34:06 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 19:34:06 KAPANDI [E] KAT-USDT SHORT | net -154.59 USDT (komisyon dahil, tahmin) | elle kapatıldı
+Dec 21 19:34:07 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 19:34:07 ntfy bildirimi gitti: İşlem bitti: KAT SHORT -155 USDT
+Dec 21 19:35:24 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 19:35:24 [E] KAT-USDT SHORT elle acilan pozisyon devralindi: 2.23825e+06 adet, giris 0.002546, zarar kes 0.0033098 (acil fren: zarar hesabın %9'i)
+Dec 21 19:35:24 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 19:35:24 ntfy bildirimi gitti: Bot takibe aldı: KAT SHORT
+Dec 21 19:35:26 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 19:35:26 KAT-USDT: eksik stop yeniden konuldu (0.00331)
+Dec 21 19:36:12 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 19:36:12 [I] yapay zeka: 1 gir, 0 bekle, 11 girme
+Dec 21 19:38:09 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 19:38:09 [E] KAT-USDT: adet 2.23825e+06 -> 4.11226e+06 (giris 0.002545); stop yeni adetle yenileniyor
+Dec 21 19:38:09 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 19:38:09 KAT-USDT: adet degisti, stop yenilendi, stop -> 0.00331
+Dec 21 19:38:21 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 19:38:21 [E] KAT-USDT: adet 4.11226e+06 -> 8.77982e+06 (giris 0.002545); stop yeni adetle yenileniyor
+Dec 21 19:38:22 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 19:38:22 KAT-USDT: adet degisti, stop yenilendi, stop -> 0.00331
+Dec 21 19:39:47 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 19:39:47 [E] KAT-USDT: adet 8.77982e+06 -> 1.26473e+08 (giris 0.002548); stop yeni adetle yenileniyor
+Dec 21 19:39:48 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 19:39:48 KAT-USDT: adet degisti, stop yenilendi, stop -> 0.00331
+Dec 21 19:39:54 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 19:39:54 [E] KAT-USDT: adet 1.26473e+08 -> 1.29481e+08 (giris 0.002548); stop yeni adetle yenileniyor
+Dec 21 19:39:55 ubuntu-1gb-fsn1-1 python[895311]: 2026-12-21 19:39:55 KAT-USDT: adet degisti, stop yenilendi, stop -> 0.00331

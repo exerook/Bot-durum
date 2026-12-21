@@ -33,12 +33,36 @@
    "ai_R": 582.8936460000001,
    "iz_dene": 1797868805487,
    "iz_kap": 1797868800000
+  },
+  "cb1E97881723KAT": {
+   "symbol": "KAT-USDT",
+   "side": "SHORT",
+   "strat": "E",
+   "entry": 0.002548,
+   "stop": 0.00331,
+   "stop0": 0.00331,
+   "target": null,
+   "dist": 0.0007637999999999998,
+   "qty": 129480508.9,
+   "opened_ms": 1797881723444,
+   "best": 0.002544,
+   "stop_id": "2135097953688838144",
+   "tp_id": "",
+   "reasons": [
+    "elle acildi, bot takipte"
+   ],
+   "units": [
+    [
+     0.002548,
+     129480508.9
+    ]
+   ],
+   "net": -459.46,
+   "tepe": 0.0
   }
  },
  "giris_bek": {},
- "elle_gor": {
-  "KAT-USDT|SHORT": 1797881442625
- },
+ "elle_gor": {},
  "ai_i": {
   "kip": "demo",
   "model": "claude-haiku-5-5",
@@ -109,8 +133,8 @@
  "gun": {
   "gun": "2026-12-21",
   "bas": 113152.4321,
-  "pct": 0.08,
-  "ms": 1797881418934,
+  "pct": -10.6,
+  "ms": 1797882042649,
   "kasa_sifir": "2026-12-21"
  },
  "haber_ms": 1797879647569,
@@ -296,6 +320,17 @@
    "giris": 0.00684,
    "cikis": 0.006788,
    "neden": "k\u00e2r zirveden geri veriyordu: zirve 61, \u015fimdi 34 USDT (%35 geri verince \u00e7\u0131kar)",
+   "gerekce": ""
+  },
+  {
+   "t": 1797881645281,
+   "c": "KAT",
+   "y": "SHORT",
+   "k": "E",
+   "net": -154.59,
+   "giris": 0.002541,
+   "cikis": 0.002548,
+   "neden": "elle kapat\u0131ld\u0131",
    "gerekce": ""
   }
  ],
