@@ -1,5 +1,3 @@
-Dec 19 16:26:52 ubuntu-1gb-fsn1-1 python[823198]: 2026-12-19 16:26:52 [I] deneyim hafizasi: 314711 gecmis + 9364 canli kayit
-Dec 19 16:27:12 ubuntu-1gb-fsn1-1 python[823198]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 68 istek (son 10 sn 33): quote/klines 66, quote/ticker 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 19 16:28:05 ubuntu-1gb-fsn1-1 python[823198]: 2026-12-19 16:28:05 [I] yapay zeka: 0 gir, 3 bekle, 7 girme
 Dec 19 16:33:05 ubuntu-1gb-fsn1-1 python[823198]: 2026-12-19 16:33:05 [U] STRK-USDT LONG: tetik geldi ama girilmedi: uzak giriş: fiyat seviyeden 0.78 ATR ötede (sınır 0.35)
 Dec 19 16:34:47 ubuntu-1gb-fsn1-1 python[823198]: 2026-12-19 16:34:47 [I] yapay zeka: 0 gir, 0 bekle, 10 girme
@@ -798,3 +796,5 @@ Dec 21 02:04:07 ubuntu-1gb-fsn1-1 python[865751]: [ISTEK SINIRI] 100410 su istek
 Dec 21 02:06:35 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-21 02:06:35 [I] yapay zeka: 0 gir, 2 bekle, 10 girme; acik islem: koru, koru
 Dec 21 02:34:09 ubuntu-1gb-fsn1-1 python[865751]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 43 istek (son 10 sn 42): quote/depth 24, quote/klines 17, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 21 02:35:46 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-21 02:35:46 [I] yapay zeka: 1 gir, 0 bekle, 11 girme; acik islem: koru, koru
+Dec 21 02:55:38 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-21 02:55:38 [I] kritik an AAVE (kâr ilk kez riskin 1.6 katına ulaştı: kârın ne kadarını, nasıl koruyacağına karar ver): stop_cek · Kâr 1,5R'yi geçti; stopu 93,82 direncinin üstüne, 94,3'e çekip kârın bir kısmını kilitliyorum. Hedef 89,1 aynı kalıyor, düşüş trendi sürüyor
+Dec 21 02:55:44 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-21 02:55:44 AAVE-USDT: yapay zeka: Kâr 1,5R'yi geçti; stopu 93,82 direncinin üstüne, 94,3'e çekip kârın bir kısmını kilitliyorum. Hedef 89,1 aynı kalıyor, , stop -> 94.3
