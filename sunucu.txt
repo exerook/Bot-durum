@@ -1,14 +1,14 @@
-Mon Dec 21 01:55:19 PM UTC 2026
- 13:55:19 up 23 days, 16:02,  0 users,  load average: 0.02, 0.05, 0.07
+Mon Dec 21 02:02:13 PM UTC 2026
+ 14:02:13 up 23 days, 16:08,  0 users,  load average: 0.35, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         283         126           4         542         643
+Mem:             927         287         121           4         543         639
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 13:52:16 UTC NRestarts=0 MemoryCurrent=42815488 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 13:52:17 UTC NRestarts=0 MemoryCurrent=43393024 
-bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 13:52:17 UTC NRestarts=0 MemoryCurrent=37117952 
-heartbeat: 2026-12-21T13:55:17+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 13:52:16 UTC NRestarts=0 MemoryCurrent=43184128 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 13:52:17 UTC NRestarts=0 MemoryCurrent=43147264 
+bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 13:52:17 UTC NRestarts=0 MemoryCurrent=37134336 
+heartbeat: 2026-12-21T14:02:09+00:00
 kod: 72af87c CLAUDE.md: kaplumbağa kuralları ve kazanana ekleme ölçüldü (2 yıl, 30 coin)
 oto guncelleme: active
 2026-12-21 10:35:17 guncellendi 9a1ac21 Analiz düzeltmeleri: boş pozisyon listesi stopu silmez, stop plandan geniş konmaz, kapanmış pozisyona "kapa | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py deploy/konus.py deploy/panel.py notify.py tests/test_ai_islem.py tests/test_ai_trader.py tests/test_bot.py tests/test_konus.py tests/test_panel.py
