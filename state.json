@@ -57,27 +57,6 @@
   "gun": "2026-12-21"
  },
  "ai_plan": {
-  "EIGEN": {
-   "coin": "EIGEN",
-   "karar": "bekle",
-   "yon": "SHORT",
-   "giris": 0.076,
-   "stop": 0.0788,
-   "hedef": 0.0675,
-   "guven": 32,
-   "plan": true,
-   "strateji": "geri \u00e7ekilme",
-   "gerekce": "0.0786 ve 0.0760 destekleri k\u0131r\u0131ld\u0131, saatlerdir alt\u0131nda kapan\u0131yor; al\u0131c\u0131 mum pay\u0131 yaln\u0131z %13 ve piyasa da d\u00fc\u015f\u00fc\u015fte. 0.0760'a geri testte sat\u0131\u015f, hedef 7 kez dokunulmu\u015f 0.0672 deste\u011fi.",
-   "bozan": "Saatlik kapan\u0131\u015f 0.0788 \u00fcst\u00fcne \u00e7\u0131karsa k\u0131r\u0131l\u0131m geri al\u0131nm\u0131\u015f olur, fikir bozulur.",
-   "id": "o6b291d33EIGEN",
-   "a24": 0.025449368214984853,
-   "hafiza_p": 0.3218761061946902,
-   "t": 1797856563217,
-   "onay": true,
-   "kayma": 0.0,
-   "taraf": 1,
-   "son_ms": 1797870987063
-  },
   "GWEI": {
    "coin": "GWEI",
    "karar": "bekle",
@@ -108,7 +87,7 @@
   "gun": "2026-12-21",
   "bas": 113152.4321,
   "pct": 0.05,
-  "ms": 1797870763244,
+  "ms": 1797871430181,
   "kasa_sifir": "2026-12-21"
  },
  "haber_ms": 1797858041962,
