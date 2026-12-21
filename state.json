@@ -1,61 +1,39 @@
 {
- "trades": {},
- "giris_bek": {
-  "cb1K97856806AVAX": {
-   "sig": {
-    "symbol": "AVAX-USDT",
-    "side": "SHORT",
-    "strat": "K",
-    "entry": 5.794,
-    "dist": 0.2725017255893286,
-    "reasons": [
-     "YZ: K\u0131r\u0131l\u0131m tutuyor: fiyat 5,792 ile 5,819 seviyesinin alt\u0131nda, piyasa da zay\u0131f (52 coinden yaln\u0131z 6's\u0131 art\u0131da). Hacim 1,5 kat ile orta, son 7 g\u00fcnde de %2 ters gitmi\u015f; bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck ama girmemek i\u00e7in somut bir neden yok."
-    ],
-    "meta": {
-     "stop": 6.067,
-     "hedef": 2.524,
-     "masraf": 0.0034999999999999996,
-     "carpan": 1.0,
-     "ai_id": "k6b2914c0AVAX",
-     "guven": 37,
-     "p": null,
-     "bozan": null,
-     "piyasa": false,
-     "a24": 0.0
-    }
-   },
-   "px0": 5.794,
-   "qty": 224.0,
-   "lev": 5,
-   "eq": 13140.8411,
-   "rp": 0.49992611203555404,
-   "ms": 1797856806288,
-   "lim": {
-    "px": 5.802,
-    "t": 1797856806288,
-    "son": 1797857706288,
-    "oid": "2134992316457291776",
-    "bak": 1797857461387
-   },
-   "k": {
-    "tur": "K",
-    "id": "k6b2914c0AVAX",
-    "coin": "AVAX",
-    "yon": "SHORT",
-    "kapanis": 5.796,
-    "atr": 0.10900069023573145,
-    "kap": 1797854400000,
-    "guven": 37,
-    "oncelik": 1,
-    "gerekce": "K\u0131r\u0131l\u0131m tutuyor: fiyat 5,792 ile 5,819 seviyesinin alt\u0131nda, piyasa da zay\u0131f (52 coinden yaln\u0131z 6's\u0131 art\u0131da). Hacim 1,5 kat ile orta, son 7 g\u00fcnde de %2 ters gitmi\u015f; bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck ama girmemek i\u00e7in somut bir neden yok.",
-    "strateji": "4 saatlik k\u0131r\u0131l\u0131m",
-    "onay": true,
-    "dene": 1797856806288,
-    "engel": "tutar en k\u00fc\u00e7\u00fck emrin alt\u0131nda"
-   },
-   "olcu": {}
+ "trades": {
+  "cb1K97857484AVAX": {
+   "symbol": "AVAX-USDT",
+   "side": "SHORT",
+   "strat": "K",
+   "entry": 5.764,
+   "stop": 6.046,
+   "stop0": 6.046,
+   "target": 2.503,
+   "dist": 0.28200000000000003,
+   "qty": 1929.0,
+   "risk_usdt": 543.9780000000001,
+   "risk_pct": 0.4997495484260482,
+   "opened_ms": 1797857484504,
+   "best": 5.764,
+   "stop_id": "2134995167483617280",
+   "tp_id": "2134995168695771136",
+   "reasons": [
+    "YZ: K\u0131r\u0131l\u0131m tutuyor: fiyat 5,792 ile 5,819 seviyesinin alt\u0131nda, piyasa da zay\u0131f (52 coinden yaln\u0131z 6's\u0131 art\u0131da). Hacim 1,5 kat ile orta, son 7 g\u00fcnde de %2 ters gitmi\u015f; bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck ama girmemek i\u00e7in somut bir neden yok."
+   ],
+   "units": [
+    [
+     5.764,
+     1929.0
+    ]
+   ],
+   "ai_id": "k6b2914c0AVAX",
+   "ai_guven": 37,
+   "ai_p": null,
+   "ai_bozan": null,
+   "ai_a24": 0.0,
+   "ai_R": 582.8936460000001
   }
  },
+ "giris_bek": {},
  "elle_gor": {},
  "ai_i": {
   "kip": "demo",
@@ -226,14 +204,15 @@
   }
  },
  "tek_bas": {
-  "t": 1797702980353,
-  "kasa": 26400.35
+  "t": 1797857494565,
+  "kasa": 113152.43
  },
  "gun": {
   "gun": "2026-12-21",
-  "bas": 26320.4776,
-  "pct": 329.99,
-  "ms": 1797857461387
+  "bas": 113152.4321,
+  "pct": -0.01,
+  "ms": 1797857669548,
+  "kasa_sifir": "2026-12-21"
  },
  "haber_ms": 1797836437450,
  "surum": 2,
@@ -441,6 +420,16 @@
    "limit",
    3.4,
    14.8
+  ],
+  [
+   1797857484504,
+   "AVAX",
+   "SHORT",
+   5.794,
+   5.764,
+   "piyasa (yeniden ba\u015flama)",
+   11.3,
+   -51.8
   ]
  ],
  "k_plan": {}
