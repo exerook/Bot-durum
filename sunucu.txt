@@ -1,17 +1,17 @@
-Mon Dec 21 11:06:18 AM UTC 2026
- 11:06:18 up 23 days, 13:12,  0 users,  load average: 0.03, 0.08, 0.08
+Mon Dec 21 11:07:01 AM UTC 2026
+ 11:07:01 up 23 days, 13:13,  0 users,  load average: 0.18, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         362          37           4         553         564
+Mem:             927         273         131           4         548         653
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 10:35:16 UTC NRestarts=0 MemoryCurrent=168120320 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 10:35:17 UTC NRestarts=0 MemoryCurrent=44814336 
-bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 10:35:17 UTC NRestarts=0 MemoryCurrent=37003264 
-heartbeat: 2026-12-21T11:06:17+00:00
-kod: 9a1ac21 Analiz düzeltmeleri: boş pozisyon listesi stopu silmez, stop plandan geniş konmaz, kapanmış pozisyona "kapattım" yazılmaz
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 11:06:21 UTC NRestarts=0 MemoryCurrent=40685568 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 11:06:22 UTC NRestarts=0 MemoryCurrent=39739392 
+bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 11:06:22 UTC NRestarts=0 MemoryCurrent=37031936 
+heartbeat: 2026-12-21T11:06:57+00:00
+kod: a2e8a73 Kârı kilitli YZ işlemi tek kısa vadeli yeri ve toplam riski tutmaz (en çok 2)
 oto guncelleme: active
-2026-12-20 20:30:27 guncellendi fb23ccd Kısa vadeli işlem aynı anda en çok 1: ölçülmüş kırılıma ortak riskte hep yer kalsın | yeniden baslatildi | degisen: ayarlar.env tests/test_env_dosya.py
 2026-12-21 05:55:24 guncellendi ac10784 Hata düzeltmeleri: yapay zekâ açık işlemde masraf düşülmüş gerçek kârı görür; panel stop kârdayk | yeniden baslatildi | degisen: ai_islem.py bot.py deploy/panel.py tests/test_ai_islem.py tests/test_panel.py
 2026-12-21 09:53:16 guncellendi c1cdfa0 Sunucu güvenlik ağı: içe aktarmada patlayan ya da açılınca düşen yeni kod kendiliğinden geri alınır | yeniden baslatildi | degisen: deploy/oto_guncelle.sh deploy/saglik_kontrol.sh
 2026-12-21 10:35:17 guncellendi 9a1ac21 Analiz düzeltmeleri: boş pozisyon listesi stopu silmez, stop plandan geniş konmaz, kapanmış pozisyona "kapa | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py deploy/konus.py deploy/panel.py notify.py tests/test_ai_islem.py tests/test_ai_trader.py tests/test_bot.py tests/test_konus.py tests/test_panel.py
+2026-12-21 11:06:22 guncellendi a2e8a73 Kârı kilitli YZ işlemi tek kısa vadeli yeri ve toplam riski tutmaz (en çok 2) | yeniden baslatildi | degisen: bot.py tests/test_kirilim.py
