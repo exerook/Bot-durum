@@ -1,11 +1,11 @@
-# Bot durumu — 2026-12-21 19:41 UTC
+# Bot durumu — 2026-12-21 19:51 UTC
 
 Mod: DEMO (VST)
-Bakiye: 101,163.13 USDT · bugün %-10.60 · başlangıçtan (21.12 12:51 UTC, 113,152.43) beri -11,989.30
+Bakiye: 109,152.34 USDT · bugün %-2.33 · başlangıçtan (21.12 12:51 UTC, 113,152.43) beri -4,000.09
 Bot tuşu: açık
 Sorun: yok
 Açık: [K] AVAX-USDT SHORT 1929 adet · giriş 5.764 · stop 6.046 · hedef yok, stop peşinden geliyor · 21.12 12:51 UTC
-Açık: [E] KAT-USDT SHORT 1.29481e+08 adet · giriş 0.002548 · stop 0.00331 · hedef 0 · 21.12 19:35 UTC
+Açık: [E] KAT-USDT SHORT 4.5682e+08 adet · giriş 0.002556 · stop 0.00331 · hedef 0 · 21.12 19:35 UTC
 Bitti: 21.12 09:02 [I] APR LONG +36.12 USDT · stop (kârda çekilmişti)
 Bitti: 21.12 05:46 [I] AAVE SHORT +42.69 USDT · stop (kârda çekilmişti)
 Bitti: 20.12 13:35 [I] EVAA SHORT -68.33 USDT · YZ kapattı: Fiyat 0,4877 direncinin üstüne geçti; dirençten tepki beklentisi gerçekleşmedi. Fikir bozuldu, zarar yaklaşık 0,46R iken çıkıyoruz.
@@ -13,7 +13,7 @@ Bitti: 20.12 02:00 [I] TAO LONG +9.58 USDT · stop (kârda çekilmişti)
 Bitti: 19.12 22:36 [I] SUI SHORT -76.62 USDT · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
 
 YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 217 (hata 1, yarım kalıp yeniden sorulan 2, okunamayan 0) · harcama ~2.63 USD (bugün 0.66) · ön bellek tarama: okunan %76 (73 bin token) · ön bellek baş trader: okunan %0 (0 bin token) · SON ONAY claude-opus-5-5: çağrı 80 (hata 0, okunamayan 0, bütçeden atlanan 65), kendiliğinden fırsat bakışı 11, gir 3 / bekle 48 / girme 59, harcama ~5.90 USD (bugün 1.94 / 2.38) · son 31 gün toplam ~9.25 / 96 USD (konuşma dahil: 0.76)
-YZ tarayıcı: 223 tarama · son 7 dk önce: 57 coin, 132 sn (okunamayan / yeni 1) · en çok yükselen: HOME %+132.3, ICEBERG %+56.8 (çok oynak, stop sığmaz), GWEI %+23.1, FRAX %+21.2, KAT %+18, TRUST %+17 (çok az işlem görüyor), XDP %+15.6, NAIWA %+14.2, GRIFFAIN %+13.6 (çok az işlem görüyor), ARX %+9.1 (çok az işlem görüyor) · en çok düşen: SKYAI %-41.8 (çok oynak, stop sığmaz), TAC %-37.7 (çok oynak, stop sığmaz), INIT %-30.6 (çok oynak, stop sığmaz), CLAWDE %-27.3, RESOLV %-24.2, AGENC %-24.1 (10 günden yeni), ONDO %-19.7, ETCHY %-19 (çok oynak, stop sığmaz), FIGHTID %-18.4, CLO %-18 · ani hareket taraması 23 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: yok · öne çıkan: FIGHTID g0 4s- 1s- 24s-17.7% 7g-23.3% hacim x2.5, INIT g+ 4s0 1s- 24s-31.0% 7g+30.6% hacim x2.3, KAT g0 4s+ 1s+ 24s+18.1% 7g+13.4% hacim x9.9
+YZ tarayıcı: 223 tarama · son 17 dk önce: 57 coin, 132 sn (okunamayan / yeni 1) · en çok yükselen: HOME %+132.3, ICEBERG %+56.8 (çok oynak, stop sığmaz), GWEI %+23.1, FRAX %+21.2, KAT %+18, TRUST %+17 (çok az işlem görüyor), XDP %+15.6, NAIWA %+14.2, GRIFFAIN %+13.6 (çok az işlem görüyor), ARX %+9.1 (çok az işlem görüyor) · en çok düşen: SKYAI %-41.8 (çok oynak, stop sığmaz), TAC %-37.7 (çok oynak, stop sığmaz), INIT %-30.6 (çok oynak, stop sığmaz), CLAWDE %-27.3, RESOLV %-24.2, AGENC %-24.1 (10 günden yeni), ONDO %-19.7, ETCHY %-19 (çok oynak, stop sığmaz), FIGHTID %-18.4, CLO %-18 · ani hareket taraması 23 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: yok · öne çıkan: FIGHTID g0 4s- 1s- 24s-17.7% 7g-23.3% hacim x2.5, INIT g+ 4s0 1s- 24s-31.0% 7g+30.6% hacim x2.3, KAT g0 4s+ 1s+ 24s+18.1% 7g+13.4% hacim x9.9
 YZ deneyim hafızası: 349,024 durum (314,711 geçmiş 2 yıl + 34,313 canlı) · kalıcı karar defteri: 328 sonuç · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): 5 işlem · kazanma %60 · ort kazanç +0.23R / kayıp -0.53R · kâr faktörü 0.67 · net -0.35R (-56.56 USDT) · en büyük düşüş 0.98R · gerçek hesap masrafıyla: hesaplanmadı, veri 5 işlemden yalnız 2 tanesinde var · kural: 30 işlemde eksiyse boy yarıya iner / durur
   YZ bitti: SUI SHORT -0.55R (-76.62 USDT) · güven %27 · 1.5 saat · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor. · plana hiç dokunulmasaydı +2.65R
