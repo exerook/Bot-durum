@@ -1,4 +1,3 @@
-Dec 20 06:20:41 ubuntu-1gb-fsn1-1 python[841545]: 2026-12-20 06:20:41 [I] yapay zeka: 0 gir, 2 bekle, 10 girme
 Dec 20 06:20:58 ubuntu-1gb-fsn1-1 python[841545]: 2026-12-20 06:20:58 [I] bas trader (claude-opus-5-5): JUP SHORT bekle %31 -> SHORT girme %29
 Dec 20 06:34:03 ubuntu-1gb-fsn1-1 python[841545]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 17 istek (son 10 sn 16): quote/klines 15, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 20 06:35:05 ubuntu-1gb-fsn1-1 python[841545]: 2026-12-20 06:35:05 [I] yapay zeka: 0 gir, 1 bekle, 11 girme
@@ -798,3 +797,4 @@ Dec 21 18:14:26 ubuntu-1gb-fsn1-1 python[894682]: 2026-12-21 18:14:26 [I] yapay 
 Dec 21 18:21:32 ubuntu-1gb-fsn1-1 python[894682]: 2026-12-21 18:21:32 [I] ani hareket (DYM): 30 dakikalik sira beklenmeden taraniyor
 Dec 21 18:21:35 ubuntu-1gb-fsn1-1 python[894682]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 12 istek (son 10 sn 12): quote/klines 9, quote/ticker 2, quote/depth 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 21 18:24:06 ubuntu-1gb-fsn1-1 python[894682]: 2026-12-21 18:24:06 [I] yapay zeka: 1 gir, 1 bekle, 10 girme
+Dec 21 18:34:00 ubuntu-1gb-fsn1-1 python[894682]: 2026-12-21 18:34:00 [I] olagan tarama atlandi: son tarama 10 dk once bitti
