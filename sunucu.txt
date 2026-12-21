@@ -1,15 +1,15 @@
-Mon Dec 21 07:59:13 AM UTC 2026
- 07:59:13 up 23 days, 10:05,  0 users,  load average: 0.06, 0.10, 0.09
+Mon Dec 21 08:07:06 AM UTC 2026
+ 08:07:06 up 23 days, 10:13,  0 users,  load average: 0.08, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         373          30           4         549         554
+Mem:             927         371          29           4         552         555
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 05:55:22 UTC NRestarts=0 MemoryCurrent=152137728 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 05:55:24 UTC NRestarts=0 MemoryCurrent=45592576 
-bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 05:55:24 UTC NRestarts=0 MemoryCurrent=37789696 
-heartbeat: 2026-12-21T07:59:08+00:00
-kod: ac10784 Hata düzeltmeleri: yapay zekâ açık işlemde masraf düşülmüş gerçek kârı görür; panel stop kârdayken 'kârda uzatılmazsa' yazmaz; rapor 52 saat
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 05:55:22 UTC NRestarts=0 MemoryCurrent=153665536 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 05:55:24 UTC NRestarts=0 MemoryCurrent=45371392 
+bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 05:55:24 UTC NRestarts=0 MemoryCurrent=37879808 
+heartbeat: 2026-12-21T08:07:05+00:00
+kod: b0a0b97 CLAUDE.md: test kuralı çıkış koduna baksın; pip / npm açık
 oto guncelleme: active
 2026-12-20 19:39:16 guncellendi 4b8876e Panel: yarım kaydedilmiş giriş nedeninin asıl kısmı artık atılmıyor (APR) | yeniden baslatildi | degisen: tests/test_panel.py yardim.py
 2026-12-20 20:10:16 guncellendi e0b7828 4 saatlik kırılım (tür K): sinyali kod bulur, girişe Opus karar verir, stop peşinden gelir, en çok 20 gü | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py deploy/durum.py deploy/ekran.html deploy/konus.py deploy/panel.py kirilim.py sistem.py tests/test_ai_islem.py tests/test_env_dosya.py tests/test_kirilim.py
