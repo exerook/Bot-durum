@@ -1,14 +1,14 @@
-Mon Dec 21 11:27:13 AM UTC 2026
- 11:27:13 up 23 days, 13:33,  0 users,  load average: 0.04, 0.06, 0.08
+Mon Dec 21 11:38:13 AM UTC 2026
+ 11:38:13 up 23 days, 13:44,  0 users,  load average: 0.09, 0.09, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         373          35           4         543         553
+Mem:             927         371          35           4         546         556
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 11:06:21 UTC NRestarts=0 MemoryCurrent=158375936 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 11:06:22 UTC NRestarts=0 MemoryCurrent=48959488 
-bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 11:06:22 UTC NRestarts=0 MemoryCurrent=37052416 
-heartbeat: 2026-12-21T11:27:10+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 11:06:21 UTC NRestarts=0 MemoryCurrent=159842304 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 11:06:22 UTC NRestarts=0 MemoryCurrent=48975872 
+bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 11:06:22 UTC NRestarts=0 MemoryCurrent=37056512 
+heartbeat: 2026-12-21T11:38:13+00:00
 kod: a2e8a73 Kârı kilitli YZ işlemi tek kısa vadeli yeri ve toplam riski tutmaz (en çok 2)
 oto guncelleme: active
 2026-12-21 05:55:24 guncellendi ac10784 Hata düzeltmeleri: yapay zekâ açık işlemde masraf düşülmüş gerçek kârı görür; panel stop kârdayk | yeniden baslatildi | degisen: ai_islem.py bot.py deploy/panel.py tests/test_ai_islem.py tests/test_panel.py
