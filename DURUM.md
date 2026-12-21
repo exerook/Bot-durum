@@ -1,7 +1,7 @@
-# Bot durumu — 2026-12-21 02:05 UTC
+# Bot durumu — 2026-12-21 02:07 UTC
 
 Mod: DEMO (VST)
-Bakiye: 26,371.60 USDT · bugün %+0.18 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri -28.75
+Bakiye: 26,382.06 USDT · bugün %+0.22 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri -18.29
 Bot tuşu: açık
 Sorun: yok
 Açık: [I] APR-USDT LONG 88745.4 adet · giriş 0.02276 · stop 0.0214 · hedef 0.0273 · 20.12 15:29 UTC
@@ -10,9 +10,9 @@ Bitti: 20.12 13:35 [I] EVAA SHORT -68.33 USDT · YZ kapattı: Fiyat 0,4877 diren
 Bitti: 20.12 02:00 [I] TAO LONG +9.58 USDT · stop (kârda çekilmişti)
 Bitti: 19.12 22:36 [I] SUI SHORT -76.62 USDT · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
 
-YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 170 (hata 1, yarım kalıp yeniden sorulan 1, okunamayan 0) · harcama ~2.02 USD (bugün 0.05) · SON ONAY claude-opus-5-5: çağrı 54 (hata 0, okunamayan 0, bütçeden atlanan 63), kendiliğinden fırsat bakışı 7, gir 2 / bekle 30 / girme 46, harcama ~3.97 USD (bugün 0.00 / 2.38) · son 31 gün toplam ~5.94 / 96 USD
-YZ tarayıcı: 177 tarama · son 31 dk önce: 53 coin, 113 sn (okunamayan / yeni 2) · en çok yükselen: SKYAI %+55.6, ETCHY %+26 (10 günden yeni), ALM %+24.8 (çok oynak, stop sığmaz), STRK %+20.1, POWER %+18, RESOLV %+18 (çok oynak, stop sığmaz), INIT %+17.7, CYS %+17.2 (çok oynak, stop sığmaz), CLO %+17, TWO %+15.5 (çok az işlem görüyor) · en çok düşen: BTW %-35.7 (çok oynak, stop sığmaz), TAC %-32.6 (çok az işlem görüyor), CLAWDE %-28.8, AKE %-28.8, MMT %-23, ONDO %-17.8, MONTRA %-17.6 (çok az işlem görüyor), BROK %-16.8 (10 günden yeni), SAPIEN %-16.5 (çok az işlem görüyor), CP %-16 (çok az işlem görüyor) · ani hareket taraması 13 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: 1000PEPE, ARB, INJ, ADA, APT, GALA, DYM, CFX · öne çıkan: BTW g0 4s- 1s- 24s-36.5% 7g-57.4% hacim x2.8, FF g- 4s0 1s- 24s-12.1% 7g+22.1% hacim x0.6, OPENEDEN g0 4s0 1s- 24s-12.9% 7g-52.4% hacim x0.1
-YZ deneyim hafızası: 340,743 durum (314,711 geçmiş 2 yıl + 26,032 canlı) · kalıcı karar defteri: 168 sonuç · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
+YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 171 (hata 1, yarım kalıp yeniden sorulan 1, okunamayan 0) · harcama ~2.03 USD (bugün 0.06) · SON ONAY claude-opus-5-5: çağrı 54 (hata 0, okunamayan 0, bütçeden atlanan 63), kendiliğinden fırsat bakışı 7, gir 2 / bekle 30 / girme 46, harcama ~3.97 USD (bugün 0.00 / 2.38) · son 31 gün toplam ~5.95 / 96 USD
+YZ tarayıcı: 178 tarama · son 3 dk önce: 53 coin, 155 sn (okunamayan / yeni 2) · en çok yükselen: SKYAI %+47.3 (çok oynak, stop sığmaz), ALM %+29.3 (demoda alış-satış farkı geniş), ETCHY %+24.7 (10 günden yeni), STRK %+21.9, RESOLV %+20.2 (çok oynak, stop sığmaz), TWO %+18.2 (çok az işlem görüyor), POWER %+17.9, CYS %+16.9 (çok oynak, stop sığmaz), XDP %+14.6 (çok az işlem görüyor), INIT %+13.4 · en çok düşen: BTW %-40.4 (çok oynak, stop sığmaz), CLAWDE %-32.9, AKE %-28.2, TAC %-27.5 (çok az işlem görüyor), MMT %-24.1 (demoda alış-satış farkı geniş), O %-18.9, MIHAO %-17.9 (çok az işlem görüyor), MONTRA %-17.9 (çok az işlem görüyor), CP %-17.6 (çok az işlem görüyor), ONDO %-17.3 · ani hareket taraması 13 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: 1000PEPE, INJ, ARB, ADA, APT, GALA, RENDER · öne çıkan: OPENEDEN g0 4s0 1s- 24s-14.1% 7g-51.5% hacim x0.1, POWER g+ 4s0 1s+ 24s+17.9% 7g+30.9% hacim x0.3, EVAA g- 4s- 1s- 24s-9.5% 7g-17.0% hacim x0.6
+YZ deneyim hafızası: 340,759 durum (314,711 geçmiş 2 yıl + 26,048 canlı) · kalıcı karar defteri: 168 sonuç · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): 3 işlem · kazanma %33 · ort kazanç +0.07R / kayıp -0.53R · kâr faktörü 0.07 · net -0.98R (-135.37 USDT) · en büyük düşüş 0.98R · kural: 30 işlemde eksiyse boy yarıya iner / durur
   YZ bitti: SUI SHORT -0.55R (-76.62 USDT) · güven %27 · 1.5 saat · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
   YZ bitti: TAO LONG +0.07R (+9.58 USDT) · güven %30 · 5.8 saat · stop (kârda çekilmişti)
@@ -23,13 +23,13 @@ YZ limit giriş ölçümü (2 giriş): limit 2 · piyasa emrine göre ort +0.161
 4 SAATLİK KIRILIM (tür K): 2 kapanışa bakıldı (son 21.12 00:00 UTC, 40 coin, mumu eksik 0) · 0 sinyal · biten demo işlemi yok
   K açılış denemesi (emirsiz): tamam: STRK gir %43 (Hacim ortalamanın 2,8 katı, son 7 günde %41 yükselmiş ve fiyat kırılan seviyenin %5 üstünde tutuyor. Geçmişte en iyi sonuç veren güçlü grubu); ONDO gir %40 (Hacim ortalamanın 2,1 katı, 7 günde %9 düşmüş ve fiyat 0,2011 seviyesinin altında kalıyor. Düşüş yönlü kırılımlar geçmişte daha kârlı oldu.)
   K sanal defter (kuralla, karışılmadan; masraf sonrası): hepsi henüz yok · baş trader gir dedi henüz yok · girme dedi (ne kaçırdı) henüz yok · süren 0 · geçmiş ölçüm: 266 işlemde ort +0,23R, kazanan %35
-YZ karar ölçümü (her karar sanal izlenir, masraf sonrası; yalnız 48 saati dolanlar sayılır): açılan henüz yok · gir / bekle dedi, kod reddetti henüz yok · girme dedi (ne kaçırdı) henüz yok · taban: yalnız hafıza henüz yok · süresi dolmamış 356
+YZ karar ölçümü (her karar sanal izlenir, masraf sonrası; yalnız 48 saati dolanlar sayılır): açılan henüz yok · gir / bekle dedi, kod reddetti henüz yok · girme dedi (ne kaçırdı) henüz yok · taban: yalnız hafıza henüz yok · süresi dolmamış 358
 YZ son onay ölçümü (küçük modelin planları, masraf sonrası): onayladığı henüz yok · reddettiği (ne kaçırdı) henüz yok · güçlü modelin kendi planları henüz yok
   YZ baş trader (20.12 19:51 UTC): JTO SHORT gir %40 -> SHORT GIRME %32: Üç destek kırıldı ve BTC'ye göre %3 zayıf, ama fiyat 30 günlük dibin (~0,145) hemen üstünde ve son mumlarda alıcı payı %61; 0,142 hedefi ay dibinin de kırılmasını istiyor. Benzer durumlarda satışlar masraftan sonra zarar etmiş; stop 0,1555'
-YZ son karar (21.12 01:34 UTC): BTC 24 saatte yüzde 2,1 eksi, 7 günde yüzde 3,6 eksi, günlük ve 1 saatlik trend aşağı. 53 coinin yalnız 9'u artıda, ortanca yüzde 4 eksi. Haber yok; genel rüzgâr aşağı ve zayıf. Güçlü kalan istisnalar
-  STRK BEKLE LONG güven %32: BTC 24 saatte eksi yüzde 2 iken STRK artı yüzde 20; 0,04853 ve 0,046555 dirençleri 18 ile 20 saattir üstünde tutuyor. 0,0520 desteğine geri çekilmeyi bekliyoruz.
-  FF BEKLE SHORT güven %30: Fiyat 0,047625 desteğinin altında 4 saattir kapanıyor; 0,0476 geri testinde hacim gelmezse aşağı devam bekleniyor. Hesap 3,6 kat, güven 30 bu oranı karşılıyor.
-  POWER BEKLE LONG güven %30: BTC 24 saatte eksi yüzde 2 iken POWER artı yüzde 18; 0,1322 direncini kırıp 4 saattir üstünde kapanıyor. Fonlama yüksek, bu yüzden kovalamadan 0,1330 geri testini bekliyoruz.
-  DOGE BEKLE SHORT güven %30: 0,04844 ve 0,04924 desteği kırıldı, 1 saattir altında; 0,0508 iğneyle geçilip kapanış geri döndü. 0,0492 geri testi için bekliyoruz, hesap 3,2 kat.
+YZ son karar (21.12 02:04 UTC): BTC 46.068 dolarda, 24 saatte yüzde 2 düşük ve günlük trendi aşağı. 53 coinin yalnız 10'u artıda, ortanca değişim yüzde -3,4. Haber yok, rüzgar aşağı ve zayıf.
+  STRK BEKLE LONG güven %38: 0,04853 ve 0,046555 dirençleri kırılıp üstünde kapanıyor, trend tüm zaman dilimlerinde yukarı, BTC'den güçlü. 0,052035 desteğine geri çekilmede 2,1R için güven 38, hesap sınırda tutuyor.
+  EVAA BEKLE SHORT güven %24: Kalabalık uzun 3,09 ve 0,4857 ile 0,5080 destekleri kırılmış; fiyat aşağı gidiyor. 4,5R hedef için güven 24, hesap tutuyor; 0,4747'ye tepki gelirse satış.
+  INIT GIRME LONG güven %32: Günlük, 4 saatlik ve saatlik trend yukarı, 7 günde yüzde +119. Ama 15 dakikalık trend aşağı, oynaklık yüksek ve 2,2R için güven 32 yetersiz.
+  CLAWDE GIRME SHORT güven %30: Günlük trend bilinmiyor, 11 gündür işlem görüyor ve saatlik oynaklık yüzde 5,4. 2,2R için güven 30 yetersiz.
 Yaklaşan ABD verisi: 23.12 13:30 UTC Core PCE Price Index m/m, 23.12 13:30 UTC Final GDP q/q
 Durum dosyası alanları: {"trades": 2, "giris_bek": 0, "elle_gor": 0, "ai_i": 14, "ai_plan": 0, "tek_bas": 2, "gun": 4, "haber_ms": 1797814836663, "surum": 2, "haber": 2, "ai_karne": 3, "biten": 3, "limit_olcum": 2}
