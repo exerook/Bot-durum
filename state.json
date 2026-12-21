@@ -66,6 +66,39 @@
    "ai_a24": 0.03391167192429022,
    "ai_R": 322.85538508840085,
    "masraf": 0.004920031360250892
+  },
+  "cb1I97888015HUMA": {
+   "symbol": "HUMA-USDT",
+   "side": "SHORT",
+   "strat": "I",
+   "entry": 0.005148,
+   "stop": 0.00546,
+   "stop0": 0.00546,
+   "target": 0.00437,
+   "dist": 0.0003119999999999998,
+   "qty": 944600.1,
+   "risk_usdt": 294.7152311999998,
+   "risk_pct": 0.49999996887268455,
+   "opened_ms": 1797888024250,
+   "best": 0.005148,
+   "stop_id": "2135123275524169728",
+   "tp_id": "2135123279311626240",
+   "reasons": [
+    "YZ: Bitcoin y\u00fczde 4 d\u00fc\u015ferken HUMA y\u00fczde 5 y\u00fckseldi ve 20 g\u00fcnl\u00fck trendi a\u015fa\u011f\u0131; bu, en g\u00fc\u00e7l\u00fc \u00f6l\u00e7\u00fclen ge\u00e7 kalan coin durumu. 0,00525 ve 0,00512 \u00fcst\u00fcndeki k\u0131r\u0131l\u0131mlar tutmad\u0131, fiyat 30 g\u00fcnl\u00fck aral\u0131\u011f\u0131n alt y\u00fczde 12'sinde ve \u00f6n\u00fcnde 0,00447-0,00443 destekleri var."
+   ],
+   "units": [
+    [
+     0.005148,
+     944600.1
+    ]
+   ],
+   "ai_id": "o6b2997f6HUMA",
+   "ai_guven": 38,
+   "ai_p": 0.371,
+   "ai_bozan": "Saatlik kapan\u0131\u015f 0,005436 direncinin \u00fcst\u00fcne \u00e7\u0131karsa fikir bozulur. Bitcoin toparlan\u0131p 24 saatte art\u0131ya ge\u00e7erse ya da negatif fonlamayla a\u00e7\u0131\u011fa satanlar s\u0131k\u0131\u015f\u0131p fiyat yukar\u0131 ka\u00e7arsa da bozulur.",
+   "ai_a24": 0.029913691643781905,
+   "ai_R": 311.7350358017998,
+   "masraf": 0.0034999999999999996
   }
  },
  "giris_bek": {},
@@ -97,8 +130,8 @@
  "gun": {
   "gun": "2026-12-21",
   "bas": 113152.4321,
-  "pct": -44.02,
-  "ms": 1797887692843,
+  "pct": -44.09,
+  "ms": 1797888121338,
   "kasa_sifir": "2026-12-21"
  },
  "haber_ms": 1797879647569,
@@ -360,6 +393,16 @@
    "piyasa (yeniden ba\u015flama)",
    5.5,
    -7.9
+  ],
+  [
+   1797888024250,
+   "HUMA",
+   "SHORT",
+   0.005143,
+   0.005148,
+   "k\u0131smen",
+   0.1,
+   9.7
   ]
  ],
  "k_plan": {}

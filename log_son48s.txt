@@ -1,16 +1,3 @@
-Dec 20 11:45:55 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 41.129s CPU time over 1h 54min 39.261s wall clock time, 141.5M memory peak.
-Dec 20 11:45:55 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 20 11:45:56 ubuntu-1gb-fsn1-1 python[848862]: 2026-12-20 11:45:56 Bot basladi | DEMO (VST) | bakiye 26333.04 USDT | yapay zeka trader (demo) | islem basi risk %0.5 | en cok 3 islem
-Dec 20 11:45:57 ubuntu-1gb-fsn1-1 python[848862]: 2026-12-20 11:45:57 [I] yapay zeka trader acik: kip demo, model claude-haiku-5-5, son onay claude-opus-5-5
-Dec 20 11:46:42 ubuntu-1gb-fsn1-1 python[848862]: 2026-12-20 11:46:42 [I] deneyim hafizasi: 314711 gecmis + 19520 canli kayit
-Dec 20 11:46:48 ubuntu-1gb-fsn1-1 python[848862]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 17 istek (son 10 sn 17): quote/klines 12, quote/depth 3, quote/ticker 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 20 11:49:14 ubuntu-1gb-fsn1-1 python[848862]: 2026-12-20 11:49:14 [I] yapay zeka: 0 gir, 2 bekle, 10 girme
-Dec 20 11:50:59 ubuntu-1gb-fsn1-1 python[848862]: 2026-12-20 11:50:59 [I] yapay zeka: 1 gir, 4 bekle, 7 girme
-Dec 20 12:04:04 ubuntu-1gb-fsn1-1 python[848862]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 14 istek (son 10 sn 13): quote/depth 6, quote/klines 6, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 20 12:06:23 ubuntu-1gb-fsn1-1 python[848862]: 2026-12-20 12:06:23 [I] yapay zeka: 2 gir, 1 bekle, 9 girme
-Dec 20 12:07:03 ubuntu-1gb-fsn1-1 python[848862]: 2026-12-20 12:07:03 [I] bas trader (claude-opus-5-5): CYS SHORT gir %37 -> SHORT bekle %34; STRK LONG gir %33 -> LONG girme %20
-Dec 20 12:16:27 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 20 12:16:28 ubuntu-1gb-fsn1-1 python[848862]: 2026-12-20 12:16:28 Bot durduruldu (guvenli kapanis)
 Dec 20 12:16:28 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
 Dec 20 12:16:28 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
 Dec 20 12:16:28 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 13.130s CPU time over 30min 32.903s wall clock time, 144.7M memory peak.
@@ -798,3 +785,16 @@ Dec 21 21:12:25 ubuntu-1gb-fsn1-1 python[900371]: 2026-12-21 21:12:25 [I] FOGO-U
 Dec 21 21:12:29 ubuntu-1gb-fsn1-1 python[900371]: 2026-12-21 21:12:29 ntfy bildirimi gitti: Bot işlem açtı: FOGO SHORT
 Dec 21 21:12:29 ubuntu-1gb-fsn1-1 python[900371]: 2026-12-21 21:12:29 ACILDI [I] FOGO-USDT SHORT | giris 0.001272 stop 0.00137 hedef 0.00104 | 3.09669e+06 adet, 5x, risk 303.48 USDT (%0.50)
 Dec 21 21:12:29 ubuntu-1gb-fsn1-1 python[900371]: 2026-12-21 21:12:29 [I] FOGO SHORT ACILDI: guven %40, stop %7.54, hedef %18.37, beklenen +0.35R · BTC %4 düşerken FOGO %5,3 yükseldi ve 20 günlük trendi aşağı; bu, düşüşe geç kalan coin durumudur ve ölçülen en güçlü hücredir. 0,0012695 kırılımı tutmadı ve ka
+Dec 21 21:17:06 ubuntu-1gb-fsn1-1 python[900371]: 2026-12-21 21:17:06 [I] ani hareket (HOME): 30 dakikalik sira beklenmeden taraniyor
+Dec 21 21:17:06 ubuntu-1gb-fsn1-1 python[900371]: 2026-12-21 21:17:06 [I] deneyim hafizasi: 314711 gecmis + 34853 canli kayit
+Dec 21 21:17:08 ubuntu-1gb-fsn1-1 python[900371]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 8 istek (son 10 sn 8): quote/klines 4, quote/ticker 2, quote/depth 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 21 21:19:50 ubuntu-1gb-fsn1-1 python[900371]: 2026-12-21 21:19:50 [I] yapay zeka: 1 gir, 0 bekle, 11 girme; acik islem: koru
+Dec 21 21:20:12 ubuntu-1gb-fsn1-1 python[900371]: 2026-12-21 21:20:12 [I] bas trader (claude-opus-5-5): HUMA SHORT gir %37 -> SHORT gir %38
+Dec 21 21:20:19 ubuntu-1gb-fsn1-1 python[900371]: 2026-12-21 21:20:19 [I] HUMA-USDT SHORT: limit emir 0.005148 bekliyor (944600 adet, en cok 15 dk; piyasa 0.005143)
+Dec 21 21:20:24 ubuntu-1gb-fsn1-1 python[900371]: 2026-12-21 21:20:24 [I] HUMA-USDT SHORT: limit emir doldu (221577 / 944600 adet, 0.005148)
+Dec 21 21:20:25 ubuntu-1gb-fsn1-1 python[900371]: 2026-12-21 21:20:25 ntfy bildirimi gitti: Bot işlem açtı: HUMA SHORT
+Dec 21 21:20:25 ubuntu-1gb-fsn1-1 python[900371]: 2026-12-21 21:20:25 ACILDI [I] HUMA-USDT SHORT | giris 0.005148 stop 0.00546 hedef 0.00437 | 221577 adet, 5x, risk 69.13 USDT (%0.50)
+Dec 21 21:20:25 ubuntu-1gb-fsn1-1 python[900371]: 2026-12-21 21:20:25 HUMA-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 21 21:20:25 ubuntu-1gb-fsn1-1 python[900371]: 2026-12-21 21:20:25 [I] HUMA SHORT ACILDI: guven %38, stop %6.1, hedef %15.08, beklenen +0.22R · Bitcoin yüzde 4 düşerken HUMA yüzde 5 yükseldi ve 20 günlük trendi aşağı; bu, en güçlü ölçülen geç kalan coin durumu. 0,00525 ve 0,00512 üstündeki kırılımlar tu
+Dec 21 21:20:31 ubuntu-1gb-fsn1-1 python[900371]: 2026-12-21 21:20:31 [I] HUMA-USDT: adet 221577 -> 944600 (giris 0.005148); stop yeni adetle yenileniyor
+Dec 21 21:20:32 ubuntu-1gb-fsn1-1 python[900371]: 2026-12-21 21:20:32 HUMA-USDT: adet degisti, stop yenilendi, stop -> 0.00546

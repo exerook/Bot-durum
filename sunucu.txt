@@ -1,14 +1,14 @@
-Mon Dec 21 09:15:24 PM UTC 2026
- 21:15:24 up 23 days, 23:22,  0 users,  load average: 0.23, 0.12, 0.10
+Mon Dec 21 09:22:21 PM UTC 2026
+ 21:22:21 up 23 days, 23:29,  0 users,  load average: 0.11, 0.16, 0.11
                total        used        free      shared  buff/cache   available
-Mem:             927         283         140           4         529         643
+Mem:             927         390          16           4         546         536
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 21:12:17 UTC NRestarts=0 MemoryCurrent=44666880 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 21:12:17 UTC NRestarts=0 MemoryCurrent=39874560 
-bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 21:12:17 UTC NRestarts=0 MemoryCurrent=37416960 
-heartbeat: 2026-12-21T21:15:21+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 21:12:17 UTC NRestarts=0 MemoryCurrent=167149568 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 21:12:17 UTC NRestarts=0 MemoryCurrent=45072384 
+bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 21:12:17 UTC NRestarts=0 MemoryCurrent=37187584 
+heartbeat: 2026-12-21T21:22:18+00:00
 kod: 414efa2 Çok oynak coin elenmez: en geniş stop %8 -> %20, işlem riski %0,5 aynı
 oto guncelleme: active
 2026-12-21 16:44:17 guncellendi a2a8796 Strateji haritası: yapay zekâ her stratejiyi ve hangi durumda tuttuğunu bilir | yeniden baslatildi | degisen: ai_islem.py ai_trader.py tarayici.py tests/test_ai_islem.py tests/test_tarayici.py
