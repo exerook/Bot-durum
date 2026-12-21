@@ -1,17 +1,17 @@
-Mon Dec 21 05:55:20 AM UTC 2026
- 05:55:20 up 23 days,  8:02,  0 users,  load average: 0.12, 0.11, 0.09
+Mon Dec 21 05:58:31 AM UTC 2026
+ 05:58:31 up 23 days,  8:05,  0 users,  load average: 0.23, 0.16, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         342          34           4         576         584
-Swap:           2047         107        1940
+Mem:             927         367          18           4         567         560
+Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 20:30:27 UTC NRestarts=0 MemoryCurrent=145981440 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 20:30:27 UTC NRestarts=0 MemoryCurrent=41717760 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-20 20:30:27 UTC NRestarts=0 MemoryCurrent=25579520 
-heartbeat: 2026-12-21T05:55:16+00:00
-kod: d4ab629 Not: açık pozisyon fikirlerinin ölçümü bitti (olay yetersiz)
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 05:55:22 UTC NRestarts=0 MemoryCurrent=147156992 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 05:55:24 UTC NRestarts=0 MemoryCurrent=41009152 
+bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 05:55:24 UTC NRestarts=0 MemoryCurrent=36708352 
+heartbeat: 2026-12-21T05:58:27+00:00
+kod: ac10784 Hata düzeltmeleri: yapay zekâ açık işlemde masraf düşülmüş gerçek kârı görür; panel stop kârdayken 'kârda uzatılmazsa' yazmaz; rapor 52 saat
 oto guncelleme: active
-2026-12-20 19:29:06 guncellendi c4f718a Panel: açık işlem kaç USDT kazandırır / kaybettirir ve en geç ne zaman kapanır | yeniden baslatildi | degisen: deploy/panel.py tests/test_panel.py
 2026-12-20 19:39:16 guncellendi 4b8876e Panel: yarım kaydedilmiş giriş nedeninin asıl kısmı artık atılmıyor (APR) | yeniden baslatildi | degisen: tests/test_panel.py yardim.py
 2026-12-20 20:10:16 guncellendi e0b7828 4 saatlik kırılım (tür K): sinyali kod bulur, girişe Opus karar verir, stop peşinden gelir, en çok 20 gü | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py deploy/durum.py deploy/ekran.html deploy/konus.py deploy/panel.py kirilim.py sistem.py tests/test_ai_islem.py tests/test_env_dosya.py tests/test_kirilim.py
 2026-12-20 20:30:27 guncellendi fb23ccd Kısa vadeli işlem aynı anda en çok 1: ölçülmüş kırılıma ortak riskte hep yer kalsın | yeniden baslatildi | degisen: ayarlar.env tests/test_env_dosya.py
+2026-12-21 05:55:24 guncellendi ac10784 Hata düzeltmeleri: yapay zekâ açık işlemde masraf düşülmüş gerçek kârı görür; panel stop kârdayk | yeniden baslatildi | degisen: ai_islem.py bot.py deploy/panel.py tests/test_ai_islem.py tests/test_panel.py
