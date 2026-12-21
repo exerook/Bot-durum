@@ -1,7 +1,7 @@
-# Bot durumu — 2026-12-21 23:17 UTC
+# Bot durumu — 2026-12-21 23:27 UTC
 
 Mod: DEMO (VST)
-Bakiye: 63,359.87 USDT · bugün %+0.14 · başlangıçtan (21.12 21:22 UTC, 63,276.53) beri +83.34
+Bakiye: 63,361.89 USDT · bugün %+0.10 · başlangıçtan (21.12 21:22 UTC, 63,276.53) beri +85.36
 Bot tuşu: açık
 Sorun: yok
 Açık: [K] AVAX-USDT SHORT 1929 adet · giriş 5.764 · stop 6.031 · hedef yok, stop peşinden geliyor · 21.12 12:51 UTC
@@ -14,7 +14,7 @@ Bitti: 20.12 02:00 [I] TAO LONG +9.58 USDT · stop (kârda çekilmişti)
 Bitti: 19.12 22:36 [I] SUI SHORT -76.62 USDT · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
 
 YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 225 (hata 1, yarım kalıp yeniden sorulan 2, okunamayan 0) · harcama ~2.73 USD (bugün 0.76) · ön bellek tarama: okunan %76 (126 bin token) · ön bellek baş trader: okunan %0 (0 bin token) · SON ONAY claude-opus-5-5: çağrı 83 (hata 0, okunamayan 0, bütçeden atlanan 66), kendiliğinden fırsat bakışı 11, gir 5 / bekle 48 / girme 60, harcama ~6.32 USD (bugün 2.35 / 2.36) · son 31 gün toplam ~9.78 / 96 USD (konuşma dahil: 0.77)
-YZ tarayıcı: 231 tarama · son 13 dk önce: 58 coin, 153 sn (okunamayan / yeni 1) · en çok yükselen: HOME %+123.8, ICEBERG %+38.2, KAT %+22.5, FRAX %+17.9, TRUST %+17.6, GRIFFAIN %+16.8 (çok az işlem görüyor), EDGEX %+16.5 (çok az işlem görüyor), NAIWA %+15.9, GWEI %+15.5, LONGXIA %+15.3 (çok az işlem görüyor) · en çok düşen: SKYAI %-51.6 (çok oynak, stop sığmaz), INIT %-44.5, TAC %-38, CLO %-29.5, CLAWDE %-24.4 (çok az işlem görüyor), TWO %-22.1, ETCHY %-21.3, AGENC %-21 (10 günden yeni), BROK %-20.8 (çok az işlem görüyor), BTW %-19.6 · ani hareket taraması 24 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: yok · öne çıkan: HOME g0 4s+ 1s+ 24s+124.2% 7g+117.3% hacim x8.4, TRUST g+ 4s+ 1s+ 24s+17.6% 7g+15.1% hacim x2.2, INIT g+ 4s- 1s- 24s-44.5% 7g+8.4% hacim x1.5
+YZ tarayıcı: 231 tarama · son 23 dk önce: 58 coin, 153 sn (okunamayan / yeni 1) · en çok yükselen: HOME %+123.8, ICEBERG %+38.2, KAT %+22.5, FRAX %+17.9, TRUST %+17.6, GRIFFAIN %+16.8 (çok az işlem görüyor), EDGEX %+16.5 (çok az işlem görüyor), NAIWA %+15.9, GWEI %+15.5, LONGXIA %+15.3 (çok az işlem görüyor) · en çok düşen: SKYAI %-51.6 (çok oynak, stop sığmaz), INIT %-44.5, TAC %-38, CLO %-29.5, CLAWDE %-24.4 (çok az işlem görüyor), TWO %-22.1, ETCHY %-21.3, AGENC %-21 (10 günden yeni), BROK %-20.8 (çok az işlem görüyor), BTW %-19.6 · ani hareket taraması 24 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: yok · öne çıkan: HOME g0 4s+ 1s+ 24s+124.2% 7g+117.3% hacim x8.4, TRUST g+ 4s+ 1s+ 24s+17.6% 7g+15.1% hacim x2.2, INIT g+ 4s- 1s- 24s-44.5% 7g+8.4% hacim x1.5
 YZ deneyim hafızası: 350,114 durum (314,711 geçmiş 2 yıl + 35,403 canlı) · kalıcı karar defteri: 362 sonuç · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): 5 işlem · kazanma %60 · ort kazanç +0.23R / kayıp -0.53R · kâr faktörü 0.67 · net -0.35R (-56.56 USDT) · en büyük düşüş 0.98R · gerçek hesap masrafıyla: hesaplanmadı, veri 5 işlemden yalnız 2 tanesinde var · kural: 30 işlemde eksiyse boy yarıya iner / durur
   YZ bitti: SUI SHORT -0.55R (-76.62 USDT) · güven %27 · 1.5 saat · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor. · plana hiç dokunulmasaydı +2.65R
@@ -30,7 +30,7 @@ YZ limit giriş ölçümü (5 giriş): limit 2 · piyasa (yeniden başlama) 2 ·
   K açılış denemesi (emirsiz): tamam: STRK gir %43 (Hacim ortalamanın 2,8 katı, son 7 günde %41 yükselmiş ve fiyat kırılan seviyenin %5 üstünde tutuyor. Geçmişte en iyi sonuç veren güçlü grubu); ONDO gir %40 (Hacim ortalamanın 2,1 katı, 7 günde %9 düşmüş ve fiyat 0,2011 seviyesinin altında kalıyor. Düşüş yönlü kırılımlar geçmişte daha kârlı oldu.)
   K sanal defter (kuralla, karışılmadan; masraf sonrası): hepsi henüz yok · baş trader gir dedi henüz yok · girme dedi (ne kaçırdı) henüz yok · süren 1 · geçmiş ölçüm: 266 işlemde ort +0,23R, kazanan %35
   K süren: AVAX SHORT 21.12 12:00 · gir %37 · AÇILDI · şimdi +0.04R · Kırılım tutuyor: fiyat 5,792 ile 5,819 seviyesinin altında, piyasa da zayıf (52 coinden yalnız 6'sı artıda).
-YZ karar ölçümü (her karar sanal izlenir, masraf sonrası; yalnız 56 saati dolanlar sayılır): açılan henüz yok · gir / bekle dedi, kod reddetti henüz yok · girme dedi (ne kaçırdı) henüz yok · taban: yalnız hafıza 25 karar, hedefe %51, ort +0.69R · süresi dolmamış 534
+YZ karar ölçümü (her karar sanal izlenir, masraf sonrası; yalnız 56 saati dolanlar sayılır): açılan henüz yok · gir / bekle dedi, kod reddetti henüz yok · girme dedi (ne kaçırdı) henüz yok · taban: yalnız hafıza 26 karar, hedefe %52, ort +0.73R · süresi dolmamış 533
 YZ son onay ölçümü (küçük modelin planları, masraf sonrası): onayladığı henüz yok · reddettiği (ne kaçırdı) henüz yok · güçlü modelin kendi planları henüz yok
   YZ baş trader (21.12 22:06 UTC): KAT SHORT gir %36 -> SHORT GIRME %32: Düşüşe geç kalan coin durumu var (Bitcoin %-3,2, KAT %+24, 20 günlük trend aşağı), ama fonlama saatlik %-0,255 ve bu 24 saatte yaklaşık %6, yani riskin 0,6 katı masraf demek.
 YZ yer dolu ya da kapı engeli: son 24 saatte 2 plan baş tradera gitmedi (bu coinde zaten açık işlem var: 2)

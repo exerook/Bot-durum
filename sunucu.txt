@@ -1,14 +1,14 @@
-Mon Dec 21 11:17:13 PM UTC 2026
- 23:17:13 up 24 days,  1:23,  0 users,  load average: 0.25, 0.18, 0.11
+Mon Dec 21 11:27:23 PM UTC 2026
+ 23:27:23 up 24 days,  1:34,  0 users,  load average: 0.09, 0.13, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         393          17           4         542         533
+Mem:             927         389          20           4         542         537
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
 bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 21:32:25 UTC NRestarts=0 MemoryCurrent=157057024 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 21:32:26 UTC NRestarts=0 MemoryCurrent=42655744 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 21:32:26 UTC NRestarts=0 MemoryCurrent=42663936 
 bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 21:32:26 UTC NRestarts=0 MemoryCurrent=37191680 
-heartbeat: 2026-12-21T23:17:10+00:00
+heartbeat: 2026-12-21T23:27:20+00:00
 kod: 2a9685a Günlük zarar sınırı -%8 -> -%10 (kullanıcı)
 oto guncelleme: active
 2026-12-21 18:39:54 guncellendi 33250a7 Kısa vadeli en çok 4 işlem (toplam risk %2, işlem riski %0,5 aynı); tarama yalnız %5 üstü hayalet defter | yeniden baslatildi | degisen: ai_islem.py ayarlar.env tests/test_ai_islem.py tests/test_env_dosya.py
