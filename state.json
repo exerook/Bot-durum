@@ -1,29 +1,29 @@
 {
  "trades": {
-  "cb1E97851756HOME": {
+  "cb1E97851909HOME": {
    "symbol": "HOME-USDT",
    "side": "SHORT",
    "strat": "E",
-   "entry": 0.005166,
-   "stop": 0.006716,
-   "stop0": 0.006716,
+   "entry": 0.00527,
+   "stop": 0.006881,
+   "stop0": 0.006881,
    "target": null,
-   "dist": 0.0015497999999999996,
-   "qty": 962649.2,
-   "opened_ms": 1797851756122,
-   "best": 0.00517,
-   "stop_id": "2134971137728798720",
+   "dist": 0.0015878999999999997,
+   "qty": 4948552.3,
+   "opened_ms": 1797851909617,
+   "best": 0.005256,
+   "stop_id": "2134972190717206528",
    "tp_id": "",
    "reasons": [
     "elle acildi, bot takipte"
    ],
    "units": [
     [
-     0.005166,
-     962649.2
+     0.00527,
+     4948552.3
     ]
    ],
-   "net": -197.6,
+   "net": -2155.02,
    "tepe": 0.0
   }
  },
@@ -162,8 +162,8 @@
  "gun": {
   "gun": "2026-12-21",
   "bas": 26320.4776,
-  "pct": -0.57,
-  "ms": 1797851813211
+  "pct": -8.71,
+  "ms": 1797852400038
  },
  "haber_ms": 1797836437450,
  "surum": 2,
@@ -294,6 +294,17 @@
    "cikis": 0.02319,
    "neden": "stop (k\u00e2rda \u00e7ekilmi\u015fti)",
    "gerekce": "24 saatte %24 y\u00fckselen coin 30 g\u00fcnl\u00fck 0,02486 direncinin dibinde, son 15 dakikal\u0131k mum y\u00fcksek hacimle eksi ve kalabal\u0131k 2'ye 1 long; buradan girmek sert hareketi kovalamak olur. 0,0225 ve 0,0213 k\u0131r\u0131l\u0131mlar\u0131 3 saattir tutuyor, hacim 4,85 kat; 0,0229'a geri \u00e7ekilmede trend y\u00f6n\u00fcnde giri\u015f daha sa\u011fla"
+  },
+  {
+   "t": 1797851830990,
+   "c": "HOME",
+   "y": "SHORT",
+   "k": "E",
+   "net": -134.03,
+   "giris": 0.005166,
+   "cikis": 0.0053,
+   "neden": "elle kapat\u0131ld\u0131",
+   "gerekce": ""
   }
  ],
  "limit_olcum": [

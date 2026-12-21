@@ -1,10 +1,11 @@
-# Bot durumu — 2026-12-21 11:17 UTC
+# Bot durumu — 2026-12-21 11:27 UTC
 
 Mod: DEMO (VST)
-Bakiye: 26,107.77 USDT · bugün %-0.57 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri -292.58
+Bakiye: 23,964.14 USDT · bugün %-8.71 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri -2,436.21
 Bot tuşu: açık
 Sorun: yok
-Açık: [E] HOME-USDT SHORT 962649 adet · giriş 0.005166 · stop 0.006716 · hedef 0 · 21.12 11:15 UTC
+Açık: [E] HOME-USDT SHORT 4.94855e+06 adet · giriş 0.00527 · stop 0.006881 · hedef 0 · 21.12 11:18 UTC
+Bitti: 21.12 11:17 [E] HOME SHORT -134.03 USDT · elle kapatıldı
 Bitti: 21.12 09:02 [I] APR LONG +36.12 USDT · stop (kârda çekilmişti)
 Bitti: 21.12 05:46 [I] AAVE SHORT +42.69 USDT · stop (kârda çekilmişti)
 Bitti: 20.12 13:35 [I] EVAA SHORT -68.33 USDT · YZ kapattı: Fiyat 0,4877 direncinin üstüne geçti; dirençten tepki beklentisi gerçekleşmedi. Fikir bozuldu, zarar yaklaşık 0,46R iken çıkıyoruz.
@@ -12,7 +13,7 @@ Bitti: 20.12 02:00 [I] TAO LONG +9.58 USDT · stop (kârda çekilmişti)
 Bitti: 19.12 22:36 [I] SUI SHORT -76.62 USDT · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
 
 YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 196 (hata 1, yarım kalıp yeniden sorulan 2, okunamayan 0) · harcama ~2.36 USD (bugün 0.39) · SON ONAY claude-opus-5-5: çağrı 68 (hata 0, okunamayan 0, bütçeden atlanan 63), kendiliğinden fırsat bakışı 11, gir 2 / bekle 37 / girme 56, harcama ~4.86 USD (bugün 0.90 / 2.38) · son 31 gün toplam ~7.70 / 96 USD (konuşma dahil: 0.52)
-YZ tarayıcı: 202 tarama · son 4 dk önce: 54 coin, 147 sn (okunamayan / yeni 0) · en çok yükselen: HOME %+66.6 (demoda alış-satış farkı geniş), ICEBERG %+40.5 (demoda alış-satış farkı geniş), ALM %+37.3 (çok oynak, stop sığmaz), FRAX %+31.9, BITLIGHT %+15.2 (çok az işlem görüyor), MAGMA %+14.8 (çok az işlem görüyor), XDP %+13.3 (çok az işlem görüyor), SIREN %+12 (demoda alış-satış farkı geniş), POWER %+11.4, JCT %+10.3 (çok az işlem görüyor) · en çok düşen: BTW %-39.1 (çok oynak, stop sığmaz), TAC %-34.8 (demoda alış-satış farkı geniş), CLAWDE %-23.2, O %-21.1, ONDO %-18.4, RESOLV %-17.5 (çok oynak, stop sığmaz), ICNT %-16.3, SKYAI %-15.9 (çok oynak, stop sığmaz), AGENC %-15.9 (demoda alış-satış farkı geniş), STRN %-15.4 (demoda alış-satış farkı geniş) · ani hareket taraması 17 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: 1000PEPE, INJ, ARB, GALA, JTO, APT, RENDER, 10000SATS, FLOKI · öne çıkan: INIT g+ 4s0 1s0 24s-8.9% 7g+100.9% hacim x1.3, BTW g0 4s- 1s- 24s-45.9% 7g-68.7% hacim x3.5, FRAX g+ 4s+ 1s+ 24s+34.5% 7g+137.3% hacim x2.6
+YZ tarayıcı: 202 tarama · son 14 dk önce: 54 coin, 147 sn (okunamayan / yeni 0) · en çok yükselen: HOME %+66.6 (demoda alış-satış farkı geniş), ICEBERG %+40.5 (demoda alış-satış farkı geniş), ALM %+37.3 (çok oynak, stop sığmaz), FRAX %+31.9, BITLIGHT %+15.2 (çok az işlem görüyor), MAGMA %+14.8 (çok az işlem görüyor), XDP %+13.3 (çok az işlem görüyor), SIREN %+12 (demoda alış-satış farkı geniş), POWER %+11.4, JCT %+10.3 (çok az işlem görüyor) · en çok düşen: BTW %-39.1 (çok oynak, stop sığmaz), TAC %-34.8 (demoda alış-satış farkı geniş), CLAWDE %-23.2, O %-21.1, ONDO %-18.4, RESOLV %-17.5 (çok oynak, stop sığmaz), ICNT %-16.3, SKYAI %-15.9 (çok oynak, stop sığmaz), AGENC %-15.9 (demoda alış-satış farkı geniş), STRN %-15.4 (demoda alış-satış farkı geniş) · ani hareket taraması 17 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: 1000PEPE, INJ, ARB, GALA, JTO, APT, RENDER, 10000SATS, FLOKI · öne çıkan: INIT g+ 4s0 1s0 24s-8.9% 7g+100.9% hacim x1.3, BTW g0 4s- 1s- 24s-45.9% 7g-68.7% hacim x3.5, FRAX g+ 4s+ 1s+ 24s+34.5% 7g+137.3% hacim x2.6
 YZ deneyim hafızası: 344,191 durum (314,711 geçmiş 2 yıl + 29,480 canlı) · kalıcı karar defteri: 220 sonuç · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): 5 işlem · kazanma %60 · ort kazanç +0.23R / kayıp -0.53R · kâr faktörü 0.67 · net -0.35R (-56.56 USDT) · en büyük düşüş 0.98R · gerçek hesap masrafıyla: hesaplanmadı, veri 5 işlemden yalnız 2 tanesinde var · kural: 30 işlemde eksiyse boy yarıya iner / durur
   YZ bitti: SUI SHORT -0.55R (-76.62 USDT) · güven %27 · 1.5 saat · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
@@ -39,4 +40,4 @@ YZ son tarama (21.12 11:13 UTC), küçük modelin piyasa özeti: BTC 24 saatte g
   öneri (küçük model): EIGEN bekle SHORT güven %31: 0,0760 ve 0,0786 destekleri kırılıp altında kapandı; geri test bekliyorum. Hedef 0,0672 yaklaşık 3 kat, güven 31 ile sınırda geçiyor. · açılmadı: son onay 3 dk önce cevapladı: girme SHORT, güven %28
   öneri (küçük model): ICNT girme SHORT güven %38: Destekler art arda kırıldı, 24 saatte eksi 14,5 ve BTC'den 12 puan zayıf. Ama masraftan sonra kazanç riskin 1,6 katı, güven 38 bunu geçmiyor; hesap tutmuyor.
 Yaklaşan ABD verisi: 23.12 13:30 UTC Core PCE Price Index m/m, 23.12 13:30 UTC Final GDP q/q
-Durum dosyası alanları: {"trades": 1, "giris_bek": 0, "elle_gor": 0, "ai_i": 14, "ai_plan": 5, "tek_bas": 2, "gun": 4, "haber_ms": 1797836437450, "surum": 2, "haber": 2, "ai_karne": 5, "biten": 5, "limit_olcum": 2}
+Durum dosyası alanları: {"trades": 1, "giris_bek": 0, "elle_gor": 0, "ai_i": 14, "ai_plan": 5, "tek_bas": 2, "gun": 4, "haber_ms": 1797836437450, "surum": 2, "haber": 2, "ai_karne": 5, "biten": 6, "limit_olcum": 2}
