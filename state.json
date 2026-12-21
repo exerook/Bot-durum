@@ -77,6 +77,27 @@
    "kayma": 0.0,
    "taraf": -1,
    "son_ms": 1797876382937
+  },
+  "FOGO": {
+   "coin": "FOGO",
+   "karar": "bekle",
+   "yon": "SHORT",
+   "giris": 0.00134,
+   "stop": 0.00143,
+   "hedef": 0.001125,
+   "guven": 36,
+   "plan": true,
+   "strateji": "ge\u00e7 kalan coin",
+   "gerekce": "BTC d\u00fc\u015ferken FOGO 4 saatte y\u00fczde 15 y\u00fckseldi ve 20 g\u00fcnl\u00fck y\u00f6n\u00fc a\u015fa\u011f\u0131; bu yakalanma durumunun ta kendisi. Ama son saat y\u00fczde 8.6 hacimli y\u00fckseldi, yeni tepe yapan\u0131n \u00f6n\u00fcne ge\u00e7memek i\u00e7in 0.00134 tepesi ile 0.00136 direncinde d\u00f6n\u00fc\u015f mumu bekliyorum.",
+   "bozan": "Saatlik kapan\u0131\u015f 11 kez dokunulmu\u015f 0.001415 direncinin \u00fcst\u00fcnde gelirse fikir biter.",
+   "id": "o6b296389FOGO",
+   "a24": 0.031417624521072794,
+   "hafiza_p": 0.3599999999999999,
+   "t": 1797874569458,
+   "onay": true,
+   "kayma": 0.0,
+   "taraf": 1,
+   "son_ms": 1797888990484
   }
  },
  "tek_bas": {
@@ -86,8 +107,8 @@
  "gun": {
   "gun": "2026-12-21",
   "bas": 113152.4321,
-  "pct": 0.05,
-  "ms": 1797873940867,
+  "pct": 0.04,
+  "ms": 1797874608816,
   "kasa_sifir": "2026-12-21"
  },
  "haber_ms": 1797858041962,
