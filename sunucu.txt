@@ -1,14 +1,14 @@
-Mon Dec 21 05:05:08 PM UTC 2026
- 17:05:08 up 23 days, 19:11,  0 users,  load average: 0.20, 0.13, 0.10
+Mon Dec 21 05:07:01 PM UTC 2026
+ 17:07:01 up 23 days, 19:13,  0 users,  load average: 0.15, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         372          36           4         544         555
+Mem:             927         372          39           4         540         554
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 16:44:16 UTC NRestarts=0 MemoryCurrent=172785664 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 16:44:17 UTC NRestarts=0 MemoryCurrent=43319296 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 16:44:16 UTC NRestarts=0 MemoryCurrent=169721856 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 16:44:17 UTC NRestarts=0 MemoryCurrent=43442176 
 bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 16:44:17 UTC NRestarts=0 MemoryCurrent=37249024 
-heartbeat: 2026-12-21T17:05:07+00:00
+heartbeat: 2026-12-21T17:06:57+00:00
 kod: a2a8796 Strateji haritası: yapay zekâ her stratejiyi ve hangi durumda tuttuğunu bilir
 oto guncelleme: active
 2026-12-21 13:52:17 guncellendi 72af87c CLAUDE.md: kaplumbağa kuralları ve kazanana ekleme ölçüldü (2 yıl, 30 coin) | yeniden baslatildi | degisen: ai_islem.py tests/test_ai_islem.py
