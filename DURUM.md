@@ -1,7 +1,7 @@
-# Bot durumu — 2026-12-21 03:39 UTC
+# Bot durumu — 2026-12-21 03:50 UTC
 
 Mod: DEMO (VST)
-Bakiye: 26,406.76 USDT · bugün %+0.33 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri +6.41
+Bakiye: 26,399.83 USDT · bugün %+0.30 · başlangıçtan (19.12 17:56 UTC, 26,400.35) beri -0.52
 Bot tuşu: açık
 Sorun: yok
 Açık: [I] APR-USDT LONG 88745.4 adet · giriş 0.02276 · stop 0.0214 · hedef 0.0273 · 20.12 15:29 UTC
@@ -11,7 +11,7 @@ Bitti: 20.12 02:00 [I] TAO LONG +9.58 USDT · stop (kârda çekilmişti)
 Bitti: 19.12 22:36 [I] SUI SHORT -76.62 USDT · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
 
 YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 174 (hata 1, yarım kalıp yeniden sorulan 1, okunamayan 0) · harcama ~2.07 USD (bugün 0.10) · SON ONAY claude-opus-5-5: çağrı 56 (hata 0, okunamayan 0, bütçeden atlanan 63), kendiliğinden fırsat bakışı 7, gir 2 / bekle 30 / girme 46, harcama ~4.02 USD (bugün 0.06 / 2.38) · son 31 gün toplam ~6.05 / 96 USD
-YZ tarayıcı: 181 tarama · son 5 dk önce: 54 coin, 143 sn (okunamayan / yeni 2) · en çok yükselen: TWO %+29.1 (çok az işlem görüyor), SKYAI %+25.6 (çok oynak, stop sığmaz), ALM %+24.6 (demoda alış-satış farkı geniş), ETCHY %+21.2 (10 günden yeni), STRK %+21.1, RESOLV %+19.2 (çok oynak, stop sığmaz), XDP %+18.7 (çok az işlem görüyor), CYS %+18.6 (çok oynak, stop sığmaz), POWER %+14.6, FRAX %+12.4 · en çok düşen: BTW %-38 (çok oynak, stop sığmaz), CLAWDE %-29.6, TAC %-29.5 (çok az işlem görüyor), AKE %-27.6, MMT %-19.9, O %-19.6, MONTRA %-16.7 (çok az işlem görüyor), BROK %-15.4 (10 günden yeni), GENIUS %-15.3 (çok az işlem görüyor), MIHAO %-14.7 (çok az işlem görüyor) · ani hareket taraması 13 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: 1000PEPE, INJ, ARB, APT, ADA, GALA, CRV, RENDER, 10000SATS, CFX · öne çıkan: ONDO g- 4s- 1s- 24s-12.8% 7g-11.8% hacim x3.1, OPENEDEN g0 4s0 1s- 24s-14.4% 7g-52.6% hacim x0.1, POWER g+ 4s0 1s+ 24s+15.0% 7g+21.0% hacim x0.3
+YZ tarayıcı: 181 tarama · son 16 dk önce: 54 coin, 143 sn (okunamayan / yeni 2) · en çok yükselen: TWO %+29.1 (çok az işlem görüyor), SKYAI %+25.6 (çok oynak, stop sığmaz), ALM %+24.6 (demoda alış-satış farkı geniş), ETCHY %+21.2 (10 günden yeni), STRK %+21.1, RESOLV %+19.2 (çok oynak, stop sığmaz), XDP %+18.7 (çok az işlem görüyor), CYS %+18.6 (çok oynak, stop sığmaz), POWER %+14.6, FRAX %+12.4 · en çok düşen: BTW %-38 (çok oynak, stop sığmaz), CLAWDE %-29.6, TAC %-29.5 (çok az işlem görüyor), AKE %-27.6, MMT %-19.9, O %-19.6, MONTRA %-16.7 (çok az işlem görüyor), BROK %-15.4 (10 günden yeni), GENIUS %-15.3 (çok az işlem görüyor), MIHAO %-14.7 (çok az işlem görüyor) · ani hareket taraması 13 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: 1000PEPE, INJ, ARB, APT, ADA, GALA, CRV, RENDER, 10000SATS, CFX · öne çıkan: ONDO g- 4s- 1s- 24s-12.8% 7g-11.8% hacim x3.1, OPENEDEN g0 4s0 1s- 24s-14.4% 7g-52.6% hacim x0.1, POWER g+ 4s0 1s+ 24s+15.0% 7g+21.0% hacim x0.3
 YZ deneyim hafızası: 340,786 durum (314,711 geçmiş 2 yıl + 26,075 canlı) · kalıcı karar defteri: 176 sonuç · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): 3 işlem · kazanma %33 · ort kazanç +0.07R / kayıp -0.53R · kâr faktörü 0.07 · net -0.98R (-135.37 USDT) · en büyük düşüş 0.98R · kural: 30 işlemde eksiyse boy yarıya iner / durur
   YZ bitti: SUI SHORT -0.55R (-76.62 USDT) · güven %27 · 1.5 saat · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
