@@ -1,14 +1,14 @@
-Mon Dec 21 02:52:28 PM UTC 2026
- 14:52:28 up 23 days, 16:59,  0 users,  load average: 0.16, 0.13, 0.10
+Mon Dec 21 03:02:28 PM UTC 2026
+ 15:02:28 up 23 days, 17:09,  0 users,  load average: 0.10, 0.15, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         368          41           4         543         558
+Mem:             927         370          37           4         545         557
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 13:52:16 UTC NRestarts=0 MemoryCurrent=132804608 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 13:52:17 UTC NRestarts=0 MemoryCurrent=44830720 
-bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 13:52:17 UTC NRestarts=0 MemoryCurrent=37384192 
-heartbeat: 2026-12-21T14:52:21+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 13:52:16 UTC NRestarts=0 MemoryCurrent=132530176 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 13:52:17 UTC NRestarts=0 MemoryCurrent=46215168 
+bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 13:52:17 UTC NRestarts=0 MemoryCurrent=37142528 
+heartbeat: 2026-12-21T15:02:24+00:00
 kod: 40cd4a5 CLAUDE.md: para yolunu kullanıcı getirmeden ara (kullanıcı kuralı)
 oto guncelleme: active
 2026-12-21 10:35:17 guncellendi 9a1ac21 Analiz düzeltmeleri: boş pozisyon listesi stopu silmez, stop plandan geniş konmaz, kapanmış pozisyona "kapa | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py deploy/konus.py deploy/panel.py notify.py tests/test_ai_islem.py tests/test_ai_trader.py tests/test_bot.py tests/test_konus.py tests/test_panel.py

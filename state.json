@@ -55,27 +55,6 @@
   "gun": "2026-12-21"
  },
  "ai_plan": {
-  "1000BONK": {
-   "coin": "1000BONK",
-   "karar": "bekle",
-   "yon": "SHORT",
-   "giris": 0.001956,
-   "stop": 0.001992,
-   "hedef": 0.001826,
-   "guven": 32,
-   "plan": true,
-   "strateji": "geri \u00e7ekilme",
-   "gerekce": "0.0019755 ve 0.002018 destekleri k\u0131r\u0131ld\u0131, saatlerdir alt\u0131nda kapan\u0131yor. Long/short oran\u0131 1.53 ve fonlama art\u0131da, yani kalabal\u0131k y\u00fckseli\u015fte ama fiyat d\u00fc\u015f\u00fcyor. Yine de fiyat 8 kez dokunulmu\u015f 0.00191 deste\u011fine yaln\u0131z %1.5 uzak, \u015fimdiden satmak destek \u00f6n\u00fcnde k\u00f6t\u00fc bir giri\u015f olur. 0.001956 civar\u0131na geri testte diren\u00e7 tepkisi gelirse satar\u0131m.",
-   "bozan": "Fiyat 0.001992 \u00fcst\u00fcnde, yani k\u0131r\u0131lan 0.0019755 ve 0.00199675 seviyelerinin \u00fcst\u00fcnde saatlik kapan\u0131\u015f yaparsa fikir biter. 0.00191 deste\u011finden hacimli bir d\u00f6n\u00fc\u015fle y\u00fckselen dip olu\u015fursa da fikir zay\u0131flar.",
-   "id": "o6b2905221000BONK",
-   "a24": 0.010271617672339702,
-   "hafiza_p": 0.2656626506024099,
-   "t": 1797850402025,
-   "onay": true,
-   "kayma": 0.0,
-   "taraf": 1,
-   "son_ms": 1797864819688
-  },
   "UNI": {
    "coin": "UNI",
    "karar": "bekle",
@@ -116,7 +95,8 @@
    "onay": true,
    "kayma": 0.0,
    "taraf": 1,
-   "son_ms": 1797869220277
+   "son_ms": 1797879900000,
+   "dokundu": 1797865232488
   },
   "EIGEN": {
    "coin": "EIGEN",
@@ -138,27 +118,6 @@
    "kayma": 0.0,
    "taraf": 1,
    "son_ms": 1797870987063
-  },
-  "SIREN": {
-   "coin": "SIREN",
-   "karar": "bekle",
-   "yon": "SHORT",
-   "giris": 0.01085,
-   "stop": 0.01135,
-   "hedef": 0.0093,
-   "guven": 33,
-   "plan": true,
-   "strateji": "kalabal\u0131k s\u0131k\u0131\u015fmas\u0131",
-   "gerekce": "Fonlama %0.08 ve long/short 2.57 ile longlar y\u0131\u011f\u0131lm\u0131\u015f, a\u00e7\u0131k pozisyon azal\u0131yor; fiyat son 3 saatte %13.5 geri verdi ve 7 g\u00fcnde %50 d\u00fc\u015f\u00fc\u015fte. Ge\u00e7mi\u015f benzer durumlarda short planlar\u0131 tabandan iyi sonu\u00e7 vermi\u015f; 2 kez dokunulmu\u015f 0.01085 direncine s\u0131\u00e7rarsa k\u0131sa a\u00e7aca\u011f\u0131m.",
-   "bozan": "Saatlik kapan\u0131\u015f 0.01135 \u00fcst\u00fcnde kal\u0131rsa longlar hakl\u0131 \u00e7\u0131kar ve 0.01173'e yol a\u00e7\u0131l\u0131r.",
-   "id": "o6b293242SIREN",
-   "a24": 0.03400793650793651,
-   "hafiza_p": 0.33195121951219514,
-   "t": 1797861954295,
-   "onay": true,
-   "kayma": 0.0,
-   "taraf": 1,
-   "son_ms": 1797876382937
   },
   "GWEI": {
    "coin": "GWEI",
@@ -189,8 +148,8 @@
  "gun": {
   "gun": "2026-12-21",
   "bas": 113152.4321,
-  "pct": 0.03,
-  "ms": 1797864729189,
+  "pct": 0.0,
+  "ms": 1797865314778,
   "kasa_sifir": "2026-12-21"
  },
  "haber_ms": 1797858041962,
