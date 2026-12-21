@@ -1,14 +1,14 @@
-Mon Dec 21 08:09:18 AM UTC 2026
- 08:09:18 up 23 days, 10:15,  0 users,  load average: 0.20, 0.15, 0.10
+Mon Dec 21 08:19:53 AM UTC 2026
+ 08:19:53 up 23 days, 10:26,  0 users,  load average: 0.04, 0.09, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         380          19           4         552         547
+Mem:             927         379          19           4         553         547
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 05:55:22 UTC NRestarts=0 MemoryCurrent=153690112 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 05:55:22 UTC NRestarts=0 MemoryCurrent=153436160 
 bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 05:55:24 UTC NRestarts=0 MemoryCurrent=45379584 
-bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 05:55:24 UTC NRestarts=0 MemoryCurrent=37908480 
-heartbeat: 2026-12-21T08:09:13+00:00
+bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 05:55:24 UTC NRestarts=0 MemoryCurrent=38023168 
+heartbeat: 2026-12-21T08:19:50+00:00
 kod: b0a0b97 CLAUDE.md: test kuralı çıkış koduna baksın; pip / npm açık
 oto guncelleme: active
 2026-12-20 19:39:16 guncellendi 4b8876e Panel: yarım kaydedilmiş giriş nedeninin asıl kısmı artık atılmıyor (APR) | yeniden baslatildi | degisen: tests/test_panel.py yardim.py
