@@ -1,14 +1,14 @@
-Mon Dec 21 02:22:24 PM UTC 2026
- 14:22:24 up 23 days, 16:29,  0 users,  load average: 0.14, 0.13, 0.10
+Mon Dec 21 02:32:27 PM UTC 2026
+ 14:32:27 up 23 days, 16:39,  0 users,  load average: 0.04, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         371          33           4         547         555
+Mem:             927         376          37           4         539         551
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 13:52:16 UTC NRestarts=0 MemoryCurrent=166215680 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 13:52:16 UTC NRestarts=0 MemoryCurrent=163479552 
 bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 13:52:17 UTC NRestarts=0 MemoryCurrent=44728320 
 bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 13:52:17 UTC NRestarts=0 MemoryCurrent=37142528 
-heartbeat: 2026-12-21T14:22:21+00:00
+heartbeat: 2026-12-21T14:32:25+00:00
 kod: 40cd4a5 CLAUDE.md: para yolunu kullanıcı getirmeden ara (kullanıcı kuralı)
 oto guncelleme: active
 2026-12-21 10:35:17 guncellendi 9a1ac21 Analiz düzeltmeleri: boş pozisyon listesi stopu silmez, stop plandan geniş konmaz, kapanmış pozisyona "kapa | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py deploy/konus.py deploy/panel.py notify.py tests/test_ai_islem.py tests/test_ai_trader.py tests/test_bot.py tests/test_konus.py tests/test_panel.py
