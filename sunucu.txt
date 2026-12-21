@@ -1,14 +1,14 @@
-Mon Dec 21 01:01:25 PM UTC 2026
- 13:01:25 up 23 days, 15:08,  0 users,  load average: 0.05, 0.10, 0.09
+Mon Dec 21 01:07:02 PM UTC 2026
+ 13:07:02 up 23 days, 15:13,  0 users,  load average: 0.05, 0.08, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         353          44           4         555         574
+Mem:             927         349          47           4         556         578
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
 bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 12:51:23 UTC NRestarts=0 MemoryCurrent=116285440 
 bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 12:51:23 UTC NRestarts=0 MemoryCurrent=44285952 
-bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 12:51:23 UTC NRestarts=0 MemoryCurrent=37126144 
-heartbeat: 2026-12-21T13:01:23+00:00
+bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 12:51:23 UTC NRestarts=0 MemoryCurrent=37130240 
+heartbeat: 2026-12-21T13:07:00+00:00
 kod: 06cccaa Elle açılan işlemler panelden ve rapordan çıkarıldı; kasa eklenince panel kasası bir kez yenilenir (KASA_SIFIR)
 oto guncelleme: active
 2026-12-21 09:53:16 guncellendi c1cdfa0 Sunucu güvenlik ağı: içe aktarmada patlayan ya da açılınca düşen yeni kod kendiliğinden geri alınır | yeniden baslatildi | degisen: deploy/oto_guncelle.sh deploy/saglik_kontrol.sh
