@@ -1,4 +1,3 @@
-Dec 20 06:06:18 ubuntu-1gb-fsn1-1 python[841545]: 2026-12-20 06:06:18 [I] bas trader (claude-opus-5-5): STX SHORT bekle %34 -> SHORT bekle %32; SUI LONG bekle %28 -> LONG girme %22
 Dec 20 06:13:23 ubuntu-1gb-fsn1-1 python[841545]: 2026-12-20 06:13:23 [I] ani hareket (RIVER): 15 dakika beklenmeden taraniyor
 Dec 20 06:14:51 ubuntu-1gb-fsn1-1 python[841545]: 2026-12-20 06:14:51 [I] yapay zeka: 0 gir, 1 bekle, 11 girme
 Dec 20 06:19:04 ubuntu-1gb-fsn1-1 python[841545]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 17 istek (son 10 sn 17): quote/klines 14, quote/ticker 2, quote/depth 1 | borsa: BingX 100410: Too many requests, please retry later
@@ -798,3 +797,4 @@ Dec 21 18:08:18 ubuntu-1gb-fsn1-1 python[894682]: 2026-12-21 18:08:18 [I] yapay 
 Dec 21 18:11:05 ubuntu-1gb-fsn1-1 python[894682]: 2026-12-21 18:11:05 [I] ani hareket (INIT): 30 dakikalik sira beklenmeden taraniyor
 Dec 21 18:11:06 ubuntu-1gb-fsn1-1 python[894682]: 2026-12-21 18:11:06 [I] deneyim hafizasi: 314711 gecmis + 33039 canli kayit
 Dec 21 18:11:07 ubuntu-1gb-fsn1-1 python[894682]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 5 istek (son 10 sn 5): quote/ticker 2, quote/klines 2, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 21 18:14:26 ubuntu-1gb-fsn1-1 python[894682]: 2026-12-21 18:14:26 [I] yapay zeka: 1 gir, 0 bekle, 11 girme

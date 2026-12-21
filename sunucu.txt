@@ -1,14 +1,14 @@
-Mon Dec 21 06:11:28 PM UTC 2026
- 18:11:28 up 23 days, 20:18,  0 users,  load average: 0.09, 0.08, 0.09
+Mon Dec 21 06:19:02 PM UTC 2026
+ 18:19:02 up 23 days, 20:25,  0 users,  load average: 0.31, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         378          30           4         544         549
+Mem:             927         386          20           4         545         540
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 18:08:16 UTC NRestarts=0 MemoryCurrent=155762688 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 18:08:17 UTC NRestarts=0 MemoryCurrent=42889216 
-bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 18:08:17 UTC NRestarts=0 MemoryCurrent=37298176 
-heartbeat: 2026-12-21T18:11:28+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 18:08:16 UTC NRestarts=0 MemoryCurrent=156131328 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 18:08:17 UTC NRestarts=0 MemoryCurrent=46166016 
+bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 18:08:17 UTC NRestarts=0 MemoryCurrent=37568512 
+heartbeat: 2026-12-21T18:18:59+00:00
 kod: 477d902 Kısa vadeli işlem en çok 2; demo makası yasak değil masraf (%1'e dek), kapı ve boy onunla hesaplar
 oto guncelleme: active
 2026-12-21 15:12:35 guncellendi 29c9adb Sanal defter bekle planını gerçek bot gibi tepkiyle açar; K aynı coini boşuna sormaz, BTC 7 gün bilgisi;  | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py deploy/ekran.html tests/test_ai_islem.py tests/test_bot.py tests/test_kirilim.py tests/test_panel.py
