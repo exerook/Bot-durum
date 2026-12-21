@@ -55,48 +55,6 @@
   "gun": "2026-12-21"
  },
  "ai_plan": {
-  "AAVE": {
-   "coin": "AAVE",
-   "karar": "bekle",
-   "yon": "SHORT",
-   "giris": 94.2,
-   "stop": 95.9,
-   "hedef": 89.12,
-   "guven": 38,
-   "plan": true,
-   "strateji": "ba\u015far\u0131s\u0131z hareket",
-   "gerekce": "95.82 \u00fcst\u00fc k\u0131r\u0131l\u0131m tutmad\u0131, 94.64 ve 93.83 destekleri k\u0131r\u0131ld\u0131; kalabal\u0131k long taraf\u0131na y\u0131\u011f\u0131lm\u0131\u015f (1.41) ve benzer durumlarda k\u0131sa planlar tabandan belirgin iyi \u00e7al\u0131\u015fm\u0131\u015f. Ancak 92.29'da 6 dokunu\u015flu destek \u00e7ok yak\u0131n, bu y\u00fczden 11 dokunu\u015flu 94.6 b\u00f6lgesine geri d\u00f6n\u00fc\u015fte sat\u0131\u015f daha iyi hesap veriyor.",
-   "bozan": "95.82 direncinin \u00fcst\u00fcnde saatlik kapan\u0131\u015f olursa fikir bozulur.",
-   "id": "o6b28ec1eAAVE",
-   "a24": 0.010567341690774697,
-   "hafiza_p": 0.37685840707964663,
-   "t": 1797843998580,
-   "onay": true,
-   "kayma": 0.0,
-   "taraf": 1,
-   "son_ms": 1797858429975
-  },
-  "LDO": {
-   "coin": "LDO",
-   "karar": "bekle",
-   "yon": "SHORT",
-   "giris": 0.2135,
-   "stop": 0.219,
-   "hedef": 0.1912,
-   "guven": 31,
-   "plan": true,
-   "strateji": "geri \u00e7ekilme",
-   "gerekce": "0.2145, 0.2173 ve 0.2207 destekleri saatlerdir alt\u0131nda kapan\u0131yor ve coin BTC'den %3.9 zay\u0131f, fakat son saat %-1.3 sert ve hacimli d\u00fc\u015ft\u00fc, buradan satmak pe\u015finden ko\u015fmak olur. K\u0131r\u0131lan 0.2135-0.2145 b\u00f6lgesine d\u00f6n\u00fc\u015fte sat\u0131\u015f, 0.2025'in alt\u0131ndaki 9 dokunu\u015flu 0.1912 hedefiyle yakla\u015f\u0131k 3.4 kat getiri sunuyor.",
-   "bozan": "0.2173 direncinin \u00fcst\u00fcnde saatlik kapan\u0131\u015f olursa d\u00fc\u015f\u00fc\u015f fikri bozulur.",
-   "id": "o6b28ec1eLDO",
-   "a24": 0.012420634920634947,
-   "hafiza_p": 0.2249460431654679,
-   "t": 1797843998580,
-   "onay": true,
-   "kayma": 0.0,
-   "taraf": 1,
-   "son_ms": 1797858429975
-  },
   "1000BONK": {
    "coin": "1000BONK",
    "karar": "bekle",
@@ -200,7 +158,8 @@
    "onay": true,
    "kayma": 0.0,
    "taraf": -1,
-   "son_ms": 1797870987063
+   "son_ms": 1797872700000,
+   "dokundu": 1797858548508
   }
  },
  "tek_bas": {
@@ -210,8 +169,8 @@
  "gun": {
   "gun": "2026-12-21",
   "bas": 113152.4321,
-  "pct": -0.02,
-  "ms": 1797858402180,
+  "pct": -0.01,
+  "ms": 1797858673034,
   "kasa_sifir": "2026-12-21"
  },
  "haber_ms": 1797858041962,
