@@ -1,17 +1,17 @@
-Mon Dec 21 09:12:14 PM UTC 2026
- 21:12:14 up 23 days, 23:18,  0 users,  load average: 0.07, 0.08, 0.09
+Mon Dec 21 09:15:24 PM UTC 2026
+ 21:15:24 up 23 days, 23:22,  0 users,  load average: 0.23, 0.12, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         382          33           4         536         545
+Mem:             927         283         140           4         529         643
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 18:39:54 UTC NRestarts=0 MemoryCurrent=164454400 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 18:39:54 UTC NRestarts=0 MemoryCurrent=51023872 
-bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 18:39:54 UTC NRestarts=0 MemoryCurrent=37367808 
-heartbeat: 2026-12-21T21:12:11+00:00
-kod: 33250a7 Kısa vadeli en çok 4 işlem (toplam risk %2, işlem riski %0,5 aynı); tarama yalnız %5 üstü hayalet defteri eler
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 21:12:17 UTC NRestarts=0 MemoryCurrent=44666880 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 21:12:17 UTC NRestarts=0 MemoryCurrent=39874560 
+bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 21:12:17 UTC NRestarts=0 MemoryCurrent=37416960 
+heartbeat: 2026-12-21T21:15:21+00:00
+kod: 414efa2 Çok oynak coin elenmez: en geniş stop %8 -> %20, işlem riski %0,5 aynı
 oto guncelleme: active
-2026-12-21 15:32:38 guncellendi 8396815 Tarama ve baş trader istemi 1 saatlik ön bellekte; girdi token'ı fatura karşılığı, okunma oranı raporda | yeniden baslatildi | degisen: ai_islem.py ai_trader.py tests/test_ai_islem.py tests/test_ai_trader.py
 2026-12-21 16:44:17 guncellendi a2a8796 Strateji haritası: yapay zekâ her stratejiyi ve hangi durumda tuttuğunu bilir | yeniden baslatildi | degisen: ai_islem.py ai_trader.py tarayici.py tests/test_ai_islem.py tests/test_tarayici.py
 2026-12-21 18:08:17 guncellendi 477d902 Kısa vadeli işlem en çok 2; demo makası yasak değil masraf (%1'e dek), kapı ve boy onunla hesaplar | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py sistem.py tests/test_ai_islem.py tests/test_env_dosya.py tests/test_kirilim.py
 2026-12-21 18:39:54 guncellendi 33250a7 Kısa vadeli en çok 4 işlem (toplam risk %2, işlem riski %0,5 aynı); tarama yalnız %5 üstü hayalet defter | yeniden baslatildi | degisen: ai_islem.py ayarlar.env tests/test_ai_islem.py tests/test_env_dosya.py
+2026-12-21 21:12:17 guncellendi 414efa2 Çok oynak coin elenmez: en geniş stop %8 -> %20, işlem riski %0,5 aynı | yeniden baslatildi | degisen: ayarlar.env tests/test_env_dosya.py

@@ -33,74 +33,42 @@
    "ai_R": 582.8936460000001,
    "iz_dene": 1797883202614,
    "iz_kap": 1797883200000
+  },
+  "cb1I97887544FOGO": {
+   "symbol": "FOGO-USDT",
+   "side": "SHORT",
+   "strat": "I",
+   "entry": 0.001272,
+   "stop": 0.00137,
+   "stop0": 0.00137,
+   "target": 0.00104,
+   "dist": 9.8e-05,
+   "qty": 3096688.2,
+   "risk_usdt": 303.4754436,
+   "risk_pct": 0.4999999988861663,
+   "opened_ms": 1797887544434,
+   "best": 0.001272,
+   "stop_id": "2135121246739324928",
+   "tp_id": "2135121248068919296",
+   "reasons": [
+    "YZ: BTC %4 d\u00fc\u015ferken FOGO %5,3 y\u00fckseldi ve 20 g\u00fcnl\u00fck trendi a\u015fa\u011f\u0131; bu, d\u00fc\u015f\u00fc\u015fe ge\u00e7 kalan coin durumudur ve \u00f6l\u00e7\u00fclen en g\u00fc\u00e7l\u00fc h\u00fccredir. 0,0012695 k\u0131r\u0131l\u0131m\u0131 tutmad\u0131 ve kalabal\u0131k 1,88 ile al\u0131\u015f taraf\u0131na y\u0131\u011f\u0131lm\u0131\u015f."
+   ],
+   "units": [
+    [
+     0.001272,
+     3096688.2
+    ]
+   ],
+   "ai_id": "o6b2994d9FOGO",
+   "ai_guven": 40,
+   "ai_p": 0.42,
+   "ai_bozan": "Saatlik kapan\u0131\u015f 0,001364 direncinin ve 24 saatin tepesi 0,001351'in \u00fcst\u00fcne \u00e7\u0131karsa fikir bozulur. BTC toparlan\u0131p 24 saatte art\u0131ya ge\u00e7erse de bozulur.",
+   "ai_a24": 0.03391167192429022,
+   "ai_R": 322.85538508840085,
+   "masraf": 0.004920031360250892
   }
  },
- "giris_bek": {
-  "cb1I97887212FOGO": {
-   "sig": {
-    "symbol": "FOGO-USDT",
-    "side": "SHORT",
-    "strat": "I",
-    "entry": 0.001273,
-    "dist": 9.699999999999986e-05,
-    "reasons": [
-     "YZ: BTC %4 d\u00fc\u015ferken FOGO %5,3 y\u00fckseldi ve 20 g\u00fcnl\u00fck trendi a\u015fa\u011f\u0131; bu, d\u00fc\u015f\u00fc\u015fe ge\u00e7 kalan coin durumudur ve \u00f6l\u00e7\u00fclen en g\u00fc\u00e7l\u00fc h\u00fccredir. 0,0012695 k\u0131r\u0131l\u0131m\u0131 tutmad\u0131 ve kalabal\u0131k 1,88 ile al\u0131\u015f taraf\u0131na y\u0131\u011f\u0131lm\u0131\u015f."
-    ],
-    "meta": {
-     "stop": 0.00137,
-     "hedef": 0.00104,
-     "masraf": 0.004926187671770721,
-     "carpan": 1.0,
-     "ai_id": "o6b2994d9FOGO",
-     "guven": 40,
-     "p": 0.42,
-     "bozan": "Saatlik kapan\u0131\u015f 0,001364 direncinin ve 24 saatin tepesi 0,001351'in \u00fcst\u00fcne \u00e7\u0131karsa fikir bozulur. BTC toparlan\u0131p 24 saatte art\u0131ya ge\u00e7erse de bozulur.",
-     "piyasa": false,
-     "a24": 0.03391167192429022
-    }
-   },
-   "px0": 0.001273,
-   "qty": 3066706.2,
-   "lev": 5,
-   "eq": 63340.3867,
-   "rp": 0.49999999314901866,
-   "ms": 1797887212684,
-   "lim": {
-    "px": 0.001276,
-    "t": 1797887212684,
-    "son": 1797888112684,
-    "oid": "2135119851316842496",
-    "bak": 1797887518947
-   },
-   "k": {
-    "coin": "FOGO",
-    "karar": "gir",
-    "yon": "SHORT",
-    "giris": 0.00127,
-    "stop": 0.00137,
-    "hedef": 0.00104,
-    "guven": 40,
-    "plan": true,
-    "strateji": "ge\u00e7 kalan coin",
-    "gerekce": "BTC %4 d\u00fc\u015ferken FOGO %5,3 y\u00fckseldi ve 20 g\u00fcnl\u00fck trendi a\u015fa\u011f\u0131; bu, d\u00fc\u015f\u00fc\u015fe ge\u00e7 kalan coin durumudur ve \u00f6l\u00e7\u00fclen en g\u00fc\u00e7l\u00fc h\u00fccredir. 0,0012695 k\u0131r\u0131l\u0131m\u0131 tutmad\u0131 ve kalabal\u0131k 1,88 ile al\u0131\u015f taraf\u0131na y\u0131\u011f\u0131lm\u0131\u015f.",
-    "bozan": "Saatlik kapan\u0131\u015f 0,001364 direncinin ve 24 saatin tepesi 0,001351'in \u00fcst\u00fcne \u00e7\u0131karsa fikir bozulur. BTC toparlan\u0131p 24 saatte art\u0131ya ge\u00e7erse de bozulur.",
-    "id": "o6b2994d9FOGO",
-    "a24": 0.03391167192429022,
-    "t": 1797887193706,
-    "hafiza_p": 0.4393939393939386,
-    "kayma": 0.0,
-    "onay": true
-   },
-   "olcu": {
-    "stop_yuzde": 7.62,
-    "hedef_yuzde": 18.3,
-    "kr": 2.2,
-    "p": 0.42,
-    "bek_r": 0.341,
-    "masraf_r": 0.06
-   }
-  }
- },
+ "giris_bek": {},
  "elle_gor": {},
  "ai_i": {
   "kip": "demo",
@@ -129,8 +97,8 @@
  "gun": {
   "gun": "2026-12-21",
   "bas": 113152.4321,
-  "pct": -44.03,
-  "ms": 1797887524755,
+  "pct": -44.02,
+  "ms": 1797887692843,
   "kasa_sifir": "2026-12-21"
  },
  "haber_ms": 1797879647569,
@@ -382,6 +350,16 @@
    "piyasa (yeniden ba\u015flama)",
    11.3,
    -51.8
+  ],
+  [
+   1797887544434,
+   "FOGO",
+   "SHORT",
+   0.001273,
+   0.001272,
+   "piyasa (yeniden ba\u015flama)",
+   5.5,
+   -7.9
   ]
  ],
  "k_plan": {}
