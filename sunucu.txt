@@ -1,15 +1,15 @@
-Mon Dec 21 01:32:02 PM UTC 2026
- 13:32:02 up 23 days, 15:38,  0 users,  load average: 0.07, 0.11, 0.09
+Mon Dec 21 01:42:11 PM UTC 2026
+ 13:42:11 up 23 days, 15:48,  0 users,  load average: 0.06, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         350          42           4         559         576
+Mem:             927         368          36           4         548         558
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 12:51:23 UTC NRestarts=0 MemoryCurrent=116523008 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 12:51:23 UTC NRestarts=0 MemoryCurrent=44892160 
-bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 12:51:23 UTC NRestarts=0 MemoryCurrent=37134336 
-heartbeat: 2026-12-21T13:32:01+00:00
-kod: 06cccaa Elle açılan işlemler panelden ve rapordan çıkarıldı; kasa eklenince panel kasası bir kez yenilenir (KASA_SIFIR)
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 12:51:23 UTC NRestarts=0 MemoryCurrent=155774976 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 12:51:23 UTC NRestarts=0 MemoryCurrent=45019136 
+bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 12:51:23 UTC NRestarts=0 MemoryCurrent=37122048 
+heartbeat: 2026-12-21T13:42:10+00:00
+kod: 7d7c9bd CLAUDE.md: ICT fractal model ölçüldü (2 yıl, 30 coin): kenar yok
 oto guncelleme: active
 2026-12-21 09:53:16 guncellendi c1cdfa0 Sunucu güvenlik ağı: içe aktarmada patlayan ya da açılınca düşen yeni kod kendiliğinden geri alınır | yeniden baslatildi | degisen: deploy/oto_guncelle.sh deploy/saglik_kontrol.sh
 2026-12-21 10:35:17 guncellendi 9a1ac21 Analiz düzeltmeleri: boş pozisyon listesi stopu silmez, stop plandan geniş konmaz, kapanmış pozisyona "kapa | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py deploy/konus.py deploy/panel.py notify.py tests/test_ai_islem.py tests/test_ai_trader.py tests/test_bot.py tests/test_konus.py tests/test_panel.py
