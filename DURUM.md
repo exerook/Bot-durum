@@ -1,7 +1,7 @@
-# Bot durumu — 2026-12-21 19:20 UTC
+# Bot durumu — 2026-12-21 19:30 UTC
 
 Mod: DEMO (VST)
-Bakiye: 113,228.45 USDT · bugün %+0.07 · başlangıçtan (21.12 12:51 UTC, 113,152.43) beri +76.02
+Bakiye: 113,250.25 USDT · bugün %+0.08 · başlangıçtan (21.12 12:51 UTC, 113,152.43) beri +97.82
 Bot tuşu: açık
 Sorun: yok
 Açık: [K] AVAX-USDT SHORT 1929 adet · giriş 5.764 · stop 6.046 · hedef yok, stop peşinden geliyor · 21.12 12:51 UTC
@@ -12,7 +12,7 @@ Bitti: 20.12 02:00 [I] TAO LONG +9.58 USDT · stop (kârda çekilmişti)
 Bitti: 19.12 22:36 [I] SUI SHORT -76.62 USDT · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
 
 YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 216 (hata 1, yarım kalıp yeniden sorulan 2, okunamayan 0) · harcama ~2.61 USD (bugün 0.64) · ön bellek tarama: okunan %73 (64 bin token) · ön bellek baş trader: okunan %0 (0 bin token) · SON ONAY claude-opus-5-5: çağrı 80 (hata 0, okunamayan 0, bütçeden atlanan 65), kendiliğinden fırsat bakışı 11, gir 3 / bekle 48 / girme 59, harcama ~5.90 USD (bugün 1.94 / 2.38) · son 31 gün toplam ~9.23 / 96 USD (konuşma dahil: 0.76)
-YZ tarayıcı: 222 tarama · son 17 dk önce: 56 coin, 171 sn (okunamayan / yeni 1) · en çok yükselen: HOME %+123.5, ICEBERG %+59.1 (çok oynak, stop sığmaz), FRAX %+23, XDP %+22.1, GWEI %+22.1, NAIWA %+21.3, TRUST %+18.6 (çok az işlem görüyor), KAT %+17.4, GRIFFAIN %+17 (çok az işlem görüyor), SPORTFUN %+9.8 (çok az işlem görüyor) · en çok düşen: TAC %-37.2 (çok oynak, stop sığmaz), SKYAI %-35.7 (çok oynak, stop sığmaz), INIT %-29 (çok oynak, stop sığmaz), RESOLV %-25.3, AGENC %-25 (10 günden yeni), ETCHY %-21.8 (çok oynak, stop sığmaz), ONDO %-21.4, VRAX %-21.3 (çok az işlem görüyor), TWO %-20.6 (çok oynak, stop sığmaz), BTW %-16.8 (çok oynak, stop sığmaz) · ani hareket taraması 23 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: yok · öne çıkan: FIGHTID g0 4s- 1s- 24s-16.7% 7g-22.4% hacim x2.5, XDP g0 4s+ 1s+ 24s+22.2% 7g+44.5% hacim x10.1, KAT g0 4s+ 1s+ 24s+17.5% 7g+12.9% hacim x9.9
+YZ tarayıcı: 222 tarama · son 27 dk önce: 56 coin, 171 sn (okunamayan / yeni 1) · en çok yükselen: HOME %+123.5, ICEBERG %+59.1 (çok oynak, stop sığmaz), FRAX %+23, XDP %+22.1, GWEI %+22.1, NAIWA %+21.3, TRUST %+18.6 (çok az işlem görüyor), KAT %+17.4, GRIFFAIN %+17 (çok az işlem görüyor), SPORTFUN %+9.8 (çok az işlem görüyor) · en çok düşen: TAC %-37.2 (çok oynak, stop sığmaz), SKYAI %-35.7 (çok oynak, stop sığmaz), INIT %-29 (çok oynak, stop sığmaz), RESOLV %-25.3, AGENC %-25 (10 günden yeni), ETCHY %-21.8 (çok oynak, stop sığmaz), ONDO %-21.4, VRAX %-21.3 (çok az işlem görüyor), TWO %-20.6 (çok oynak, stop sığmaz), BTW %-16.8 (çok oynak, stop sığmaz) · ani hareket taraması 23 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: yok · öne çıkan: FIGHTID g0 4s- 1s- 24s-16.7% 7g-22.4% hacim x2.5, XDP g0 4s+ 1s+ 24s+22.2% 7g+44.5% hacim x10.1, KAT g0 4s+ 1s+ 24s+17.5% 7g+12.9% hacim x9.9
 YZ deneyim hafızası: 349,023 durum (314,711 geçmiş 2 yıl + 34,312 canlı) · kalıcı karar defteri: 327 sonuç · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): 5 işlem · kazanma %60 · ort kazanç +0.23R / kayıp -0.53R · kâr faktörü 0.67 · net -0.35R (-56.56 USDT) · en büyük düşüş 0.98R · gerçek hesap masrafıyla: hesaplanmadı, veri 5 işlemden yalnız 2 tanesinde var · kural: 30 işlemde eksiyse boy yarıya iner / durur
   YZ bitti: SUI SHORT -0.55R (-76.62 USDT) · güven %27 · 1.5 saat · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor. · plana hiç dokunulmasaydı +2.65R
@@ -38,4 +38,4 @@ YZ son tarama (21.12 19:04 UTC), küçük modelin piyasa özeti: BTC 24 saatte %
   öneri (küçük model): OP girme SHORT güven %45: Günlük ve saatlik trend aşağı, 0,0602 desteği kırılıp dirence döndü. Ama hedef riskin 1,1 katı, hesap tutmuyor.
   öneri (küçük model): ETHFI girme SHORT güven %44: Tüm zaman dilimleri aşağı ama hedef yalnız riskin 1,1 katı ve aşağıda 0,3248 dışında seviye yok. Hesap tutmuyor.
 Yaklaşan ABD verisi: 23.12 13:30 UTC Core PCE Price Index m/m, 23.12 13:30 UTC Final GDP q/q
-Durum dosyası alanları: {"trades": 1, "giris_bek": 0, "elle_gor": 0, "ai_i": 14, "ai_plan": 2, "tek_bas": 2, "gun": 5, "haber_ms": 1797879647569, "surum": 2, "haber": 2, "ai_karne": 5, "biten": 10, "limit_olcum": 3, "k_plan": 0}
+Durum dosyası alanları: {"trades": 1, "giris_bek": 0, "elle_gor": 1, "ai_i": 14, "ai_plan": 2, "tek_bas": 2, "gun": 5, "haber_ms": 1797879647569, "surum": 2, "haber": 2, "ai_karne": 5, "biten": 10, "limit_olcum": 3, "k_plan": 0}
