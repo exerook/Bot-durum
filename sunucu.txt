@@ -1,14 +1,14 @@
-Mon Dec 21 07:07:14 PM UTC 2026
- 19:07:14 up 23 days, 21:13,  0 users,  load average: 0.10, 0.12, 0.09
+Mon Dec 21 07:10:18 PM UTC 2026
+ 19:10:18 up 23 days, 21:16,  0 users,  load average: 0.21, 0.15, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         371          36           4         544         556
+Mem:             927         405          48           4         498         521
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 18:39:54 UTC NRestarts=0 MemoryCurrent=177106944 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 18:39:54 UTC NRestarts=0 MemoryCurrent=43192320 
-bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 18:39:54 UTC NRestarts=0 MemoryCurrent=37310464 
-heartbeat: 2026-12-21T19:07:10+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 18:39:54 UTC NRestarts=0 MemoryCurrent=164438016 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 18:39:54 UTC NRestarts=0 MemoryCurrent=47538176 
+bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-21 18:39:54 UTC NRestarts=0 MemoryCurrent=37367808 
+heartbeat: 2026-12-21T19:10:17+00:00
 kod: 33250a7 Kısa vadeli en çok 4 işlem (toplam risk %2, işlem riski %0,5 aynı); tarama yalnız %5 üstü hayalet defteri eler
 oto guncelleme: active
 2026-12-21 15:32:38 guncellendi 8396815 Tarama ve baş trader istemi 1 saatlik ön bellekte; girdi token'ı fatura karşılığı, okunma oranı raporda | yeniden baslatildi | degisen: ai_islem.py ai_trader.py tests/test_ai_islem.py tests/test_ai_trader.py
