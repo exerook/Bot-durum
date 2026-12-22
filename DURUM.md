@@ -1,7 +1,7 @@
-# Bot durumu — 2026-12-22 03:50 UTC
+# Bot durumu — 2026-12-22 04:00 UTC
 
 Mod: DEMO (VST)
-Bakiye: 63,234.78 USDT · bugün %-0.17 · başlangıçtan (21.12 21:22 UTC, 63,276.53) beri -41.75
+Bakiye: 63,263.95 USDT · bugün %-0.13 · başlangıçtan (21.12 21:22 UTC, 63,276.53) beri -12.58
 Bot tuşu: açık
 Sorun: yok
 Açık: [K] AVAX-USDT SHORT 1929 adet · giriş 5.764 · stop 5.987 · hedef yok, stop peşinden geliyor · 21.12 12:51 UTC
@@ -15,7 +15,7 @@ Bitti: 20.12 02:00 [I] TAO LONG +9.58 USDT · stop (kârda çekilmişti)
 Bitti: 19.12 22:36 [I] SUI SHORT -76.62 USDT · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
 
 YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 235 (hata 1, yarım kalıp yeniden sorulan 2, okunamayan 0) · harcama ~2.87 USD (bugün 0.13) · ön bellek tarama: okunan %84 (216 bin token) · ön bellek baş trader: okunan %12 (9 bin token) · SON ONAY claude-opus-5-5: çağrı 87 (hata 0, okunamayan 0, bütçeden atlanan 68), kendiliğinden fırsat bakışı 13, gir 5 / bekle 48 / girme 67, harcama ~6.78 USD (bugün 0.46 / 1.85) · son 31 gün toplam ~10.37 / 96 USD (konuşma dahil: 0.77)
-YZ tarayıcı: 241 tarama · son 16 dk önce: 59 coin, 137 sn (okunamayan / yeni 0) · en çok yükselen: HOME %+127.2, ICEBERG %+39.4, LONGXIA %+31.8 (çok az işlem görüyor), EDGEX %+22.2 (çok az işlem görüyor), KAT %+18.4, GRIFFAIN %+14.6, GWEI %+12.6, BNLIFE %+11.9 (çok az işlem görüyor), NAIWA %+10.5, GTC %+9.7 (çok az işlem görüyor) · en çok düşen: INIT %-36.2, TWO %-31.2, O %-24.9, SKYAI %-23.6, BTW %-22.3, CLAWDE %-20.6 (çok az işlem görüyor), ETCHY %-19.4, ONDO %-19, FIGHTID %-18.8, CKB %-16.7 (çok az işlem görüyor) · ani hareket taraması 25 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: ICP · öne çıkan: HOME g+ 4s+ 1s+ 24s+129.3% 7g+126.4% hacim x5.1, ETHFI g- 4s- 1s- 24s-5.8% 7g+7.9% hacim x1.5, ONDO g- 4s- 1s- 24s-18.5% 7g-23.0% hacim x4.2
+YZ tarayıcı: 241 tarama · son 26 dk önce: 59 coin, 137 sn (okunamayan / yeni 0) · en çok yükselen: HOME %+127.2, ICEBERG %+39.4, LONGXIA %+31.8 (çok az işlem görüyor), EDGEX %+22.2 (çok az işlem görüyor), KAT %+18.4, GRIFFAIN %+14.6, GWEI %+12.6, BNLIFE %+11.9 (çok az işlem görüyor), NAIWA %+10.5, GTC %+9.7 (çok az işlem görüyor) · en çok düşen: INIT %-36.2, TWO %-31.2, O %-24.9, SKYAI %-23.6, BTW %-22.3, CLAWDE %-20.6 (çok az işlem görüyor), ETCHY %-19.4, ONDO %-19, FIGHTID %-18.8, CKB %-16.7 (çok az işlem görüyor) · ani hareket taraması 25 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: ICP · öne çıkan: HOME g+ 4s+ 1s+ 24s+129.3% 7g+126.4% hacim x5.1, ETHFI g- 4s- 1s- 24s-5.8% 7g+7.9% hacim x1.5, ONDO g- 4s- 1s- 24s-18.5% 7g-23.0% hacim x4.2
 YZ deneyim hafızası: 351,386 durum (314,711 geçmiş 2 yıl + 36,675 canlı) · kalıcı karar defteri: 399 sonuç · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): 5 işlem · kazanma %60 · ort kazanç +0.23R / kayıp -0.53R · kâr faktörü 0.67 · net -0.35R (-56.56 USDT) · en büyük düşüş 0.98R · gerçek hesap masrafıyla: hesaplanmadı, veri 5 işlemden yalnız 2 tanesinde var · kural: 30 işlemde eksiyse boy yarıya iner / durur
   YZ bitti: SUI SHORT -0.55R (-76.62 USDT) · güven %27 · 1.5 saat · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor. · plana hiç dokunulmasaydı +2.65R
@@ -32,11 +32,11 @@ YZ limit giriş ölçümü (6 giriş): limit 2 · piyasa (yeniden başlama) 2 ·
   K sanal defter (kuralla, karışılmadan; masraf sonrası): hepsi henüz yok · baş trader gir dedi henüz yok · girme dedi (ne kaçırdı) henüz yok · süren 2 · geçmiş ölçüm: 266 işlemde ort +0,23R, kazanan %35
   K süren: AVAX SHORT 21.12 12:00 · gir %37 · AÇILDI · şimdi +0.05R · Kırılım tutuyor: fiyat 5,792 ile 5,819 seviyesinin altında, piyasa da zayıf (52 coinden yalnız 6'sı artıda).
   K süren: TRX SHORT 22.12 00:00 · gir %37 · AÇILDI · şimdi +0.00R · Kırılım tutuyor, fiyat kırılan seviyenin altında; coinin aylık düşüşü (%9) ve BTC'nin 24 saatteki %3 kaybı kısa yönü destekliyor.
-YZ karar ölçümü (her karar sanal izlenir, masraf sonrası; yalnız 56 saati dolanlar sayılır): açılan 1 karar, hedefe %100, ort +2.65R · gir / bekle dedi, kod reddetti henüz yok · girme dedi (ne kaçırdı) 33 karar, hedefe %42, ort -0.15R · taban: yalnız hafıza 41 karar, hedefe %52, ort +0.75R · süresi dolmamış 511
+YZ karar ölçümü (her karar sanal izlenir, masraf sonrası; yalnız 56 saati dolanlar sayılır): açılan 1 karar, hedefe %100, ort +2.65R · gir / bekle dedi, kod reddetti henüz yok · girme dedi (ne kaçırdı) 33 karar, hedefe %42, ort -0.15R · taban: yalnız hafıza 41 karar, hedefe %52, ort +0.75R · süresi dolmamış 508
 YZ güven ölçümü (dediği -> gerçekleşen): %0-24: %20 -> %0 (2) · %25-34: %30 -> %31 (12) · %35-44: %40 -> %50 (14) · %45-54: %46 -> %75 (4) · %55-64: %55 -> %12 (1) · düzeltme +3 puan
-YZ son onay ölçümü (küçük modelin planları, masraf sonrası): onayladığı henüz yok · reddettiği (ne kaçırdı) henüz yok · güçlü modelin kendi planları 4 karar, hedefe %50, ort +0.59R
+YZ son onay ölçümü (küçük modelin planları, masraf sonrası): onayladığı henüz yok · reddettiği (ne kaçırdı) henüz yok · güçlü modelin kendi planları 7 karar, hedefe %55, ort +0.60R
   YZ baş trader (22.12 03:06 UTC): ETHFI SHORT bekle %25 -> SHORT GIRME %24: Fikir trend yönünde güçlü devam: 0,371 desteği kırıldı, 19 saattir altında; fiyat 24 saatin dibi 0,3495'e %1,2 uzakta sakin, satıcı mum payı %82.
-YZ hedef ve hareket ölçümü: yakın hedef (riskin 2 katından az) 28 karar ort -0.18R · uzak hedef (riskin 2,5 katı ve üstü) 5 karar ort +0.20R
+YZ hedef ve hareket ölçümü: yakın hedef (riskin 2 katından az) 29 karar ort -0.13R · uzak hedef (riskin 2,5 katı ve üstü) 6 karar ort -0.00R · orta hedef 5 karar ort +0.62R
 YZ yer dolu ya da kapı engeli: son 24 saatte 2 plan baş tradera gitmedi (bu coinde zaten açık işlem var: 2)
 YZ son tarama (22.12 03:34 UTC), küçük modelin piyasa özeti: BTC 45.451, 24 saatte yatay (-%0,37), günlük trend aşağı. 59 coinin yalnız 19'u artıda, ortanca -%1,74; genel rüzgar zayıf ve dağınık. Haber yok, Asya seansı.
   öneri (küçük model): INIT girme LONG güven %40: Fonlama uçta negatif ve kısa tarafı yığılı, ama saatlik hareket %13 ve stop aralığında yapısal bir seviye yok. Hedef yaklaşık riskin 1 katı, güven 40 yetmez.
