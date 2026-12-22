@@ -1,14 +1,14 @@
-Tue Dec 22 09:07:03 AM UTC 2026
- 09:07:03 up 24 days, 11:13,  0 users,  load average: 0.10, 0.12, 0.09
+Tue Dec 22 09:14:14 AM UTC 2026
+ 09:14:14 up 24 days, 11:20,  0 users,  load average: 0.18, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         378          34           4         540         548
+Mem:             927         381          33           4         537         545
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 08:21:16 UTC NRestarts=0 MemoryCurrent=189714432 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 08:21:16 UTC NRestarts=0 MemoryCurrent=189628416 
 bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 08:21:17 UTC NRestarts=0 MemoryCurrent=45330432 
 bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 08:21:17 UTC NRestarts=0 MemoryCurrent=37228544 
-heartbeat: 2026-12-22T09:06:58+00:00
+heartbeat: 2026-12-22T09:14:13+00:00
 kod: a44d8e8 Altın taramada, kaldıraç 10x, işlem tutarı kasanın 3 katına dek; EMA 50/100 geri dönüş ve altın ölçümü yapay zekânın strateji bilgisinde
 oto guncelleme: active
 2026-12-21 21:12:17 guncellendi 414efa2 Çok oynak coin elenmez: en geniş stop %8 -> %20, işlem riski %0,5 aynı | yeniden baslatildi | degisen: ayarlar.env tests/test_env_dosya.py
