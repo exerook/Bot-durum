@@ -1,4 +1,3 @@
-Dec 20 20:12:15 ubuntu-1gb-fsn1-1 python[865242]: 2026-12-20 20:12:15 [K] deneme sorusu (emir yok) tamam: STRK gir %43 (Hacim ortalamanın 2,8 katı, son 7 günde %41 yükselmiş ve fiyat kırılan seviyenin %5 üstünde tutuyor. Geçmişte en iyi sonuç veren güçlü grubu); ONDO gir %40 (Hacim ortalamanın 2,1 katı, 7 günde %9 düşmüş ve fiyat 0,2011 seviyesinin altında kalıyor. Düşüş yönlü kırılımlar geçmişte daha kârlı oldu.)
 Dec 20 20:12:15 ubuntu-1gb-fsn1-1 python[865242]: 2026-12-20 20:12:15 [K] 4 saatlik kapanis: 40 coin, 0 kirilim
 Dec 20 20:13:37 ubuntu-1gb-fsn1-1 python[865242]: 2026-12-20 20:13:37 [I] yapay zeka: 0 gir, 2 bekle, 10 girme; acik islem: koru, koru
 Dec 20 20:30:27 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
@@ -798,3 +797,4 @@ Dec 22 12:34:51 ubuntu-1gb-fsn1-1 python[916259]: 2026-12-22 12:34:51 [I] deneyi
 Dec 22 12:34:59 ubuntu-1gb-fsn1-1 python[916259]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 33 istek (son 10 sn 33): quote/klines 16, quote/depth 15, quote/ticker 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 22 12:37:24 ubuntu-1gb-fsn1-1 python[916259]: 2026-12-22 12:37:24 [I] yapay zeka: 0 gir, 0 bekle, 12 girme
 Dec 22 12:42:28 ubuntu-1gb-fsn1-1 python[916259]: 2026-12-22 12:42:28 [I] ani hareket (BTW): 30 dakikalik sira beklenmeden taraniyor
+Dec 22 12:44:28 ubuntu-1gb-fsn1-1 python[916259]: 2026-12-22 12:44:28 [I] yapay zeka: 0 gir, 0 bekle, 12 girme
