@@ -1,7 +1,7 @@
-# Bot durumu — 2026-12-22 07:39 UTC
+# Bot durumu — 2026-12-22 07:50 UTC
 
 Mod: DEMO (VST)
-Bakiye: 57,503.30 USDT · bugün %-9.21 · başlangıçtan (21.12 21:22 UTC, 63,276.53) beri -5,773.23
+Bakiye: 57,510.95 USDT · bugün %-9.20 · başlangıçtan (21.12 21:22 UTC, 63,276.53) beri -5,765.58
 Bot tuşu: açık
 Sorun: yok
 Açık: [K] AVAX-USDT SHORT 1929 adet · giriş 5.764 · stop 5.983 · hedef yok, stop peşinden geliyor · 21.12 12:51 UTC
@@ -15,7 +15,7 @@ Bitti: 20.12 02:00 [I] TAO LONG +9.58 USDT · stop (kârda çekilmişti)
 Bitti: 19.12 22:36 [I] SUI SHORT -76.62 USDT · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
 
 YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 244 (hata 1, yarım kalıp yeniden sorulan 2, okunamayan 0) · harcama ~2.96 USD (bugün 0.22) · ön bellek tarama: okunan %88 (287 bin token) · ön bellek baş trader: okunan %9 (9 bin token) · SON ONAY claude-opus-5-5: çağrı 91 (hata 0, okunamayan 0, bütçeden atlanan 70), kendiliğinden fırsat bakışı 13, gir 5 / bekle 49 / girme 68, harcama ~7.11 USD (bugün 0.78 / 1.85) · son 31 gün toplam ~11.22 / 96 USD (konuşma dahil: 1.19)
-YZ tarayıcı: 249 tarama · son 5 dk önce: 58 coin, 159 sn (okunamayan / yeni 0) · en çok yükselen: HOME %+134.4, ICEBERG %+30, LONGXIA %+25.8 (çok az işlem görüyor), BMT %+21.7, GRIFFAIN %+18.4, GTC %+17.3 (çok az işlem görüyor), XDP %+15.6 (çok az işlem görüyor), ZEST %+15.3 (çok az işlem görüyor), EDGEX %+14.4, BANK %+13.4 · en çok düşen: INIT %-44 (çok oynak, stop sığmaz), ALM %-42, BROK %-26.7 (çok az işlem görüyor), O %-25.1, TWO %-25, FIGHTID %-24.3, CLAWDE %-23.4 (çok az işlem görüyor), ETCHY %-22.2, FRAX %-20.3, ONDO %-17.5 · ani hareket taraması 26 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: ICP · öne çıkan: INIT g0 4s- 1s- 24s-44.6% 7g+7.8% hacim x2.6, RENDER g- 4s- 1s- 24s-5.4% 7g+2.4% hacim x2.7, COMP g- 4s- 1s- 24s-6.5% 7g-12.7% hacim x3.7
+YZ tarayıcı: 249 tarama · son 16 dk önce: 58 coin, 159 sn (okunamayan / yeni 0) · en çok yükselen: HOME %+134.4, ICEBERG %+30, LONGXIA %+25.8 (çok az işlem görüyor), BMT %+21.7, GRIFFAIN %+18.4, GTC %+17.3 (çok az işlem görüyor), XDP %+15.6 (çok az işlem görüyor), ZEST %+15.3 (çok az işlem görüyor), EDGEX %+14.4, BANK %+13.4 · en çok düşen: INIT %-44 (çok oynak, stop sığmaz), ALM %-42, BROK %-26.7 (çok az işlem görüyor), O %-25.1, TWO %-25, FIGHTID %-24.3, CLAWDE %-23.4 (çok az işlem görüyor), ETCHY %-22.2, FRAX %-20.3, ONDO %-17.5 · ani hareket taraması 26 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: ICP · öne çıkan: INIT g0 4s- 1s- 24s-44.6% 7g+7.8% hacim x2.6, RENDER g- 4s- 1s- 24s-5.4% 7g+2.4% hacim x2.7, COMP g- 4s- 1s- 24s-6.5% 7g-12.7% hacim x3.7
 YZ deneyim hafızası: 352,528 durum (314,711 geçmiş 2 yıl + 37,817 canlı) · kalıcı karar defteri: 439 sonuç · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): 7 işlem · kazanma %43 · ort kazanç +0.23R / kayıp -0.27R · kâr faktörü 0.65 · net -0.37R (-63.74 USDT) · en büyük düşüş 0.98R · gerçek hesap masrafıyla: hesaplanmadı, veri 7 işlemden yalnız 4 tanesinde var · kural: 30 işlemde eksiyse boy yarıya iner / durur
   YZ bitti: EVAA SHORT -0.50R (-68.33 USDT) · güven %30 · 0.9 saat · YZ kapattı: Fiyat 0,4877 direncinin üstüne geçti; dirençten tepki beklentisi gerçekleşmedi. Fikir bozuldu, zarar yaklaşık 0,46R iken çıkıyoruz.
