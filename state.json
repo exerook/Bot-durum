@@ -34,72 +34,6 @@
    "iz_dene": 1797912004646,
    "iz_kap": 1797912000000
   },
-  "cb1I97887544FOGO": {
-   "symbol": "FOGO-USDT",
-   "side": "SHORT",
-   "strat": "I",
-   "entry": 0.001272,
-   "stop": 0.00137,
-   "stop0": 0.00137,
-   "target": 0.00104,
-   "dist": 9.8e-05,
-   "qty": 3096688.2,
-   "risk_usdt": 303.4754436,
-   "risk_pct": 0.4999999988861663,
-   "opened_ms": 1797887544434,
-   "best": 0.001232,
-   "stop_id": "2135121246739324928",
-   "tp_id": "2135121248068919296",
-   "reasons": [
-    "YZ: BTC %4 d\u00fc\u015ferken FOGO %5,3 y\u00fckseldi ve 20 g\u00fcnl\u00fck trendi a\u015fa\u011f\u0131; bu, d\u00fc\u015f\u00fc\u015fe ge\u00e7 kalan coin durumudur ve \u00f6l\u00e7\u00fclen en g\u00fc\u00e7l\u00fc h\u00fccredir. 0,0012695 k\u0131r\u0131l\u0131m\u0131 tutmad\u0131 ve kalabal\u0131k 1,88 ile al\u0131\u015f taraf\u0131na y\u0131\u011f\u0131lm\u0131\u015f."
-   ],
-   "units": [
-    [
-     0.001272,
-     3096688.2
-    ]
-   ],
-   "ai_id": "o6b2994d9FOGO",
-   "ai_guven": 40,
-   "ai_p": 0.42,
-   "ai_bozan": "Saatlik kapan\u0131\u015f 0,001364 direncinin ve 24 saatin tepesi 0,001351'in \u00fcst\u00fcne \u00e7\u0131karsa fikir bozulur. BTC toparlan\u0131p 24 saatte art\u0131ya ge\u00e7erse de bozulur.",
-   "ai_a24": 0.03391167192429022,
-   "ai_R": 322.85538508840085,
-   "masraf": 0.004920031360250892
-  },
-  "cb1I97888015HUMA": {
-   "symbol": "HUMA-USDT",
-   "side": "SHORT",
-   "strat": "I",
-   "entry": 0.005148,
-   "stop": 0.00546,
-   "stop0": 0.00546,
-   "target": 0.00437,
-   "dist": 0.0003119999999999998,
-   "qty": 944600.1,
-   "risk_usdt": 294.7152311999998,
-   "risk_pct": 0.49999996887268455,
-   "opened_ms": 1797888024250,
-   "best": 0.004975,
-   "stop_id": "2135123275524169728",
-   "tp_id": "2135123279311626240",
-   "reasons": [
-    "YZ: Bitcoin y\u00fczde 4 d\u00fc\u015ferken HUMA y\u00fczde 5 y\u00fckseldi ve 20 g\u00fcnl\u00fck trendi a\u015fa\u011f\u0131; bu, en g\u00fc\u00e7l\u00fc \u00f6l\u00e7\u00fclen ge\u00e7 kalan coin durumu. 0,00525 ve 0,00512 \u00fcst\u00fcndeki k\u0131r\u0131l\u0131mlar tutmad\u0131, fiyat 30 g\u00fcnl\u00fck aral\u0131\u011f\u0131n alt y\u00fczde 12'sinde ve \u00f6n\u00fcnde 0,00447-0,00443 destekleri var."
-   ],
-   "units": [
-    [
-     0.005148,
-     944600.1
-    ]
-   ],
-   "ai_id": "o6b2997f6HUMA",
-   "ai_guven": 38,
-   "ai_p": 0.371,
-   "ai_bozan": "Saatlik kapan\u0131\u015f 0,005436 direncinin \u00fcst\u00fcne \u00e7\u0131karsa fikir bozulur. Bitcoin toparlan\u0131p 24 saatte art\u0131ya ge\u00e7erse ya da negatif fonlamayla a\u00e7\u0131\u011fa satanlar s\u0131k\u0131\u015f\u0131p fiyat yukar\u0131 ka\u00e7arsa da bozulur.",
-   "ai_a24": 0.029913691643781905,
-   "ai_R": 311.7350358017998,
-   "masraf": 0.0034999999999999996
-  },
   "cb1K97898827TRX": {
    "symbol": "TRX-USDT",
    "side": "SHORT",
@@ -146,16 +80,15 @@
   "bas": 0,
   "yarim_n": null,
   "dur": "",
-  "kum": -56.56,
+  "kum": -63.74,
   "tepe": 0.0,
   "son_zarar": {
-   "SUI|SHORT": 1797719770183,
-   "EVAA|SHORT": 1797773735533
+   "FOGO|SHORT": 1797912435791
   },
   "onay": "claude-opus-5-5",
   "aylik": 96.0,
-  "gun_net": 0.298,
-  "gun": "2026-12-21"
+  "gun_net": -0.011,
+  "gun": "2026-12-22"
  },
  "ai_plan": {},
  "tek_bas": {
@@ -165,8 +98,8 @@
  "gun": {
   "gun": "2026-12-22",
   "bas": 63340.7126,
-  "pct": -0.22,
-  "ms": 1797912401422,
+  "pct": -0.23,
+  "ms": 1797912601409,
   "kasa_sifir": "2026-12-21b"
  },
  "haber_ms": 1797901250229,
@@ -241,6 +174,32 @@
    "YZ: 24 saatte %24 y\u00fckselen coin 30 g\u00fcnl\u00fck 0,02486 direncinin dibinde, son 15 dakikal\u0131k mum y\u00fcksek hacimle eksi ve kalabal\u0131k 2'ye 1 long; buradan girmek sert hareketi kovalamak olur. 0,0225 ve 0,0213 k\u0131r\u0131l\u0131mlar\u0131 3 saattir tutuyor, hacim 4,85 kat; 0,0229'a geri \u00e7ekilmede trend y\u00f6n\u00fcnde giri\u015f daha sa\u011fla",
    "o6b27e443APR",
    15.81
+  ],
+  [
+   1797912435791,
+   "FOGO",
+   "SHORT",
+   -0.02,
+   -7.04,
+   40,
+   6.9,
+   "YZ kapatt\u0131: \u00d6nceden yazd\u0131\u011f\u0131m\u0131z bozan ko\u015ful ger\u00e7ekle\u015fti: BTC 24 saatte art\u0131ya ge\u00e7ti ve 'd\u00fc\u015f\u00fc\u015fe ge\u00e7 kalan coin' fikri zay\u0131flad\u0131. Fiyat giri\u015fte, ba\u015faba\u015f \u00e7\u0131kmak temiz.",
+   "YZ: BTC %4 d\u00fc\u015ferken FOGO %5,3 y\u00fckseldi ve 20 g\u00fcnl\u00fck trendi a\u015fa\u011f\u0131; bu, d\u00fc\u015f\u00fc\u015fe ge\u00e7 kalan coin durumudur ve \u00f6l\u00e7\u00fclen en g\u00fc\u00e7l\u00fc h\u00fccredir. 0,0012695 k\u0131r\u0131l\u0131m\u0131 tutmad\u0131 ve kalabal\u0131k 1,88 ile al\u0131\u015f taraf\u0131na y\u0131\u011f\u0131lm\u0131\u015f.",
+   "o6b2994d9FOGO",
+   12.2
+  ],
+  [
+   1797912444857,
+   "HUMA",
+   "SHORT",
+   -0.0,
+   -0.14,
+   38,
+   6.8,
+   "YZ kapatt\u0131: Planda yaz\u0131l\u0131 bozan ko\u015ful ger\u00e7ekle\u015fti: BTC 24 saatte art\u0131ya ge\u00e7ti ve HUMA saatlik ile 15 dakikal\u0131kta yukar\u0131 gidiyor. Zarar neredeyse s\u0131f\u0131rken \u00e7\u0131k\u0131yoruz, stopa kadar 1R vermenin anlam\u0131 yok.",
+   "YZ: Bitcoin y\u00fczde 4 d\u00fc\u015ferken HUMA y\u00fczde 5 y\u00fckseldi ve 20 g\u00fcnl\u00fck trendi a\u015fa\u011f\u0131; bu, en g\u00fc\u00e7l\u00fc \u00f6l\u00e7\u00fclen ge\u00e7 kalan coin durumu. 0,00525 ve 0,00512 \u00fcst\u00fcndeki k\u0131r\u0131l\u0131mlar tutmad\u0131, fiyat 30 g\u00fcnl\u00fck aral\u0131\u011f\u0131n alt y\u00fczde 12'sinde ve \u00f6n\u00fcnde 0,00447-0,00443 destekleri var.",
+   "o6b2997f6HUMA",
+   15.6
   ]
  ],
  "biten": [
@@ -386,6 +345,28 @@
    "cikis": 0.002608,
    "neden": "elle kapat\u0131ld\u0131",
    "gerekce": ""
+  },
+  {
+   "t": 1797912435791,
+   "c": "FOGO",
+   "y": "SHORT",
+   "k": "I",
+   "net": -7.04,
+   "giris": 0.001272,
+   "cikis": 0.001273,
+   "neden": "YZ kapatt\u0131: \u00d6nceden yazd\u0131\u011f\u0131m\u0131z bozan ko\u015ful ger\u00e7ekle\u015fti: BTC 24 saatte art\u0131ya ge\u00e7ti ve 'd\u00fc\u015f\u00fc\u015fe ge\u00e7 kalan coin' fikri zay\u0131flad\u0131. Fiyat giri\u015fte, ba\u015faba\u015f \u00e7\u0131kmak temiz.",
+   "gerekce": "BTC %4 d\u00fc\u015ferken FOGO %5,3 y\u00fckseldi ve 20 g\u00fcnl\u00fck trendi a\u015fa\u011f\u0131; bu, d\u00fc\u015f\u00fc\u015fe ge\u00e7 kalan coin durumudur ve \u00f6l\u00e7\u00fclen en g\u00fc\u00e7l\u00fc h\u00fccredir. 0,0012695 k\u0131r\u0131l\u0131m\u0131 tutmad\u0131 ve kalabal\u0131k 1,88 ile al\u0131\u015f taraf\u0131na y\u0131\u011f\u0131lm\u0131\u015f."
+  },
+  {
+   "t": 1797912444857,
+   "c": "HUMA",
+   "y": "SHORT",
+   "k": "I",
+   "net": -0.14,
+   "giris": 0.005148,
+   "cikis": 0.005143,
+   "neden": "YZ kapatt\u0131: Planda yaz\u0131l\u0131 bozan ko\u015ful ger\u00e7ekle\u015fti: BTC 24 saatte art\u0131ya ge\u00e7ti ve HUMA saatlik ile 15 dakikal\u0131kta yukar\u0131 gidiyor. Zarar neredeyse s\u0131f\u0131rken \u00e7\u0131k\u0131yoruz, stopa kadar 1R vermenin anlam\u0131 yok.",
+   "gerekce": "Bitcoin y\u00fczde 4 d\u00fc\u015ferken HUMA y\u00fczde 5 y\u00fckseldi ve 20 g\u00fcnl\u00fck trendi a\u015fa\u011f\u0131; bu, en g\u00fc\u00e7l\u00fc \u00f6l\u00e7\u00fclen ge\u00e7 kalan coin durumu. 0,00525 ve 0,00512 \u00fcst\u00fcndeki k\u0131r\u0131l\u0131mlar tutmad\u0131, fiyat 30 g\u00fcnl\u00fck aral\u0131\u011f\u0131n alt y\u00fczde 12'sinde ve \u00f6n\u00fcnde 0,00447-0,00443 destekleri var."
   }
  ],
  "limit_olcum": [
