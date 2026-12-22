@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-22 10:07 UTC
+# Bot durumu — 2026-12-22 10:17 UTC
 
 Mod: DEMO (VST)
 Bakiye: 37,007.24 USDT · bugün %+0.00 · başlangıçtan (22.12 09:56 UTC, 37,007.24) beri +0.00
@@ -6,7 +6,7 @@ Bot tuşu: açık
 Sorun: yok
 
 YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 250 (hata 1, yarım kalıp yeniden sorulan 2, okunamayan 0) · harcama ~3.04 USD (bugün 0.29) · ön bellek tarama: okunan %87 (334 bin token) · ön bellek baş trader: okunan %9 (9 bin token) · SON ONAY claude-opus-5-5: çağrı 92 (hata 0, okunamayan 0, bütçeden atlanan 72), kendiliğinden fırsat bakışı 13, gir 5 / bekle 49 / girme 68, harcama ~7.14 USD (bugün 0.82 / 1.85) · son 31 gün toplam ~11.33 / 96 USD (konuşma dahil: 1.20)
-YZ tarayıcı: 255 tarama · son 7 dk önce: 58 coin, 159 sn (okunamayan / yeni 0) · en çok yükselen: HOME %+58.4, BMT %+39.8, LONGXIA %+28.3 (çok az işlem görüyor), GTC %+22.6 (çok az işlem görüyor), NAIWA %+20.3 (çok az işlem görüyor), EDGEX %+19.6, GWEI %+19.5, SKYAI %+17.2, POWER %+15.9, BANK %+15.3 · en çok düşen: INIT %-42.4 (çok oynak, stop sığmaz), ALM %-31.4, O %-26.2, FIGHTID %-22.2, TWO %-20.5, CLAWDE %-18.7 (çok az işlem görüyor), BROK %-16.9 (çok az işlem görüyor), SIREN %-15.8, FRAX %-15.1, CNPY %-15.1 (çok az işlem görüyor) · ani hareket taraması 29 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: ICP · öne çıkan: INIT g+ 4s- 1s- 24s-41.7% 7g+16.7% hacim x3.9, SIREN g- 4s- 1s- 24s-15.9% 7g-50.8% hacim x2.0, BMT g0 4s+ 1s+ 24s+39.8% 7g+43.9% hacim x10.8
+YZ tarayıcı: 255 tarama · son 17 dk önce: 58 coin, 159 sn (okunamayan / yeni 0) · en çok yükselen: HOME %+58.4, BMT %+39.8, LONGXIA %+28.3 (çok az işlem görüyor), GTC %+22.6 (çok az işlem görüyor), NAIWA %+20.3 (çok az işlem görüyor), EDGEX %+19.6, GWEI %+19.5, SKYAI %+17.2, POWER %+15.9, BANK %+15.3 · en çok düşen: INIT %-42.4 (çok oynak, stop sığmaz), ALM %-31.4, O %-26.2, FIGHTID %-22.2, TWO %-20.5, CLAWDE %-18.7 (çok az işlem görüyor), BROK %-16.9 (çok az işlem görüyor), SIREN %-15.8, FRAX %-15.1, CNPY %-15.1 (çok az işlem görüyor) · ani hareket taraması 29 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: ICP · öne çıkan: INIT g+ 4s- 1s- 24s-41.7% 7g+16.7% hacim x3.9, SIREN g- 4s- 1s- 24s-15.9% 7g-50.8% hacim x2.0, BMT g0 4s+ 1s+ 24s+39.8% 7g+43.9% hacim x10.8
 YZ deneyim hafızası: 353,278 durum (314,711 geçmiş 2 yıl + 38,567 canlı) · kalıcı karar defteri: 453 sonuç · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): henüz biten işlem yok · kural: 30 işlemde eksiyse boy yarıya iner / durur
 YZ limit giriş ölçümü (6 giriş): limit 2 · piyasa (yeniden başlama) 2 · kısmen 1 · piyasa 1 · piyasa emrine göre ort -0.050% daha iyi fiyat (geçmiş ölçümün beklediği ~+0,10%)
