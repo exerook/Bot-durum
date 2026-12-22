@@ -1,18 +1,3 @@
-Dec 20 18:41:37 ubuntu-1gb-fsn1-1 python[863427]: 2026-12-20 18:41:37 [I] yapay zeka: 0 gir, 3 bekle, 9 girme; acik islem: koru, koru
-Dec 20 18:49:19 ubuntu-1gb-fsn1-1 python[863427]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 75 istek (son 10 sn 39): quote/klines 69, quote/depth 4, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 20 18:51:06 ubuntu-1gb-fsn1-1 python[863427]: 2026-12-20 18:51:06 [I] yapay zeka: 0 gir, 3 bekle, 9 girme; acik islem: koru, koru
-Dec 20 19:00:35 ubuntu-1gb-fsn1-1 python[863427]: 2026-12-20 19:00:35 haber takvimi: bu hafta 2 yuksek etkili ABD verisi
-Dec 20 19:04:03 ubuntu-1gb-fsn1-1 python[863427]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 11 istek (son 10 sn 10): quote/klines 6, quote/depth 3, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 20 19:07:17 ubuntu-1gb-fsn1-1 python[863427]: 2026-12-20 19:07:17 [I] yapay zeka cevabi yarim kaldi (boş / yarım cevap (stop_reason=max_tokens)); az dusunerek yeniden soruluyor
-Dec 20 19:07:23 ubuntu-1gb-fsn1-1 python[863427]: 2026-12-20 19:07:23 [I] yapay zeka: 0 gir, 0 bekle, 3 girme; acik islem: koru, koru
-Dec 20 19:19:05 ubuntu-1gb-fsn1-1 python[863427]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 22 istek (son 10 sn 21): quote/klines 17, quote/ticker 2, quote/depth 2, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 20 19:21:13 ubuntu-1gb-fsn1-1 python[863427]: 2026-12-20 19:21:13 [I] AAVE kapatma onerisi reddedildi: planın bozulma seviyesi 95.82: açılıştan beri üstünde saatlik kapanış YOK (oneri: Kırılan 94,68 desteği geri alındı, satış fikri zayıfladı. Zarar küçük (yaklaşık -0,44R) ama fikir bozuldu, çıkıyorum.)
-Dec 20 19:21:13 ubuntu-1gb-fsn1-1 python[863427]: 2026-12-20 19:21:13 [I] yapay zeka: 0 gir, 2 bekle, 10 girme; acik islem: koru, koru
-Dec 20 19:21:31 ubuntu-1gb-fsn1-1 python[863427]: 2026-12-20 19:21:31 [I] bas trader (claude-opus-5-5): ALGO LONG bekle %20 -> LONG bekle %18
-Dec 20 19:29:05 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 20 19:29:05 ubuntu-1gb-fsn1-1 python[863427]: 2026-12-20 19:29:05 Bot durduruldu (guvenli kapanis)
-Dec 20 19:29:05 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 20 19:29:05 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
 Dec 20 19:29:05 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 19.910s CPU time over 50min 50.288s wall clock time, 163.4M memory peak.
 Dec 20 19:29:05 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 20 19:29:07 ubuntu-1gb-fsn1-1 python[864306]: 2026-12-20 19:29:07 Bot basladi | DEMO (VST) | bakiye 26256.39 USDT | yapay zeka trader (demo) | islem basi risk %0.5 | en cok 3 islem
@@ -798,3 +783,18 @@ Dec 22 09:04:05 ubuntu-1gb-fsn1-1 python[912931]: [ISTEK SINIRI] 100410 su istek
 Dec 22 09:06:03 ubuntu-1gb-fsn1-1 python[912931]: 2026-12-22 09:06:03 [I] yapay zeka: 0 gir, 1 bekle, 11 girme
 Dec 22 09:24:05 ubuntu-1gb-fsn1-1 python[912931]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 37 istek (son 10 sn 8): user/positions 10, trade/openOrders 10, quote/depth 10, quote/ticker 4, user/balance 2, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 22 09:34:03 ubuntu-1gb-fsn1-1 python[912931]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 12 istek (son 10 sn 11): quote/klines 8, quote/ticker 2, quote/depth 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 22 09:36:44 ubuntu-1gb-fsn1-1 python[912931]: 2026-12-22 09:36:44 [I] yapay zeka: 0 gir, 0 bekle, 12 girme
+Dec 22 09:38:01 ubuntu-1gb-fsn1-1 python[912931]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 37 istek (son 10 sn 8): user/positions 10, trade/openOrders 10, quote/depth 10, quote/ticker 5, user/balance 1, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 22 09:45:30 ubuntu-1gb-fsn1-1 python[912931]: 2026-12-22 09:45:30 NCCOGOLD2USD-USDT LONG: pozisyon bu okumada yok, kapanis kaniti da yok -> islem bir tur daha bekliyor (stop ve hedef borsada)
+Dec 22 09:45:37 ubuntu-1gb-fsn1-1 python[912931]: 2026-12-22 09:45:37 AVAX-USDT SHORT: pozisyon bu okumada yok, kapanis kaniti da yok -> islem bir tur daha bekliyor (stop ve hedef borsada)
+Dec 22 09:45:38 ubuntu-1gb-fsn1-1 python[912931]: 2026-12-22 09:45:38 NCCOGOLD2USD-USDT: net TAHMIN, borsanin hesap hareketlerinde kapanis kaydi (REALIZED_PNL) yok: 5 kayit dondu (pencerede 5), turler: TRADING_FEE; pencere 80 dk
+Dec 22 09:45:38 ubuntu-1gb-fsn1-1 python[912931]: 2026-12-22 09:45:38 KAPANDI [E] NCCOGOLD2USD-USDT LONG | net -13848.23 USDT (komisyon dahil, tahmin) | elle kapatıldı
+Dec 22 09:45:38 ubuntu-1gb-fsn1-1 python[912931]: 2026-12-22 09:45:38 ntfy bildirimi gitti: İşlem bitti: NCCOGOLD2USD LONG -13.848 USDT
+Dec 22 09:45:45 ubuntu-1gb-fsn1-1 python[912931]: 2026-12-22 09:45:45 AVAX-USDT: net TAHMIN, borsanin hesap hareketlerinde kapanis kaydi (REALIZED_PNL) yok: 4 kayit dondu (pencerede 4), turler: FUNDING_FEE, TRADING_FEE; pencere 1254 dk
+Dec 22 09:45:45 ubuntu-1gb-fsn1-1 python[912931]: 2026-12-22 09:45:45 [K] AVAX SHORT bitti: +0.24R (+141.35 USDT) · elle kapatıldı
+Dec 22 09:45:45 ubuntu-1gb-fsn1-1 python[912931]: 2026-12-22 09:45:45 KAPANDI [K] AVAX-USDT SHORT | net +141.35 USDT (komisyon dahil, tahmin) | elle kapatıldı
+Dec 22 09:45:46 ubuntu-1gb-fsn1-1 python[912931]: 2026-12-22 09:45:46 ntfy bildirimi gitti: İşlem bitti: AVAX SHORT +141 USDT
+Dec 22 09:45:46 ubuntu-1gb-fsn1-1 python[912931]: 2026-12-22 09:45:46 TRX-USDT SHORT: pozisyon bu okumada yok, kapanis kaniti da yok -> islem bir tur daha bekliyor (stop ve hedef borsada)
+Dec 22 09:45:53 ubuntu-1gb-fsn1-1 python[912931]: 2026-12-22 09:45:53 TRX-USDT: net TAHMIN, borsanin hesap hareketlerinde kapanis kaydi (REALIZED_PNL) yok: 2 kayit dondu (pencerede 2), turler: FUNDING_FEE, TRADING_FEE; pencere 566 dk
+Dec 22 09:45:53 ubuntu-1gb-fsn1-1 python[912931]: 2026-12-22 09:45:53 [K] TRX SHORT bitti: -0.28R (-92.81 USDT) · elle kapatıldı
+Dec 22 09:45:54 ubuntu-1gb-fsn1-1 python[912931]: 2026-12-22 09:45:54 KAPANDI [K] TRX-USDT SHORT | net -92.81 USDT (komisyon dahil, tahmin) | elle kapatıldı

@@ -1,39 +1,5 @@
 {
  "trades": {
-  "cb1K97857484AVAX": {
-   "symbol": "AVAX-USDT",
-   "side": "SHORT",
-   "strat": "K",
-   "entry": 5.764,
-   "stop": 5.93,
-   "stop0": 6.046,
-   "target": 2.503,
-   "dist": 0.28200000000000003,
-   "qty": 1929.0,
-   "risk_usdt": 543.9780000000001,
-   "risk_pct": 0.4997495484260482,
-   "opened_ms": 1797857484504,
-   "best": 5.622,
-   "stop_id": "2135284226940559360",
-   "tp_id": "2134995168695771136",
-   "reasons": [
-    "YZ: K\u0131r\u0131l\u0131m tutuyor: fiyat 5,792 ile 5,819 seviyesinin alt\u0131nda, piyasa da zay\u0131f (52 coinden yaln\u0131z 6's\u0131 art\u0131da). Hacim 1,5 kat ile orta, son 7 g\u00fcnde de %2 ters gitmi\u015f; bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck ama girmemek i\u00e7in somut bir neden yok."
-   ],
-   "units": [
-    [
-     5.764,
-     1929.0
-    ]
-   ],
-   "ai_id": "k6b2914c0AVAX",
-   "ai_guven": 37,
-   "ai_p": null,
-   "ai_bozan": null,
-   "ai_a24": 0.0,
-   "ai_R": 582.8936460000001,
-   "iz_dene": 1797926404854,
-   "iz_kap": 1797926400000
-  },
   "cb1K97898827TRX": {
    "symbol": "TRX-USDT",
    "side": "SHORT",
@@ -68,32 +34,6 @@
    "masraf": 0.0034999999999999996,
    "iz_dene": 1797926404854,
    "iz_kap": 1797926400000
-  },
-  "cb1E97927932NCCOGO": {
-   "symbol": "NCCOGOLD2USD-USDT",
-   "side": "LONG",
-   "strat": "E",
-   "entry": 3605.03,
-   "stop": 3586.64,
-   "stop0": 3586.64,
-   "target": null,
-   "dist": 18.389529597268393,
-   "qty": 1409.9312,
-   "opened_ms": 1797927932045,
-   "best": 3610.51,
-   "stop_id": "2135296427520778240",
-   "tp_id": "",
-   "reasons": [
-    "elle acildi, bot takipte"
-   ],
-   "units": [
-    [
-     3605.03,
-     1409.9312
-    ]
-   ],
-   "net": -18611.42,
-   "tepe": 0.0
   }
  },
  "giris_bek": {},
@@ -113,7 +53,7 @@
   },
   "onay": "claude-opus-5-5",
   "aylik": 96.0,
-  "gun_net": -0.011,
+  "gun_net": 0.371,
   "gun": "2026-12-22"
  },
  "ai_plan": {
@@ -146,8 +86,8 @@
  "gun": {
   "gun": "2026-12-22",
   "bas": 63340.7126,
-  "pct": -28.5,
-  "ms": 1797932091545,
+  "pct": -26.14,
+  "ms": 1797932716980,
   "kasa_sifir": "2026-12-21b"
  },
  "haber_ms": 1797922851743,
@@ -492,6 +432,28 @@
    "cikis": 3606.96,
    "neden": "elle kapat\u0131ld\u0131",
    "gerekce": ""
+  },
+  {
+   "t": 1797932735923,
+   "c": "NCCOGOLD2USD",
+   "y": "LONG",
+   "k": "E",
+   "net": -13848.23,
+   "giris": 3605.03,
+   "cikis": 3598.81,
+   "neden": "elle kapat\u0131ld\u0131",
+   "gerekce": ""
+  },
+  {
+   "t": 1797932743536,
+   "c": "AVAX",
+   "y": "SHORT",
+   "k": "K",
+   "net": 141.35,
+   "giris": 5.764,
+   "cikis": 5.685,
+   "neden": "elle kapat\u0131ld\u0131",
+   "gerekce": "K\u0131r\u0131l\u0131m tutuyor: fiyat 5,792 ile 5,819 seviyesinin alt\u0131nda, piyasa da zay\u0131f (52 coinden yaln\u0131z 6's\u0131 art\u0131da). Hacim 1,5 kat ile orta, son 7 g\u00fcnde de %2 ters gitmi\u015f; bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck ama girmemek i\u00e7in somut bir neden yok."
   }
  ],
  "limit_olcum": [
@@ -556,5 +518,23 @@
    -12.3
   ]
  ],
- "k_plan": {}
+ "k_plan": {},
+ "k_i": {
+  "kum": 141.35,
+  "tepe": 141.35
+ },
+ "k_karne": [
+  [
+   1797932743536,
+   "AVAX",
+   "SHORT",
+   0.24,
+   141.35,
+   37,
+   20.9,
+   "elle kapat\u0131ld\u0131",
+   "YZ: K\u0131r\u0131l\u0131m tutuyor: fiyat 5,792 ile 5,819 seviyesinin alt\u0131nda, piyasa da zay\u0131f (52 coinden yaln\u0131z 6's\u0131 art\u0131da). Hacim 1,5 kat ile orta, son 7 g\u00fcnde de %2 ters gitmi\u015f; bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck ama girmemek i\u00e7in somut bir neden yok.",
+   "k6b2914c0AVAX"
+  ]
+ ]
 }
