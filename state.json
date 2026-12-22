@@ -20,7 +20,29 @@
   "gun_net": 0.0,
   "gun": "2026-12-22"
  },
- "ai_plan": {},
+ "ai_plan": {
+  "COMP": {
+   "coin": "COMP",
+   "karar": "bekle",
+   "yon": "SHORT",
+   "giris": 9.45,
+   "stop": 9.72,
+   "hedef": 8.59,
+   "guven": 34,
+   "plan": true,
+   "strateji": "geri \u00e7ekilme",
+   "gerekce": "D\u00f6rt zaman diliminde a\u015fa\u011f\u0131, 30 g\u00fcnde -%46, piyasa da zay\u0131f; 9,45 direncine tepki gelirse sat\u0131\u015f trend y\u00f6n\u00fcnde ve hedefe yer var. Hacim \u00e7ok d\u00fc\u015f\u00fck ve al\u0131\u015f-sat\u0131\u015f fark\u0131 geni\u015f oldu\u011fu i\u00e7in yar\u0131m risk.",
+   "bozan": "9,66 direncinin \u00fcst\u00fcnde saatlik kapan\u0131\u015f ya da BTC'nin %2'den fazla toparlan\u0131p piyasan\u0131n \u00e7o\u011funun art\u0131ya ge\u00e7mesi.",
+   "id": "o6b2a8401COMP",
+   "a24": 0.010032537960954442,
+   "hafiza_p": 0.32543362831858547,
+   "t": 1797948417643,
+   "onay": true,
+   "kayma": 6.1,
+   "taraf": 1,
+   "son_ms": 1797962844759
+  }
+ },
  "tek_bas": {
   "t": 1797933384363,
   "kasa": 37007.24
@@ -29,7 +51,7 @@
   "gun": "2026-12-22",
   "bas": 37007.2422,
   "pct": 0.0,
-  "ms": 1797948428881,
+  "ms": 1797948461454,
   "kasa_sifir": "2026-12-21b",
   "bastan": "2026-12-22"
  },
