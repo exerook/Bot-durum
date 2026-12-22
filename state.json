@@ -1,38 +1,5 @@
 {
  "trades": {
-  "cb1I97950350COMP": {
-   "symbol": "COMP-USDT",
-   "side": "SHORT",
-   "strat": "I",
-   "entry": 9.19,
-   "stop": 9.5,
-   "stop0": 9.5,
-   "target": 8.62,
-   "dist": 0.3100000000000005,
-   "qty": 1059.82,
-   "risk_usdt": 328.5442000000005,
-   "risk_pct": 0.9999961294675456,
-   "opened_ms": 1797950350611,
-   "best": 9.12,
-   "stop_id": "2135384674762579968",
-   "tp_id": "2135384675987316736",
-   "reasons": [
-    "YZ: D\u00f6rt zaman diliminde de a\u015fa\u011f\u0131, 30 g\u00fcnde -%46 ve 9,45 tepkisi sat\u0131\u015fla kar\u015f\u0131lan\u0131p fiyat 9,23'e indi. Hacim \u00e7ok d\u00fc\u015f\u00fck ve al\u0131\u015f-sat\u0131\u015f fark\u0131 geni\u015f, bu y\u00fczden yar\u0131m risk; hedef 420 saat \u00f6nceki 8,59 dibinin hemen \u00fcst\u00fc."
-   ],
-   "units": [
-    [
-     9.19,
-     1059.82
-    ]
-   ],
-   "ai_id": "o6b2a8a4dCOMP",
-   "ai_guven": 33,
-   "ai_p": 0.404,
-   "ai_bozan": "9,50 \u00fcst\u00fcnde saatlik kapan\u0131\u015f",
-   "ai_a24": 0.010010822510822507,
-   "ai_R": 391.1311829134033,
-   "masraf": 0.0064259359739555835
-  },
   "cb1I97954632LDO": {
    "symbol": "LDO-USDT",
    "side": "SHORT",
@@ -143,14 +110,15 @@
   "bas": 0,
   "yarim_n": null,
   "dur": "",
-  "kum": 0.0,
+  "kum": -359.66,
   "tepe": 0.0,
   "son_zarar": {
-   "FOGO|SHORT": 1797912435791
+   "FOGO|SHORT": 1797912435791,
+   "COMP|SHORT": 1797973628606
   },
   "onay": "claude-opus-5-5",
   "aylik": 96.0,
-  "gun_net": 0.0,
+  "gun_net": -1.001,
   "gun": "2026-12-22"
  },
  "ai_plan": {},
@@ -161,8 +129,8 @@
  "gun": {
   "gun": "2026-12-22",
   "bas": 37007.2422,
-  "pct": -2.93,
-  "ms": 1797973589508,
+  "pct": -3.05,
+  "ms": 1797973991144,
   "kasa_sifir": "2026-12-21b",
   "bastan": "2026-12-22"
  },
@@ -178,8 +146,34 @@
    "Final GDP q/q"
   ]
  ],
- "ai_karne": [],
- "biten": [],
+ "ai_karne": [
+  [
+   1797973628606,
+   "COMP",
+   "SHORT",
+   -0.92,
+   -359.66,
+   33,
+   6.5,
+   "stop",
+   "YZ: D\u00f6rt zaman diliminde de a\u015fa\u011f\u0131, 30 g\u00fcnde -%46 ve 9,45 tepkisi sat\u0131\u015fla kar\u015f\u0131lan\u0131p fiyat 9,23'e indi. Hacim \u00e7ok d\u00fc\u015f\u00fck ve al\u0131\u015f-sat\u0131\u015f fark\u0131 geni\u015f, bu y\u00fczden yar\u0131m risk; hedef 420 saat \u00f6nceki 8,59 dibinin hemen \u00fcst\u00fc.",
+   "o6b2a8a4dCOMP",
+   24.9
+  ]
+ ],
+ "biten": [
+  {
+   "t": 1797973628606,
+   "c": "COMP",
+   "y": "SHORT",
+   "k": "I",
+   "net": -359.66,
+   "giris": 9.19,
+   "cikis": 9.52,
+   "neden": "stop",
+   "gerekce": "D\u00f6rt zaman diliminde de a\u015fa\u011f\u0131, 30 g\u00fcnde -%46 ve 9,45 tepkisi sat\u0131\u015fla kar\u015f\u0131lan\u0131p fiyat 9,23'e indi. Hacim \u00e7ok d\u00fc\u015f\u00fck ve al\u0131\u015f-sat\u0131\u015f fark\u0131 geni\u015f, bu y\u00fczden yar\u0131m risk; hedef 420 saat \u00f6nceki 8,59 dibinin hemen \u00fcst\u00fc."
+  }
+ ],
  "limit_olcum": [
   [
    1797780589337,
