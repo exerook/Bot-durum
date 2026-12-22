@@ -1,17 +1,17 @@
-Tue Dec 22 04:13:01 PM UTC 2026
- 16:13:01 up 24 days, 18:19,  0 users,  load average: 0.24, 0.15, 0.10
+Tue Dec 22 04:16:13 PM UTC 2026
+ 16:16:13 up 24 days, 18:22,  0 users,  load average: 0.23, 0.17, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         390          34           4         527         537
+Mem:             927         364          54           4         534         563
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 15:00:11 UTC NRestarts=0 MemoryCurrent=182423552 
-bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 15:00:11 UTC NRestarts=0 MemoryCurrent=46981120 
-bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 15:00:11 UTC NRestarts=0 MemoryCurrent=37695488 
-heartbeat: 2026-12-22T16:12:59+00:00
-kod: 5d9b027 Not: bütün planların giriş biçimi ölçümü, ilk sonuç
+bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 16:13:04 UTC NRestarts=0 MemoryCurrent=146571264 
+bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 16:13:05 UTC NRestarts=0 MemoryCurrent=44466176 
+bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 16:13:05 UTC NRestarts=0 MemoryCurrent=37797888 
+heartbeat: 2026-12-22T16:16:13+00:00
+kod: 9320dfd Strateji havaya göre: eksi ortalamalar yerine hangi durumda uyar / uymaz, önce bugünün oyunu; tek piyasa hareketinden ders çıkmaz
 oto guncelleme: active
-2026-12-22 13:16:06 guncellendi a5966ec Sahibinin baktırdığı coine baş trader birkaç dakikada kendisi bakar ve sonucu yazar; fırsat bakışında  | yeniden baslatildi | degisen: ai_islem.py deploy/konus.py tests/test_ai_islem.py tests/test_konus.py
 2026-12-22 13:58:06 guncellendi 129b935 Yapay zekâ kararı muhakemeyle verir: güven tablosu ve olasılık kapısı kalktı, kazanç / risk en az 1, in | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py sistem.py tests/test_ai_islem.py tests/test_env_dosya.py tests/test_kirilim.py
 2026-12-22 14:29:17 guncellendi 38fb622 Bir kere kazan sağlam kazan: kâr 1,5R'den önce sıkıştırılmaz, başabaşta kapatılmaz; seviyesine gelmed | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py tests/test_ai_islem.py tests/test_ekran.py
 2026-12-22 15:00:11 guncellendi f207e46 Örnek değil genel: seviye beklemenin bedeli ölçüldü, olağan seçim şimdi gir; bütün planlar üç giri� | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py deploy/durum.sh deploy/oto_guncelle.sh plan_olcum.py tests/test_ai_islem.py tests/test_plan_olcum.py
+2026-12-22 16:13:05 guncellendi 9320dfd Strateji havaya göre: eksi ortalamalar yerine hangi durumda uyar / uymaz, önce bugünün oyunu; tek piyasa har | yeniden baslatildi | degisen: ai_islem.py ai_trader.py tests/test_ai_islem.py
