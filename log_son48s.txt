@@ -1,5 +1,3 @@
-Dec 20 13:21:17 ubuntu-1gb-fsn1-1 python[850512]: 2026-12-20 13:21:17 [I] yapay zeka: 0 gir, 4 bekle, 8 girme; acik islem: koru
-Dec 20 13:33:25 ubuntu-1gb-fsn1-1 python[850512]: 2026-12-20 13:33:25 [I] ani hareket (RIVER): 15 dakika beklenmeden taraniyor
 Dec 20 13:33:28 ubuntu-1gb-fsn1-1 python[850512]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 12 istek (son 10 sn 12): quote/klines 6, quote/depth 4, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 20 13:35:24 ubuntu-1gb-fsn1-1 python[850512]: 2026-12-20 13:35:24 [I] yapay zeka: 2 gir, 0 bekle, 10 girme; acik islem: kapat
 Dec 20 13:35:30 ubuntu-1gb-fsn1-1 python[850512]: 2026-12-20 13:35:30 [I] EVAA-USDT SHORT yapay zeka kapatti: Fiyat 0,4877 direncinin üstüne geçti; dirençten tepki beklentisi gerçekleşmedi. Fikir bozuldu, zarar yaklaşık 0,46R iken çıkıyoruz.
@@ -798,3 +796,5 @@ Dec 22 00:04:06 ubuntu-1gb-fsn1-1 python[901459]: [ISTEK SINIRI] 100410 su istek
 Dec 22 00:05:00 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 00:05:00 [K] 4 saatlik kapanis: 40 coin, 1 kirilim (TRX SHORT)
 Dec 22 00:05:10 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 00:05:10 [K] bas trader: TRX SHORT gir %37
 Dec 22 00:05:14 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 00:05:14 [I] TRX-USDT SHORT: limit emir 0.27753 bekliyor (58029 adet, en cok 15 dk; piyasa 0.2772)
+Dec 22 00:07:23 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 00:07:23 [I] yapay zeka: 0 gir, 0 bekle, 12 girme; acik islem: koru, koru
+Dec 22 00:07:52 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 00:07:52 [I] bas trader (claude-opus-5-5): INIT LONG girme %40 -> LONG girme %30; HOME SHORT girme %35 -> SHORT girme %32; NAIWA LONG girme %36 -> LONG girme %33
