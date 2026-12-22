@@ -20,30 +20,7 @@
   "gun_net": 0.0,
   "gun": "2026-12-22"
  },
- "ai_plan": {
-  "BMT": {
-   "coin": "BMT",
-   "karar": "bekle",
-   "yon": "LONG",
-   "giris": 0.0176,
-   "stop": 0.0162,
-   "hedef": 0.0221,
-   "guven": 30,
-   "plan": true,
-   "strateji": "geri \u00e7ekilme",
-   "gerekce": "20 g\u00fcnl\u00fck trend yukar\u0131 ve 0,0151-0,0131 k\u0131r\u0131l\u0131mlar\u0131 saatlerdir tutuyor. Fonlama d\u00f6rt saatte -%1,44: a\u00e7\u0131\u011fa satanlar s\u0131k\u0131\u015f\u0131k, al\u0131c\u0131 taraf her d\u00f6rt saatte bu \u00fccreti tahsil ediyor. 0,0176 deste\u011fine (4 dokunma) d\u00f6n\u00fc\u015fte trend y\u00f6n\u00fcne giri\u015f, hedef 0,0221 direnci (~3R).",
-   "bozan": "0,0167 deste\u011finin (11 dokunma) alt\u0131nda saatlik kapan\u0131\u015f ya da fonlaman\u0131n s\u0131f\u0131ra d\u00f6nmesi. 0,0203 tepesinin \u00fcst\u00fcne ge\u00e7emeden yeni bir al\u00e7alan tepe gelirse de fikir zay\u0131flar.",
-   "id": "o6b2a528bBMT",
-   "a24": 0.040664297430289785,
-   "hafiza_p": 0.2557966101694918,
-   "t": 1797935755293,
-   "onay": true,
-   "kayma": 4.2,
-   "taraf": -1,
-   "son_ms": 1797955500000,
-   "dokundu": 1797941713158
-  }
- },
+ "ai_plan": {},
  "tek_bas": {
   "t": 1797933384363,
   "kasa": 37007.24
@@ -52,11 +29,11 @@
   "gun": "2026-12-22",
   "bas": 37007.2422,
   "pct": 0.0,
-  "ms": 1797944090124,
+  "ms": 1797944703230,
   "kasa_sifir": "2026-12-21b",
   "bastan": "2026-12-22"
  },
- "haber_ms": 1797922851743,
+ "haber_ms": 1797944456238,
  "surum": 2,
  "haber": [
   [
