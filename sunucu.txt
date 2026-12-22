@@ -1,14 +1,14 @@
-Tue Dec 22 11:07:01 AM UTC 2026
- 11:07:01 up 24 days, 13:13,  0 users,  load average: 0.07, 0.08, 0.09
+Tue Dec 22 11:10:06 AM UTC 2026
+ 11:10:06 up 24 days, 13:16,  0 users,  load average: 0.08, 0.09, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         407          17           4         528         520
+Mem:             927         382          41           4         528         544
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 09:56:16 UTC NRestarts=0 MemoryCurrent=180695040 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 09:56:16 UTC NRestarts=0 MemoryCurrent=180690944 
 bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 09:56:16 UTC NRestarts=0 MemoryCurrent=44638208 
 bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 09:56:16 UTC NRestarts=0 MemoryCurrent=37470208 
-heartbeat: 2026-12-22T11:06:57+00:00
+heartbeat: 2026-12-22T11:10:01+00:00
 kod: a9f6573 Her şey baştan (BASTAN): biten işlemler, sınav ve kasa sıfırdan; elle açılana eklenince fren yeni adede göre yaklaşır
 oto guncelleme: active
 2026-12-21 21:22:24 guncellendi e2a9192 Panel kasası yeniden sıfır: elle açılıp kapanan işlemler yüzdeyi bozmasın | yeniden baslatildi | degisen: ayarlar.env
