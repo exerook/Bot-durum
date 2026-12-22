@@ -1,7 +1,7 @@
-# Bot durumu — 2026-12-22 08:21 UTC
+# Bot durumu — 2026-12-22 08:25 UTC
 
 Mod: DEMO (VST)
-Bakiye: 57,533.69 USDT · bugün %-9.16 · başlangıçtan (21.12 21:22 UTC, 63,276.53) beri -5,742.84
+Bakiye: 57,314.97 USDT · bugün %-9.18 · başlangıçtan (21.12 21:22 UTC, 63,276.53) beri -5,961.56
 Bot tuşu: açık
 Sorun: yok
 Açık: [K] AVAX-USDT SHORT 1929 adet · giriş 5.764 · stop 5.93 · hedef yok, stop peşinden geliyor · 21.12 12:51 UTC
@@ -14,8 +14,8 @@ Bitti: 20.12 13:35 [I] EVAA SHORT -68.33 USDT · YZ kapattı: Fiyat 0,4877 diren
 Bitti: 20.12 02:00 [I] TAO LONG +9.58 USDT · stop (kârda çekilmişti)
 Bitti: 19.12 22:36 [I] SUI SHORT -76.62 USDT · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
 
-YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 245 (hata 1, yarım kalıp yeniden sorulan 2, okunamayan 0) · harcama ~2.98 USD (bugün 0.23) · ön bellek tarama: okunan %88 (296 bin token) · ön bellek baş trader: okunan %9 (9 bin token) · SON ONAY claude-opus-5-5: çağrı 92 (hata 0, okunamayan 0, bütçeden atlanan 71), kendiliğinden fırsat bakışı 13, gir 5 / bekle 49 / girme 68, harcama ~7.14 USD (bugün 0.82 / 1.85) · son 31 gün toplam ~11.27 / 96 USD (konuşma dahil: 1.19)
-YZ tarayıcı: 250 tarama · son 17 dk önce: 58 coin, 167 sn (okunamayan / yeni 0) · en çok yükselen: HOME %+126.8, BMT %+33, ICEBERG %+29.4, LONGXIA %+26.1 (çok az işlem görüyor), XDP %+15.1 (çok az işlem görüyor), GTC %+14.8 (çok az işlem görüyor), EDGEX %+14.1, FOGO %+13.5, NAIWA %+12.4 (çok az işlem görüyor), GWEI %+12 · en çok düşen: INIT %-42.2 (çok oynak, stop sığmaz), ALM %-41.6, O %-26.7, TWO %-26.2, CLAWDE %-26.1 (çok az işlem görüyor), FIGHTID %-25.3, BROK %-21.4 (çok az işlem görüyor), ETCHY %-19.3, FRAX %-19.3, OPENEDEN %-17 · ani hareket taraması 26 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: ICP · öne çıkan: BMT g0 4s+ 1s+ 24s+31.2% 7g+37.3% hacim x8.1, JTO g- 4s- 1s- 24s-6.6% 7g-7.4% hacim x2.1, INIT g+ 4s- 1s- 24s-44.4% 7g+9.3% hacim x3.4
+YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 245 (hata 1, yarım kalıp yeniden sorulan 2, okunamayan 0) · harcama ~2.98 USD (bugün 0.23) · ön bellek tarama: okunan %88 (296 bin token) · ön bellek baş trader: okunan %9 (9 bin token) · SON ONAY claude-opus-5-5: çağrı 92 (hata 0, okunamayan 0, bütçeden atlanan 71), kendiliğinden fırsat bakışı 13, gir 5 / bekle 49 / girme 68, harcama ~7.14 USD (bugün 0.82 / 1.85) · son 31 gün toplam ~11.27 / 96 USD (konuşma dahil: 1.20)
+YZ tarayıcı: 250 tarama · son 21 dk önce: 58 coin, 167 sn (okunamayan / yeni 0) · en çok yükselen: HOME %+126.8, BMT %+33, ICEBERG %+29.4, LONGXIA %+26.1 (çok az işlem görüyor), XDP %+15.1 (çok az işlem görüyor), GTC %+14.8 (çok az işlem görüyor), EDGEX %+14.1, FOGO %+13.5, NAIWA %+12.4 (çok az işlem görüyor), GWEI %+12 · en çok düşen: INIT %-42.2 (çok oynak, stop sığmaz), ALM %-41.6, O %-26.7, TWO %-26.2, CLAWDE %-26.1 (çok az işlem görüyor), FIGHTID %-25.3, BROK %-21.4 (çok az işlem görüyor), ETCHY %-19.3, FRAX %-19.3, OPENEDEN %-17 · ani hareket taraması 26 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: ICP · öne çıkan: BMT g0 4s+ 1s+ 24s+31.2% 7g+37.3% hacim x8.1, JTO g- 4s- 1s- 24s-6.6% 7g-7.4% hacim x2.1, INIT g+ 4s- 1s- 24s-44.4% 7g+9.3% hacim x3.4
 YZ deneyim hafızası: 352,717 durum (314,711 geçmiş 2 yıl + 38,006 canlı) · kalıcı karar defteri: 440 sonuç · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): 7 işlem · kazanma %43 · ort kazanç +0.23R / kayıp -0.27R · kâr faktörü 0.65 · net -0.37R (-63.74 USDT) · en büyük düşüş 0.98R · gerçek hesap masrafıyla: hesaplanmadı, veri 7 işlemden yalnız 4 tanesinde var · kural: 30 işlemde eksiyse boy yarıya iner / durur
   YZ bitti: EVAA SHORT -0.50R (-68.33 USDT) · güven %30 · 0.9 saat · YZ kapattı: Fiyat 0,4877 direncinin üstüne geçti; dirençten tepki beklentisi gerçekleşmedi. Fikir bozuldu, zarar yaklaşık 0,46R iken çıkıyoruz.
