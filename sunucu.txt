@@ -1,14 +1,14 @@
-Tue Dec 22 01:26:13 PM UTC 2026
- 13:26:13 up 24 days, 15:32,  0 users,  load average: 0.24, 0.17, 0.11
+Tue Dec 22 01:37:05 PM UTC 2026
+ 13:37:05 up 24 days, 15:43,  0 users,  load average: 0.10, 0.07, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         360          57           4         534         566
+Mem:             927         361          56           4         535         565
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 13:16:05 UTC NRestarts=0 MemoryCurrent=135368704 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 13:16:05 UTC NRestarts=0 MemoryCurrent=135364608 
 bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 13:16:06 UTC NRestarts=0 MemoryCurrent=42627072 
-bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 13:16:06 UTC NRestarts=0 MemoryCurrent=37462016 
-heartbeat: 2026-12-22T13:26:12+00:00
+bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 13:16:06 UTC NRestarts=0 MemoryCurrent=37474304 
+heartbeat: 2026-12-22T13:37:04+00:00
 kod: a5966ec Sahibinin baktırdığı coine baş trader birkaç dakikada kendisi bakar ve sonucu yazar; fırsat bakışında sert oynayan coine yer; konuşma fikri ciddiye alır
 oto guncelleme: active
 2026-12-22 08:21:17 guncellendi a44d8e8 Altın taramada, kaldıraç 10x, işlem tutarı kasanın 3 katına dek; EMA 50/100 geri dönüş ve altın ölç | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py sistem.py tests/test_ai_islem.py tests/test_env_dosya.py

@@ -1,4 +1,3 @@
-Dec 20 21:00:02 ubuntu-1gb-fsn1-1 python[865751]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 33 istek (son 10 sn 9): user/positions 11, trade/openOrders 11, quote/ticker 5, quote/klines 3, user/balance 2, quote/price 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 20 21:04:04 ubuntu-1gb-fsn1-1 python[865751]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 17 istek (son 10 sn 16): quote/depth 11, quote/klines 3, quote/ticker 2, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 20 21:06:22 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-20 21:06:22 [I] AAVE kapatma onerisi reddedildi: planın bozulma seviyesi 95.82: açılıştan beri üstünde saatlik kapanış YOK (oneri: 94,68 desteği kırıldıktan sonra geri alındı ve fiyat orada tutunuyor; satış fikri bozuldu, yaklaşık 0,25R eksiyle kapatı)
 Dec 20 21:06:22 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-20 21:06:22 [I] yapay zeka: 0 gir, 1 bekle, 11 girme; acik islem: koru, koru
@@ -798,3 +797,4 @@ Dec 22 13:21:55 ubuntu-1gb-fsn1-1 python[916966]: 2026-12-22 13:21:55 [I] ani ha
 Dec 22 13:21:55 ubuntu-1gb-fsn1-1 python[916966]: 2026-12-22 13:21:55 [I] deneyim hafizasi: 314711 gecmis + 39666 canli kayit
 Dec 22 13:22:04 ubuntu-1gb-fsn1-1 python[916966]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 25 istek (son 10 sn 25): quote/klines 22, quote/ticker 2, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 22 13:24:19 ubuntu-1gb-fsn1-1 python[916966]: 2026-12-22 13:24:19 [I] yapay zeka: 0 gir, 0 bekle, 12 girme
+Dec 22 13:34:00 ubuntu-1gb-fsn1-1 python[916966]: 2026-12-22 13:34:00 [I] olagan tarama atlandi: son tarama 10 dk once bitti
