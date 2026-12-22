@@ -5,7 +5,7 @@
    "side": "SHORT",
    "strat": "K",
    "entry": 5.764,
-   "stop": 6.031,
+   "stop": 5.987,
    "stop0": 6.046,
    "target": 2.503,
    "dist": 0.28200000000000003,
@@ -13,8 +13,8 @@
    "risk_usdt": 543.9780000000001,
    "risk_pct": 0.4997495484260482,
    "opened_ms": 1797857484504,
-   "best": 5.684,
-   "stop_id": "2135103068286050304",
+   "best": 5.682,
+   "stop_id": "2135163431685808128",
    "tp_id": "2134995168695771136",
    "reasons": [
     "YZ: K\u0131r\u0131l\u0131m tutuyor: fiyat 5,792 ile 5,819 seviyesinin alt\u0131nda, piyasa da zay\u0131f (52 coinden yaln\u0131z 6's\u0131 art\u0131da). Hacim 1,5 kat ile orta, son 7 g\u00fcnde de %2 ters gitmi\u015f; bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck ama girmemek i\u00e7in somut bir neden yok."
@@ -31,8 +31,8 @@
    "ai_bozan": null,
    "ai_a24": 0.0,
    "ai_R": 582.8936460000001,
-   "iz_dene": 1797883202614,
-   "iz_kap": 1797883200000
+   "iz_dene": 1797897604347,
+   "iz_kap": 1797897600000
   },
   "cb1I97887544FOGO": {
    "symbol": "FOGO-USDT",
@@ -101,7 +101,61 @@
    "masraf": 0.0034999999999999996
   }
  },
- "giris_bek": {},
+ "giris_bek": {
+  "cb1K97897911TRX": {
+   "sig": {
+    "symbol": "TRX-USDT",
+    "side": "SHORT",
+    "strat": "K",
+    "entry": 0.2772,
+    "dist": 0.00449439123610314,
+    "reasons": [
+     "YZ: K\u0131r\u0131l\u0131m tutuyor, fiyat k\u0131r\u0131lan seviyenin alt\u0131nda; coinin ayl\u0131k d\u00fc\u015f\u00fc\u015f\u00fc (%9) ve BTC'nin 24 saatteki %3 kayb\u0131 k\u0131sa y\u00f6n\u00fc destekliyor. Hacim ortalaman\u0131n 1,2 kat\u0131yla s\u0131n\u0131rda ve coin bu hafta y\u00f6n\u00fcnde yaln\u0131z %0,2 gitmi\u015f, bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck."
+    ],
+    "meta": {
+     "stop": 0.28169,
+     "hedef": 0.22327,
+     "masraf": 0.0034999999999999996,
+     "carpan": 1.0,
+     "ai_id": "k6b29bd80TRX",
+     "guven": 37,
+     "p": null,
+     "bozan": null,
+     "piyasa": false,
+     "a24": 0.0
+    }
+   },
+   "px0": 0.2772,
+   "qty": 58029.0,
+   "lev": 5,
+   "eq": 63370.7328,
+   "rp": 0.49999413262268555,
+   "ms": 1797897911072,
+   "lim": {
+    "px": 0.27753,
+    "t": 1797897911072,
+    "son": 1797898811072,
+    "oid": "2135164725382615040",
+    "bak": 1797898001062
+   },
+   "k": {
+    "tur": "K",
+    "id": "k6b29bd80TRX",
+    "coin": "TRX",
+    "yon": "SHORT",
+    "kapanis": 0.27754,
+    "atr": 0.0017977564944412561,
+    "kap": 1797897600000,
+    "guven": 37,
+    "oncelik": 1,
+    "gerekce": "K\u0131r\u0131l\u0131m tutuyor, fiyat k\u0131r\u0131lan seviyenin alt\u0131nda; coinin ayl\u0131k d\u00fc\u015f\u00fc\u015f\u00fc (%9) ve BTC'nin 24 saatteki %3 kayb\u0131 k\u0131sa y\u00f6n\u00fc destekliyor. Hacim ortalaman\u0131n 1,2 kat\u0131yla s\u0131n\u0131rda ve coin bu hafta y\u00f6n\u00fcnde yaln\u0131z %0,2 gitmi\u015f, bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck.",
+    "strateji": "4 saatlik k\u0131r\u0131l\u0131m",
+    "onay": true,
+    "dene": 1797897911072
+   },
+   "olcu": {}
+  }
+ },
  "elle_gor": {},
  "ai_i": {
   "kip": "demo",
@@ -128,10 +182,10 @@
   "kasa": 63276.53
  },
  "gun": {
-  "gun": "2026-12-21",
-  "bas": 63276.5313,
-  "pct": 0.07,
-  "ms": 1797897548817,
+  "gun": "2026-12-22",
+  "bas": 63340.7126,
+  "pct": 0.05,
+  "ms": 1797897989602,
   "kasa_sifir": "2026-12-21b"
  },
  "haber_ms": 1797879647569,
