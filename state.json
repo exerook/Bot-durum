@@ -32,6 +32,39 @@
    "ai_a24": 0.010010822510822507,
    "ai_R": 391.1311829134033,
    "masraf": 0.0064259359739555835
+  },
+  "cb1I97954632LDO": {
+   "symbol": "LDO-USDT",
+   "side": "SHORT",
+   "strat": "I",
+   "entry": 0.1958,
+   "stop": 0.2035,
+   "stop0": 0.2035,
+   "target": 0.1785,
+   "dist": 0.007699999999999985,
+   "qty": 90248.0,
+   "risk_usdt": 694.9095999999986,
+   "risk_pct": 1.9999907522405758,
+   "opened_ms": 1797954632817,
+   "best": 0.1958,
+   "stop_id": "2135402635703443456",
+   "tp_id": "2135402637024649216",
+   "reasons": [
+    "YZ: D\u00f6rt zaman diliminde a\u015fa\u011f\u0131, 0,1990 ve 0,2025 destekleri saatlerdir alt\u0131nda kapan\u0131yor ve BTC'ye g\u00f6re 24 saatte -%5,8 geride. 20 g\u00fcnl\u00fck trend a\u015fa\u011f\u0131, BTC yatay: trend y\u00f6n\u00fcnde, k\u00f6t\u00fc desene d\u00fc\u015fm\u00fcyor; hedef 10 kez dokunulmu\u015f 0,1873'\u00fcn alt\u0131ndaki 0,1785 deste\u011fi."
+   ],
+   "units": [
+    [
+     0.1958,
+     90248.0
+    ]
+   ],
+   "ai_id": "o6b2a9b00LDO",
+   "ai_guven": 37,
+   "ai_p": 0.388,
+   "ai_bozan": "0,2035 \u00fcst\u00fcnde saatlik kapan\u0131\u015f",
+   "ai_a24": 0.012041284403669748,
+   "ai_R": 756.7565543999985,
+   "masraf": 0.0034999999999999996
   }
  },
  "giris_bek": {},
@@ -54,7 +87,31 @@
   "gun_net": 0.0,
   "gun": "2026-12-22"
  },
- "ai_plan": {},
+ "ai_plan": {
+  "ATOM": {
+   "coin": "ATOM",
+   "karar": "bekle",
+   "yon": "SHORT",
+   "giris": 0.935,
+   "stop": 0.958,
+   "hedef": 0.879,
+   "guven": 32,
+   "plan": true,
+   "strateji": "geri \u00e7ekilme",
+   "gerekce": "20 g\u00fcnl\u00fck trend a\u015fa\u011f\u0131 ve fiyat 30 g\u00fcnl\u00fck aral\u0131\u011f\u0131n dibinde, son saatte 0,9227 direncine tepki y\u00fckseli\u015fi geldi. \u015eimdiden girince hedef 0,879'a kadar yer dar ve makas geni\u015f; a\u00e7\u0131k COMP ve LDO sat\u0131\u015flar\u0131yla ayn\u0131 y\u00f6ne \u00fc\u00e7\u00fcnc\u00fc bahis olaca\u011f\u0131 i\u00e7in ancak 0,935 civar\u0131nda d\u00f6n\u00fc\u015f g\u00f6r\u00fcrsem satar\u0131m.",
+   "bozan": "0,958 \u00fcst\u00fcnde saatlik kapan\u0131\u015f",
+   "inanc": "deneme",
+   "id": "o6b2a9b00ATOM",
+   "a24": 0.009490238611713674,
+   "hafiza_p": 0.3924556962025303,
+   "t": 1797954304914,
+   "onay": true,
+   "kayma": 5.5,
+   "taraf": 1,
+   "px0": 0.916,
+   "son_ms": 1797968729678
+  }
+ },
  "tek_bas": {
   "t": 1797933384363,
   "kasa": 37007.24
@@ -62,8 +119,8 @@
  "gun": {
   "gun": "2026-12-22",
   "bas": 37007.2422,
-  "pct": -0.1,
-  "ms": 1797954056915,
+  "pct": -0.24,
+  "ms": 1797954701371,
   "kasa_sifir": "2026-12-21b",
   "bastan": "2026-12-22"
  },
@@ -151,6 +208,16 @@
    "piyasa",
    5.1,
    -43.3
+  ],
+  [
+   1797954632817,
+   "LDO",
+   "SHORT",
+   0.196,
+   0.1958,
+   "piyasa",
+   5.1,
+   -10.2
   ]
  ],
  "k_plan": {},

@@ -1,14 +1,14 @@
-Tue Dec 22 03:41:13 PM UTC 2026
- 15:41:13 up 24 days, 17:47,  0 users,  load average: 0.13, 0.09, 0.09
+Tue Dec 22 03:52:01 PM UTC 2026
+ 15:52:01 up 24 days, 17:58,  0 users,  load average: 0.14, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         403          13           4         536         524
+Mem:             927         410          23           4         518         516
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 15:00:11 UTC NRestarts=0 MemoryCurrent=173604864 
-bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 15:00:11 UTC NRestarts=0 MemoryCurrent=44535808 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 15:00:11 UTC NRestarts=0 MemoryCurrent=174465024 
+bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 15:00:11 UTC NRestarts=0 MemoryCurrent=46772224 
 bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 15:00:11 UTC NRestarts=0 MemoryCurrent=37695488 
-heartbeat: 2026-12-22T15:41:08+00:00
+heartbeat: 2026-12-22T15:52:00+00:00
 kod: 5d9b027 Not: bütün planların giriş biçimi ölçümü, ilk sonuç
 oto guncelleme: active
 2026-12-22 13:16:06 guncellendi a5966ec Sahibinin baktırdığı coine baş trader birkaç dakikada kendisi bakar ve sonucu yazar; fırsat bakışında  | yeniden baslatildi | degisen: ai_islem.py deploy/konus.py tests/test_ai_islem.py tests/test_konus.py
