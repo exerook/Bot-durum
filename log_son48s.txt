@@ -1,4 +1,3 @@
-Dec 20 19:51:22 ubuntu-1gb-fsn1-1 python[864535]: 2026-12-20 19:51:22 [I] AAVE kapatma onerisi reddedildi: planın bozulma seviyesi 95.82: açılıştan beri üstünde saatlik kapanış YOK (oneri: Kırılan 94,68 desteği 3 saattir geri üstünde; kısa fikir bozuldu. Zarar -0,47R iken çıkıyorum.)
 Dec 20 19:51:22 ubuntu-1gb-fsn1-1 python[864535]: 2026-12-20 19:51:22 [I] yapay zeka: 1 gir, 2 bekle, 9 girme; acik islem: koru, koru
 Dec 20 19:51:23 ubuntu-1gb-fsn1-1 python[864535]: 2026-12-20 19:51:23 [I] ETH SHORT: fiyat 1556 seviyesine geldi, tepki bekleniyor
 Dec 20 19:51:45 ubuntu-1gb-fsn1-1 python[864535]: 2026-12-20 19:51:45 [I] bas trader (claude-opus-5-5): JTO SHORT gir %40 -> SHORT girme %32
@@ -798,3 +797,4 @@ Dec 22 11:06:05 ubuntu-1gb-fsn1-1 python[914244]: 2026-12-22 11:06:05 [I] yapay 
 Dec 22 11:34:05 ubuntu-1gb-fsn1-1 python[914244]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 24 istek (son 10 sn 23): quote/klines 11, quote/depth 10, quote/ticker 2, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 22 11:36:08 ubuntu-1gb-fsn1-1 python[914244]: 2026-12-22 11:36:08 [I] yapay zeka: 0 gir, 0 bekle, 12 girme
 Dec 22 11:40:11 ubuntu-1gb-fsn1-1 python[914244]: 2026-12-22 11:40:11 [I] ani hareket (WLD): 30 dakikalik sira beklenmeden taraniyor
+Dec 22 11:42:19 ubuntu-1gb-fsn1-1 python[914244]: 2026-12-22 11:42:19 [I] yapay zeka: 0 gir, 0 bekle, 12 girme
