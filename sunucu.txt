@@ -1,14 +1,14 @@
-Tue Dec 22 03:03:13 PM UTC 2026
- 15:03:13 up 24 days, 17:09,  0 users,  load average: 0.04, 0.05, 0.07
+Tue Dec 22 03:07:02 PM UTC 2026
+ 15:07:02 up 24 days, 17:13,  0 users,  load average: 0.20, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         375          26           4         550         551
+Mem:             927         378          17           4         557         548
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 15:00:11 UTC NRestarts=0 MemoryCurrent=162238464 
-bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 15:00:11 UTC NRestarts=0 MemoryCurrent=43794432 
-bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 15:00:11 UTC NRestarts=0 MemoryCurrent=37679104 
-heartbeat: 2026-12-22T15:03:10+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 15:00:11 UTC NRestarts=0 MemoryCurrent=162521088 
+bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 15:00:11 UTC NRestarts=0 MemoryCurrent=44298240 
+bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 15:00:11 UTC NRestarts=0 MemoryCurrent=37687296 
+heartbeat: 2026-12-22T15:07:00+00:00
 kod: f207e46 Örnek değil genel: seviye beklemenin bedeli ölçüldü, olağan seçim şimdi gir; bütün planlar üç girişle ölçülür; bekleyen deneme planı yarım riskini korur
 oto guncelleme: active
 2026-12-22 13:16:06 guncellendi a5966ec Sahibinin baktırdığı coine baş trader birkaç dakikada kendisi bakar ve sonucu yazar; fırsat bakışında  | yeniden baslatildi | degisen: ai_islem.py deploy/konus.py tests/test_ai_islem.py tests/test_konus.py
