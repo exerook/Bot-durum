@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-22 10:48 UTC
+# Bot durumu — 2026-12-22 10:59 UTC
 
 Mod: DEMO (VST)
 Bakiye: 37,007.24 USDT · bugün %+0.00 · başlangıçtan (22.12 09:56 UTC, 37,007.24) beri +0.00
@@ -6,7 +6,7 @@ Bot tuşu: açık
 Sorun: yok
 
 YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 251 (hata 1, yarım kalıp yeniden sorulan 2, okunamayan 0) · harcama ~3.05 USD (bugün 0.31) · ön bellek tarama: okunan %87 (344 bin token) · ön bellek baş trader: okunan %9 (9 bin token) · SON ONAY claude-opus-5-5: çağrı 93 (hata 0, okunamayan 0, bütçeden atlanan 72), kendiliğinden fırsat bakışı 13, gir 5 / bekle 50 / girme 68, harcama ~7.28 USD (bugün 0.96 / 1.85) · son 31 gün toplam ~11.49 / 96 USD (konuşma dahil: 1.20)
-YZ tarayıcı: 256 tarama · son 14 dk önce: 58 coin, 138 sn (okunamayan / yeni 0) · en çok yükselen: HOME %+44.2, BMT %+43.4, LONGXIA %+31.2 (çok az işlem görüyor), GTC %+22.3 (çok az işlem görüyor), ZEST %+19.8 (çok az işlem görüyor), EDGEX %+17.7, SKYAI %+17, POWER %+16.8, BANK %+16.5, NAIWA %+14.9 (çok az işlem görüyor) · en çok düşen: INIT %-58.9 (çok oynak, stop sığmaz), ALM %-25.4, FIGHTID %-24.6, O %-24.4, TWO %-18.4, FLUX %-18 (çok az işlem görüyor), CLAWDE %-18 (çok az işlem görüyor), ICEBERG %-17.6, BROK %-17.2 (çok az işlem görüyor), MMT %-15.9 · ani hareket taraması 29 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: ICP · öne çıkan: SIREN g- 4s- 1s- 24s-15.6% 7g-50.6% hacim x2.0, BMT g0 4s+ 1s+ 24s+42.6% 7g+46.8% hacim x10.8, HOME g+ 4s+ 1s0 24s+48.9% 7g+114.6% hacim x6.2
+YZ tarayıcı: 256 tarama · son 25 dk önce: 58 coin, 138 sn (okunamayan / yeni 0) · en çok yükselen: HOME %+44.2, BMT %+43.4, LONGXIA %+31.2 (çok az işlem görüyor), GTC %+22.3 (çok az işlem görüyor), ZEST %+19.8 (çok az işlem görüyor), EDGEX %+17.7, SKYAI %+17, POWER %+16.8, BANK %+16.5, NAIWA %+14.9 (çok az işlem görüyor) · en çok düşen: INIT %-58.9 (çok oynak, stop sığmaz), ALM %-25.4, FIGHTID %-24.6, O %-24.4, TWO %-18.4, FLUX %-18 (çok az işlem görüyor), CLAWDE %-18 (çok az işlem görüyor), ICEBERG %-17.6, BROK %-17.2 (çok az işlem görüyor), MMT %-15.9 · ani hareket taraması 29 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: ICP · öne çıkan: SIREN g- 4s- 1s- 24s-15.6% 7g-50.6% hacim x2.0, BMT g0 4s+ 1s+ 24s+42.6% 7g+46.8% hacim x10.8, HOME g+ 4s+ 1s0 24s+48.9% 7g+114.6% hacim x6.2
 YZ deneyim hafızası: 353,289 durum (314,711 geçmiş 2 yıl + 38,578 canlı) · kalıcı karar defteri: 456 sonuç · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): henüz biten işlem yok · kural: 30 işlemde eksiyse boy yarıya iner / durur
 YZ limit giriş ölçümü (6 giriş): limit 2 · piyasa (yeniden başlama) 2 · kısmen 1 · piyasa 1 · piyasa emrine göre ort -0.050% daha iyi fiyat (geçmiş ölçümün beklediği ~+0,10%)
