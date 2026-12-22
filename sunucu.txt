@@ -1,17 +1,17 @@
-Tue Dec 22 01:58:02 PM UTC 2026
- 13:58:02 up 24 days, 16:04,  0 users,  load average: 0.05, 0.07, 0.08
+Tue Dec 22 02:01:13 PM UTC 2026
+ 14:01:13 up 24 days, 16:07,  0 users,  load average: 0.11, 0.08, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         369          47           4         535         557
+Mem:             927         279         137           4         536         647
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 13:16:05 UTC NRestarts=0 MemoryCurrent=139792384 
-bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 13:16:06 UTC NRestarts=0 MemoryCurrent=48807936 
-bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 13:16:06 UTC NRestarts=0 MemoryCurrent=37474304 
-heartbeat: 2026-12-22T13:58:02+00:00
-kod: a5966ec Sahibinin baktırdığı coine baş trader birkaç dakikada kendisi bakar ve sonucu yazar; fırsat bakışında sert oynayan coine yer; konuşma fikri ciddiye alır
+bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 13:58:05 UTC NRestarts=0 MemoryCurrent=43229184 
+bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 13:58:06 UTC NRestarts=0 MemoryCurrent=40882176 
+bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 13:58:06 UTC NRestarts=0 MemoryCurrent=37482496 
+heartbeat: 2026-12-22T14:01:10+00:00
+kod: 129b935 Yapay zekâ kararı muhakemeyle verir: güven tablosu ve olasılık kapısı kalktı, kazanç / risk en az 1, inanca göre tam / yarım risk; Midas takip listesi taranır
 oto guncelleme: active
-2026-12-22 08:21:17 guncellendi a44d8e8 Altın taramada, kaldıraç 10x, işlem tutarı kasanın 3 katına dek; EMA 50/100 geri dönüş ve altın ölç | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py sistem.py tests/test_ai_islem.py tests/test_env_dosya.py
 2026-12-22 09:56:16 guncellendi a9f6573 Her şey baştan (BASTAN): biten işlemler, sınav ve kasa sıfırdan; elle açılana eklenince fren yeni adede  | yeniden baslatildi | degisen: ayarlar.env bot.py tests/test_bot.py
 2026-12-22 12:34:04 guncellendi 9577f3d Girişte bekleme 15 -> 5 dk; baş trader istemi ön bellekten çıktı (yazılanın %9'u okunuyordu, günlük pa | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env deploy/konus.py tests/test_ai_trader.py tests/test_env_dosya.py
 2026-12-22 13:16:06 guncellendi a5966ec Sahibinin baktırdığı coine baş trader birkaç dakikada kendisi bakar ve sonucu yazar; fırsat bakışında  | yeniden baslatildi | degisen: ai_islem.py deploy/konus.py tests/test_ai_islem.py tests/test_konus.py
+2026-12-22 13:58:06 guncellendi 129b935 Yapay zekâ kararı muhakemeyle verir: güven tablosu ve olasılık kapısı kalktı, kazanç / risk en az 1, in | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py sistem.py tests/test_ai_islem.py tests/test_env_dosya.py tests/test_kirilim.py
