@@ -1,17 +1,17 @@
-Tue Dec 22 02:29:14 PM UTC 2026
- 14:29:14 up 24 days, 16:35,  0 users,  load average: 0.06, 0.12, 0.10
+Tue Dec 22 02:32:21 PM UTC 2026
+ 14:32:21 up 24 days, 16:39,  0 users,  load average: 0.21, 0.19, 0.12
                total        used        free      shared  buff/cache   available
-Mem:             927         334         128           4         489         592
-Swap:           2047         141        1906
+Mem:             927         397          17           4         537         529
+Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 13:58:05 UTC NRestarts=0 MemoryCurrent=114167808 
-bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 13:58:06 UTC NRestarts=0 MemoryCurrent=42049536 
-bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 13:58:06 UTC NRestarts=0 MemoryCurrent=35311616 
-heartbeat: 2026-12-22T14:29:09+00:00
-kod: 129b935 Yapay zekâ kararı muhakemeyle verir: güven tablosu ve olasılık kapısı kalktı, kazanç / risk en az 1, inanca göre tam / yarım risk; Midas takip listesi taranır
+bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 14:29:16 UTC NRestarts=0 MemoryCurrent=179736576 
+bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 14:29:17 UTC NRestarts=0 MemoryCurrent=43151360 
+bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 14:29:17 UTC NRestarts=0 MemoryCurrent=37560320 
+heartbeat: 2026-12-22T14:32:19+00:00
+kod: 38fb622 Bir kere kazan sağlam kazan: kâr 1,5R'den önce sıkıştırılmaz, başabaşta kapatılmaz; seviyesine gelmeden giden plan baş tradera hemen yeniden sorulur
 oto guncelleme: active
-2026-12-22 09:56:16 guncellendi a9f6573 Her şey baştan (BASTAN): biten işlemler, sınav ve kasa sıfırdan; elle açılana eklenince fren yeni adede  | yeniden baslatildi | degisen: ayarlar.env bot.py tests/test_bot.py
 2026-12-22 12:34:04 guncellendi 9577f3d Girişte bekleme 15 -> 5 dk; baş trader istemi ön bellekten çıktı (yazılanın %9'u okunuyordu, günlük pa | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env deploy/konus.py tests/test_ai_trader.py tests/test_env_dosya.py
 2026-12-22 13:16:06 guncellendi a5966ec Sahibinin baktırdığı coine baş trader birkaç dakikada kendisi bakar ve sonucu yazar; fırsat bakışında  | yeniden baslatildi | degisen: ai_islem.py deploy/konus.py tests/test_ai_islem.py tests/test_konus.py
 2026-12-22 13:58:06 guncellendi 129b935 Yapay zekâ kararı muhakemeyle verir: güven tablosu ve olasılık kapısı kalktı, kazanç / risk en az 1, in | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py sistem.py tests/test_ai_islem.py tests/test_env_dosya.py tests/test_kirilim.py
+2026-12-22 14:29:17 guncellendi 38fb622 Bir kere kazan sağlam kazan: kâr 1,5R'den önce sıkıştırılmaz, başabaşta kapatılmaz; seviyesine gelmed | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py tests/test_ai_islem.py tests/test_ekran.py
