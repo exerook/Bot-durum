@@ -1,71 +1,5 @@
 {
  "trades": {
-  "cb1I97954632LDO": {
-   "symbol": "LDO-USDT",
-   "side": "SHORT",
-   "strat": "I",
-   "entry": 0.1958,
-   "stop": 0.2035,
-   "stop0": 0.2035,
-   "target": 0.1785,
-   "dist": 0.007699999999999985,
-   "qty": 90248.0,
-   "risk_usdt": 694.9095999999986,
-   "risk_pct": 1.9999907522405758,
-   "opened_ms": 1797954632817,
-   "best": 0.1933,
-   "stop_id": "2135402635703443456",
-   "tp_id": "2135402637024649216",
-   "reasons": [
-    "YZ: D\u00f6rt zaman diliminde a\u015fa\u011f\u0131, 0,1990 ve 0,2025 destekleri saatlerdir alt\u0131nda kapan\u0131yor ve BTC'ye g\u00f6re 24 saatte -%5,8 geride. 20 g\u00fcnl\u00fck trend a\u015fa\u011f\u0131, BTC yatay: trend y\u00f6n\u00fcnde, k\u00f6t\u00fc desene d\u00fc\u015fm\u00fcyor; hedef 10 kez dokunulmu\u015f 0,1873'\u00fcn alt\u0131ndaki 0,1785 deste\u011fi."
-   ],
-   "units": [
-    [
-     0.1958,
-     90248.0
-    ]
-   ],
-   "ai_id": "o6b2a9b00LDO",
-   "ai_guven": 37,
-   "ai_p": 0.388,
-   "ai_bozan": "0,2035 \u00fcst\u00fcnde saatlik kapan\u0131\u015f",
-   "ai_a24": 0.012041284403669748,
-   "ai_R": 756.7565543999985,
-   "masraf": 0.0034999999999999996
-  },
-  "cb1I97958412NOT": {
-   "symbol": "NOT-USDT",
-   "side": "SHORT",
-   "strat": "I",
-   "entry": 0.0002585,
-   "stop": 0.0002705,
-   "stop0": 0.0002705,
-   "target": 0.0002405,
-   "dist": 1.200000000000002e-05,
-   "qty": 29141944.0,
-   "risk_usdt": 349.7033280000006,
-   "risk_pct": 0.9999999956646868,
-   "opened_ms": 1797958412581,
-   "best": 0.0002558,
-   "stop_id": "2135418488025079808",
-   "tp_id": "2135418489270788096",
-   "reasons": [
-    "YZ: 0,000274-0,000277 \u00fcst\u00fcne \u00e7\u0131k\u0131\u015f i\u011fneyle kald\u0131 ve 14 saattir geri alt\u0131nda; g\u00fcnl\u00fck hari\u00e7 b\u00fct\u00fcn dilimler a\u015fa\u011f\u0131, BTC'nin 24 saatte %5,6 gerisinde. Sat\u0131c\u0131lar kalabal\u0131k ve fonlama eksi, s\u0131k\u0131\u015fma riski var; bu y\u00fczden yar\u0131m risk."
-   ],
-   "units": [
-    [
-     0.0002585,
-     29141944.0
-    ]
-   ],
-   "ai_id": "o6b2aa9ccNOT",
-   "ai_guven": 33,
-   "ai_p": 0.394,
-   "ai_bozan": "0,0002705 \u00fcst\u00fcnde saatlik kapan\u0131\u015f",
-   "ai_a24": 0.015787447054293406,
-   "ai_R": 376.0695018340006,
-   "masraf": 0.0034999999999999996
-  },
   "cb1I97968168ALGO": {
    "symbol": "ALGO-USDT",
    "side": "LONG",
@@ -110,15 +44,17 @@
   "bas": 0,
   "yarim_n": null,
   "dur": "",
-  "kum": -359.66,
+  "kum": -1483.89,
   "tepe": 0.0,
   "son_zarar": {
    "FOGO|SHORT": 1797912435791,
-   "COMP|SHORT": 1797973628606
+   "COMP|SHORT": 1797973628606,
+   "LDO|SHORT": 1797976279592,
+   "NOT|SHORT": 1797976376163
   },
   "onay": "claude-opus-5-5",
   "aylik": 96.0,
-  "gun_net": -1.001,
+  "gun_net": -4.157,
   "gun": "2026-12-22"
  },
  "ai_plan": {},
@@ -129,8 +65,8 @@
  "gun": {
   "gun": "2026-12-22",
   "bas": 37007.2422,
-  "pct": -3.31,
-  "ms": 1797975824253,
+  "pct": -3.79,
+  "ms": 1797976428077,
   "kasa_sifir": "2026-12-21b",
   "bastan": "2026-12-22"
  },
@@ -159,6 +95,32 @@
    "YZ: D\u00f6rt zaman diliminde de a\u015fa\u011f\u0131, 30 g\u00fcnde -%46 ve 9,45 tepkisi sat\u0131\u015fla kar\u015f\u0131lan\u0131p fiyat 9,23'e indi. Hacim \u00e7ok d\u00fc\u015f\u00fck ve al\u0131\u015f-sat\u0131\u015f fark\u0131 geni\u015f, bu y\u00fczden yar\u0131m risk; hedef 420 saat \u00f6nceki 8,59 dibinin hemen \u00fcst\u00fc.",
    "o6b2a8a4dCOMP",
    24.9
+  ],
+  [
+   1797976279592,
+   "LDO",
+   "SHORT",
+   -1.0,
+   -758.07,
+   37,
+   6.0,
+   "stop",
+   "YZ: D\u00f6rt zaman diliminde a\u015fa\u011f\u0131, 0,1990 ve 0,2025 destekleri saatlerdir alt\u0131nda kapan\u0131yor ve BTC'ye g\u00f6re 24 saatte -%5,8 geride. 20 g\u00fcnl\u00fck trend a\u015fa\u011f\u0131, BTC yatay: trend y\u00f6n\u00fcnde, k\u00f6t\u00fc desene d\u00fc\u015fm\u00fcyor; hedef 10 kez dokunulmu\u015f 0,1873'\u00fcn alt\u0131ndaki 0,1785 deste\u011fi.",
+   "o6b2a9b00LDO",
+   23.35
+  ],
+  [
+   1797976376163,
+   "NOT",
+   "SHORT",
+   -0.97,
+   -366.16,
+   33,
+   5.0,
+   "stop",
+   "YZ: 0,000274-0,000277 \u00fcst\u00fcne \u00e7\u0131k\u0131\u015f i\u011fneyle kald\u0131 ve 14 saattir geri alt\u0131nda; g\u00fcnl\u00fck hari\u00e7 b\u00fct\u00fcn dilimler a\u015fa\u011f\u0131, BTC'nin 24 saatte %5,6 gerisinde. Sat\u0131c\u0131lar kalabal\u0131k ve fonlama eksi, s\u0131k\u0131\u015fma riski var; bu y\u00fczden yar\u0131m risk.",
+   "o6b2aa9ccNOT",
+   20.03
   ]
  ],
  "biten": [
@@ -172,6 +134,28 @@
    "cikis": 9.52,
    "neden": "stop",
    "gerekce": "D\u00f6rt zaman diliminde de a\u015fa\u011f\u0131, 30 g\u00fcnde -%46 ve 9,45 tepkisi sat\u0131\u015fla kar\u015f\u0131lan\u0131p fiyat 9,23'e indi. Hacim \u00e7ok d\u00fc\u015f\u00fck ve al\u0131\u015f-sat\u0131\u015f fark\u0131 geni\u015f, bu y\u00fczden yar\u0131m risk; hedef 420 saat \u00f6nceki 8,59 dibinin hemen \u00fcst\u00fc."
+  },
+  {
+   "t": 1797976279592,
+   "c": "LDO",
+   "y": "SHORT",
+   "k": "I",
+   "net": -758.07,
+   "giris": 0.1958,
+   "cikis": 0.204,
+   "neden": "stop",
+   "gerekce": "D\u00f6rt zaman diliminde a\u015fa\u011f\u0131, 0,1990 ve 0,2025 destekleri saatlerdir alt\u0131nda kapan\u0131yor ve BTC'ye g\u00f6re 24 saatte -%5,8 geride. 20 g\u00fcnl\u00fck trend a\u015fa\u011f\u0131, BTC yatay: trend y\u00f6n\u00fcnde, k\u00f6t\u00fc desene d\u00fc\u015fm\u00fcyor; hedef 10 kez dokunulmu\u015f 0,1873'\u00fcn alt\u0131ndaki 0,1785 deste\u011fi."
+  },
+  {
+   "t": 1797976376163,
+   "c": "NOT",
+   "y": "SHORT",
+   "k": "I",
+   "net": -366.16,
+   "giris": 0.0002585,
+   "cikis": 0.0002708,
+   "neden": "stop",
+   "gerekce": "0,000274-0,000277 \u00fcst\u00fcne \u00e7\u0131k\u0131\u015f i\u011fneyle kald\u0131 ve 14 saattir geri alt\u0131nda; g\u00fcnl\u00fck hari\u00e7 b\u00fct\u00fcn dilimler a\u015fa\u011f\u0131, BTC'nin 24 saatte %5,6 gerisinde. Sat\u0131c\u0131lar kalabal\u0131k ve fonlama eksi, s\u0131k\u0131\u015fma riski var; bu y\u00fczden yar\u0131m risk."
   }
  ],
  "limit_olcum": [
