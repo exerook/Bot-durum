@@ -1,5 +1,39 @@
 {
- "trades": {},
+ "trades": {
+  "cb1I97950350COMP": {
+   "symbol": "COMP-USDT",
+   "side": "SHORT",
+   "strat": "I",
+   "entry": 9.19,
+   "stop": 9.5,
+   "stop0": 9.5,
+   "target": 8.62,
+   "dist": 0.3100000000000005,
+   "qty": 1059.82,
+   "risk_usdt": 328.5442000000005,
+   "risk_pct": 0.9999961294675456,
+   "opened_ms": 1797950350611,
+   "best": 9.19,
+   "stop_id": "2135384674762579968",
+   "tp_id": "2135384675987316736",
+   "reasons": [
+    "YZ: D\u00f6rt zaman diliminde de a\u015fa\u011f\u0131, 30 g\u00fcnde -%46 ve 9,45 tepkisi sat\u0131\u015fla kar\u015f\u0131lan\u0131p fiyat 9,23'e indi. Hacim \u00e7ok d\u00fc\u015f\u00fck ve al\u0131\u015f-sat\u0131\u015f fark\u0131 geni\u015f, bu y\u00fczden yar\u0131m risk; hedef 420 saat \u00f6nceki 8,59 dibinin hemen \u00fcst\u00fc."
+   ],
+   "units": [
+    [
+     9.19,
+     1059.82
+    ]
+   ],
+   "ai_id": "o6b2a8a4dCOMP",
+   "ai_guven": 33,
+   "ai_p": 0.404,
+   "ai_bozan": "9,50 \u00fcst\u00fcnde saatlik kapan\u0131\u015f",
+   "ai_a24": 0.010010822510822507,
+   "ai_R": 391.1311829134033,
+   "masraf": 0.0064259359739555835
+  }
+ },
  "giris_bek": {},
  "elle_gor": {},
  "ai_i": {
@@ -20,30 +54,7 @@
   "gun_net": 0.0,
   "gun": "2026-12-22"
  },
- "ai_plan": {
-  "COMP": {
-   "coin": "COMP",
-   "karar": "bekle",
-   "yon": "SHORT",
-   "giris": 9.45,
-   "stop": 9.72,
-   "hedef": 8.59,
-   "guven": 34,
-   "plan": true,
-   "strateji": "geri \u00e7ekilme",
-   "gerekce": "D\u00f6rt zaman diliminde a\u015fa\u011f\u0131, 30 g\u00fcnde -%46, piyasa da zay\u0131f; 9,45 direncine tepki gelirse sat\u0131\u015f trend y\u00f6n\u00fcnde ve hedefe yer var. Hacim \u00e7ok d\u00fc\u015f\u00fck ve al\u0131\u015f-sat\u0131\u015f fark\u0131 geni\u015f oldu\u011fu i\u00e7in yar\u0131m risk.",
-   "bozan": "9,66 direncinin \u00fcst\u00fcnde saatlik kapan\u0131\u015f ya da BTC'nin %2'den fazla toparlan\u0131p piyasan\u0131n \u00e7o\u011funun art\u0131ya ge\u00e7mesi.",
-   "id": "o6b2a8401COMP",
-   "a24": 0.010032537960954442,
-   "hafiza_p": 0.32543362831858547,
-   "t": 1797948417643,
-   "onay": true,
-   "kayma": 6.1,
-   "taraf": 1,
-   "son_ms": 1797962844759,
-   "kacti": 1797949758077
-  }
- },
+ "ai_plan": {},
  "tek_bas": {
   "t": 1797933384363,
   "kasa": 37007.24
@@ -52,7 +63,7 @@
   "gun": "2026-12-22",
   "bas": 37007.2422,
   "pct": 0.0,
-  "ms": 1797949915917,
+  "ms": 1797950327980,
   "kasa_sifir": "2026-12-21b",
   "bastan": "2026-12-22"
  },
@@ -130,6 +141,16 @@
    "piyasa",
    15.3,
    -12.3
+  ],
+  [
+   1797950350611,
+   "COMP",
+   "SHORT",
+   9.23,
+   9.19,
+   "piyasa",
+   5.1,
+   -43.3
   ]
  ],
  "k_plan": {},
