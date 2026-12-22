@@ -1,7 +1,7 @@
-# Bot durumu — 2026-12-22 02:07 UTC
+# Bot durumu — 2026-12-22 02:15 UTC
 
 Mod: DEMO (VST)
-Bakiye: 63,309.06 USDT · bugün %-0.00 · başlangıçtan (21.12 21:22 UTC, 63,276.53) beri +32.53
+Bakiye: 63,384.64 USDT · bugün %+0.08 · başlangıçtan (21.12 21:22 UTC, 63,276.53) beri +108.11
 Bot tuşu: açık
 Sorun: yok
 Açık: [K] AVAX-USDT SHORT 1929 adet · giriş 5.764 · stop 5.987 · hedef yok, stop peşinden geliyor · 21.12 12:51 UTC
@@ -15,7 +15,7 @@ Bitti: 20.12 02:00 [I] TAO LONG +9.58 USDT · stop (kârda çekilmişti)
 Bitti: 19.12 22:36 [I] SUI SHORT -76.62 USDT · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor.
 
 YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 231 (hata 1, yarım kalıp yeniden sorulan 2, okunamayan 0) · harcama ~2.81 USD (bugün 0.07) · ön bellek tarama: okunan %81 (180 bin token) · ön bellek baş trader: okunan %0 (0 bin token) · SON ONAY claude-opus-5-5: çağrı 86 (hata 0, okunamayan 0, bütçeden atlanan 67), kendiliğinden fırsat bakışı 13, gir 5 / bekle 48 / girme 66, harcama ~6.70 USD (bugün 0.38 / 1.85) · son 31 gün toplam ~10.24 / 96 USD (konuşma dahil: 0.77)
-YZ tarayıcı: 237 tarama · son 3 dk önce: 59 coin, 175 sn (okunamayan / yeni 0) · en çok yükselen: HOME %+107.3, ICEBERG %+33.5, LONGXIA %+22.8 (çok az işlem görüyor), EDGEX %+21.1 (çok az işlem görüyor), KAT %+14.9, GRIFFAIN %+14.3 (çok az işlem görüyor), GWEI %+13.8, TRUST %+12.9, NAIWA %+12.4, SAPIEN %+11.6 (çok az işlem görüyor) · en çok düşen: SKYAI %-44.3 (çok oynak, stop sığmaz), INIT %-40, ETCHY %-28.6, O %-26.7, TWO %-25.2, CLAWDE %-24.9 (çok az işlem görüyor), CLO %-24.1, FIGHTID %-19.2, BROK %-18.2 (çok az işlem görüyor), AGENC %-17.8 (çok az işlem görüyor) · ani hareket taraması 24 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: yok · öne çıkan: WIF g- 4s- 1s- 24s-6.5% 7g+1.4% hacim x1.6, GWEI g+ 4s+ 1s+ 24s+13.9% 7g+14.3% hacim x2.7, ETHFI g- 4s- 1s- 24s-6.7% 7g+7.8% hacim x1.3
+YZ tarayıcı: 237 tarama · son 11 dk önce: 59 coin, 175 sn (okunamayan / yeni 0) · en çok yükselen: HOME %+107.3, ICEBERG %+33.5, LONGXIA %+22.8 (çok az işlem görüyor), EDGEX %+21.1 (çok az işlem görüyor), KAT %+14.9, GRIFFAIN %+14.3 (çok az işlem görüyor), GWEI %+13.8, TRUST %+12.9, NAIWA %+12.4, SAPIEN %+11.6 (çok az işlem görüyor) · en çok düşen: SKYAI %-44.3 (çok oynak, stop sığmaz), INIT %-40, ETCHY %-28.6, O %-26.7, TWO %-25.2, CLAWDE %-24.9 (çok az işlem görüyor), CLO %-24.1, FIGHTID %-19.2, BROK %-18.2 (çok az işlem görüyor), AGENC %-17.8 (çok az işlem görüyor) · ani hareket taraması 24 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: yok · öne çıkan: WIF g- 4s- 1s- 24s-6.5% 7g+1.4% hacim x1.6, GWEI g+ 4s+ 1s+ 24s+13.9% 7g+14.3% hacim x2.7, ETHFI g- 4s- 1s- 24s-6.7% 7g+7.8% hacim x1.3
 YZ deneyim hafızası: 350,342 durum (314,711 geçmiş 2 yıl + 35,631 canlı) · kalıcı karar defteri: 385 sonuç · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): 5 işlem · kazanma %60 · ort kazanç +0.23R / kayıp -0.53R · kâr faktörü 0.67 · net -0.35R (-56.56 USDT) · en büyük düşüş 0.98R · gerçek hesap masrafıyla: hesaplanmadı, veri 5 işlemden yalnız 2 tanesinde var · kural: 30 işlemde eksiyse boy yarıya iner / durur
   YZ bitti: SUI SHORT -0.55R (-76.62 USDT) · güven %27 · 1.5 saat · YZ kapattı: Fiyat 0.6044 direncinin üstünde kaldı, tepki gelmedi ve 15 dakika yukarı; giriş gerekçesi bozuldu, fiyat stopa yaklaşıyor. · plana hiç dokunulmasaydı +2.65R
