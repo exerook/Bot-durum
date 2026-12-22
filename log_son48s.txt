@@ -1,4 +1,3 @@
-Dec 20 13:51:19 ubuntu-1gb-fsn1-1 python[850512]: 2026-12-20 13:51:19 [I] yapay zeka: 0 gir, 6 bekle, 6 girme
 Dec 20 13:53:21 ubuntu-1gb-fsn1-1 python[850512]: 2026-12-20 13:53:21 [I] ani hareket (ZEC): 15 dakika beklenmeden taraniyor
 Dec 20 13:55:32 ubuntu-1gb-fsn1-1 python[850512]: 2026-12-20 13:55:32 [I] yapay zeka: 0 gir, 5 bekle, 7 girme
 Dec 20 14:04:05 ubuntu-1gb-fsn1-1 python[850512]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 26 istek (son 10 sn 25): quote/depth 14, quote/klines 10, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
@@ -798,3 +797,4 @@ Dec 22 00:20:32 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 00:20:32 ACILDI [K]
 Dec 22 00:20:32 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 00:20:32 [K] TRX SHORT ACILDI: giris 0.27686, stop 0.2817, guven %37 · Kırılım tutuyor, fiyat kırılan seviyenin altında; coinin aylık düşüşü (%9) ve BTC'nin 24 saatteki %3 kaybı kısa yönü destekliyor. Hacim ortalamanın 1,2 katıyla
 Dec 22 00:34:04 ubuntu-1gb-fsn1-1 python[901459]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 18 istek (son 10 sn 18): quote/klines 12, quote/depth 5, quote/ticker 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 22 00:36:28 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 00:36:28 [I] yapay zeka: 0 gir, 0 bekle, 12 girme; acik islem: koru, koru
+Dec 22 01:00:51 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 01:00:51 haber takvimi: bu hafta 2 yuksek etkili ABD verisi
