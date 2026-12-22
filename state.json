@@ -112,7 +112,7 @@
    "risk_usdt": 123.09438200000014,
    "risk_pct": 0.9999997721632616,
    "opened_ms": 1797968276420,
-   "best": 0.10492,
+   "best": 0.10535,
    "stop_id": "2135459845926117376",
    "tp_id": "2135459847171825664",
    "reasons": [
@@ -161,32 +161,7 @@
   "gun_net": 0.0,
   "gun": "2026-12-22"
  },
- "ai_plan": {
-  "ATOM": {
-   "coin": "ATOM",
-   "karar": "bekle",
-   "yon": "SHORT",
-   "giris": 0.935,
-   "stop": 0.958,
-   "hedef": 0.879,
-   "guven": 32,
-   "plan": true,
-   "strateji": "geri \u00e7ekilme",
-   "gerekce": "20 g\u00fcnl\u00fck trend a\u015fa\u011f\u0131 ve fiyat 30 g\u00fcnl\u00fck aral\u0131\u011f\u0131n dibinde, son saatte 0,9227 direncine tepki y\u00fckseli\u015fi geldi. \u015eimdiden girince hedef 0,879'a kadar yer dar ve makas geni\u015f; a\u00e7\u0131k COMP ve LDO sat\u0131\u015flar\u0131yla ayn\u0131 y\u00f6ne \u00fc\u00e7\u00fcnc\u00fc bahis olaca\u011f\u0131 i\u00e7in ancak 0,935 civar\u0131nda d\u00f6n\u00fc\u015f g\u00f6r\u00fcrsem satar\u0131m.",
-   "bozan": "0,958 \u00fcst\u00fcnde saatlik kapan\u0131\u015f",
-   "inanc": "deneme",
-   "id": "o6b2a9b00ATOM",
-   "a24": 0.009490238611713674,
-   "hafiza_p": 0.3924556962025303,
-   "t": 1797954304914,
-   "onay": true,
-   "kayma": 5.5,
-   "taraf": 1,
-   "px0": 0.916,
-   "son_ms": 1797968729678,
-   "kacti": 1797955765394
-  }
- },
+ "ai_plan": {},
  "tek_bas": {
   "t": 1797933384363,
   "kasa": 37007.24
@@ -194,8 +169,8 @@
  "gun": {
   "gun": "2026-12-22",
   "bas": 37007.2422,
-  "pct": -0.06,
-  "ms": 1797968521501,
+  "pct": -0.01,
+  "ms": 1797969145685,
   "kasa_sifir": "2026-12-21b",
   "bastan": "2026-12-22"
  },
