@@ -1,14 +1,14 @@
-Tue Dec 22 07:31:54 PM UTC 2026
- 19:31:54 up 24 days, 21:38,  0 users,  load average: 0.19, 0.12, 0.09
+Tue Dec 22 07:42:13 PM UTC 2026
+ 19:42:13 up 24 days, 21:48,  0 users,  load average: 0.11, 0.09, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         418          11           4         523         508
+Mem:             927         411          16           4         524         515
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 18:08:16 UTC NRestarts=0 MemoryCurrent=185032704 
-bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 18:08:16 UTC NRestarts=0 MemoryCurrent=45420544 
-bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 18:08:16 UTC NRestarts=0 MemoryCurrent=38031360 
-heartbeat: 2026-12-22T19:31:51+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 18:08:16 UTC NRestarts=0 MemoryCurrent=176627712 
+bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 18:08:16 UTC NRestarts=0 MemoryCurrent=45424640 
+bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 18:08:16 UTC NRestarts=0 MemoryCurrent=37769216 
+heartbeat: 2026-12-22T19:42:09+00:00
 kod: 8bad76a Kaçan plan yeniden başlamada kaybolmaz: 30 dk'dan yeni kaçış bir kez daha baş tradera bildirilir; sorulamazsa nedeni günlükte
 oto guncelleme: active
 2026-12-22 15:00:11 guncellendi f207e46 Örnek değil genel: seviye beklemenin bedeli ölçüldü, olağan seçim şimdi gir; bütün planlar üç giri� | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py deploy/durum.sh deploy/oto_guncelle.sh plan_olcum.py tests/test_ai_islem.py tests/test_plan_olcum.py

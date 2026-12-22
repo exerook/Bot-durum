@@ -98,6 +98,47 @@
    "ai_a24": 0.015787447054293406,
    "ai_R": 376.0695018340006,
    "masraf": 0.0034999999999999996
+  },
+  "cb1I97968168ALGO": {
+   "symbol": "ALGO-USDT",
+   "side": "LONG",
+   "strat": "I",
+   "entry": 0.10469,
+   "stop": 0.1008,
+   "stop0": 0.1008,
+   "target": 0.1162,
+   "dist": 0.0038900000000000046,
+   "qty": 31643.8,
+   "risk_usdt": 123.09438200000014,
+   "risk_pct": 0.9999997721632616,
+   "opened_ms": 1797968276420,
+   "best": 0.10492,
+   "stop_id": "2135459845926117376",
+   "tp_id": "2135459847171825664",
+   "reasons": [
+    "YZ: 0,1022 direnci k\u0131r\u0131ld\u0131 ve 4 saattir \u00fcst\u00fcnde kapan\u0131yor; coin 24 saatte BTC'den 5,5 puan g\u00fc\u00e7l\u00fc, 20 g\u00fcnl\u00fck trend yukar\u0131 ve sat\u0131c\u0131lar kalabal\u0131k. Ancak 0,1054-0,1064 b\u00f6lgesinde \u00fcst i\u011fneler var ve ge\u00e7mi\u015f benzer durumlar zay\u0131f, bu y\u00fczden yar\u0131m risk."
+   ],
+   "units": [
+    [
+     0.10469,
+     31643.8
+    ]
+   ],
+   "ai_id": "o6b2ad10eALGO",
+   "ai_guven": 32,
+   "ai_p": 0.308,
+   "ai_bozan": "0,1022 alt\u0131nda saatlik kapan\u0131\u015f",
+   "ai_a24": 0.018724437627811855,
+   "ai_R": 134.68914497700015,
+   "masraf": 0.0034999999999999996,
+   "lim": {
+    "px": 0.1047,
+    "t": 1797968168810,
+    "son": 1797968468810,
+    "oid": "2135459408092598272",
+    "bak": 1797968258706,
+    "qty": 86215.5
+   }
   }
  },
  "giris_bek": {},
@@ -153,8 +194,8 @@
  "gun": {
   "gun": "2026-12-22",
   "bas": 37007.2422,
-  "pct": -0.09,
-  "ms": 1797967881627,
+  "pct": -0.06,
+  "ms": 1797968521501,
   "kasa_sifir": "2026-12-21b",
   "bastan": "2026-12-22"
  },
@@ -262,6 +303,16 @@
    "piyasa",
    5.1,
    -50.0
+  ],
+  [
+   1797968276420,
+   "ALGO",
+   "LONG",
+   0.10473,
+   0.10469,
+   "k\u0131smen",
+   1.8,
+   3.8
   ]
  ],
  "k_plan": {},
