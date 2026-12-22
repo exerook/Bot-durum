@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-22 11:51 UTC
+# Bot durumu — 2026-12-22 12:02 UTC
 
 Mod: DEMO (VST)
 Bakiye: 37,007.24 USDT · bugün %+0.00 · başlangıçtan (22.12 09:56 UTC, 37,007.24) beri +0.00
@@ -6,7 +6,7 @@ Bot tuşu: açık
 Sorun: yok
 
 YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 254 (hata 1, yarım kalıp yeniden sorulan 2, okunamayan 0) · harcama ~3.09 USD (bugün 0.34) · ön bellek tarama: okunan %88 (372 bin token) · ön bellek baş trader: okunan %9 (9 bin token) · SON ONAY claude-opus-5-5: çağrı 93 (hata 0, okunamayan 0, bütçeden atlanan 73), kendiliğinden fırsat bakışı 13, gir 5 / bekle 50 / girme 68, harcama ~7.28 USD (bugün 0.96 / 1.85) · son 31 gün toplam ~11.52 / 96 USD (konuşma dahil: 1.20)
-YZ tarayıcı: 259 tarama · son 11 dk önce: 57 coin, 128 sn (okunamayan / yeni 0) · en çok yükselen: BMT %+48.5, LONGXIA %+32.9, GTC %+27.8 (çok az işlem görüyor), SKYAI %+24.5, ZEST %+23.8 (çok az işlem görüyor), POWER %+18.4, MIHAO %+17.1 (çok az işlem görüyor), BANK %+16.4, BTW %+14.9, GRIFFAIN %+14.8 (çok az işlem görüyor) · en çok düşen: INIT %-40.6 (çok oynak, stop sığmaz), ALM %-27.1, O %-25.6, ETCHY %-24.4, FIGHTID %-23, CLAWDE %-18.7 (çok az işlem görüyor), FLUX %-18.4 (çok az işlem görüyor), JCT %-17.9 (çok az işlem görüyor), C %-17.1 (çok az işlem görüyor), BROK %-15.4 (çok az işlem görüyor) · ani hareket taraması 30 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: yok · öne çıkan: WLD g+ 4s+ 1s+ 24s+5.4% 7g+29.8% hacim x1.4, SIREN g- 4s- 1s- 24s-16.2% 7g-52.5% hacim x2.4, BMT g0 4s+ 1s+ 24s+50.2% 7g+55.8% hacim x11.4
+YZ tarayıcı: 259 tarama · son 22 dk önce: 57 coin, 128 sn (okunamayan / yeni 0) · en çok yükselen: BMT %+48.5, LONGXIA %+32.9, GTC %+27.8 (çok az işlem görüyor), SKYAI %+24.5, ZEST %+23.8 (çok az işlem görüyor), POWER %+18.4, MIHAO %+17.1 (çok az işlem görüyor), BANK %+16.4, BTW %+14.9, GRIFFAIN %+14.8 (çok az işlem görüyor) · en çok düşen: INIT %-40.6 (çok oynak, stop sığmaz), ALM %-27.1, O %-25.6, ETCHY %-24.4, FIGHTID %-23, CLAWDE %-18.7 (çok az işlem görüyor), FLUX %-18.4 (çok az işlem görüyor), JCT %-17.9 (çok az işlem görüyor), C %-17.1 (çok az işlem görüyor), BROK %-15.4 (çok az işlem görüyor) · ani hareket taraması 30 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: yok · öne çıkan: WLD g+ 4s+ 1s+ 24s+5.4% 7g+29.8% hacim x1.4, SIREN g- 4s- 1s- 24s-16.2% 7g-52.5% hacim x2.4, BMT g0 4s+ 1s+ 24s+50.2% 7g+55.8% hacim x11.4
 YZ deneyim hafızası: 353,823 durum (314,711 geçmiş 2 yıl + 39,112 canlı) · kalıcı karar defteri: 464 sonuç · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): henüz biten işlem yok · kural: 30 işlemde eksiyse boy yarıya iner / durur
 YZ limit giriş ölçümü (6 giriş): limit 2 · piyasa (yeniden başlama) 2 · kısmen 1 · piyasa 1 · piyasa emrine göre ort -0.050% daha iyi fiyat (geçmiş ölçümün beklediği ~+0,10%)
