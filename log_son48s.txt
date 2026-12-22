@@ -1,12 +1,3 @@
-Dec 20 16:45:10 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 20 16:45:10 ubuntu-1gb-fsn1-1 python[858568]: 2026-12-20 16:45:10 Bot durduruldu (guvenli kapanis)
-Dec 20 16:45:10 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 20 16:45:10 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 20 16:45:10 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 13.159s CPU time over 30min 5.006s wall clock time, 120.8M memory peak.
-Dec 20 16:45:10 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 20 16:45:12 ubuntu-1gb-fsn1-1 python[860680]: 2026-12-20 16:45:12 Bot basladi | DEMO (VST) | bakiye 26251.16 USDT | yapay zeka trader (demo) | islem basi risk %0.5 | en cok 3 islem
-Dec 20 16:45:12 ubuntu-1gb-fsn1-1 python[860680]: 2026-12-20 16:45:12 [I] yapay zeka trader acik: kip demo, model claude-haiku-5-5, son onay claude-opus-5-5
-Dec 20 16:45:58 ubuntu-1gb-fsn1-1 python[860680]: 2026-12-20 16:45:58 [I] deneyim hafizasi: 314711 gecmis + 22808 canli kayit
 Dec 20 16:46:04 ubuntu-1gb-fsn1-1 python[860680]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 20 istek (son 10 sn 20): quote/klines 15, quote/depth 3, quote/ticker 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 20 16:48:34 ubuntu-1gb-fsn1-1 python[860680]: 2026-12-20 16:48:34 [I] yapay zeka: 0 gir, 4 bekle, 8 girme; acik islem: koru, koru
 Dec 20 16:50:57 ubuntu-1gb-fsn1-1 python[860680]: 2026-12-20 16:50:57 [I] yapay zeka: 2 gir, 2 bekle, 8 girme; acik islem: koru, koru
@@ -798,3 +789,12 @@ Dec 22 06:33:04 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:33:04 ntfy bildi
 Dec 22 06:33:07 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:33:07 INIT-USDT: eksik stop yeniden konuldu (0.09124)
 Dec 22 06:36:00 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:36:00 [I] yapay zeka: 0 gir, 2 bekle, 10 girme
 Dec 22 06:36:06 ubuntu-1gb-fsn1-1 python[901459]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 55 istek (son 10 sn 13): quote/depth 30, user/positions 10, trade/openOrders 10, quote/klines 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
+Dec 22 06:36:18 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:36:18 [I] bas trader (claude-opus-5-5): RENDER SHORT bekle %24 -> SHORT bekle %28
+Dec 22 06:37:48 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:37:48 [E] SKYAI-USDT LONG kapatildi: hareket yavaşladı: zirve 44, şimdi 35 USDT (%20 geri verince çıkar)
+Dec 22 06:37:48 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:37:48 ntfy bildirimi gitti: Bot kapattı: SKYAI LONG +35 USDT
+Dec 22 06:37:56 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:37:56 SKYAI-USDT: net TAHMIN, borsanin hesap hareketlerinde kapanis kaydi (REALIZED_PNL) yok: 0 kayit dondu (pencerede 0), turler: -; pencere 7 dk
+Dec 22 06:37:56 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:37:56 KAPANDI [E] SKYAI-USDT LONG | net +39.01 USDT (komisyon dahil, tahmin) | hareket yavaşladı: zirve 44, şimdi 35 USDT (%20 geri verince çıkar)
+Dec 22 06:42:55 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:42:55 [E] HOME-USDT SHORT kapatildi: kâr zirveden geri veriyordu: zirve 41, şimdi 23 USDT (%35 geri verince çıkar)
+Dec 22 06:42:55 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:42:55 ntfy bildirimi gitti: Bot kapattı: HOME SHORT +23 USDT
+Dec 22 06:43:02 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:43:02 HOME-USDT: net TAHMIN, borsanin hesap hareketlerinde kapanis kaydi (REALIZED_PNL) yok: 0 kayit dondu (pencerede 0), turler: -; pencere 15 dk
+Dec 22 06:43:02 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:43:02 KAPANDI [E] HOME-USDT SHORT | net +23.63 USDT (komisyon dahil, tahmin) | kâr zirveden geri veriyordu: zirve 41, şimdi 23 USDT (%35 geri verince çıkar)

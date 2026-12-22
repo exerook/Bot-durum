@@ -13,7 +13,7 @@
    "risk_usdt": 543.9780000000001,
    "risk_pct": 0.4997495484260482,
    "opened_ms": 1797857484504,
-   "best": 5.629,
+   "best": 5.628,
    "stop_id": "2135260857042034688",
    "tp_id": "2134995168695771136",
    "reasons": [
@@ -69,58 +69,6 @@
    "iz_dene": 1797912004646,
    "iz_kap": 1797912000000
   },
-  "cb1E97920861HOME": {
-   "symbol": "HOME-USDT",
-   "side": "SHORT",
-   "strat": "E",
-   "entry": 0.006634,
-   "stop": 0.008624,
-   "stop0": 0.008624,
-   "target": null,
-   "dist": 0.0019902,
-   "qty": 752785.3,
-   "opened_ms": 1797920861329,
-   "best": 0.006708,
-   "stop_id": "2135260983189921792",
-   "tp_id": "",
-   "reasons": [
-    "elle acildi, bot takipte"
-   ],
-   "units": [
-    [
-     0.006634,
-     752785.3
-    ]
-   ],
-   "net": -106.67,
-   "tepe": 0.0
-  },
-  "cb1E97921064SKYAI": {
-   "symbol": "SKYAI-USDT",
-   "side": "LONG",
-   "strat": "E",
-   "entry": 0.07997,
-   "stop": 0.05598,
-   "stop0": 0.05598,
-   "target": null,
-   "dist": 0.023991,
-   "qty": 62954.7,
-   "opened_ms": 1797921064693,
-   "best": 0.0805,
-   "stop_id": "2135261998588977152",
-   "tp_id": "",
-   "reasons": [
-    "elle acildi, bot takipte"
-   ],
-   "units": [
-    [
-     0.07997,
-     62954.7
-    ]
-   ],
-   "net": 34.61,
-   "tepe": 34.61
-  },
   "cb1E97921183INIT": {
    "symbol": "INIT-USDT",
    "side": "LONG",
@@ -132,7 +80,7 @@
    "dist": 0.029530246072426325,
    "qty": 1419122.08,
    "opened_ms": 1797921183277,
-   "best": 0.12136,
+   "best": 0.1316,
    "stop_id": "2135262336486301696",
    "tp_id": "",
    "reasons": [
@@ -144,7 +92,7 @@
      1419122.08
     ]
    ],
-   "net": -7220.9,
+   "net": -7518.76,
    "tepe": 410.16
   }
  },
@@ -168,7 +116,29 @@
   "gun_net": -0.011,
   "gun": "2026-12-22"
  },
- "ai_plan": {},
+ "ai_plan": {
+  "RENDER": {
+   "coin": "RENDER",
+   "karar": "bekle",
+   "yon": "SHORT",
+   "giris": 1.019,
+   "stop": 1.042,
+   "hedef": 0.935,
+   "guven": 28,
+   "plan": true,
+   "strateji": "geri \u00e7ekilme",
+   "gerekce": "Son 20 g\u00fcn a\u015fa\u011f\u0131, 1,0308 deste\u011fi 20 saattir alt\u0131nda kapan\u0131yor, BTC ve piyasa zay\u0131f. Ancak fiyat 30 g\u00fcn\u00fcn dibine yak\u0131n ve son saatte 3 kat hacimle sert d\u00fc\u015ft\u00fc; \u015fimdi satmak destek \u00f6n\u00fcnde k\u00f6t\u00fc oran verir, 1,019'a tepki gelirse sat\u0131l\u0131r.",
+   "bozan": "1,0308 \u00fcst\u00fcnde saatlik kapan\u0131\u015f ya da BTC'nin h\u0131zla toparlan\u0131p 24 saatte art\u0131ya ge\u00e7mesi.ipt",
+   "id": "o6b2a1a50RENDER",
+   "a24": 0.010079284750337396,
+   "hafiza_p": 0.22376635514018822,
+   "t": 1797921360776,
+   "onay": true,
+   "kayma": 6.0,
+   "taraf": 1,
+   "son_ms": 1797935778033
+  }
+ },
  "tek_bas": {
   "t": 1797888156675,
   "kasa": 63276.53
@@ -176,8 +146,8 @@
  "gun": {
   "gun": "2026-12-22",
   "bas": 63340.7126,
-  "pct": -4.85,
-  "ms": 1797921346034,
+  "pct": -11.95,
+  "ms": 1797922028665,
   "kasa_sifir": "2026-12-21b"
  },
  "haber_ms": 1797901250229,
@@ -466,6 +436,28 @@
    "giris": 0.11764,
    "cikis": 0.11703,
    "neden": "hareket yava\u015flad\u0131: zirve 44, \u015fimdi 18 USDT (%20 geri verince \u00e7\u0131kar)",
+   "gerekce": ""
+  },
+  {
+   "t": 1797921474428,
+   "c": "SKYAI",
+   "y": "LONG",
+   "k": "E",
+   "net": 39.01,
+   "giris": 0.07997,
+   "cikis": 0.08067,
+   "neden": "hareket yava\u015flad\u0131: zirve 44, \u015fimdi 35 USDT (%20 geri verince \u00e7\u0131kar)",
+   "gerekce": ""
+  },
+  {
+   "t": 1797921780819,
+   "c": "HOME",
+   "y": "SHORT",
+   "k": "E",
+   "net": 23.63,
+   "giris": 0.006634,
+   "cikis": 0.006596,
+   "neden": "k\u00e2r zirveden geri veriyordu: zirve 41, \u015fimdi 23 USDT (%35 geri verince \u00e7\u0131kar)",
    "gerekce": ""
   }
  ],
