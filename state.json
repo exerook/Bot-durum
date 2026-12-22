@@ -47,7 +47,7 @@
    "risk_usdt": 303.4754436,
    "risk_pct": 0.4999999988861663,
    "opened_ms": 1797887544434,
-   "best": 0.001269,
+   "best": 0.001266,
    "stop_id": "2135121246739324928",
    "tp_id": "2135121248068919296",
    "reasons": [
@@ -80,7 +80,7 @@
    "risk_usdt": 294.7152311999998,
    "risk_pct": 0.49999996887268455,
    "opened_ms": 1797888024250,
-   "best": 0.005005,
+   "best": 0.004979,
    "stop_id": "2135123275524169728",
    "tp_id": "2135123279311626240",
    "reasons": [
@@ -99,63 +99,42 @@
    "ai_a24": 0.029913691643781905,
    "ai_R": 311.7350358017998,
    "masraf": 0.0034999999999999996
+  },
+  "cb1K97898827TRX": {
+   "symbol": "TRX-USDT",
+   "side": "SHORT",
+   "strat": "K",
+   "entry": 0.27686,
+   "stop": 0.2817,
+   "stop0": 0.2817,
+   "target": 0.22328,
+   "dist": 0.004840000000000011,
+   "qty": 58097.0,
+   "risk_usdt": 281.18948000000063,
+   "risk_pct": 0.49999408908332443,
+   "opened_ms": 1797898827420,
+   "best": 0.27684,
+   "stop_id": "2135168571859886080",
+   "tp_id": "2135168572820381696",
+   "reasons": [
+    "YZ: K\u0131r\u0131l\u0131m tutuyor, fiyat k\u0131r\u0131lan seviyenin alt\u0131nda; coinin ayl\u0131k d\u00fc\u015f\u00fc\u015f\u00fc (%9) ve BTC'nin 24 saatteki %3 kayb\u0131 k\u0131sa y\u00f6n\u00fc destekliyor. Hacim ortalaman\u0131n 1,2 kat\u0131yla s\u0131n\u0131rda ve coin bu hafta y\u00f6n\u00fcnde yaln\u0131z %0,2 gitmi\u015f, bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck."
+   ],
+   "units": [
+    [
+     0.27686,
+     58097.0
+    ]
+   ],
+   "ai_id": "k6b29bd80TRX",
+   "ai_guven": 37,
+   "ai_p": null,
+   "ai_bozan": null,
+   "ai_a24": 0.0,
+   "ai_R": 337.4860539700006,
+   "masraf": 0.0034999999999999996
   }
  },
- "giris_bek": {
-  "cb1K97897911TRX": {
-   "sig": {
-    "symbol": "TRX-USDT",
-    "side": "SHORT",
-    "strat": "K",
-    "entry": 0.2772,
-    "dist": 0.00449439123610314,
-    "reasons": [
-     "YZ: K\u0131r\u0131l\u0131m tutuyor, fiyat k\u0131r\u0131lan seviyenin alt\u0131nda; coinin ayl\u0131k d\u00fc\u015f\u00fc\u015f\u00fc (%9) ve BTC'nin 24 saatteki %3 kayb\u0131 k\u0131sa y\u00f6n\u00fc destekliyor. Hacim ortalaman\u0131n 1,2 kat\u0131yla s\u0131n\u0131rda ve coin bu hafta y\u00f6n\u00fcnde yaln\u0131z %0,2 gitmi\u015f, bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck."
-    ],
-    "meta": {
-     "stop": 0.28169,
-     "hedef": 0.22327,
-     "masraf": 0.0034999999999999996,
-     "carpan": 1.0,
-     "ai_id": "k6b29bd80TRX",
-     "guven": 37,
-     "p": null,
-     "bozan": null,
-     "piyasa": false,
-     "a24": 0.0
-    }
-   },
-   "px0": 0.2772,
-   "qty": 58029.0,
-   "lev": 5,
-   "eq": 63370.7328,
-   "rp": 0.49999413262268555,
-   "ms": 1797897911072,
-   "lim": {
-    "px": 0.27753,
-    "t": 1797897911072,
-    "son": 1797898811072,
-    "oid": "2135164725382615040",
-    "bak": 1797898791420
-   },
-   "k": {
-    "tur": "K",
-    "id": "k6b29bd80TRX",
-    "coin": "TRX",
-    "yon": "SHORT",
-    "kapanis": 0.27754,
-    "atr": 0.0017977564944412561,
-    "kap": 1797897600000,
-    "guven": 37,
-    "oncelik": 1,
-    "gerekce": "K\u0131r\u0131l\u0131m tutuyor, fiyat k\u0131r\u0131lan seviyenin alt\u0131nda; coinin ayl\u0131k d\u00fc\u015f\u00fc\u015f\u00fc (%9) ve BTC'nin 24 saatteki %3 kayb\u0131 k\u0131sa y\u00f6n\u00fc destekliyor. Hacim ortalaman\u0131n 1,2 kat\u0131yla s\u0131n\u0131rda ve coin bu hafta y\u00f6n\u00fcnde yaln\u0131z %0,2 gitmi\u015f, bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck.",
-    "strateji": "4 saatlik k\u0131r\u0131l\u0131m",
-    "onay": true,
-    "dene": 1797897911072
-   },
-   "olcu": {}
-  }
- },
+ "giris_bek": {},
  "elle_gor": {},
  "ai_i": {
   "kip": "demo",
@@ -184,8 +163,8 @@
  "gun": {
   "gun": "2026-12-22",
   "bas": 63340.7126,
-  "pct": 0.16,
-  "ms": 1797898785618,
+  "pct": 0.19,
+  "ms": 1797899386303,
   "kasa_sifir": "2026-12-21b"
  },
  "haber_ms": 1797879647569,
@@ -457,6 +436,16 @@
    "k\u0131smen",
    0.1,
    9.7
+  ],
+  [
+   1797898827420,
+   "TRX",
+   "SHORT",
+   0.2772,
+   0.27686,
+   "piyasa",
+   15.3,
+   -12.3
   ]
  ],
  "k_plan": {}
