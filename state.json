@@ -14,7 +14,7 @@
    "risk_pct": 0.4997495484260482,
    "opened_ms": 1797857484504,
    "best": 5.629,
-   "stop_id": "2135223856116883456",
+   "stop_id": "2135260857042034688",
    "tp_id": "2134995168695771136",
    "reasons": [
     "YZ: K\u0131r\u0131l\u0131m tutuyor: fiyat 5,792 ile 5,819 seviyesinin alt\u0131nda, piyasa da zay\u0131f (52 coinden yaln\u0131z 6's\u0131 art\u0131da). Hacim 1,5 kat ile orta, son 7 g\u00fcnde de %2 ters gitmi\u015f; bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck ama girmemek i\u00e7in somut bir neden yok."
@@ -68,6 +68,84 @@
    "masraf": 0.0034999999999999996,
    "iz_dene": 1797912004646,
    "iz_kap": 1797912000000
+  },
+  "cb1E97920861HOME": {
+   "symbol": "HOME-USDT",
+   "side": "SHORT",
+   "strat": "E",
+   "entry": 0.006634,
+   "stop": 0.008624,
+   "stop0": 0.008624,
+   "target": null,
+   "dist": 0.0019902,
+   "qty": 752785.3,
+   "opened_ms": 1797920861329,
+   "best": 0.006708,
+   "stop_id": "2135260983189921792",
+   "tp_id": "",
+   "reasons": [
+    "elle acildi, bot takipte"
+   ],
+   "units": [
+    [
+     0.006634,
+     752785.3
+    ]
+   ],
+   "net": -106.67,
+   "tepe": 0.0
+  },
+  "cb1E97921064SKYAI": {
+   "symbol": "SKYAI-USDT",
+   "side": "LONG",
+   "strat": "E",
+   "entry": 0.07997,
+   "stop": 0.05598,
+   "stop0": 0.05598,
+   "target": null,
+   "dist": 0.023991,
+   "qty": 62954.7,
+   "opened_ms": 1797921064693,
+   "best": 0.0805,
+   "stop_id": "2135261998588977152",
+   "tp_id": "",
+   "reasons": [
+    "elle acildi, bot takipte"
+   ],
+   "units": [
+    [
+     0.07997,
+     62954.7
+    ]
+   ],
+   "net": 34.61,
+   "tepe": 34.61
+  },
+  "cb1E97921183INIT": {
+   "symbol": "INIT-USDT",
+   "side": "LONG",
+   "strat": "E",
+   "entry": 0.12077,
+   "stop": 0.09124,
+   "stop0": 0.09124,
+   "target": null,
+   "dist": 0.029530246072426325,
+   "qty": 1419122.08,
+   "opened_ms": 1797921183277,
+   "best": 0.12136,
+   "stop_id": "2135262336486301696",
+   "tp_id": "",
+   "reasons": [
+    "elle acildi, bot takipte"
+   ],
+   "units": [
+    [
+     0.12077,
+     1419122.08
+    ]
+   ],
+   "net": -7220.9,
+   "tepe": 410.16
   }
  },
  "giris_bek": {},
@@ -98,8 +176,8 @@
  "gun": {
   "gun": "2026-12-22",
   "bas": 63340.7126,
-  "pct": 0.06,
-  "ms": 1797920759835,
+  "pct": -4.85,
+  "ms": 1797921346034,
   "kasa_sifir": "2026-12-21b"
  },
  "haber_ms": 1797901250229,
@@ -367,6 +445,28 @@
    "cikis": 0.005143,
    "neden": "YZ kapatt\u0131: Planda yaz\u0131l\u0131 bozan ko\u015ful ger\u00e7ekle\u015fti: BTC 24 saatte art\u0131ya ge\u00e7ti ve HUMA saatlik ile 15 dakikal\u0131kta yukar\u0131 gidiyor. Zarar neredeyse s\u0131f\u0131rken \u00e7\u0131k\u0131yoruz, stopa kadar 1R vermenin anlam\u0131 yok.",
    "gerekce": "Bitcoin y\u00fczde 4 d\u00fc\u015ferken HUMA y\u00fczde 5 y\u00fckseldi ve 20 g\u00fcnl\u00fck trendi a\u015fa\u011f\u0131; bu, en g\u00fc\u00e7l\u00fc \u00f6l\u00e7\u00fclen ge\u00e7 kalan coin durumu. 0,00525 ve 0,00512 \u00fcst\u00fcndeki k\u0131r\u0131l\u0131mlar tutmad\u0131, fiyat 30 g\u00fcnl\u00fck aral\u0131\u011f\u0131n alt y\u00fczde 12'sinde ve \u00f6n\u00fcnde 0,00447-0,00443 destekleri var."
+  },
+  {
+   "t": 1797920949519,
+   "c": "SKYAI",
+   "y": "LONG",
+   "k": "E",
+   "net": 19.87,
+   "giris": 0.07838,
+   "cikis": 0.07877,
+   "neden": "hareket yava\u015flad\u0131: zirve 60, \u015fimdi 37 USDT (%20 geri verince \u00e7\u0131kar)",
+   "gerekce": ""
+  },
+  {
+   "t": 1797921086656,
+   "c": "INIT",
+   "y": "SHORT",
+   "k": "E",
+   "net": 20.93,
+   "giris": 0.11764,
+   "cikis": 0.11703,
+   "neden": "hareket yava\u015flad\u0131: zirve 44, \u015fimdi 18 USDT (%20 geri verince \u00e7\u0131kar)",
+   "gerekce": ""
   }
  ],
  "limit_olcum": [

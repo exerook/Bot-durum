@@ -1,31 +1,3 @@
-Dec 20 15:54:17 ubuntu-1gb-fsn1-1 python[857364]: 2026-12-20 15:54:17 Bot basladi | DEMO (VST) | bakiye 26284.20 USDT | yapay zeka trader (demo) | islem basi risk %0.5 | en cok 3 islem
-Dec 20 15:54:18 ubuntu-1gb-fsn1-1 python[857364]: 2026-12-20 15:54:18 [I] yapay zeka trader acik: kip demo, model claude-haiku-5-5, son onay claude-opus-5-5
-Dec 20 15:55:03 ubuntu-1gb-fsn1-1 python[857364]: 2026-12-20 15:55:03 [I] deneyim hafizasi: 314711 gecmis + 22280 canli kayit
-Dec 20 15:55:05 ubuntu-1gb-fsn1-1 python[857364]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 7 istek (son 10 sn 7): quote/klines 5, quote/ticker 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 20 15:57:26 ubuntu-1gb-fsn1-1 python[857364]: 2026-12-20 15:57:26 [I] yapay zeka: 0 gir, 6 bekle, 6 girme; acik islem: koru
-Dec 20 16:06:18 ubuntu-1gb-fsn1-1 python[857364]: 2026-12-20 16:06:18 [I] yapay zeka: 0 gir, 3 bekle, 9 girme; acik islem: koru
-Dec 20 16:15:05 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 20 16:15:05 ubuntu-1gb-fsn1-1 python[857364]: 2026-12-20 16:15:05 Bot durduruldu (guvenli kapanis)
-Dec 20 16:15:05 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 20 16:15:05 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 20 16:15:05 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 10.146s CPU time over 20min 49.483s wall clock time, 159.2M memory peak.
-Dec 20 16:15:05 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 20 16:15:06 ubuntu-1gb-fsn1-1 python[858568]: 2026-12-20 16:15:06 Bot basladi | DEMO (VST) | bakiye 26278.79 USDT | yapay zeka trader (demo) | islem basi risk %0.5 | en cok 3 islem
-Dec 20 16:15:07 ubuntu-1gb-fsn1-1 python[858568]: 2026-12-20 16:15:07 [I] yapay zeka trader acik: kip demo, model claude-haiku-5-5, son onay claude-opus-5-5
-Dec 20 16:15:52 ubuntu-1gb-fsn1-1 python[858568]: 2026-12-20 16:15:52 [I] deneyim hafizasi: 314711 gecmis + 22807 canli kayit
-Dec 20 16:15:57 ubuntu-1gb-fsn1-1 python[858568]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 16 istek (son 10 sn 16): quote/klines 9, quote/depth 5, quote/ticker 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 20 16:19:03 ubuntu-1gb-fsn1-1 python[858568]: 2026-12-20 16:19:03 [I] yapay zeka: 1 gir, 2 bekle, 9 girme; acik islem: koru
-Dec 20 16:19:23 ubuntu-1gb-fsn1-1 python[858568]: 2026-12-20 16:19:23 [I] bas trader (claude-opus-5-5): ENA LONG gir %36 -> SHORT girme %40
-Dec 20 16:19:29 ubuntu-1gb-fsn1-1 python[858568]: 2026-12-20 16:19:29 [I] kritik an APR (yardımcı model 'stop_cek' öneriyor: Fiyat 0,02291'de ve 0,0213 kırılımı hâlâ tutuyor. Stop 0,0221'e çekilerek riski azaltılıyor, hedef 0,0273 olduğu gibi kalıyo): koru · Kâr henüz 0,44R ve fikri bozan 0,0213 kırılımı olmadı; saatlik oynaklık %5 iken stopu 0,0221'e çekmek olağan dalgada erken çıkma riski taşır
-Dec 20 16:21:38 ubuntu-1gb-fsn1-1 python[858568]: 2026-12-20 16:21:38 [I] yapay zeka: 2 gir, 0 bekle, 10 girme; acik islem: koru
-Dec 20 16:22:02 ubuntu-1gb-fsn1-1 python[858568]: 2026-12-20 16:22:02 [I] bas trader (claude-opus-5-5): AAVE SHORT gir %32 -> SHORT gir %31; OP SHORT gir %38 -> SHORT bekle %32 (açılmaz: masraftan sonra beklenen kazanç düşük (-0.08R; en az +0.05R; olasılık %26))
-Dec 20 16:22:10 ubuntu-1gb-fsn1-1 python[858568]: 2026-12-20 16:22:10 [I] AAVE-USDT SHORT: limit emir 94.77 bekliyor (72.9 adet, en cok 15 dk; piyasa 94.63)
-Dec 20 16:25:32 ubuntu-1gb-fsn1-1 python[858568]: 2026-12-20 16:25:32 [I] AAVE-USDT SHORT: limit emir doldu (72.9 / 72.9 adet, 94.77)
-Dec 20 16:25:33 ubuntu-1gb-fsn1-1 python[858568]: 2026-12-20 16:25:33 ntfy bildirimi gitti: Bot işlem açtı: AAVE SHORT
-Dec 20 16:25:33 ubuntu-1gb-fsn1-1 python[858568]: 2026-12-20 16:25:33 ACILDI [I] AAVE-USDT SHORT | giris 94.77 stop 96.1 hedef 89.1 | 72.9 adet, 5x, risk 96.96 USDT (%0.50)
-Dec 20 16:25:33 ubuntu-1gb-fsn1-1 python[858568]: 2026-12-20 16:25:33 [I] AAVE SHORT ACILDI: guven %31, stop %1.52, hedef %5.87, beklenen +0.17R · 95,82 direnci kırıldı ama tutmadı, fiyat 2 saattir altında ve 94,68 desteği de kırıldı; alıcı mum payı %39, kalabalık 1,45 long. Benzer durumlarda satış planlar
-Dec 20 16:34:09 ubuntu-1gb-fsn1-1 python[858568]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 41 istek (son 10 sn 40): quote/klines 34, quote/depth 5, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 20 16:35:50 ubuntu-1gb-fsn1-1 python[858568]: 2026-12-20 16:35:50 [I] yapay zeka: 0 gir, 0 bekle, 12 girme; acik islem: koru, koru
 Dec 20 16:45:10 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 20 16:45:10 ubuntu-1gb-fsn1-1 python[858568]: 2026-12-20 16:45:10 Bot durduruldu (guvenli kapanis)
 Dec 20 16:45:10 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
@@ -798,3 +770,31 @@ Dec 22 05:25:20 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 05:25:20 [I] yapay 
 Dec 22 05:34:00 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 05:34:00 [I] olagan tarama atlandi: son tarama 9 dk once bitti
 Dec 22 06:04:11 ubuntu-1gb-fsn1-1 python[901459]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 33 istek (son 10 sn 31): quote/klines 26, quote/depth 4, quote/ticker 2, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 22 06:06:10 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:06:10 [I] yapay zeka: 0 gir, 0 bekle, 11 girme
+Dec 22 06:27:14 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:27:14 AVAX-USDT: eksik stop yeniden konuldu (5.983)
+Dec 22 06:27:42 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:27:42 [E] HOME-USDT SHORT elle acilan pozisyon devralindi: 752785 adet, giris 0.006634, zarar kes 0.0086242 (acil fren: zarar hesabın %9'i)
+Dec 22 06:27:42 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:27:42 ntfy bildirimi gitti: Bot takibe aldı: HOME SHORT
+Dec 22 06:27:44 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:27:44 HOME-USDT: eksik stop yeniden konuldu (0.008624)
+Dec 22 06:28:36 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:28:36 [E] SKYAI-USDT LONG elle acilan pozisyon devralindi: 63791.7 adet, giris 0.07838, zarar kes 0.054866 (acil fren: zarar hesabın %9'i)
+Dec 22 06:28:37 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:28:37 ntfy bildirimi gitti: Bot takibe aldı: SKYAI LONG
+Dec 22 06:28:39 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:28:39 SKYAI-USDT: eksik stop yeniden konuldu (0.05487)
+Dec 22 06:29:04 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:29:04 [E] SKYAI-USDT LONG kapatildi: hareket yavaşladı: zirve 60, şimdi 37 USDT (%20 geri verince çıkar)
+Dec 22 06:29:04 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:29:04 ntfy bildirimi gitti: Bot kapattı: SKYAI LONG +37 USDT
+Dec 22 06:29:11 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:29:11 SKYAI-USDT: net TAHMIN, borsanin hesap hareketlerinde kapanis kaydi (REALIZED_PNL) yok: 0 kayit dondu (pencerede 0), turler: -; pencere 1 dk
+Dec 22 06:29:11 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:29:11 KAPANDI [E] SKYAI-USDT LONG | net +19.87 USDT (komisyon dahil, tahmin) | hareket yavaşladı: zirve 60, şimdi 37 USDT (%20 geri verince çıkar)
+Dec 22 06:29:57 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:29:57 [E] INIT-USDT SHORT elle acilan pozisyon devralindi: 42488 adet, giris 0.11764, zarar kes 0.152932 (acil fren: zarar hesabın %9'i)
+Dec 22 06:29:57 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:29:57 ntfy bildirimi gitti: Bot takibe aldı: INIT SHORT
+Dec 22 06:29:59 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:29:59 INIT-USDT: eksik stop yeniden konuldu (0.15293)
+Dec 22 06:31:05 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:31:05 [E] SKYAI-USDT LONG elle acilan pozisyon devralindi: 62515.6 adet, giris 0.07997, zarar kes 0.055979 (acil fren: zarar hesabın %9'i)
+Dec 22 06:31:05 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:31:05 ntfy bildirimi gitti: Bot takibe aldı: SKYAI LONG
+Dec 22 06:31:08 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:31:08 SKYAI-USDT: eksik stop yeniden konuldu (0.05598)
+Dec 22 06:31:21 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:31:21 [E] INIT-USDT SHORT kapatildi: hareket yavaşladı: zirve 44, şimdi 18 USDT (%20 geri verince çıkar)
+Dec 22 06:31:21 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:31:21 ntfy bildirimi gitti: Bot kapattı: INIT SHORT +18 USDT
+Dec 22 06:31:28 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:31:28 INIT-USDT: net TAHMIN, borsanin hesap hareketlerinde kapanis kaydi (REALIZED_PNL) yok: 0 kayit dondu (pencerede 0), turler: -; pencere 2 dk
+Dec 22 06:31:28 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:31:28 KAPANDI [E] INIT-USDT SHORT | net +20.93 USDT (komisyon dahil, tahmin) | hareket yavaşladı: zirve 44, şimdi 18 USDT (%20 geri verince çıkar)
+Dec 22 06:31:46 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:31:46 [E] SKYAI-USDT: adet 62515.6 -> 62954.7 (giris 0.07997); stop yeni adetle yenileniyor
+Dec 22 06:31:46 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:31:46 SKYAI-USDT: adet degisti, stop yenilendi, stop -> 0.05598
+Dec 22 06:33:04 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:33:04 [E] INIT-USDT LONG elle acilan pozisyon devralindi: 1.41912e+06 adet, giris 0.12077, zarar kes 0.0912398 (fiyat zaten uzaktaydı: şimdiki fiyatın 1 ATR gerisi)
+Dec 22 06:33:04 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:33:04 ntfy bildirimi gitti: Bot takibe aldı: INIT LONG
+Dec 22 06:33:07 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:33:07 INIT-USDT: eksik stop yeniden konuldu (0.09124)
+Dec 22 06:36:00 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:36:00 [I] yapay zeka: 0 gir, 2 bekle, 10 girme
+Dec 22 06:36:06 ubuntu-1gb-fsn1-1 python[901459]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 55 istek (son 10 sn 13): quote/depth 30, user/positions 10, trade/openOrders 10, quote/klines 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
