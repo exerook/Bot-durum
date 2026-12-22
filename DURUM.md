@@ -1,7 +1,7 @@
-# Bot durumu — 2026-12-22 00:10 UTC
+# Bot durumu — 2026-12-22 00:20 UTC
 
 Mod: DEMO (VST)
-Bakiye: 63,362.80 USDT · bugün %+0.05 · başlangıçtan (21.12 21:22 UTC, 63,276.53) beri +86.27
+Bakiye: 63,439.35 USDT · bugün %+0.16 · başlangıçtan (21.12 21:22 UTC, 63,276.53) beri +162.82
 Bot tuşu: açık
 Sorun: yok
 Açık: [K] AVAX-USDT SHORT 1929 adet · giriş 5.764 · stop 5.987 · hedef yok, stop peşinden geliyor · 21.12 12:51 UTC
