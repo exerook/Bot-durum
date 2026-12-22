@@ -21,26 +21,26 @@
   "gun": "2026-12-22"
  },
  "ai_plan": {
-  "RENDER": {
-   "coin": "RENDER",
+  "BMT": {
+   "coin": "BMT",
    "karar": "bekle",
-   "yon": "SHORT",
-   "giris": 1.019,
-   "stop": 1.042,
-   "hedef": 0.935,
-   "guven": 28,
+   "yon": "LONG",
+   "giris": 0.0176,
+   "stop": 0.0162,
+   "hedef": 0.0221,
+   "guven": 30,
    "plan": true,
    "strateji": "geri \u00e7ekilme",
-   "gerekce": "Son 20 g\u00fcn a\u015fa\u011f\u0131, 1,0308 deste\u011fi 20 saattir alt\u0131nda kapan\u0131yor, BTC ve piyasa zay\u0131f. Ancak fiyat 30 g\u00fcn\u00fcn dibine yak\u0131n ve son saatte 3 kat hacimle sert d\u00fc\u015ft\u00fc; \u015fimdi satmak destek \u00f6n\u00fcnde k\u00f6t\u00fc oran verir, 1,019'a tepki gelirse sat\u0131l\u0131r.",
-   "bozan": "1,0308 \u00fcst\u00fcnde saatlik kapan\u0131\u015f ya da BTC'nin h\u0131zla toparlan\u0131p 24 saatte art\u0131ya ge\u00e7mesi.ipt",
-   "id": "o6b2a1a50RENDER",
-   "a24": 0.010079284750337396,
-   "hafiza_p": 0.22376635514018822,
-   "t": 1797921360776,
+   "gerekce": "20 g\u00fcnl\u00fck trend yukar\u0131 ve 0,0151-0,0131 k\u0131r\u0131l\u0131mlar\u0131 saatlerdir tutuyor. Fonlama d\u00f6rt saatte -%1,44: a\u00e7\u0131\u011fa satanlar s\u0131k\u0131\u015f\u0131k, al\u0131c\u0131 taraf her d\u00f6rt saatte bu \u00fccreti tahsil ediyor. 0,0176 deste\u011fine (4 dokunma) d\u00f6n\u00fc\u015fte trend y\u00f6n\u00fcne giri\u015f, hedef 0,0221 direnci (~3R).",
+   "bozan": "0,0167 deste\u011finin (11 dokunma) alt\u0131nda saatlik kapan\u0131\u015f ya da fonlaman\u0131n s\u0131f\u0131ra d\u00f6nmesi. 0,0203 tepesinin \u00fcst\u00fcne ge\u00e7emeden yeni bir al\u00e7alan tepe gelirse de fikir zay\u0131flar.",
+   "id": "o6b2a528bBMT",
+   "a24": 0.040664297430289785,
+   "hafiza_p": 0.2557966101694918,
+   "t": 1797935755293,
    "onay": true,
-   "kayma": 6.0,
-   "taraf": 1,
-   "son_ms": 1797935778033
+   "kayma": 4.2,
+   "taraf": -1,
+   "son_ms": 1797950182710
   }
  },
  "tek_bas": {
@@ -51,7 +51,7 @@
   "gun": "2026-12-22",
   "bas": 37007.2422,
   "pct": 0.0,
-  "ms": 1797935240300,
+  "ms": 1797935864523,
   "kasa_sifir": "2026-12-21b",
   "bastan": "2026-12-22"
  },
