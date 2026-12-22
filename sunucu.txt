@@ -1,17 +1,17 @@
-Tue Dec 22 09:56:13 AM UTC 2026
- 09:56:13 up 24 days, 12:02,  0 users,  load average: 0.15, 0.10, 0.09
+Tue Dec 22 09:59:22 AM UTC 2026
+ 09:59:22 up 24 days, 12:06,  0 users,  load average: 0.05, 0.08, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         386          35           4         531         540
+Mem:             927         277         150           4         524         649
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 08:21:16 UTC NRestarts=0 MemoryCurrent=193384448 
-bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 08:21:17 UTC NRestarts=0 MemoryCurrent=45813760 
-bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 08:21:17 UTC NRestarts=0 MemoryCurrent=37228544 
-heartbeat: 2026-12-22T09:56:11+00:00
-kod: a44d8e8 Altın taramada, kaldıraç 10x, işlem tutarı kasanın 3 katına dek; EMA 50/100 geri dönüş ve altın ölçümü yapay zekânın strateji bilgisinde
+bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 09:56:16 UTC NRestarts=0 MemoryCurrent=45051904 
+bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 09:56:16 UTC NRestarts=0 MemoryCurrent=40714240 
+bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 09:56:16 UTC NRestarts=0 MemoryCurrent=37703680 
+heartbeat: 2026-12-22T09:59:22+00:00
+kod: a9f6573 Her şey baştan (BASTAN): biten işlemler, sınav ve kasa sıfırdan; elle açılana eklenince fren yeni adede göre yaklaşır
 oto guncelleme: active
-2026-12-21 21:12:17 guncellendi 414efa2 Çok oynak coin elenmez: en geniş stop %8 -> %20, işlem riski %0,5 aynı | yeniden baslatildi | degisen: ayarlar.env tests/test_env_dosya.py
 2026-12-21 21:22:24 guncellendi e2a9192 Panel kasası yeniden sıfır: elle açılıp kapanan işlemler yüzdeyi bozmasın | yeniden baslatildi | degisen: ayarlar.env
 2026-12-21 21:32:26 guncellendi 2a9685a Günlük zarar sınırı -%8 -> -%10 (kullanıcı) | yeniden baslatildi | degisen: ayarlar.env sistem.py tests/test_env_dosya.py
 2026-12-22 08:21:17 guncellendi a44d8e8 Altın taramada, kaldıraç 10x, işlem tutarı kasanın 3 katına dek; EMA 50/100 geri dönüş ve altın ölç | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py sistem.py tests/test_ai_islem.py tests/test_env_dosya.py
+2026-12-22 09:56:16 guncellendi a9f6573 Her şey baştan (BASTAN): biten işlemler, sınav ve kasa sıfırdan; elle açılana eklenince fren yeni adede  | yeniden baslatildi | degisen: ayarlar.env bot.py tests/test_bot.py

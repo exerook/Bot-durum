@@ -10,14 +10,14 @@
   "bas": 0,
   "yarim_n": null,
   "dur": "",
-  "kum": -63.74,
+  "kum": 0.0,
   "tepe": 0.0,
   "son_zarar": {
    "FOGO|SHORT": 1797912435791
   },
   "onay": "claude-opus-5-5",
   "aylik": 96.0,
-  "gun_net": 0.12,
+  "gun_net": 0.0,
   "gun": "2026-12-22"
  },
  "ai_plan": {
@@ -44,15 +44,16 @@
   }
  },
  "tek_bas": {
-  "t": 1797888156675,
-  "kasa": 63276.53
+  "t": 1797933384363,
+  "kasa": 37007.24
  },
  "gun": {
   "gun": "2026-12-22",
-  "bas": 63340.7126,
-  "pct": -41.57,
-  "ms": 1797933353747,
-  "kasa_sifir": "2026-12-21b"
+  "bas": 37007.2422,
+  "pct": 0.0,
+  "ms": 1797933550622,
+  "kasa_sifir": "2026-12-21b",
+  "bastan": "2026-12-22"
  },
  "haber_ms": 1797922851743,
  "surum": 2,
@@ -66,371 +67,8 @@
    "Final GDP q/q"
   ]
  ],
- "ai_karne": [
-  [
-   1797719770183,
-   "SUI",
-   "SHORT",
-   -0.55,
-   -76.62,
-   27,
-   1.5,
-   "YZ kapatt\u0131: Fiyat 0.6044 direncinin \u00fcst\u00fcnde kald\u0131, tepki gelmedi ve 15 dakika yukar\u0131; giri\u015f gerek\u00e7esi bozuldu, fiyat stopa yakla\u015f\u0131yor.",
-   "YZ: SUI %12.4 y\u00fckseldikten sonra %5.2 d\u00fc\u015ft\u00fc; mumlar\u0131n yaln\u0131z %15'i al\u0131c\u0131l\u0131. Buna kar\u015f\u0131n kalabal\u0131k long tarafta (1.79) ve a\u00e7\u0131k pozisyon %3.6 artt\u0131. 0.6044 direnc"
-  ],
-  [
-   1797732022677,
-   "TAO",
-   "LONG",
-   0.07,
-   9.58,
-   30,
-   5.8,
-   "stop (k\u00e2rda \u00e7ekilmi\u015fti)",
-   "YZ: TAO 24 saatte BTC'den %6.5 g\u00fc\u00e7l\u00fc; %17.7'lik y\u00fckseli\u015fin ard\u0131ndan yaln\u0131z %2.3 geri \u00e7ekildi ve al\u0131c\u0131 mum pay\u0131 %63. 176.3 deste\u011fine inerse 173.1 alt\u0131nda stopla "
-  ],
-  [
-   1797773735533,
-   "EVAA",
-   "SHORT",
-   -0.5,
-   -68.33,
-   30,
-   0.9,
-   "YZ kapatt\u0131: Fiyat 0,4877 direncinin \u00fcst\u00fcne ge\u00e7ti; diren\u00e7ten tepki beklentisi ger\u00e7ekle\u015fmedi. Fikir bozuldu, zarar yakla\u015f\u0131k 0,46R iken \u00e7\u0131k\u0131yoruz.",
-   "YZ: 23 saattir 0,567 deste\u011finin alt\u0131nda kapan\u0131yor, al\u0131c\u0131 mum pay\u0131 yaln\u0131z %15, long/short 3,04 ve fonlama pozitif: y\u0131\u011f\u0131lan longlar \u00e7\u00f6z\u00fcl\u00fcrse fiyat a\u015fa\u011f\u0131 itilir. ",
-   "o6b27c883EVAA"
-  ],
-  [
-   1797831998654,
-   "AAVE",
-   "SHORT",
-   0.35,
-   42.69,
-   31,
-   13.4,
-   "stop (k\u00e2rda \u00e7ekilmi\u015fti)",
-   "YZ: 95,82 direnci k\u0131r\u0131ld\u0131 ama tutmad\u0131, fiyat 2 saattir alt\u0131nda ve 94,68 deste\u011fi de k\u0131r\u0131ld\u0131; al\u0131c\u0131 mum pay\u0131 %39, kalabal\u0131k 1,45 long. Benzer durumlarda sat\u0131\u015f planlar\u0131 art\u0131da kapanm\u0131\u015f, 89,05 hedefi masraftan sonra yakla\u015f\u0131k 3 kat getiriyor.",
-   "o6b280093AAVE",
-   57.03
-  ],
-  [
-   1797843727953,
-   "APR",
-   "LONG",
-   0.28,
-   36.12,
-   33,
-   17.5,
-   "stop (k\u00e2rda \u00e7ekilmi\u015fti)",
-   "YZ: 24 saatte %24 y\u00fckselen coin 30 g\u00fcnl\u00fck 0,02486 direncinin dibinde, son 15 dakikal\u0131k mum y\u00fcksek hacimle eksi ve kalabal\u0131k 2'ye 1 long; buradan girmek sert hareketi kovalamak olur. 0,0225 ve 0,0213 k\u0131r\u0131l\u0131mlar\u0131 3 saattir tutuyor, hacim 4,85 kat; 0,0229'a geri \u00e7ekilmede trend y\u00f6n\u00fcnde giri\u015f daha sa\u011fla",
-   "o6b27e443APR",
-   15.81
-  ],
-  [
-   1797912435791,
-   "FOGO",
-   "SHORT",
-   -0.02,
-   -7.04,
-   40,
-   6.9,
-   "YZ kapatt\u0131: \u00d6nceden yazd\u0131\u011f\u0131m\u0131z bozan ko\u015ful ger\u00e7ekle\u015fti: BTC 24 saatte art\u0131ya ge\u00e7ti ve 'd\u00fc\u015f\u00fc\u015fe ge\u00e7 kalan coin' fikri zay\u0131flad\u0131. Fiyat giri\u015fte, ba\u015faba\u015f \u00e7\u0131kmak temiz.",
-   "YZ: BTC %4 d\u00fc\u015ferken FOGO %5,3 y\u00fckseldi ve 20 g\u00fcnl\u00fck trendi a\u015fa\u011f\u0131; bu, d\u00fc\u015f\u00fc\u015fe ge\u00e7 kalan coin durumudur ve \u00f6l\u00e7\u00fclen en g\u00fc\u00e7l\u00fc h\u00fccredir. 0,0012695 k\u0131r\u0131l\u0131m\u0131 tutmad\u0131 ve kalabal\u0131k 1,88 ile al\u0131\u015f taraf\u0131na y\u0131\u011f\u0131lm\u0131\u015f.",
-   "o6b2994d9FOGO",
-   12.2
-  ],
-  [
-   1797912444857,
-   "HUMA",
-   "SHORT",
-   -0.0,
-   -0.14,
-   38,
-   6.8,
-   "YZ kapatt\u0131: Planda yaz\u0131l\u0131 bozan ko\u015ful ger\u00e7ekle\u015fti: BTC 24 saatte art\u0131ya ge\u00e7ti ve HUMA saatlik ile 15 dakikal\u0131kta yukar\u0131 gidiyor. Zarar neredeyse s\u0131f\u0131rken \u00e7\u0131k\u0131yoruz, stopa kadar 1R vermenin anlam\u0131 yok.",
-   "YZ: Bitcoin y\u00fczde 4 d\u00fc\u015ferken HUMA y\u00fczde 5 y\u00fckseldi ve 20 g\u00fcnl\u00fck trendi a\u015fa\u011f\u0131; bu, en g\u00fc\u00e7l\u00fc \u00f6l\u00e7\u00fclen ge\u00e7 kalan coin durumu. 0,00525 ve 0,00512 \u00fcst\u00fcndeki k\u0131r\u0131l\u0131mlar tutmad\u0131, fiyat 30 g\u00fcnl\u00fck aral\u0131\u011f\u0131n alt y\u00fczde 12'sinde ve \u00f6n\u00fcnde 0,00447-0,00443 destekleri var.",
-   "o6b2997f6HUMA",
-   15.6
-  ]
- ],
- "biten": [
-  {
-   "t": 1797719770183,
-   "c": "SUI",
-   "y": "SHORT",
-   "k": "I",
-   "net": -76.62,
-   "giris": 0.6042,
-   "cikis": 0.612,
-   "neden": "YZ kapatt\u0131: Fiyat 0.6044 direncinin \u00fcst\u00fcnde kald\u0131, tepki gelmedi ve 15 dakika yukar\u0131; giri\u015f gerek\u00e7esi bozuldu, fiyat stopa yakla\u015f\u0131yor.",
-   "gerekce": "SUI %12.4 y\u00fckseldikten sonra %5.2 d\u00fc\u015ft\u00fc; mumlar\u0131n yaln\u0131z %15'i al\u0131c\u0131l\u0131. Buna kar\u015f\u0131n kalabal\u0131k long tarafta (1.79) ve a\u00e7\u0131k pozisyon %3.6 artt\u0131. 0.6044 direncine tepki gelirse 0.614'\u00fcn \u00fcst\u00fcnde stopla 0.562 deste\u011fine short."
-  },
-  {
-   "t": 1797732022677,
-   "c": "TAO",
-   "y": "LONG",
-   "k": "I",
-   "net": 9.58,
-   "giris": 176.46,
-   "cikis": 176.96,
-   "neden": "stop (k\u00e2rda \u00e7ekilmi\u015fti)",
-   "gerekce": "TAO 24 saatte BTC'den %6.5 g\u00fc\u00e7l\u00fc; %17.7'lik y\u00fckseli\u015fin ard\u0131ndan yaln\u0131z %2.3 geri \u00e7ekildi ve al\u0131c\u0131 mum pay\u0131 %63. 176.3 deste\u011fine inerse 173.1 alt\u0131nda stopla 188.6'daki 9 dokunu\u015flu dirence al\u0131m mant\u0131kl\u0131."
-  },
-  {
-   "t": 1797773735533,
-   "c": "EVAA",
-   "y": "SHORT",
-   "k": "I",
-   "net": -68.33,
-   "giris": 0.486,
-   "cikis": 0.4989,
-   "neden": "YZ kapatt\u0131: Fiyat 0,4877 direncinin \u00fcst\u00fcne ge\u00e7ti; diren\u00e7ten tepki beklentisi ger\u00e7ekle\u015fmedi. Fikir bozuldu, zarar yakla\u015f\u0131k 0,46R iken \u00e7\u0131k\u0131yoruz.",
-   "gerekce": "23 saattir 0,567 deste\u011finin alt\u0131nda kapan\u0131yor, al\u0131c\u0131 mum pay\u0131 yaln\u0131z %15, long/short 3,04 ve fonlama pozitif: y\u0131\u011f\u0131lan longlar \u00e7\u00f6z\u00fcl\u00fcrse fiyat a\u015fa\u011f\u0131 itilir. Dipte satmak yerine 4 kez dokunulmu\u015f 0,4877 direncine tepki bekleniyor; stop 0,508 \u00fc"
-  },
-  {
-   "t": 1797831998654,
-   "c": "AAVE",
-   "y": "SHORT",
-   "k": "I",
-   "net": 42.69,
-   "giris": 94.77,
-   "cikis": 94.09,
-   "neden": "stop (k\u00e2rda \u00e7ekilmi\u015fti)",
-   "gerekce": "95,82 direnci k\u0131r\u0131ld\u0131 ama tutmad\u0131, fiyat 2 saattir alt\u0131nda ve 94,68 deste\u011fi de k\u0131r\u0131ld\u0131; al\u0131c\u0131 mum pay\u0131 %39, kalabal\u0131k 1,45 long. Benzer durumlarda sat\u0131\u015f planlar\u0131 art\u0131da kapanm\u0131\u015f, 89,05 hedefi masraftan sonra yakla\u015f\u0131k 3 kat getiriyor."
-  },
-  {
-   "t": 1797843727953,
-   "c": "APR",
-   "y": "LONG",
-   "k": "I",
-   "net": 36.12,
-   "giris": 0.02276,
-   "cikis": 0.02319,
-   "neden": "stop (k\u00e2rda \u00e7ekilmi\u015fti)",
-   "gerekce": "24 saatte %24 y\u00fckselen coin 30 g\u00fcnl\u00fck 0,02486 direncinin dibinde, son 15 dakikal\u0131k mum y\u00fcksek hacimle eksi ve kalabal\u0131k 2'ye 1 long; buradan girmek sert hareketi kovalamak olur. 0,0225 ve 0,0213 k\u0131r\u0131l\u0131mlar\u0131 3 saattir tutuyor, hacim 4,85 kat; 0,0229'a geri \u00e7ekilmede trend y\u00f6n\u00fcnde giri\u015f daha sa\u011fla"
-  },
-  {
-   "t": 1797851830990,
-   "c": "HOME",
-   "y": "SHORT",
-   "k": "E",
-   "net": -134.03,
-   "giris": 0.005166,
-   "cikis": 0.0053,
-   "neden": "elle kapat\u0131ld\u0131",
-   "gerekce": ""
-  },
-  {
-   "t": 1797854128353,
-   "c": "HOME",
-   "y": "SHORT",
-   "k": "E",
-   "net": -2897.67,
-   "giris": 0.00527,
-   "cikis": 0.00585,
-   "neden": "elle kapat\u0131ld\u0131",
-   "gerekce": ""
-  },
-  {
-   "t": 1797854235840,
-   "c": "HOME",
-   "y": "SHORT",
-   "k": "E",
-   "net": -57.95,
-   "giris": 0.005856,
-   "cikis": 0.005924,
-   "neden": "elle kapat\u0131ld\u0131",
-   "gerekce": ""
-  },
-  {
-   "t": 1797856777070,
-   "c": "NCCOGOLD2USD",
-   "y": "SHORT",
-   "k": "E",
-   "net": -1285.05,
-   "giris": 3643.67,
-   "cikis": 3642.16,
-   "neden": "elle kapat\u0131ld\u0131",
-   "gerekce": ""
-  },
-  {
-   "t": 1797857326509,
-   "c": "HOME",
-   "y": "SHORT",
-   "k": "E",
-   "net": 33.03,
-   "giris": 0.00684,
-   "cikis": 0.006788,
-   "neden": "k\u00e2r zirveden geri veriyordu: zirve 61, \u015fimdi 34 USDT (%35 geri verince \u00e7\u0131kar)",
-   "gerekce": ""
-  },
-  {
-   "t": 1797881645281,
-   "c": "KAT",
-   "y": "SHORT",
-   "k": "E",
-   "net": -154.59,
-   "giris": 0.002541,
-   "cikis": 0.002548,
-   "neden": "elle kapat\u0131ld\u0131",
-   "gerekce": ""
-  },
-  {
-   "t": 1797886332649,
-   "c": "KAT",
-   "y": "SHORT",
-   "k": "E",
-   "net": -2739.25,
-   "giris": 0.002559,
-   "cikis": 0.0026,
-   "neden": "elle kapat\u0131ld\u0131",
-   "gerekce": ""
-  },
-  {
-   "t": 1797886620360,
-   "c": "KAT",
-   "y": "SHORT",
-   "k": "E",
-   "net": -24230.01,
-   "giris": 0.002505,
-   "cikis": 0.002608,
-   "neden": "elle kapat\u0131ld\u0131",
-   "gerekce": ""
-  },
-  {
-   "t": 1797912435791,
-   "c": "FOGO",
-   "y": "SHORT",
-   "k": "I",
-   "net": -7.04,
-   "giris": 0.001272,
-   "cikis": 0.001273,
-   "neden": "YZ kapatt\u0131: \u00d6nceden yazd\u0131\u011f\u0131m\u0131z bozan ko\u015ful ger\u00e7ekle\u015fti: BTC 24 saatte art\u0131ya ge\u00e7ti ve 'd\u00fc\u015f\u00fc\u015fe ge\u00e7 kalan coin' fikri zay\u0131flad\u0131. Fiyat giri\u015fte, ba\u015faba\u015f \u00e7\u0131kmak temiz.",
-   "gerekce": "BTC %4 d\u00fc\u015ferken FOGO %5,3 y\u00fckseldi ve 20 g\u00fcnl\u00fck trendi a\u015fa\u011f\u0131; bu, d\u00fc\u015f\u00fc\u015fe ge\u00e7 kalan coin durumudur ve \u00f6l\u00e7\u00fclen en g\u00fc\u00e7l\u00fc h\u00fccredir. 0,0012695 k\u0131r\u0131l\u0131m\u0131 tutmad\u0131 ve kalabal\u0131k 1,88 ile al\u0131\u015f taraf\u0131na y\u0131\u011f\u0131lm\u0131\u015f."
-  },
-  {
-   "t": 1797912444857,
-   "c": "HUMA",
-   "y": "SHORT",
-   "k": "I",
-   "net": -0.14,
-   "giris": 0.005148,
-   "cikis": 0.005143,
-   "neden": "YZ kapatt\u0131: Planda yaz\u0131l\u0131 bozan ko\u015ful ger\u00e7ekle\u015fti: BTC 24 saatte art\u0131ya ge\u00e7ti ve HUMA saatlik ile 15 dakikal\u0131kta yukar\u0131 gidiyor. Zarar neredeyse s\u0131f\u0131rken \u00e7\u0131k\u0131yoruz, stopa kadar 1R vermenin anlam\u0131 yok.",
-   "gerekce": "Bitcoin y\u00fczde 4 d\u00fc\u015ferken HUMA y\u00fczde 5 y\u00fckseldi ve 20 g\u00fcnl\u00fck trendi a\u015fa\u011f\u0131; bu, en g\u00fc\u00e7l\u00fc \u00f6l\u00e7\u00fclen ge\u00e7 kalan coin durumu. 0,00525 ve 0,00512 \u00fcst\u00fcndeki k\u0131r\u0131l\u0131mlar tutmad\u0131, fiyat 30 g\u00fcnl\u00fck aral\u0131\u011f\u0131n alt y\u00fczde 12'sinde ve \u00f6n\u00fcnde 0,00447-0,00443 destekleri var."
-  },
-  {
-   "t": 1797920949519,
-   "c": "SKYAI",
-   "y": "LONG",
-   "k": "E",
-   "net": 19.87,
-   "giris": 0.07838,
-   "cikis": 0.07877,
-   "neden": "hareket yava\u015flad\u0131: zirve 60, \u015fimdi 37 USDT (%20 geri verince \u00e7\u0131kar)",
-   "gerekce": ""
-  },
-  {
-   "t": 1797921086656,
-   "c": "INIT",
-   "y": "SHORT",
-   "k": "E",
-   "net": 20.93,
-   "giris": 0.11764,
-   "cikis": 0.11703,
-   "neden": "hareket yava\u015flad\u0131: zirve 44, \u015fimdi 18 USDT (%20 geri verince \u00e7\u0131kar)",
-   "gerekce": ""
-  },
-  {
-   "t": 1797921474428,
-   "c": "SKYAI",
-   "y": "LONG",
-   "k": "E",
-   "net": 39.01,
-   "giris": 0.07997,
-   "cikis": 0.08067,
-   "neden": "hareket yava\u015flad\u0131: zirve 44, \u015fimdi 35 USDT (%20 geri verince \u00e7\u0131kar)",
-   "gerekce": ""
-  },
-  {
-   "t": 1797921780819,
-   "c": "HOME",
-   "y": "SHORT",
-   "k": "E",
-   "net": 23.63,
-   "giris": 0.006634,
-   "cikis": 0.006596,
-   "neden": "k\u00e2r zirveden geri veriyordu: zirve 41, \u015fimdi 23 USDT (%35 geri verince \u00e7\u0131kar)",
-   "gerekce": ""
-  },
-  {
-   "t": 1797922476434,
-   "c": "INIT",
-   "y": "LONG",
-   "k": "E",
-   "net": -908.96,
-   "giris": 0.12077,
-   "cikis": 0.12025,
-   "neden": "k\u00e2r zirveden geri veriyordu: zirve 1,517, \u015fimdi 963 USDT (%35 geri verince \u00e7\u0131kar)",
-   "gerekce": ""
-  },
-  {
-   "t": 1797922839316,
-   "c": "INIT",
-   "y": "LONG",
-   "k": "E",
-   "net": 74.67,
-   "giris": 0.12489,
-   "cikis": 0.12688,
-   "neden": "hareket yava\u015flad\u0131: zirve 63, \u015fimdi 40 USDT (%20 geri verince \u00e7\u0131kar)",
-   "gerekce": ""
-  },
-  {
-   "t": 1797924239299,
-   "c": "NCCOGOLD2USD",
-   "y": "LONG",
-   "k": "E",
-   "net": 316.88,
-   "giris": 3603.02,
-   "cikis": 3606.96,
-   "neden": "elle kapat\u0131ld\u0131",
-   "gerekce": ""
-  },
-  {
-   "t": 1797932735923,
-   "c": "NCCOGOLD2USD",
-   "y": "LONG",
-   "k": "E",
-   "net": -13848.23,
-   "giris": 3605.03,
-   "cikis": 3598.81,
-   "neden": "elle kapat\u0131ld\u0131",
-   "gerekce": ""
-  },
-  {
-   "t": 1797932743536,
-   "c": "AVAX",
-   "y": "SHORT",
-   "k": "K",
-   "net": 141.35,
-   "giris": 5.764,
-   "cikis": 5.685,
-   "neden": "elle kapat\u0131ld\u0131",
-   "gerekce": "K\u0131r\u0131l\u0131m tutuyor: fiyat 5,792 ile 5,819 seviyesinin alt\u0131nda, piyasa da zay\u0131f (52 coinden yaln\u0131z 6's\u0131 art\u0131da). Hacim 1,5 kat ile orta, son 7 g\u00fcnde de %2 ters gitmi\u015f; bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck ama girmemek i\u00e7in somut bir neden yok."
-  },
-  {
-   "t": 1797932752086,
-   "c": "TRX",
-   "y": "SHORT",
-   "k": "K",
-   "net": -92.81,
-   "giris": 0.27686,
-   "cikis": 0.27818,
-   "neden": "elle kapat\u0131ld\u0131",
-   "gerekce": "K\u0131r\u0131l\u0131m tutuyor, fiyat k\u0131r\u0131lan seviyenin alt\u0131nda; coinin ayl\u0131k d\u00fc\u015f\u00fc\u015f\u00fc (%9) ve BTC'nin 24 saatteki %3 kayb\u0131 k\u0131sa y\u00f6n\u00fc destekliyor. Hacim ortalaman\u0131n 1,2 kat\u0131yla s\u0131n\u0131rda ve coin bu hafta y\u00f6n\u00fcnde yaln\u0131z %0,2 gitmi\u015f, bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck."
-  }
- ],
+ "ai_karne": [],
+ "biten": [],
  "limit_olcum": [
   [
    1797780589337,
@@ -494,34 +132,175 @@
   ]
  ],
  "k_plan": {},
- "k_i": {
-  "kum": 48.54,
-  "tepe": 141.35
- },
- "k_karne": [
-  [
-   1797932743536,
-   "AVAX",
-   "SHORT",
-   0.24,
-   141.35,
-   37,
-   20.9,
-   "elle kapat\u0131ld\u0131",
-   "YZ: K\u0131r\u0131l\u0131m tutuyor: fiyat 5,792 ile 5,819 seviyesinin alt\u0131nda, piyasa da zay\u0131f (52 coinden yaln\u0131z 6's\u0131 art\u0131da). Hacim 1,5 kat ile orta, son 7 g\u00fcnde de %2 ters gitmi\u015f; bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck ama girmemek i\u00e7in somut bir neden yok.",
-   "k6b2914c0AVAX"
+ "k_i": {},
+ "k_karne": [],
+ "eski": {
+  "biten": [
+   {
+    "t": 1797719770183,
+    "c": "SUI",
+    "y": "SHORT",
+    "k": "I",
+    "net": -76.62,
+    "giris": 0.6042,
+    "cikis": 0.612,
+    "neden": "YZ kapatt\u0131: Fiyat 0.6044 direncinin \u00fcst\u00fcnde kald\u0131, tepki gelmedi ve 15 dakika yukar\u0131; giri\u015f gerek\u00e7esi bozuldu, fiyat stopa yakla\u015f\u0131yor.",
+    "gerekce": "SUI %12.4 y\u00fckseldikten sonra %5.2 d\u00fc\u015ft\u00fc; mumlar\u0131n yaln\u0131z %15'i al\u0131c\u0131l\u0131. Buna kar\u015f\u0131n kalabal\u0131k long tarafta (1.79) ve a\u00e7\u0131k pozisyon %3.6 artt\u0131. 0.6044 direncine tepki gelirse 0.614'\u00fcn \u00fcst\u00fcnde stopla 0.562 deste\u011fine short."
+   },
+   {
+    "t": 1797732022677,
+    "c": "TAO",
+    "y": "LONG",
+    "k": "I",
+    "net": 9.58,
+    "giris": 176.46,
+    "cikis": 176.96,
+    "neden": "stop (k\u00e2rda \u00e7ekilmi\u015fti)",
+    "gerekce": "TAO 24 saatte BTC'den %6.5 g\u00fc\u00e7l\u00fc; %17.7'lik y\u00fckseli\u015fin ard\u0131ndan yaln\u0131z %2.3 geri \u00e7ekildi ve al\u0131c\u0131 mum pay\u0131 %63. 176.3 deste\u011fine inerse 173.1 alt\u0131nda stopla 188.6'daki 9 dokunu\u015flu dirence al\u0131m mant\u0131kl\u0131."
+   },
+   {
+    "t": 1797773735533,
+    "c": "EVAA",
+    "y": "SHORT",
+    "k": "I",
+    "net": -68.33,
+    "giris": 0.486,
+    "cikis": 0.4989,
+    "neden": "YZ kapatt\u0131: Fiyat 0,4877 direncinin \u00fcst\u00fcne ge\u00e7ti; diren\u00e7ten tepki beklentisi ger\u00e7ekle\u015fmedi. Fikir bozuldu, zarar yakla\u015f\u0131k 0,46R iken \u00e7\u0131k\u0131yoruz.",
+    "gerekce": "23 saattir 0,567 deste\u011finin alt\u0131nda kapan\u0131yor, al\u0131c\u0131 mum pay\u0131 yaln\u0131z %15, long/short 3,04 ve fonlama pozitif: y\u0131\u011f\u0131lan longlar \u00e7\u00f6z\u00fcl\u00fcrse fiyat a\u015fa\u011f\u0131 itilir. Dipte satmak yerine 4 kez dokunulmu\u015f 0,4877 direncine tepki bekleniyor; stop 0,508 \u00fc"
+   },
+   {
+    "t": 1797831998654,
+    "c": "AAVE",
+    "y": "SHORT",
+    "k": "I",
+    "net": 42.69,
+    "giris": 94.77,
+    "cikis": 94.09,
+    "neden": "stop (k\u00e2rda \u00e7ekilmi\u015fti)",
+    "gerekce": "95,82 direnci k\u0131r\u0131ld\u0131 ama tutmad\u0131, fiyat 2 saattir alt\u0131nda ve 94,68 deste\u011fi de k\u0131r\u0131ld\u0131; al\u0131c\u0131 mum pay\u0131 %39, kalabal\u0131k 1,45 long. Benzer durumlarda sat\u0131\u015f planlar\u0131 art\u0131da kapanm\u0131\u015f, 89,05 hedefi masraftan sonra yakla\u015f\u0131k 3 kat getiriyor."
+   },
+   {
+    "t": 1797843727953,
+    "c": "APR",
+    "y": "LONG",
+    "k": "I",
+    "net": 36.12,
+    "giris": 0.02276,
+    "cikis": 0.02319,
+    "neden": "stop (k\u00e2rda \u00e7ekilmi\u015fti)",
+    "gerekce": "24 saatte %24 y\u00fckselen coin 30 g\u00fcnl\u00fck 0,02486 direncinin dibinde, son 15 dakikal\u0131k mum y\u00fcksek hacimle eksi ve kalabal\u0131k 2'ye 1 long; buradan girmek sert hareketi kovalamak olur. 0,0225 ve 0,0213 k\u0131r\u0131l\u0131mlar\u0131 3 saattir tutuyor, hacim 4,85 kat; 0,0229'a geri \u00e7ekilmede trend y\u00f6n\u00fcnde giri\u015f daha sa\u011fla"
+   },
+   {
+    "t": 1797912435791,
+    "c": "FOGO",
+    "y": "SHORT",
+    "k": "I",
+    "net": -7.04,
+    "giris": 0.001272,
+    "cikis": 0.001273,
+    "neden": "YZ kapatt\u0131: \u00d6nceden yazd\u0131\u011f\u0131m\u0131z bozan ko\u015ful ger\u00e7ekle\u015fti: BTC 24 saatte art\u0131ya ge\u00e7ti ve 'd\u00fc\u015f\u00fc\u015fe ge\u00e7 kalan coin' fikri zay\u0131flad\u0131. Fiyat giri\u015fte, ba\u015faba\u015f \u00e7\u0131kmak temiz.",
+    "gerekce": "BTC %4 d\u00fc\u015ferken FOGO %5,3 y\u00fckseldi ve 20 g\u00fcnl\u00fck trendi a\u015fa\u011f\u0131; bu, d\u00fc\u015f\u00fc\u015fe ge\u00e7 kalan coin durumudur ve \u00f6l\u00e7\u00fclen en g\u00fc\u00e7l\u00fc h\u00fccredir. 0,0012695 k\u0131r\u0131l\u0131m\u0131 tutmad\u0131 ve kalabal\u0131k 1,88 ile al\u0131\u015f taraf\u0131na y\u0131\u011f\u0131lm\u0131\u015f."
+   },
+   {
+    "t": 1797912444857,
+    "c": "HUMA",
+    "y": "SHORT",
+    "k": "I",
+    "net": -0.14,
+    "giris": 0.005148,
+    "cikis": 0.005143,
+    "neden": "YZ kapatt\u0131: Planda yaz\u0131l\u0131 bozan ko\u015ful ger\u00e7ekle\u015fti: BTC 24 saatte art\u0131ya ge\u00e7ti ve HUMA saatlik ile 15 dakikal\u0131kta yukar\u0131 gidiyor. Zarar neredeyse s\u0131f\u0131rken \u00e7\u0131k\u0131yoruz, stopa kadar 1R vermenin anlam\u0131 yok.",
+    "gerekce": "Bitcoin y\u00fczde 4 d\u00fc\u015ferken HUMA y\u00fczde 5 y\u00fckseldi ve 20 g\u00fcnl\u00fck trendi a\u015fa\u011f\u0131; bu, en g\u00fc\u00e7l\u00fc \u00f6l\u00e7\u00fclen ge\u00e7 kalan coin durumu. 0,00525 ve 0,00512 \u00fcst\u00fcndeki k\u0131r\u0131l\u0131mlar tutmad\u0131, fiyat 30 g\u00fcnl\u00fck aral\u0131\u011f\u0131n alt y\u00fczde 12'sinde ve \u00f6n\u00fcnde 0,00447-0,00443 destekleri var."
+   }
   ],
-  [
-   1797932752086,
-   "TRX",
-   "SHORT",
-   -0.28,
-   -92.81,
-   37,
-   9.4,
-   "elle kapat\u0131ld\u0131",
-   "YZ: K\u0131r\u0131l\u0131m tutuyor, fiyat k\u0131r\u0131lan seviyenin alt\u0131nda; coinin ayl\u0131k d\u00fc\u015f\u00fc\u015f\u00fc (%9) ve BTC'nin 24 saatteki %3 kayb\u0131 k\u0131sa y\u00f6n\u00fc destekliyor. Hacim ortalaman\u0131n 1,2 kat\u0131yla s\u0131n\u0131rda ve coin bu hafta y\u00f6n\u00fcnde yaln\u0131z %0,2 gitmi\u015f, bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck.",
-   "k6b29bd80TRX"
+  "karne": [
+   [
+    1797719770183,
+    "SUI",
+    "SHORT",
+    -0.55,
+    -76.62,
+    27,
+    1.5,
+    "YZ kapatt\u0131: Fiyat 0.6044 direncinin \u00fcst\u00fcnde kald\u0131, tepki gelmedi ve 15 dakika yukar\u0131; giri\u015f gerek\u00e7esi bozuldu, fiyat stopa yakla\u015f\u0131yor.",
+    "YZ: SUI %12.4 y\u00fckseldikten sonra %5.2 d\u00fc\u015ft\u00fc; mumlar\u0131n yaln\u0131z %15'i al\u0131c\u0131l\u0131. Buna kar\u015f\u0131n kalabal\u0131k long tarafta (1.79) ve a\u00e7\u0131k pozisyon %3.6 artt\u0131. 0.6044 direnc"
+   ],
+   [
+    1797732022677,
+    "TAO",
+    "LONG",
+    0.07,
+    9.58,
+    30,
+    5.8,
+    "stop (k\u00e2rda \u00e7ekilmi\u015fti)",
+    "YZ: TAO 24 saatte BTC'den %6.5 g\u00fc\u00e7l\u00fc; %17.7'lik y\u00fckseli\u015fin ard\u0131ndan yaln\u0131z %2.3 geri \u00e7ekildi ve al\u0131c\u0131 mum pay\u0131 %63. 176.3 deste\u011fine inerse 173.1 alt\u0131nda stopla "
+   ],
+   [
+    1797773735533,
+    "EVAA",
+    "SHORT",
+    -0.5,
+    -68.33,
+    30,
+    0.9,
+    "YZ kapatt\u0131: Fiyat 0,4877 direncinin \u00fcst\u00fcne ge\u00e7ti; diren\u00e7ten tepki beklentisi ger\u00e7ekle\u015fmedi. Fikir bozuldu, zarar yakla\u015f\u0131k 0,46R iken \u00e7\u0131k\u0131yoruz.",
+    "YZ: 23 saattir 0,567 deste\u011finin alt\u0131nda kapan\u0131yor, al\u0131c\u0131 mum pay\u0131 yaln\u0131z %15, long/short 3,04 ve fonlama pozitif: y\u0131\u011f\u0131lan longlar \u00e7\u00f6z\u00fcl\u00fcrse fiyat a\u015fa\u011f\u0131 itilir. ",
+    "o6b27c883EVAA"
+   ],
+   [
+    1797831998654,
+    "AAVE",
+    "SHORT",
+    0.35,
+    42.69,
+    31,
+    13.4,
+    "stop (k\u00e2rda \u00e7ekilmi\u015fti)",
+    "YZ: 95,82 direnci k\u0131r\u0131ld\u0131 ama tutmad\u0131, fiyat 2 saattir alt\u0131nda ve 94,68 deste\u011fi de k\u0131r\u0131ld\u0131; al\u0131c\u0131 mum pay\u0131 %39, kalabal\u0131k 1,45 long. Benzer durumlarda sat\u0131\u015f planlar\u0131 art\u0131da kapanm\u0131\u015f, 89,05 hedefi masraftan sonra yakla\u015f\u0131k 3 kat getiriyor.",
+    "o6b280093AAVE",
+    57.03
+   ],
+   [
+    1797843727953,
+    "APR",
+    "LONG",
+    0.28,
+    36.12,
+    33,
+    17.5,
+    "stop (k\u00e2rda \u00e7ekilmi\u015fti)",
+    "YZ: 24 saatte %24 y\u00fckselen coin 30 g\u00fcnl\u00fck 0,02486 direncinin dibinde, son 15 dakikal\u0131k mum y\u00fcksek hacimle eksi ve kalabal\u0131k 2'ye 1 long; buradan girmek sert hareketi kovalamak olur. 0,0225 ve 0,0213 k\u0131r\u0131l\u0131mlar\u0131 3 saattir tutuyor, hacim 4,85 kat; 0,0229'a geri \u00e7ekilmede trend y\u00f6n\u00fcnde giri\u015f daha sa\u011fla",
+    "o6b27e443APR",
+    15.81
+   ],
+   [
+    1797912435791,
+    "FOGO",
+    "SHORT",
+    -0.02,
+    -7.04,
+    40,
+    6.9,
+    "YZ kapatt\u0131: \u00d6nceden yazd\u0131\u011f\u0131m\u0131z bozan ko\u015ful ger\u00e7ekle\u015fti: BTC 24 saatte art\u0131ya ge\u00e7ti ve 'd\u00fc\u015f\u00fc\u015fe ge\u00e7 kalan coin' fikri zay\u0131flad\u0131. Fiyat giri\u015fte, ba\u015faba\u015f \u00e7\u0131kmak temiz.",
+    "YZ: BTC %4 d\u00fc\u015ferken FOGO %5,3 y\u00fckseldi ve 20 g\u00fcnl\u00fck trendi a\u015fa\u011f\u0131; bu, d\u00fc\u015f\u00fc\u015fe ge\u00e7 kalan coin durumudur ve \u00f6l\u00e7\u00fclen en g\u00fc\u00e7l\u00fc h\u00fccredir. 0,0012695 k\u0131r\u0131l\u0131m\u0131 tutmad\u0131 ve kalabal\u0131k 1,88 ile al\u0131\u015f taraf\u0131na y\u0131\u011f\u0131lm\u0131\u015f.",
+    "o6b2994d9FOGO",
+    12.2
+   ],
+   [
+    1797912444857,
+    "HUMA",
+    "SHORT",
+    -0.0,
+    -0.14,
+    38,
+    6.8,
+    "YZ kapatt\u0131: Planda yaz\u0131l\u0131 bozan ko\u015ful ger\u00e7ekle\u015fti: BTC 24 saatte art\u0131ya ge\u00e7ti ve HUMA saatlik ile 15 dakikal\u0131kta yukar\u0131 gidiyor. Zarar neredeyse s\u0131f\u0131rken \u00e7\u0131k\u0131yoruz, stopa kadar 1R vermenin anlam\u0131 yok.",
+    "YZ: Bitcoin y\u00fczde 4 d\u00fc\u015ferken HUMA y\u00fczde 5 y\u00fckseldi ve 20 g\u00fcnl\u00fck trendi a\u015fa\u011f\u0131; bu, en g\u00fc\u00e7l\u00fc \u00f6l\u00e7\u00fclen ge\u00e7 kalan coin durumu. 0,00525 ve 0,00512 \u00fcst\u00fcndeki k\u0131r\u0131l\u0131mlar tutmad\u0131, fiyat 30 g\u00fcnl\u00fck aral\u0131\u011f\u0131n alt y\u00fczde 12'sinde ve \u00f6n\u00fcnde 0,00447-0,00443 destekleri var.",
+    "o6b2997f6HUMA",
+    15.6
+   ]
   ]
- ]
+ }
 }

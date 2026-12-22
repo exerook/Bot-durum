@@ -98,3 +98,8 @@ Dec 22 08:21:17 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot pane
 Dec 22 09:45:28 ubuntu-1gb-fsn1-1 python[912939]: panel: kapat NCCOGOLD2USD-USDT LONG -> tamam
 Dec 22 09:45:31 ubuntu-1gb-fsn1-1 python[912939]: panel: kapat AVAX-USDT SHORT -> tamam
 Dec 22 09:45:36 ubuntu-1gb-fsn1-1 python[912939]: panel: kapat TRX-USDT SHORT -> tamam
+Dec 22 09:56:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bppanel.service - Bot paneli (salt okunur web sayfasi)...
+Dec 22 09:56:16 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Deactivated successfully.
+Dec 22 09:56:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot paneli (salt okunur web sayfasi).
+Dec 22 09:56:16 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 10.361s CPU time over 1h 34min 59.524s wall clock time, 45.4M memory peak.
+Dec 22 09:56:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
