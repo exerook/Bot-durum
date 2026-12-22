@@ -1,14 +1,14 @@
-Tue Dec 22 02:39:16 PM UTC 2026
- 14:39:16 up 24 days, 16:45,  0 users,  load average: 0.19, 0.14, 0.11
+Tue Dec 22 02:49:52 PM UTC 2026
+ 14:49:52 up 24 days, 16:56,  0 users,  load average: 0.13, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         402          36           4         514         524
+Mem:             927         401          19           4         531         525
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 14:29:16 UTC NRestarts=0 MemoryCurrent=168689664 
-bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 14:29:17 UTC NRestarts=0 MemoryCurrent=43675648 
-bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 14:29:17 UTC NRestarts=0 MemoryCurrent=37572608 
-heartbeat: 2026-12-22T14:39:15+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 14:29:16 UTC NRestarts=0 MemoryCurrent=167325696 
+bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 14:29:17 UTC NRestarts=0 MemoryCurrent=43872256 
+bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 14:29:17 UTC NRestarts=0 MemoryCurrent=37576704 
+heartbeat: 2026-12-22T14:49:47+00:00
 kod: 38fb622 Bir kere kazan sağlam kazan: kâr 1,5R'den önce sıkıştırılmaz, başabaşta kapatılmaz; seviyesine gelmeden giden plan baş tradera hemen yeniden sorulur
 oto guncelleme: active
 2026-12-22 12:34:04 guncellendi 9577f3d Girişte bekleme 15 -> 5 dk; baş trader istemi ön bellekten çıktı (yazılanın %9'u okunuyordu, günlük pa | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env deploy/konus.py tests/test_ai_trader.py tests/test_env_dosya.py
