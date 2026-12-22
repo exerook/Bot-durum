@@ -1,102 +1,3 @@
-Dec 22 02:48:28 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 02:48:28 [I] yapay zeka: 0 gir, 2 bekle, 10 girme; acik islem: koru, koru
-Dec 22 03:04:04 ubuntu-1gb-fsn1-1 python[901459]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 16 istek (son 10 sn 15): quote/klines 9, quote/depth 5, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 22 03:06:26 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 03:06:26 [I] yapay zeka: 0 gir, 1 bekle, 11 girme; acik islem: koru, koru
-Dec 22 03:06:46 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 03:06:46 [I] bas trader (claude-opus-5-5): ETHFI SHORT bekle %25 -> SHORT girme %24
-Dec 22 03:34:07 ubuntu-1gb-fsn1-1 python[901459]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 31 istek (son 10 sn 31): quote/depth 25, quote/klines 3, quote/ticker 2, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 22 03:36:18 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 03:36:18 [I] yapay zeka: 0 gir, 0 bekle, 12 girme; acik islem: koru, koru
-Dec 22 04:00:08 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 04:00:08 AVAX-USDT: borsa meşgul, stop emri 2 sn sonra yeniden deneniyor (2/3)
-Dec 22 04:00:12 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 04:00:12 AVAX-USDT: 4 saatlik kirilim: stop pesinden geldi, stop -> 5.983
-Dec 22 04:00:12 ubuntu-1gb-fsn1-1 python[901459]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 26 istek (son 10 sn 7): user/positions 10, trade/openOrders 10, trade/order 3, quote/klines 2, user/balance 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 22 04:04:06 ubuntu-1gb-fsn1-1 python[901459]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 20 istek (son 10 sn 19): quote/klines 11, quote/depth 7, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 22 04:05:10 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 04:05:10 [K] 4 saatlik kapanis: 40 coin, 0 kirilim
-Dec 22 04:07:02 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 04:07:02 [I] yapay zeka: 0 gir, 3 bekle, 9 girme; acik islem: koru, koru
-Dec 22 04:07:08 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 04:07:08 [I] kritik an FOGO (yardımcı model 'kapat' öneriyor: BTC 24 saatte artıya geçti; fikri bozan koşul gerçekleşti. Fiyat stopa yakın değil, kapatmak daha temiz.): kapat · Önceden yazdığımız bozan koşul gerçekleşti: BTC 24 saatte artıya geçti ve 'düşüşe geç kalan coin' fikri zayıfladı. Fiyat girişte, başabaş çı
-Dec 22 04:07:10 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 04:07:10 [I] FOGO-USDT SHORT yapay zeka kapatti: Önceden yazdığımız bozan koşul gerçekleşti: BTC 24 saatte artıya geçti ve 'düşüşe geç kalan coin' fikri zayıfladı. Fiyat girişte, başabaş çıkmak temiz.
-Dec 22 04:07:15 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 04:07:15 [I] kritik an HUMA (yardımcı model 'kapat' öneriyor: BTC 24 saatte artıya geçti; fikri bozan koşul gerçekleşti, geç kalan coin mantığı bitti. · planın bozulma seviyesi 0.005436: aç): kapat · Planda yazılı bozan koşul gerçekleşti: BTC 24 saatte artıya geçti ve HUMA saatlik ile 15 dakikalıkta yukarı gidiyor. Zarar neredeyse sıfırke
-Dec 22 04:07:17 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 04:07:17 FOGO-USDT: net TAHMIN, borsanin hesap hareketlerinde kapanis kaydi (REALIZED_PNL) yok: 2 kayit dondu (pencerede 2), turler: FUNDING_FEE, TRADING_FEE; pencere 415 dk
-Dec 22 04:07:17 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 04:07:17 [I] FOGO SHORT bitti: -0.02R (-7.04 USDT) · YZ kapattı: Önceden yazdığımız bozan koşul gerçekleşti: BTC 24 saatte artıya geçti ve 'düşüşe geç kalan coin' fikri zayıfladı. Fiyat girişte, başabaş çıkmak temiz.
-Dec 22 04:07:17 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 04:07:17 KAPANDI [I] FOGO-USDT SHORT | net -7.04 USDT (komisyon dahil, tahmin) | YZ kapattı: Önceden yazdığımız bozan koşul gerçekleşti: BTC 24 saatte artıya geçti ve 'düşüşe geç kalan coin' fikri zayıfladı. Fiyat girişte, başabaş çıkmak temiz.
-Dec 22 04:07:17 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 04:07:17 ntfy bildirimi gitti: İşlem bitti: FOGO SHORT -7 USDT
-Dec 22 04:07:18 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 04:07:18 [I] HUMA-USDT SHORT yapay zeka kapatti: Planda yazılı bozan koşul gerçekleşti: BTC 24 saatte artıya geçti ve HUMA saatlik ile 15 dakikalıkta yukarı gidiyor. Zarar neredeyse sıfırken çıkıyoruz, stopa kadar 1R vermenin anlamı yok.
-Dec 22 04:07:26 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 04:07:26 HUMA-USDT: net TAHMIN, borsanin hesap hareketlerinde kapanis kaydi (REALIZED_PNL) yok: 4 kayit dondu (pencerede 4), turler: FUNDING_FEE, TRADING_FEE; pencere 407 dk
-Dec 22 04:07:26 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 04:07:26 [I] HUMA SHORT bitti: -0.00R (-0.14 USDT) · YZ kapattı: Planda yazılı bozan koşul gerçekleşti: BTC 24 saatte artıya geçti ve HUMA saatlik ile 15 dakikalıkta yukarı gidiyor. Zarar neredeyse sıfırken çıkıyoruz, stopa kadar 1R vermenin anlamı yok.
-Dec 22 04:07:26 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 04:07:26 KAPANDI [I] HUMA-USDT SHORT | net -0.14 USDT (komisyon dahil, tahmin) | YZ kapattı: Planda yazılı bozan koşul gerçekleşti: BTC 24 saatte artıya geçti ve HUMA saatlik ile 15 dakikalıkta yukarı gidiyor. Zarar neredeyse sıfırken çıkıyoruz, stopa kadar 1R vermenin anlamı yok.
-Dec 22 04:07:26 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 04:07:26 ntfy bildirimi gitti: İşlem bitti: HUMA SHORT -0 USDT
-Dec 22 04:34:04 ubuntu-1gb-fsn1-1 python[901459]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 16 istek (son 10 sn 15): quote/klines 8, quote/depth 5, quote/ticker 2, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 22 04:35:09 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 04:35:09 [I] gunluk inceleme: 43 sonuclanan karar, 7 ders
-Dec 22 04:36:05 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 04:36:05 [I] yapay zeka: 0 gir, 0 bekle, 12 girme
-Dec 22 05:04:05 ubuntu-1gb-fsn1-1 python[901459]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 19 istek (son 10 sn 18): quote/depth 9, quote/klines 7, quote/ticker 2, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 22 05:06:21 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 05:06:21 [I] yapay zeka: 0 gir, 0 bekle, 12 girme
-Dec 22 05:23:32 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 05:23:32 [I] ani hareket (FIL): 30 dakikalik sira beklenmeden taraniyor
-Dec 22 05:23:36 ubuntu-1gb-fsn1-1 python[901459]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 17 istek (son 10 sn 17): quote/klines 12, quote/depth 3, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 22 05:25:20 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 05:25:20 [I] yapay zeka: 0 gir, 0 bekle, 12 girme
-Dec 22 05:34:00 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 05:34:00 [I] olagan tarama atlandi: son tarama 9 dk once bitti
-Dec 22 06:04:11 ubuntu-1gb-fsn1-1 python[901459]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 33 istek (son 10 sn 31): quote/klines 26, quote/depth 4, quote/ticker 2, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 22 06:06:10 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:06:10 [I] yapay zeka: 0 gir, 0 bekle, 11 girme
-Dec 22 06:27:14 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:27:14 AVAX-USDT: eksik stop yeniden konuldu (5.983)
-Dec 22 06:27:42 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:27:42 [E] HOME-USDT SHORT elle acilan pozisyon devralindi: 752785 adet, giris 0.006634, zarar kes 0.0086242 (acil fren: zarar hesabın %9'i)
-Dec 22 06:27:42 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:27:42 ntfy bildirimi gitti: Bot takibe aldı: HOME SHORT
-Dec 22 06:27:44 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:27:44 HOME-USDT: eksik stop yeniden konuldu (0.008624)
-Dec 22 06:28:36 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:28:36 [E] SKYAI-USDT LONG elle acilan pozisyon devralindi: 63791.7 adet, giris 0.07838, zarar kes 0.054866 (acil fren: zarar hesabın %9'i)
-Dec 22 06:28:37 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:28:37 ntfy bildirimi gitti: Bot takibe aldı: SKYAI LONG
-Dec 22 06:28:39 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:28:39 SKYAI-USDT: eksik stop yeniden konuldu (0.05487)
-Dec 22 06:29:04 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:29:04 [E] SKYAI-USDT LONG kapatildi: hareket yavaşladı: zirve 60, şimdi 37 USDT (%20 geri verince çıkar)
-Dec 22 06:29:04 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:29:04 ntfy bildirimi gitti: Bot kapattı: SKYAI LONG +37 USDT
-Dec 22 06:29:11 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:29:11 SKYAI-USDT: net TAHMIN, borsanin hesap hareketlerinde kapanis kaydi (REALIZED_PNL) yok: 0 kayit dondu (pencerede 0), turler: -; pencere 1 dk
-Dec 22 06:29:11 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:29:11 KAPANDI [E] SKYAI-USDT LONG | net +19.87 USDT (komisyon dahil, tahmin) | hareket yavaşladı: zirve 60, şimdi 37 USDT (%20 geri verince çıkar)
-Dec 22 06:29:57 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:29:57 [E] INIT-USDT SHORT elle acilan pozisyon devralindi: 42488 adet, giris 0.11764, zarar kes 0.152932 (acil fren: zarar hesabın %9'i)
-Dec 22 06:29:57 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:29:57 ntfy bildirimi gitti: Bot takibe aldı: INIT SHORT
-Dec 22 06:29:59 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:29:59 INIT-USDT: eksik stop yeniden konuldu (0.15293)
-Dec 22 06:31:05 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:31:05 [E] SKYAI-USDT LONG elle acilan pozisyon devralindi: 62515.6 adet, giris 0.07997, zarar kes 0.055979 (acil fren: zarar hesabın %9'i)
-Dec 22 06:31:05 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:31:05 ntfy bildirimi gitti: Bot takibe aldı: SKYAI LONG
-Dec 22 06:31:08 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:31:08 SKYAI-USDT: eksik stop yeniden konuldu (0.05598)
-Dec 22 06:31:21 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:31:21 [E] INIT-USDT SHORT kapatildi: hareket yavaşladı: zirve 44, şimdi 18 USDT (%20 geri verince çıkar)
-Dec 22 06:31:21 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:31:21 ntfy bildirimi gitti: Bot kapattı: INIT SHORT +18 USDT
-Dec 22 06:31:28 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:31:28 INIT-USDT: net TAHMIN, borsanin hesap hareketlerinde kapanis kaydi (REALIZED_PNL) yok: 0 kayit dondu (pencerede 0), turler: -; pencere 2 dk
-Dec 22 06:31:28 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:31:28 KAPANDI [E] INIT-USDT SHORT | net +20.93 USDT (komisyon dahil, tahmin) | hareket yavaşladı: zirve 44, şimdi 18 USDT (%20 geri verince çıkar)
-Dec 22 06:31:46 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:31:46 [E] SKYAI-USDT: adet 62515.6 -> 62954.7 (giris 0.07997); stop yeni adetle yenileniyor
-Dec 22 06:31:46 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:31:46 SKYAI-USDT: adet degisti, stop yenilendi, stop -> 0.05598
-Dec 22 06:33:04 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:33:04 [E] INIT-USDT LONG elle acilan pozisyon devralindi: 1.41912e+06 adet, giris 0.12077, zarar kes 0.0912398 (fiyat zaten uzaktaydı: şimdiki fiyatın 1 ATR gerisi)
-Dec 22 06:33:04 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:33:04 ntfy bildirimi gitti: Bot takibe aldı: INIT LONG
-Dec 22 06:33:07 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:33:07 INIT-USDT: eksik stop yeniden konuldu (0.09124)
-Dec 22 06:36:00 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:36:00 [I] yapay zeka: 0 gir, 2 bekle, 10 girme
-Dec 22 06:36:06 ubuntu-1gb-fsn1-1 python[901459]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 55 istek (son 10 sn 13): quote/depth 30, user/positions 10, trade/openOrders 10, quote/klines 3, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 22 06:36:18 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:36:18 [I] bas trader (claude-opus-5-5): RENDER SHORT bekle %24 -> SHORT bekle %28
-Dec 22 06:37:48 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:37:48 [E] SKYAI-USDT LONG kapatildi: hareket yavaşladı: zirve 44, şimdi 35 USDT (%20 geri verince çıkar)
-Dec 22 06:37:48 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:37:48 ntfy bildirimi gitti: Bot kapattı: SKYAI LONG +35 USDT
-Dec 22 06:37:56 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:37:56 SKYAI-USDT: net TAHMIN, borsanin hesap hareketlerinde kapanis kaydi (REALIZED_PNL) yok: 0 kayit dondu (pencerede 0), turler: -; pencere 7 dk
-Dec 22 06:37:56 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:37:56 KAPANDI [E] SKYAI-USDT LONG | net +39.01 USDT (komisyon dahil, tahmin) | hareket yavaşladı: zirve 44, şimdi 35 USDT (%20 geri verince çıkar)
-Dec 22 06:42:55 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:42:55 [E] HOME-USDT SHORT kapatildi: kâr zirveden geri veriyordu: zirve 41, şimdi 23 USDT (%35 geri verince çıkar)
-Dec 22 06:42:55 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:42:55 ntfy bildirimi gitti: Bot kapattı: HOME SHORT +23 USDT
-Dec 22 06:43:02 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:43:02 HOME-USDT: net TAHMIN, borsanin hesap hareketlerinde kapanis kaydi (REALIZED_PNL) yok: 0 kayit dondu (pencerede 0), turler: -; pencere 15 dk
-Dec 22 06:43:02 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:43:02 KAPANDI [E] HOME-USDT SHORT | net +23.63 USDT (komisyon dahil, tahmin) | kâr zirveden geri veriyordu: zirve 41, şimdi 23 USDT (%35 geri verince çıkar)
-Dec 22 06:54:31 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:54:31 [E] INIT-USDT LONG kapatildi: kâr zirveden geri veriyordu: zirve 1,517, şimdi 963 USDT (%35 geri verince çıkar)
-Dec 22 06:54:31 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:54:31 ntfy bildirimi gitti: Bot kapattı: INIT LONG +963 USDT
-Dec 22 06:54:37 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:54:37 INIT-USDT: net TAHMIN, borsanin hesap hareketlerinde kapanis kaydi (REALIZED_PNL) yok: 0 kayit dondu (pencerede 0), turler: -; pencere 22 dk
-Dec 22 06:54:37 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:54:37 KAPANDI [E] INIT-USDT LONG | net -908.96 USDT (komisyon dahil, tahmin) | kâr zirveden geri veriyordu: zirve 1,517, şimdi 963 USDT (%35 geri verince çıkar)
-Dec 22 06:57:30 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:57:30 [E] INIT-USDT LONG elle acilan pozisyon devralindi: 40057.7 adet, giris 0.12489, zarar kes 0.087423 (acil fren: zarar hesabın %9'i)
-Dec 22 06:57:30 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:57:30 ntfy bildirimi gitti: Bot takibe aldı: INIT LONG
-Dec 22 06:57:32 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 06:57:32 INIT-USDT: eksik stop yeniden konuldu (0.08742)
-Dec 22 06:58:03 ubuntu-1gb-fsn1-1 python[901459]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 39 istek (son 10 sn 8): trade/openOrders 12, user/positions 10, quote/depth 6, quote/ticker 5, quote/klines 3, user/balance 2, trade/order 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 22 07:00:33 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 07:00:33 [E] INIT-USDT LONG kapatildi: hareket yavaşladı: zirve 63, şimdi 40 USDT (%20 geri verince çıkar)
-Dec 22 07:00:34 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 07:00:34 ntfy bildirimi gitti: Bot kapattı: INIT LONG +40 USDT
-Dec 22 07:00:40 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 07:00:40 INIT-USDT: net TAHMIN, borsanin hesap hareketlerinde kapanis kaydi (REALIZED_PNL) yok: 0 kayit dondu (pencerede 0), turler: -; pencere 3 dk
-Dec 22 07:00:40 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 07:00:40 KAPANDI [E] INIT-USDT LONG | net +74.67 USDT (komisyon dahil, tahmin) | hareket yavaşladı: zirve 63, şimdi 40 USDT (%20 geri verince çıkar)
-Dec 22 07:00:52 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 07:00:52 haber takvimi: bu hafta 2 yuksek etkili ABD verisi
-Dec 22 07:04:04 ubuntu-1gb-fsn1-1 python[901459]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 13 istek (son 10 sn 12): quote/klines 9, quote/ticker 2, quote/depth 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 22 07:05:54 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 07:05:54 [I] yapay zeka: 0 gir, 0 bekle, 12 girme
-Dec 22 07:11:19 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 07:11:19 [E] NCCOGOLD2USD-USDT LONG elle acilan pozisyon devralindi: 78.1869 adet, giris 3602.99, zarar kes 3531.02 (acil fren: zarar hesabın %9'i)
-Dec 22 07:11:20 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 07:11:20 ntfy bildirimi gitti: Bot takibe aldı: NCCOGOLD2USD LONG
-Dec 22 07:11:21 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 07:11:21 NCCOGOLD2USD-USDT: eksik stop yeniden konuldu (3531.02)
-Dec 22 07:11:41 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 07:11:41 NCCOGOLD2USD-USDT: eksik stop yeniden konuldu (3531.02)
-Dec 22 07:12:11 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 07:12:11 [E] NCCOGOLD2USD-USDT: adet 78.1869 -> 170.677 (giris 3603.17); stop yeni adetle yenileniyor
-Dec 22 07:12:11 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 07:12:11 NCCOGOLD2USD-USDT: adet degisti, stop yenilendi, stop -> 3531.02
-Dec 22 07:12:54 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 07:12:54 [E] NCCOGOLD2USD-USDT: adet 170.677 -> 177.562 (giris 3603.18); stop yeni adetle yenileniyor
-Dec 22 07:12:55 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 07:12:55 NCCOGOLD2USD-USDT: adet degisti, stop yenilendi, stop -> 3531.02
-Dec 22 07:17:01 ubuntu-1gb-fsn1-1 python[901459]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 38 istek (son 10 sn 7): user/positions 10, trade/openOrders 10, quote/depth 10, quote/ticker 4, quote/klines 2, user/balance 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 22 07:17:42 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 07:17:42 [E] NCCOGOLD2USD-USDT: adet 177.562 -> 945.894 (giris 3603.02); stop yeni adetle yenileniyor
-Dec 22 07:17:43 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 07:17:43 NCCOGOLD2USD-USDT: adet degisti, stop yenilendi, stop -> 3531.02
-Dec 22 07:23:41 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 07:23:41 [E] NCCOGOLD2USD-USDT: adet 945.894 -> 556.246 (giris 3603.01); stop yeni adetle yenileniyor
 Dec 22 07:23:42 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 07:23:42 NCCOGOLD2USD-USDT: adet degisti, stop yenilendi, stop -> 3531.02
 Dec 22 07:23:54 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 07:23:54 NCCOGOLD2USD-USDT LONG: pozisyon bu okumada yok, kapanis kaniti da yok -> islem bir tur daha bekliyor (stop ve hedef borsada)
 Dec 22 07:24:00 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 07:24:00 NCCOGOLD2USD-USDT: net TAHMIN, borsanin hesap hareketlerinde kapanis kaydi (REALIZED_PNL) yok: 2 kayit dondu (pencerede 2), turler: TRADING_FEE; pencere 13 dk
@@ -798,3 +699,102 @@ Dec 22 20:22:54 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:22:54 ALGO-USDT:
 Dec 22 20:23:01 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:23:01 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
 Dec 22 20:23:07 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:23:07 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
 Dec 22 20:23:13 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:23:13 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:23:19 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:23:19 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:23:25 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:23:25 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:23:32 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:23:32 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:23:38 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:23:38 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:23:44 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:23:44 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:23:50 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:23:50 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:23:56 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:23:56 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:24:02 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:24:02 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:24:08 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:24:08 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:24:15 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:24:15 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:24:21 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:24:21 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:24:27 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:24:27 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:24:33 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:24:33 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:24:39 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:24:39 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:24:45 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:24:45 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:24:52 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:24:52 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:24:58 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:24:58 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:25:04 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:25:04 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:25:10 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:25:10 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:25:16 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:25:16 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:25:22 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:25:22 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:25:28 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:25:28 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:25:35 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:25:35 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:25:41 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:25:41 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:25:47 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:25:47 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:25:53 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:25:53 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:25:59 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:25:59 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:26:06 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:26:06 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:26:12 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:26:12 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:26:18 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:26:18 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:26:24 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:26:24 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:26:30 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:26:30 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:26:36 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:26:36 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:26:43 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:26:43 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:26:49 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:26:49 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:26:55 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:26:55 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:27:01 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:27:01 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:27:07 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:27:07 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:27:13 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:27:13 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:27:19 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:27:19 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:27:26 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:27:26 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:27:32 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:27:32 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:27:38 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:27:38 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:27:44 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:27:44 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:27:50 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:27:50 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:27:56 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:27:56 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:28:02 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:28:02 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:28:09 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:28:09 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:28:15 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:28:15 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:28:21 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:28:21 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:28:27 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:28:27 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:28:33 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:28:33 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:28:40 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:28:40 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:28:46 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:28:46 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:28:52 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:28:52 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:28:58 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:28:58 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:29:04 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:29:04 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:29:10 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:29:10 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:29:17 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:29:17 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:29:23 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:29:23 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:29:29 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:29:29 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:29:35 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:29:35 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:29:41 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:29:41 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:29:47 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:29:47 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:29:53 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:29:53 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:30:00 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:30:00 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:30:06 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:30:06 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:30:12 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:30:12 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:30:18 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:30:18 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:30:24 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:30:24 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:30:30 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:30:30 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:30:36 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:30:36 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:30:43 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:30:43 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:30:49 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:30:49 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:30:55 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:30:55 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:31:01 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:31:01 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:31:07 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:31:07 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:31:14 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:31:14 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:31:20 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:31:20 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:31:26 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:31:26 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:31:32 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:31:32 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:31:38 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:31:38 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:31:44 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:31:44 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:31:51 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:31:51 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:31:57 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:31:57 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:32:03 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:32:03 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:32:09 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:32:09 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:32:15 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:32:15 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:32:21 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:32:21 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:32:27 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:32:27 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:32:34 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:32:34 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:32:40 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:32:40 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:32:46 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:32:46 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:32:52 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:32:52 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:32:58 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:32:58 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:33:04 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:33:04 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
+Dec 22 20:33:10 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:33:10 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:33:17 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:33:17 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
+Dec 22 20:33:23 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:33:23 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
