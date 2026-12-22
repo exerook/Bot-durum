@@ -1,41 +1,5 @@
 {
- "trades": {
-  "cb1K97898827TRX": {
-   "symbol": "TRX-USDT",
-   "side": "SHORT",
-   "strat": "K",
-   "entry": 0.27686,
-   "stop": 0.2817,
-   "stop0": 0.2817,
-   "target": 0.22328,
-   "dist": 0.004840000000000011,
-   "qty": 58097.0,
-   "risk_usdt": 281.18948000000063,
-   "risk_pct": 0.49999408908332443,
-   "opened_ms": 1797898827420,
-   "best": 0.27668,
-   "stop_id": "2135168571859886080",
-   "tp_id": "2135168572820381696",
-   "reasons": [
-    "YZ: K\u0131r\u0131l\u0131m tutuyor, fiyat k\u0131r\u0131lan seviyenin alt\u0131nda; coinin ayl\u0131k d\u00fc\u015f\u00fc\u015f\u00fc (%9) ve BTC'nin 24 saatteki %3 kayb\u0131 k\u0131sa y\u00f6n\u00fc destekliyor. Hacim ortalaman\u0131n 1,2 kat\u0131yla s\u0131n\u0131rda ve coin bu hafta y\u00f6n\u00fcnde yaln\u0131z %0,2 gitmi\u015f, bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck."
-   ],
-   "units": [
-    [
-     0.27686,
-     58097.0
-    ]
-   ],
-   "ai_id": "k6b29bd80TRX",
-   "ai_guven": 37,
-   "ai_p": null,
-   "ai_bozan": null,
-   "ai_a24": 0.0,
-   "ai_R": 337.4860539700006,
-   "masraf": 0.0034999999999999996,
-   "iz_dene": 1797926404854,
-   "iz_kap": 1797926400000
-  }
- },
+ "trades": {},
  "giris_bek": {},
  "elle_gor": {},
  "ai_i": {
@@ -53,7 +17,7 @@
   },
   "onay": "claude-opus-5-5",
   "aylik": 96.0,
-  "gun_net": 0.371,
+  "gun_net": 0.12,
   "gun": "2026-12-22"
  },
  "ai_plan": {
@@ -86,8 +50,8 @@
  "gun": {
   "gun": "2026-12-22",
   "bas": 63340.7126,
-  "pct": -26.14,
-  "ms": 1797932716980,
+  "pct": -41.57,
+  "ms": 1797933353747,
   "kasa_sifir": "2026-12-21b"
  },
  "haber_ms": 1797922851743,
@@ -454,6 +418,17 @@
    "cikis": 5.685,
    "neden": "elle kapat\u0131ld\u0131",
    "gerekce": "K\u0131r\u0131l\u0131m tutuyor: fiyat 5,792 ile 5,819 seviyesinin alt\u0131nda, piyasa da zay\u0131f (52 coinden yaln\u0131z 6's\u0131 art\u0131da). Hacim 1,5 kat ile orta, son 7 g\u00fcnde de %2 ters gitmi\u015f; bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck ama girmemek i\u00e7in somut bir neden yok."
+  },
+  {
+   "t": 1797932752086,
+   "c": "TRX",
+   "y": "SHORT",
+   "k": "K",
+   "net": -92.81,
+   "giris": 0.27686,
+   "cikis": 0.27818,
+   "neden": "elle kapat\u0131ld\u0131",
+   "gerekce": "K\u0131r\u0131l\u0131m tutuyor, fiyat k\u0131r\u0131lan seviyenin alt\u0131nda; coinin ayl\u0131k d\u00fc\u015f\u00fc\u015f\u00fc (%9) ve BTC'nin 24 saatteki %3 kayb\u0131 k\u0131sa y\u00f6n\u00fc destekliyor. Hacim ortalaman\u0131n 1,2 kat\u0131yla s\u0131n\u0131rda ve coin bu hafta y\u00f6n\u00fcnde yaln\u0131z %0,2 gitmi\u015f, bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck."
   }
  ],
  "limit_olcum": [
@@ -520,7 +495,7 @@
  ],
  "k_plan": {},
  "k_i": {
-  "kum": 141.35,
+  "kum": 48.54,
   "tepe": 141.35
  },
  "k_karne": [
@@ -535,6 +510,18 @@
    "elle kapat\u0131ld\u0131",
    "YZ: K\u0131r\u0131l\u0131m tutuyor: fiyat 5,792 ile 5,819 seviyesinin alt\u0131nda, piyasa da zay\u0131f (52 coinden yaln\u0131z 6's\u0131 art\u0131da). Hacim 1,5 kat ile orta, son 7 g\u00fcnde de %2 ters gitmi\u015f; bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck ama girmemek i\u00e7in somut bir neden yok.",
    "k6b2914c0AVAX"
+  ],
+  [
+   1797932752086,
+   "TRX",
+   "SHORT",
+   -0.28,
+   -92.81,
+   37,
+   9.4,
+   "elle kapat\u0131ld\u0131",
+   "YZ: K\u0131r\u0131l\u0131m tutuyor, fiyat k\u0131r\u0131lan seviyenin alt\u0131nda; coinin ayl\u0131k d\u00fc\u015f\u00fc\u015f\u00fc (%9) ve BTC'nin 24 saatteki %3 kayb\u0131 k\u0131sa y\u00f6n\u00fc destekliyor. Hacim ortalaman\u0131n 1,2 kat\u0131yla s\u0131n\u0131rda ve coin bu hafta y\u00f6n\u00fcnde yaln\u0131z %0,2 gitmi\u015f, bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck.",
+   "k6b29bd80TRX"
   ]
  ]
 }
