@@ -1,6 +1,3 @@
-Dec 20 15:34:09 ubuntu-1gb-fsn1-1 python[855928]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 42 istek (son 10 sn 41): quote/depth 21, quote/klines 19, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 20 15:36:12 ubuntu-1gb-fsn1-1 python[855928]: 2026-12-20 15:36:12 [I] yapay zeka: 0 gir, 0 bekle, 12 girme; acik islem: koru
-Dec 20 15:49:19 ubuntu-1gb-fsn1-1 python[855928]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 80 istek (son 10 sn 41): quote/klines 75, quote/depth 4, quote/ticker 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 20 15:51:00 ubuntu-1gb-fsn1-1 python[855928]: 2026-12-20 15:51:00 [I] yapay zeka: 1 gir, 3 bekle, 8 girme; acik islem: koru
 Dec 20 15:51:16 ubuntu-1gb-fsn1-1 python[855928]: 2026-12-20 15:51:16 [I] bas trader (claude-opus-5-5): POWER LONG gir %30 -> LONG girme %27
 Dec 20 15:54:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
@@ -798,3 +795,6 @@ Dec 22 04:07:26 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 04:07:26 HUMA-USDT:
 Dec 22 04:07:26 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 04:07:26 [I] HUMA SHORT bitti: -0.00R (-0.14 USDT) · YZ kapattı: Planda yazılı bozan koşul gerçekleşti: BTC 24 saatte artıya geçti ve HUMA saatlik ile 15 dakikalıkta yukarı gidiyor. Zarar neredeyse sıfırken çıkıyoruz, stopa kadar 1R vermenin anlamı yok.
 Dec 22 04:07:26 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 04:07:26 KAPANDI [I] HUMA-USDT SHORT | net -0.14 USDT (komisyon dahil, tahmin) | YZ kapattı: Planda yazılı bozan koşul gerçekleşti: BTC 24 saatte artıya geçti ve HUMA saatlik ile 15 dakikalıkta yukarı gidiyor. Zarar neredeyse sıfırken çıkıyoruz, stopa kadar 1R vermenin anlamı yok.
 Dec 22 04:07:26 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 04:07:26 ntfy bildirimi gitti: İşlem bitti: HUMA SHORT -0 USDT
+Dec 22 04:34:04 ubuntu-1gb-fsn1-1 python[901459]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 16 istek (son 10 sn 15): quote/klines 8, quote/depth 5, quote/ticker 2, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 22 04:35:09 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 04:35:09 [I] gunluk inceleme: 43 sonuclanan karar, 7 ders
+Dec 22 04:36:05 ubuntu-1gb-fsn1-1 python[901459]: 2026-12-22 04:36:05 [I] yapay zeka: 0 gir, 0 bekle, 12 girme
