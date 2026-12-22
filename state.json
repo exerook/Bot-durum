@@ -5,17 +5,17 @@
    "side": "LONG",
    "strat": "I",
    "entry": 0.10469,
-   "stop": 0.1008,
+   "stop": 0.10507,
    "stop0": 0.1008,
-   "target": 0.1162,
+   "target": 0.1184,
    "dist": 0.0038900000000000046,
    "qty": 31643.8,
    "risk_usdt": 123.09438200000014,
    "risk_pct": 0.9999997721632616,
    "opened_ms": 1797968276420,
-   "best": 0.11043,
-   "stop_id": "2135459845926117376",
-   "tp_id": "2135459847171825664",
+   "best": 0.1108,
+   "stop_id": "2135513017835151360",
+   "tp_id": "2135513021542916096",
    "reasons": [
     "YZ: 0,1022 direnci k\u0131r\u0131ld\u0131 ve 4 saattir \u00fcst\u00fcnde kapan\u0131yor; coin 24 saatte BTC'den 5,5 puan g\u00fc\u00e7l\u00fc, 20 g\u00fcnl\u00fck trend yukar\u0131 ve sat\u0131c\u0131lar kalabal\u0131k. Ancak 0,1054-0,1064 b\u00f6lgesinde \u00fcst i\u011fneler var ve ge\u00e7mi\u015f benzer durumlar zay\u0131f, bu y\u00fczden yar\u0131m risk."
    ],
@@ -31,7 +31,8 @@
    "ai_bozan": "0,1022 alt\u0131nda saatlik kapan\u0131\u015f",
    "ai_a24": 0.018724437627811855,
    "ai_R": 134.68914497700015,
-   "masraf": 0.0034999999999999996
+   "masraf": 0.0034999999999999996,
+   "kostu": 1
   }
  },
  "giris_bek": {},
@@ -65,8 +66,8 @@
  "gun": {
   "gun": "2026-12-22",
   "bas": 37007.2422,
-  "pct": -3.54,
-  "ms": 1797980825144,
+  "pct": -3.5,
+  "ms": 1797981360131,
   "kasa_sifir": "2026-12-21b",
   "bastan": "2026-12-22"
  },
