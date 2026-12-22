@@ -1,17 +1,17 @@
-Tue Dec 22 06:08:13 PM UTC 2026
- 18:08:13 up 24 days, 20:14,  0 users,  load average: 0.04, 0.06, 0.08
+Tue Dec 22 06:11:49 PM UTC 2026
+ 18:11:49 up 24 days, 20:18,  0 users,  load average: 0.14, 0.09, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         394          34           4         523         533
+Mem:             927         363          56           4         532         563
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 16:44:16 UTC NRestarts=0 MemoryCurrent=182210560 
-bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 16:44:17 UTC NRestarts=0 MemoryCurrent=48119808 
-bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 16:44:17 UTC NRestarts=0 MemoryCurrent=37683200 
-heartbeat: 2026-12-22T18:08:13+00:00
-kod: ef50146 Haber saati açık yazılır (21 saat sonra, yarın 16:30): yapay zekâ ertesi günün verisini bu akşam sanıp girişi durduruyordu
+bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 18:08:16 UTC NRestarts=0 MemoryCurrent=142770176 
+bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 18:08:16 UTC NRestarts=0 MemoryCurrent=44433408 
+bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 18:08:16 UTC NRestarts=0 MemoryCurrent=37752832 
+heartbeat: 2026-12-22T18:11:44+00:00
+kod: 8bad76a Kaçan plan yeniden başlamada kaybolmaz: 30 dk'dan yeni kaçış bir kez daha baş tradera bildirilir; sorulamazsa nedeni günlükte
 oto guncelleme: active
-2026-12-22 14:29:17 guncellendi 38fb622 Bir kere kazan sağlam kazan: kâr 1,5R'den önce sıkıştırılmaz, başabaşta kapatılmaz; seviyesine gelmed | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py tests/test_ai_islem.py tests/test_ekran.py
 2026-12-22 15:00:11 guncellendi f207e46 Örnek değil genel: seviye beklemenin bedeli ölçüldü, olağan seçim şimdi gir; bütün planlar üç giri� | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py deploy/durum.sh deploy/oto_guncelle.sh plan_olcum.py tests/test_ai_islem.py tests/test_plan_olcum.py
 2026-12-22 16:13:05 guncellendi 9320dfd Strateji havaya göre: eksi ortalamalar yerine hangi durumda uyar / uymaz, önce bugünün oyunu; tek piyasa har | yeniden baslatildi | degisen: ai_islem.py ai_trader.py tests/test_ai_islem.py
 2026-12-22 16:44:17 guncellendi ef50146 Haber saati açık yazılır (21 saat sonra, yarın 16:30): yapay zekâ ertesi günün verisini bu akşam sanıp | yeniden baslatildi | degisen: ai_trader.py bot.py tests/test_bot.py yardim.py
+2026-12-22 18:08:16 guncellendi 8bad76a Kaçan plan yeniden başlamada kaybolmaz: 30 dk'dan yeni kaçış bir kez daha baş tradera bildirilir; sorulama | yeniden baslatildi | degisen: ai_islem.py bot.py tests/test_ai_islem.py
