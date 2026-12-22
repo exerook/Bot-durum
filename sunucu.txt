@@ -1,14 +1,14 @@
-Tue Dec 22 01:05:14 PM UTC 2026
- 13:05:14 up 24 days, 15:11,  0 users,  load average: 0.24, 0.13, 0.10
+Tue Dec 22 01:07:02 PM UTC 2026
+ 13:07:02 up 24 days, 15:13,  0 users,  load average: 0.24, 0.15, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         379          57           4         516         548
+Mem:             927         398          32           4         521         528
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 12:34:03 UTC NRestarts=0 MemoryCurrent=171667456 
-bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 12:34:04 UTC NRestarts=0 MemoryCurrent=46854144 
-bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 12:34:04 UTC NRestarts=0 MemoryCurrent=37453824 
-heartbeat: 2026-12-22T13:05:08+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 12:34:03 UTC NRestarts=0 MemoryCurrent=171626496 
+bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 12:34:04 UTC NRestarts=0 MemoryCurrent=46866432 
+bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 12:34:04 UTC NRestarts=0 MemoryCurrent=37466112 
+heartbeat: 2026-12-22T13:07:00+00:00
 kod: 9577f3d Girişte bekleme 15 -> 5 dk; baş trader istemi ön bellekten çıktı (yazılanın %9'u okunuyordu, günlük payı boşa harcıyordu)
 oto guncelleme: active
 2026-12-21 21:32:26 guncellendi 2a9685a Günlük zarar sınırı -%8 -> -%10 (kullanıcı) | yeniden baslatildi | degisen: ayarlar.env sistem.py tests/test_env_dosya.py
