@@ -1,14 +1,14 @@
-Tue Dec 22 04:54:52 PM UTC 2026
- 16:54:52 up 24 days, 19:01,  0 users,  load average: 0.24, 0.12, 0.10
+Tue Dec 22 05:04:53 PM UTC 2026
+ 17:04:53 up 24 days, 19:11,  0 users,  load average: 0.05, 0.08, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         369          45           4         538         558
+Mem:             927         374          37           4         540         552
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 16:44:16 UTC NRestarts=0 MemoryCurrent=137216000 
-bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 16:44:17 UTC NRestarts=0 MemoryCurrent=44818432 
-bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 16:44:17 UTC NRestarts=0 MemoryCurrent=37679104 
-heartbeat: 2026-12-22T16:54:47+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 16:44:16 UTC NRestarts=0 MemoryCurrent=138731520 
+bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 16:44:17 UTC NRestarts=0 MemoryCurrent=44957696 
+bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 16:44:17 UTC NRestarts=0 MemoryCurrent=37683200 
+heartbeat: 2026-12-22T17:04:51+00:00
 kod: ef50146 Haber saati açık yazılır (21 saat sonra, yarın 16:30): yapay zekâ ertesi günün verisini bu akşam sanıp girişi durduruyordu
 oto guncelleme: active
 2026-12-22 14:29:17 guncellendi 38fb622 Bir kere kazan sağlam kazan: kâr 1,5R'den önce sıkıştırılmaz, başabaşta kapatılmaz; seviyesine gelmed | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py tests/test_ai_islem.py tests/test_ekran.py
