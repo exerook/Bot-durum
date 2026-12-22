@@ -1,8 +1,3 @@
-Dec 22 09:04:05 ubuntu-1gb-fsn1-1 python[912931]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 20 istek (son 10 sn 20): quote/depth 11, quote/klines 7, quote/ticker 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 22 09:06:03 ubuntu-1gb-fsn1-1 python[912931]: 2026-12-22 09:06:03 [I] yapay zeka: 0 gir, 1 bekle, 11 girme
-Dec 22 09:24:05 ubuntu-1gb-fsn1-1 python[912931]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 37 istek (son 10 sn 8): user/positions 10, trade/openOrders 10, quote/depth 10, quote/ticker 4, user/balance 2, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 22 09:34:03 ubuntu-1gb-fsn1-1 python[912931]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 12 istek (son 10 sn 11): quote/klines 8, quote/ticker 2, quote/depth 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 22 09:36:44 ubuntu-1gb-fsn1-1 python[912931]: 2026-12-22 09:36:44 [I] yapay zeka: 0 gir, 0 bekle, 12 girme
 Dec 22 09:38:01 ubuntu-1gb-fsn1-1 python[912931]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 37 istek (son 10 sn 8): user/positions 10, trade/openOrders 10, quote/depth 10, quote/ticker 5, user/balance 1, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 22 09:45:30 ubuntu-1gb-fsn1-1 python[912931]: 2026-12-22 09:45:30 NCCOGOLD2USD-USDT LONG: pozisyon bu okumada yok, kapanis kaniti da yok -> islem bir tur daha bekliyor (stop ve hedef borsada)
 Dec 22 09:45:37 ubuntu-1gb-fsn1-1 python[912931]: 2026-12-22 09:45:37 AVAX-USDT SHORT: pozisyon bu okumada yok, kapanis kaniti da yok -> islem bir tur daha bekliyor (stop ve hedef borsada)
@@ -798,3 +793,8 @@ Dec 22 22:06:28 ubuntu-1gb-fsn1-1 python[925093]: 2026-12-22 22:06:28 [I] yapay 
 Dec 22 22:18:36 ubuntu-1gb-fsn1-1 python[925093]: 2026-12-22 22:18:36 [I] ani hareket (ZEC, BTC): 30 dakikalik sira beklenmeden taraniyor
 Dec 22 22:19:06 ubuntu-1gb-fsn1-1 python[925093]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 143 istek (son 10 sn 51): quote/klines 120, quote/depth 21, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 22 22:20:42 ubuntu-1gb-fsn1-1 python[925093]: 2026-12-22 22:20:42 [I] yapay zeka: 1 gir, 2 bekle, 9 girme; acik islem: koru
+Dec 22 22:31:49 ubuntu-1gb-fsn1-1 python[925093]: 2026-12-22 22:31:49 [I] kritik an ALGO (kâr 1.1R'ye çıkmıştı, şimdi 0.5R): koru · Bozan koşul (0,1022 altında saatlik kapanış) olmadı; fiyat 0,1054 desteğinin üstünde ve BTC yukarı itiyor. Geri çekilme olağan, plan sürsün.
+Dec 22 22:32:51 ubuntu-1gb-fsn1-1 python[925093]: 2026-12-22 22:32:51 [I] ani hareket (STX): 30 dakikalik sira beklenmeden taraniyor
+Dec 22 22:32:53 ubuntu-1gb-fsn1-1 python[925093]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 9 istek (son 10 sn 9): quote/klines 6, quote/ticker 2, quote/depth 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 22 22:35:11 ubuntu-1gb-fsn1-1 python[925093]: 2026-12-22 22:35:11 [I] yapay zeka: 2 gir, 4 bekle, 6 girme; acik islem: koru
+Dec 22 22:35:12 ubuntu-1gb-fsn1-1 python[925093]: 2026-12-22 22:35:12 [I] olagan tarama atlandi: son tarama 0 dk once bitti
