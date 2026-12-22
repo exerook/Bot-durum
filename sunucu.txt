@@ -1,14 +1,14 @@
-Tue Dec 22 04:23:13 PM UTC 2026
- 16:23:13 up 24 days, 18:29,  0 users,  load average: 0.13, 0.12, 0.09
+Tue Dec 22 04:34:02 PM UTC 2026
+ 16:34:02 up 24 days, 18:40,  0 users,  load average: 0.09, 0.10, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         370          45           4         536         556
+Mem:             927         377          36           4         538         549
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 16:13:04 UTC NRestarts=0 MemoryCurrent=149270528 
-bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 16:13:05 UTC NRestarts=0 MemoryCurrent=47661056 
-bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 16:13:05 UTC NRestarts=0 MemoryCurrent=37810176 
-heartbeat: 2026-12-22T16:23:08+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 16:13:04 UTC NRestarts=0 MemoryCurrent=149528576 
+bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 16:13:05 UTC NRestarts=0 MemoryCurrent=50995200 
+bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 16:13:05 UTC NRestarts=0 MemoryCurrent=37814272 
+heartbeat: 2026-12-22T16:33:59+00:00
 kod: 9320dfd Strateji havaya göre: eksi ortalamalar yerine hangi durumda uyar / uymaz, önce bugünün oyunu; tek piyasa hareketinden ders çıkmaz
 oto guncelleme: active
 2026-12-22 13:58:06 guncellendi 129b935 Yapay zekâ kararı muhakemeyle verir: güven tablosu ve olasılık kapısı kalktı, kazanç / risk en az 1, in | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py sistem.py tests/test_ai_islem.py tests/test_env_dosya.py tests/test_kirilim.py
