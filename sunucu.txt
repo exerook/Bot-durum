@@ -1,17 +1,17 @@
-Tue Dec 22 01:16:02 PM UTC 2026
- 13:16:02 up 24 days, 15:22,  0 users,  load average: 0.04, 0.09, 0.08
+Tue Dec 22 01:19:13 PM UTC 2026
+ 13:19:13 up 24 days, 15:25,  0 users,  load average: 0.12, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         402          27           4         522         524
+Mem:             927         275         152           4         525         651
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 12:34:03 UTC NRestarts=0 MemoryCurrent=171839488 
-bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 12:34:04 UTC NRestarts=0 MemoryCurrent=46874624 
-bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 12:34:04 UTC NRestarts=0 MemoryCurrent=37466112 
-heartbeat: 2026-12-22T13:16:02+00:00
-kod: 9577f3d Girişte bekleme 15 -> 5 dk; baş trader istemi ön bellekten çıktı (yazılanın %9'u okunuyordu, günlük payı boşa harcıyordu)
+bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 13:16:05 UTC NRestarts=0 MemoryCurrent=43700224 
+bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 13:16:06 UTC NRestarts=0 MemoryCurrent=40386560 
+bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 13:16:06 UTC NRestarts=0 MemoryCurrent=37457920 
+heartbeat: 2026-12-22T13:19:10+00:00
+kod: a5966ec Sahibinin baktırdığı coine baş trader birkaç dakikada kendisi bakar ve sonucu yazar; fırsat bakışında sert oynayan coine yer; konuşma fikri ciddiye alır
 oto guncelleme: active
-2026-12-21 21:32:26 guncellendi 2a9685a Günlük zarar sınırı -%8 -> -%10 (kullanıcı) | yeniden baslatildi | degisen: ayarlar.env sistem.py tests/test_env_dosya.py
 2026-12-22 08:21:17 guncellendi a44d8e8 Altın taramada, kaldıraç 10x, işlem tutarı kasanın 3 katına dek; EMA 50/100 geri dönüş ve altın ölç | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py sistem.py tests/test_ai_islem.py tests/test_env_dosya.py
 2026-12-22 09:56:16 guncellendi a9f6573 Her şey baştan (BASTAN): biten işlemler, sınav ve kasa sıfırdan; elle açılana eklenince fren yeni adede  | yeniden baslatildi | degisen: ayarlar.env bot.py tests/test_bot.py
 2026-12-22 12:34:04 guncellendi 9577f3d Girişte bekleme 15 -> 5 dk; baş trader istemi ön bellekten çıktı (yazılanın %9'u okunuyordu, günlük pa | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env deploy/konus.py tests/test_ai_trader.py tests/test_env_dosya.py
+2026-12-22 13:16:06 guncellendi a5966ec Sahibinin baktırdığı coine baş trader birkaç dakikada kendisi bakar ve sonucu yazar; fırsat bakışında  | yeniden baslatildi | degisen: ai_islem.py deploy/konus.py tests/test_ai_islem.py tests/test_konus.py

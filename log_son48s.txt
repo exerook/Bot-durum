@@ -1,11 +1,3 @@
-Dec 20 20:30:27 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 20 20:30:27 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 7.286s CPU time over 20min 11.211s wall clock time, 129.7M memory peak.
-Dec 20 20:30:27 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 20 20:30:28 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-20 20:30:28 Bot basladi | DEMO (VST) | bakiye 26232.84 USDT | yapay zeka trader (demo) | islem basi risk %0.5 | en cok 1 islem
-Dec 20 20:30:29 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-20 20:30:29 [I] yapay zeka trader acik: kip demo, model claude-haiku-5-5, son onay claude-opus-5-5
-Dec 20 20:31:14 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-20 20:31:14 [I] deneyim hafizasi: 314711 gecmis + 24236 canli kayit
-Dec 20 20:31:17 ubuntu-1gb-fsn1-1 python[865751]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 12 istek (son 10 sn 12): quote/depth 7, quote/klines 3, quote/ticker 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 20 20:33:52 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-20 20:33:52 [I] yapay zeka: 0 gir, 2 bekle, 10 girme; acik islem: koru, koru
 Dec 20 20:34:54 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-20 20:34:54 [I] ALGO LONG: fiyat 0.1115 seviyesine geldi, tepki bekleniyor
 Dec 20 20:36:14 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-20 20:36:14 [I] yapay zeka: 1 gir, 1 bekle, 10 girme; acik islem: koru, koru
 Dec 20 20:43:36 ubuntu-1gb-fsn1-1 python[865751]: 2026-12-20 20:43:36 [I] STRK LONG: fiyat 0.0526 seviyesine geldi, tepki bekleniyor
@@ -798,3 +790,11 @@ Dec 22 13:00:56 ubuntu-1gb-fsn1-1 python[916259]: 2026-12-22 13:00:56 haber takv
 Dec 22 13:04:15 ubuntu-1gb-fsn1-1 python[916259]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 54 istek (son 10 sn 32): quote/klines 51, quote/ticker 2, quote/depth 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 22 13:06:15 ubuntu-1gb-fsn1-1 python[916259]: 2026-12-22 13:06:15 [I] yapay zeka: 0 gir, 2 bekle, 10 girme
 Dec 22 13:06:29 ubuntu-1gb-fsn1-1 python[916259]: 2026-12-22 13:06:29 [I] bas trader (claude-opus-5-5): LONGXIA LONG bekle %27 -> LONG girme %22
+Dec 22 13:16:04 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 22 13:16:05 ubuntu-1gb-fsn1-1 python[916259]: 2026-12-22 13:16:05 Bot durduruldu (guvenli kapanis)
+Dec 22 13:16:05 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 22 13:16:05 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 22 13:16:05 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 15.584s CPU time over 42min 1.266s wall clock time, 186.1M memory peak.
+Dec 22 13:16:05 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 22 13:16:06 ubuntu-1gb-fsn1-1 python[916966]: 2026-12-22 13:16:06 Bot basladi | DEMO (VST) | bakiye 37007.24 USDT | yapay zeka trader (demo) | islem basi risk %2 | en cok 4 islem
+Dec 22 13:16:07 ubuntu-1gb-fsn1-1 python[916966]: 2026-12-22 13:16:07 [I] yapay zeka trader acik: kip demo, model claude-haiku-5-5, son onay claude-opus-5-5

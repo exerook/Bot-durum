@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-22 13:16 UTC
+# Bot durumu — 2026-12-22 13:19 UTC
 
 Mod: DEMO (VST)
 Bakiye: 37,007.24 USDT · bugün %+0.00 · başlangıçtan (22.12 09:56 UTC, 37,007.24) beri +0.00
@@ -6,7 +6,7 @@ Bot tuşu: açık
 Sorun: yok
 
 YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 258 (hata 1, yarım kalıp yeniden sorulan 2, okunamayan 0) · harcama ~3.13 USD (bugün 0.39) · ön bellek tarama: okunan %89 (410 bin token) · SON ONAY claude-opus-5-5: çağrı 94 (hata 0, okunamayan 0, bütçeden atlanan 73), kendiliğinden fırsat bakışı 13, gir 5 / bekle 50 / girme 69, harcama ~7.37 USD (bugün 1.05 / 1.85) · son 31 gün toplam ~11.66 / 96 USD (konuşma dahil: 1.20)
-YZ tarayıcı: 263 tarama · son 12 dk önce: 57 coin, 149 sn (okunamayan / yeni 0) · en çok yükselen: LONGXIA %+46.6, MIRANETWORK %+27, SKYAI %+25.2, BMT %+23.1, ZEST %+20.1 (çok az işlem görüyor), NAIWA %+16.3 (çok az işlem görüyor), BANK %+14.3, POWER %+12.9, GTC %+12.8 (çok az işlem görüyor), MEME %+12.5 (çok az işlem görüyor) · en çok düşen: ALM %-34.2, O %-27.8, HOME %-27.7, INIT %-24.9 (çok oynak, stop sığmaz), ETCHY %-21 (çok az işlem görüyor), FIGHTID %-20.7, ICEBERG %-20.6, TWO %-18.7, BTW %-16.1 (sırada), CLAWDE %-15.8 (çok az işlem görüyor) · ani hareket taraması 31 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: yok · öne çıkan: MIRANETWORK g0 4s0 1s+ 24s+26.6% 7g-5.0% hacim x15.7, SIREN g- 4s- 1s- 24s-11.9% 7g-53.0% hacim x4.1, LONGXIA g0 4s+ 1s+ 24s+46.7% 7g+30.6% hacim x4.4
+YZ tarayıcı: 263 tarama · son 15 dk önce: 57 coin, 149 sn (okunamayan / yeni 0) · en çok yükselen: LONGXIA %+46.6, MIRANETWORK %+27, SKYAI %+25.2, BMT %+23.1, ZEST %+20.1 (çok az işlem görüyor), NAIWA %+16.3 (çok az işlem görüyor), BANK %+14.3, POWER %+12.9, GTC %+12.8 (çok az işlem görüyor), MEME %+12.5 (çok az işlem görüyor) · en çok düşen: ALM %-34.2, O %-27.8, HOME %-27.7, INIT %-24.9 (çok oynak, stop sığmaz), ETCHY %-21 (çok az işlem görüyor), FIGHTID %-20.7, ICEBERG %-20.6, TWO %-18.7, BTW %-16.1 (sırada), CLAWDE %-15.8 (çok az işlem görüyor) · ani hareket taraması 31 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: yok · öne çıkan: MIRANETWORK g0 4s0 1s+ 24s+26.6% 7g-5.0% hacim x15.7, SIREN g- 4s- 1s- 24s-11.9% 7g-53.0% hacim x4.1, LONGXIA g0 4s+ 1s+ 24s+46.7% 7g+30.6% hacim x4.4
 YZ deneyim hafızası: 354,377 durum (314,711 geçmiş 2 yıl + 39,666 canlı) · kalıcı karar defteri: 477 sonuç · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
 YZ demo işlemleri (masraf sonrası): henüz biten işlem yok · kural: 30 işlemde eksiyse boy yarıya iner / durur
 YZ limit giriş ölçümü (6 giriş): limit 2 · piyasa (yeniden başlama) 2 · kısmen 1 · piyasa 1 · piyasa emrine göre ort -0.050% daha iyi fiyat (geçmiş ölçümün beklediği ~+0,10%)
