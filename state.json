@@ -13,7 +13,7 @@
    "risk_usdt": 543.9780000000001,
    "risk_pct": 0.4997495484260482,
    "opened_ms": 1797857484504,
-   "best": 5.628,
+   "best": 5.627,
    "stop_id": "2135260857042034688",
    "tp_id": "2134995168695771136",
    "reasons": [
@@ -69,31 +69,29 @@
    "iz_dene": 1797912004646,
    "iz_kap": 1797912000000
   },
-  "cb1E97921183INIT": {
+  "cb1E97922649INIT": {
    "symbol": "INIT-USDT",
    "side": "LONG",
    "strat": "E",
-   "entry": 0.12077,
-   "stop": 0.09124,
-   "stop0": 0.09124,
+   "entry": 0.12489,
+   "stop": 0.08742,
+   "stop0": 0.08742,
    "target": null,
-   "dist": 0.029530246072426325,
-   "qty": 1419122.08,
-   "opened_ms": 1797921183277,
-   "best": 0.1316,
-   "stop_id": "2135262336486301696",
+   "dist": 0.037467,
+   "qty": 40057.68,
+   "opened_ms": 1797922649626,
+   "best": 0.12247,
+   "stop_id": "",
    "tp_id": "",
    "reasons": [
     "elle acildi, bot takipte"
    ],
    "units": [
     [
-     0.12077,
-     1419122.08
+     0.12489,
+     40057.68
     ]
-   ],
-   "net": -7518.76,
-   "tepe": 410.16
+   ]
   }
  },
  "giris_bek": {},
@@ -146,8 +144,8 @@
  "gun": {
   "gun": "2026-12-22",
   "bas": 63340.7126,
-  "pct": -11.95,
-  "ms": 1797922028665,
+  "pct": -1.33,
+  "ms": 1797922615158,
   "kasa_sifir": "2026-12-21b"
  },
  "haber_ms": 1797901250229,
@@ -458,6 +456,17 @@
    "giris": 0.006634,
    "cikis": 0.006596,
    "neden": "k\u00e2r zirveden geri veriyordu: zirve 41, \u015fimdi 23 USDT (%35 geri verince \u00e7\u0131kar)",
+   "gerekce": ""
+  },
+  {
+   "t": 1797922476434,
+   "c": "INIT",
+   "y": "LONG",
+   "k": "E",
+   "net": -908.96,
+   "giris": 0.12077,
+   "cikis": 0.12025,
+   "neden": "k\u00e2r zirveden geri veriyordu: zirve 1,517, \u015fimdi 963 USDT (%35 geri verince \u00e7\u0131kar)",
    "gerekce": ""
   }
  ],
