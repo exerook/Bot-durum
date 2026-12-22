@@ -1,14 +1,14 @@
-Tue Dec 22 08:53:28 PM UTC 2026
- 20:53:28 up 24 days, 23:00,  0 users,  load average: 0.11, 0.10, 0.09
+Tue Dec 22 09:03:29 PM UTC 2026
+ 21:03:29 up 24 days, 23:10,  0 users,  load average: 0.15, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         395          34           4         522         531
+Mem:             927         394          34           4         523         532
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 20:33:26 UTC NRestarts=0 MemoryCurrent=197468160 
-bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 20:33:27 UTC NRestarts=0 MemoryCurrent=44568576 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 20:33:26 UTC NRestarts=0 MemoryCurrent=192331776 
+bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 20:33:27 UTC NRestarts=0 MemoryCurrent=44826624 
 bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-22 20:33:27 UTC NRestarts=0 MemoryCurrent=37814272 
-heartbeat: 2026-12-22T20:53:26+00:00
+heartbeat: 2026-12-22T21:03:26+00:00
 kod: ed570cd Kısmen dolan limit giriş borsada kaybolunca takılmaz: ALGO planın üçte biriyle kalmış, iptal 45 dakika tekrarlanmıştı
 oto guncelleme: active
 2026-12-22 16:13:05 guncellendi 9320dfd Strateji havaya göre: eksi ortalamalar yerine hangi durumda uyar / uymaz, önce bugünün oyunu; tek piyasa har | yeniden baslatildi | degisen: ai_islem.py ai_trader.py tests/test_ai_islem.py
