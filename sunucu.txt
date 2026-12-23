@@ -1,14 +1,14 @@
-Wed Dec 23 03:58:02 PM UTC 2026
- 15:58:02 up 25 days, 18:04,  0 users,  load average: 0.16, 0.16, 0.11
+Wed Dec 23 04:05:10 PM UTC 2026
+ 16:05:10 up 25 days, 18:11,  0 users,  load average: 0.14, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         290         146           4         515         636
+Mem:             927         398          22           4         532         529
 Swap:           2047          67        1980
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 15:54:29 UTC NRestarts=0 MemoryCurrent=43847680 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 15:54:30 UTC NRestarts=0 MemoryCurrent=44249088 
-bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 15:54:30 UTC NRestarts=0 MemoryCurrent=37912576 
-heartbeat: 2026-12-23T15:57:57+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 15:54:29 UTC NRestarts=0 MemoryCurrent=152887296 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 15:54:30 UTC NRestarts=0 MemoryCurrent=45596672 
+bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 15:54:30 UTC NRestarts=0 MemoryCurrent=37928960 
+heartbeat: 2026-12-23T16:05:10+00:00
 kod: db14327 Kâğıt işlemin nedeni yarım kelimeyle kesilmez
 oto guncelleme: active
 2026-12-23 14:12:38 guncellendi d0c1bb9 Yalnız günün tek işlemi: demo kapandı, yapay zekâ günde bir seçer; seçim ve sonuç telefona gider | yeniden baslatildi | degisen: ai_islem.py ayarlar.env deploy/konus.py deploy/panel.py gunluk_tek.py sistem.py tests/test_env_dosya.py tests/test_gunluk_tek.py tests/test_konus.py
