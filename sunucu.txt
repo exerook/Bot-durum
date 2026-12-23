@@ -1,17 +1,17 @@
-Wed Dec 23 06:10:01 PM UTC 2026
- 18:10:01 up 25 days, 20:16,  0 users,  load average: 0.11, 0.12, 0.09
+Wed Dec 23 06:13:13 PM UTC 2026
+ 18:13:13 up 25 days, 20:19,  0 users,  load average: 0.06, 0.10, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         408          38           4         505         518
-Swap:           2047          67        1980
+Mem:             927         297         163           4         499         630
+Swap:           2047          68        1979
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 17:59:48 UTC NRestarts=0 MemoryCurrent=202477568 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 17:59:48 UTC NRestarts=0 MemoryCurrent=44994560 
-bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 17:59:48 UTC NRestarts=0 MemoryCurrent=38191104 
-heartbeat: 2026-12-23T18:10:01+00:00
-kod: 06debb8 Kâğıt hesaplar: giriş, çıkış, komisyon ve fonlama gerçek BingX borsasından
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 18:10:04 UTC NRestarts=0 MemoryCurrent=44081152 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 18:10:04 UTC NRestarts=0 MemoryCurrent=44896256 
+bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 18:10:04 UTC NRestarts=0 MemoryCurrent=37920768 
+heartbeat: 2026-12-23T18:13:09+00:00
+kod: 3c0928a Gerçek defter ve fonlama bir kez yoklanır
 oto guncelleme: active
-2026-12-23 15:54:30 guncellendi db14327 Kâğıt işlemin nedeni yarım kelimeyle kesilmez | yeniden baslatildi | degisen: gunluk_tek.py seri.py tests/test_seri.py
 2026-12-23 16:25:51 guncellendi ec27719 Eski açık kayıtlar coini kâğıt seçimden düşürmez | yeniden baslatildi | degisen: ai_islem.py tests/test_seri.py
 2026-12-23 16:47:15 guncellendi c6b1695 İkinci kâğıt: günün bütün yükselen ve düşenleri aday, hesap sıfırdan | yeniden baslatildi | degisen: ai_islem.py ayarlar.env deploy/panel.py seri.py sistem.py tests/test_seri.py
 2026-12-23 17:59:48 guncellendi 06debb8 Kâğıt hesaplar: giriş, çıkış, komisyon ve fonlama gerçek BingX borsasından | yeniden baslatildi | degisen: ai_islem.py bingx.py deploy/panel.py gercek_masraf.py gunluk_tek.py seri.py tests/test_ai_islem.py tests/test_gercek_masraf.py tests/test_gunluk_tek.py tests/test_seri.py
+2026-12-23 18:10:04 guncellendi 3c0928a Gerçek defter ve fonlama bir kez yoklanır | yeniden baslatildi | degisen: ai_islem.py tests/test_ai_islem.py tests/test_gercek_masraf.py
