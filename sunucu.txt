@@ -1,14 +1,14 @@
-Wed Dec 23 11:21:23 AM UTC 2026
- 11:21:23 up 25 days, 13:28,  0 users,  load average: 0.05, 0.08, 0.08
+Wed Dec 23 11:31:27 AM UTC 2026
+ 11:31:27 up 25 days, 13:38,  0 users,  load average: 0.17, 0.12, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         461          41           4         450         466
+Mem:             927         459          21           4         471         468
 Swap:           2047          42        2005
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:01:16 UTC NRestarts=0 MemoryCurrent=185131008 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:01:16 UTC NRestarts=0 MemoryCurrent=44277760 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:01:16 UTC NRestarts=0 MemoryCurrent=185430016 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:01:16 UTC NRestarts=0 MemoryCurrent=44281856 
 bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:01:16 UTC NRestarts=0 MemoryCurrent=37752832 
-heartbeat: 2026-12-23T11:21:17+00:00
+heartbeat: 2026-12-23T11:31:22+00:00
 kod: b4753b0 Not: 69 TradingView indikatörünün ölçümü
 oto guncelleme: active
 2026-12-22 20:33:27 guncellendi ed570cd Kısmen dolan limit giriş borsada kaybolunca takılmaz: ALGO planın üçte biriyle kalmış, iptal 45 dakika t | yeniden baslatildi | degisen: bot.py tests/test_bot.py
