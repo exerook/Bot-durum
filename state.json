@@ -80,7 +80,7 @@
    "risk_usdt": 365.0837499999995,
    "risk_pct": 0.9999997585710377,
    "opened_ms": 1797984810379,
-   "best": 0.0221,
+   "best": 0.02196,
    "stop_id": "2135531332896907264",
    "tp_id": "2135531336399151104",
    "reasons": [
@@ -99,9 +99,108 @@
    "ai_a24": 0.014443945517138143,
    "ai_R": 394.23587562499944,
    "masraf": 0.0034999999999999996
+  },
+  "cb1I97986259ETH": {
+   "symbol": "ETH-USDT",
+   "side": "SHORT",
+   "strat": "I",
+   "entry": 1527.02,
+   "stop": 1590.0,
+   "stop0": 1590.0,
+   "target": 1420.0,
+   "dist": 62.98000000000002,
+   "qty": 5.09,
+   "risk_usdt": 320.5682000000001,
+   "risk_pct": 0.9993555953967347,
+   "opened_ms": 1797986334985,
+   "best": 1525.87,
+   "stop_id": "2135535589050114048",
+   "tp_id": "2135535590262267904",
+   "reasons": [
+    "YZ: BTC %6,65 y\u00fckselirken ETH yaln\u0131z %2,96 yapt\u0131, 20 g\u00fcnl\u00fck trend a\u015fa\u011f\u0131 ve longlar 1,62 oranla kalabal\u0131k; son saatte %2,2 d\u00fc\u015f\u00fcp 1534,85 k\u0131r\u0131l\u0131m\u0131n\u0131n alt\u0131na geri indi. Stop 24 saatin tepesi 1583,7'nin \u00fcst\u00fcnde, hedef 1416-1440 aras\u0131ndaki \u00e7ok dokunulmu\u015f destek b\u00f6lgesi."
+   ],
+   "units": [
+    [
+     1527.02,
+     5.09
+    ]
+   ],
+   "ai_id": "o6b2b17b1ETH",
+   "ai_guven": 32,
+   "ai_p": 0.381,
+   "ai_bozan": "1590 \u00fcst\u00fcnde saatlik kapan\u0131\u015f",
+   "ai_a24": 0.012740358441671566,
+   "ai_R": 349.64679058757713,
+   "masraf": 0.003741199307486532
   }
  },
- "giris_bek": {},
+ "giris_bek": {
+  "cb1I97986259ONDO": {
+   "sig": {
+    "symbol": "ONDO-USDT",
+    "side": "SHORT",
+    "strat": "I",
+    "entry": 0.1551,
+    "dist": 0.011700000000000016,
+    "reasons": [
+     "YZ: 30 g\u00fcnde %45, 7 g\u00fcnde %22 d\u00fc\u015fm\u00fc\u015f coin; 0,165 tepesinde ola\u011fan\u0131n 4,9 kat\u0131 hacimle %4 \u00fcst i\u011fne b\u0131rakt\u0131 ve son saatte %4,85 geri verdi, BTC'nin de 1,2 puan gerisinde. Benzer ge\u00e7mi\u015f durumlarda short planlar taban\u0131n \u00fcst\u00fcnde sonu\u00e7 verdi."
+    ],
+    "meta": {
+     "stop": 0.1668,
+     "hedef": 0.134,
+     "masraf": 0.004226847370119396,
+     "carpan": 0.5,
+     "ai_id": "o6b2b17b1ONDO",
+     "guven": 33,
+     "p": 0.416,
+     "bozan": "0,1665 \u00fcst\u00fcnde saatlik kapan\u0131\u015f",
+     "piyasa": false,
+     "a24": 0.034454096954096944
+    }
+   },
+   "px0": 0.1549,
+   "qty": 28356.85,
+   "lev": 10,
+   "eq": 35601.2943,
+   "rp": 0.999999713222947,
+   "ms": 1797986259409,
+   "lim": {
+    "px": 0.1552,
+    "t": 1797986259409,
+    "son": 1797986559409,
+    "oid": "2135535284419301376",
+    "bak": 1797986375988
+   },
+   "k": {
+    "coin": "ONDO",
+    "karar": "gir",
+    "yon": "SHORT",
+    "giris": 0.1548,
+    "stop": 0.1668,
+    "hedef": 0.134,
+    "guven": 33,
+    "plan": true,
+    "strateji": "tepeden d\u00fc\u015f\u00fc\u015f",
+    "inanc": "deneme",
+    "gerekce": "30 g\u00fcnde %45, 7 g\u00fcnde %22 d\u00fc\u015fm\u00fc\u015f coin; 0,165 tepesinde ola\u011fan\u0131n 4,9 kat\u0131 hacimle %4 \u00fcst i\u011fne b\u0131rakt\u0131 ve son saatte %4,85 geri verdi, BTC'nin de 1,2 puan gerisinde. Benzer ge\u00e7mi\u015f durumlarda short planlar taban\u0131n \u00fcst\u00fcnde sonu\u00e7 verdi.",
+    "bozan": "0,1665 \u00fcst\u00fcnde saatlik kapan\u0131\u015f",
+    "id": "o6b2b17b1ONDO",
+    "a24": 0.034454096954096944,
+    "t": 1797986225063,
+    "hafiza_p": 0.44012195121951264,
+    "kayma": 6.1,
+    "onay": true
+   },
+   "olcu": {
+    "stop_yuzde": 7.54,
+    "hedef_yuzde": 13.6,
+    "kr": 1.65,
+    "p": 0.416,
+    "bek_r": 0.103,
+    "masraf_r": 0.05
+   }
+  }
+ },
  "elle_gor": {},
  "ai_i": {
   "kip": "demo",
@@ -132,8 +231,8 @@
  "gun": {
   "gun": "2026-12-23",
   "bas": 35689.2,
-  "pct": -0.0,
-  "ms": 1797985720613,
+  "pct": -0.22,
+  "ms": 1797986358786,
   "kasa_sifir": "2026-12-21b",
   "bastan": "2026-12-22"
  },
@@ -345,6 +444,16 @@
    "k\u0131smen",
    4.8,
    13.5
+  ],
+  [
+   1797986334985,
+   "ETH",
+   "SHORT",
+   1525.8,
+   1527.02,
+   "limit",
+   1.3,
+   8.0
   ]
  ],
  "k_plan": {},
