@@ -1,14 +1,14 @@
-Wed Dec 23 05:18:55 PM UTC 2026
- 17:18:55 up 25 days, 19:25,  0 users,  load average: 0.12, 0.12, 0.09
+Wed Dec 23 05:29:14 PM UTC 2026
+ 17:29:14 up 25 days, 19:35,  0 users,  load average: 0.04, 0.08, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         414          36           4         501         513
+Mem:             927         411          37           4         503         515
 Swap:           2047          67        1980
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 16:47:15 UTC NRestarts=0 MemoryCurrent=194207744 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 16:47:15 UTC NRestarts=0 MemoryCurrent=46051328 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 16:47:15 UTC NRestarts=0 MemoryCurrent=193945600 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 16:47:15 UTC NRestarts=0 MemoryCurrent=46493696 
 bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 16:47:15 UTC NRestarts=0 MemoryCurrent=37937152 
-heartbeat: 2026-12-23T17:18:50+00:00
+heartbeat: 2026-12-23T17:29:11+00:00
 kod: c6b1695 İkinci kâğıt: günün bütün yükselen ve düşenleri aday, hesap sıfırdan
 oto guncelleme: active
 2026-12-23 15:14:17 guncellendi 5e76383 İkinci kâğıt hesap: sınırsız işlem, aynı anda tek, 2x, kasanın yüzde 6'sında kapanır | yeniden baslatildi | degisen: ai_islem.py ayarlar.env deploy/konus.py deploy/panel.py seri.py sistem.py tests/test_env_dosya.py tests/test_panel.py tests/test_seri.py
