@@ -1,14 +1,14 @@
-Wed Dec 23 04:36:14 PM UTC 2026
- 16:36:14 up 25 days, 18:42,  0 users,  load average: 0.12, 0.10, 0.09
+Wed Dec 23 04:47:12 PM UTC 2026
+ 16:47:12 up 25 days, 18:53,  0 users,  load average: 0.11, 0.09, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         387          35           4         530         540
+Mem:             927         390          38           4         523         537
 Swap:           2047          67        1980
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 16:25:51 UTC NRestarts=0 MemoryCurrent=179523584 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 16:25:51 UTC NRestarts=0 MemoryCurrent=45293568 
-bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 16:25:51 UTC NRestarts=0 MemoryCurrent=37924864 
-heartbeat: 2026-12-23T16:36:09+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 16:25:51 UTC NRestarts=0 MemoryCurrent=179527680 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 16:25:51 UTC NRestarts=0 MemoryCurrent=46501888 
+bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 16:25:51 UTC NRestarts=0 MemoryCurrent=37945344 
+heartbeat: 2026-12-23T16:47:10+00:00
 kod: ec27719 Eski açık kayıtlar coini kâğıt seçimden düşürmez
 oto guncelleme: active
 2026-12-23 14:32:44 guncellendi c5f8a42 Yalnız tek işlem kipinde demo haberleri telefona gitmez | yeniden baslatildi | degisen: bot.py tests/test_bot.py
