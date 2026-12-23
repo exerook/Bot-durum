@@ -1,14 +1,14 @@
-Wed Dec 23 03:03:34 PM UTC 2026
- 15:03:34 up 25 days, 17:10,  0 users,  load average: 0.21, 0.12, 0.10
+Wed Dec 23 03:07:03 PM UTC 2026
+ 15:07:03 up 25 days, 17:13,  0 users,  load average: 0.36, 0.17, 0.11
                total        used        free      shared  buff/cache   available
-Mem:             927         363          61           4         527         563
-Swap:           2047         105        1942
+Mem:             927         381          41           4         529         545
+Swap:           2047         108        1939
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 14:32:43 UTC NRestarts=0 MemoryCurrent=137658368 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 14:32:44 UTC NRestarts=0 MemoryCurrent=38690816 
-bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 14:32:44 UTC NRestarts=0 MemoryCurrent=34258944 
-heartbeat: 2026-12-23T15:03:33+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 14:32:43 UTC NRestarts=0 MemoryCurrent=177295360 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 14:32:44 UTC NRestarts=0 MemoryCurrent=37724160 
+bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 14:32:44 UTC NRestarts=0 MemoryCurrent=31686656 
+heartbeat: 2026-12-23T15:06:59+00:00
 kod: c5f8a42 Yalnız tek işlem kipinde demo haberleri telefona gitmez
 oto guncelleme: active
 2026-12-23 12:52:03 guncellendi cce09d2 Günün tek işlemi kâğıt üstünde (+%5 / -%5, bütün bakiye); geçmiş kararlar aynı kuralla ölçülür; | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env deploy/oto_guncelle.sh deploy/panel.py gunluk_tek.py plan_olcum.py sistem.py tests/test_gunluk_tek.py
