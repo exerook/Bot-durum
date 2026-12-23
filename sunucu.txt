@@ -1,17 +1,17 @@
-Wed Dec 23 03:14:13 PM UTC 2026
- 15:14:13 up 25 days, 17:20,  0 users,  load average: 0.04, 0.08, 0.08
+Wed Dec 23 03:17:34 PM UTC 2026
+ 15:17:34 up 25 days, 17:24,  0 users,  load average: 0.16, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         382          35           4         535         544
-Swap:           2047         111        1936
+Mem:             927         282          97           4         573         645
+Swap:           2047          67        1980
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 14:32:43 UTC NRestarts=0 MemoryCurrent=177532928 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 14:32:44 UTC NRestarts=0 MemoryCurrent=38109184 
-bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 14:32:44 UTC NRestarts=0 MemoryCurrent=29470720 
-heartbeat: 2026-12-23T15:14:12+00:00
-kod: c5f8a42 Yalnız tek işlem kipinde demo haberleri telefona gitmez
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 15:14:16 UTC NRestarts=0 MemoryCurrent=43565056 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 15:14:17 UTC NRestarts=0 MemoryCurrent=44838912 
+bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 15:14:17 UTC NRestarts=0 MemoryCurrent=38158336 
+heartbeat: 2026-12-23T15:17:32+00:00
+kod: 5e76383 İkinci kâğıt hesap: sınırsız işlem, aynı anda tek, 2x, kasanın yüzde 6'sında kapanır
 oto guncelleme: active
-2026-12-23 12:52:03 guncellendi cce09d2 Günün tek işlemi kâğıt üstünde (+%5 / -%5, bütün bakiye); geçmiş kararlar aynı kuralla ölçülür; | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env deploy/oto_guncelle.sh deploy/panel.py gunluk_tek.py plan_olcum.py sistem.py tests/test_gunluk_tek.py
 2026-12-23 13:52:34 guncellendi 8cc7ea8 Panelin ana ekranı günün kâğıt işlemi, demo düğmenin arkasında; dolmayan kapatma emrine "kapattı" den | yeniden baslatildi | degisen: bot.py deploy/panel.py gunluk_tek.py tests/test_bot.py tests/test_gunluk_tek.py tests/test_panel.py
 2026-12-23 14:12:38 guncellendi d0c1bb9 Yalnız günün tek işlemi: demo kapandı, yapay zekâ günde bir seçer; seçim ve sonuç telefona gider | yeniden baslatildi | degisen: ai_islem.py ayarlar.env deploy/konus.py deploy/panel.py gunluk_tek.py sistem.py tests/test_env_dosya.py tests/test_gunluk_tek.py tests/test_konus.py
 2026-12-23 14:32:44 guncellendi c5f8a42 Yalnız tek işlem kipinde demo haberleri telefona gitmez | yeniden baslatildi | degisen: bot.py tests/test_bot.py
+2026-12-23 15:14:17 guncellendi 5e76383 İkinci kâğıt hesap: sınırsız işlem, aynı anda tek, 2x, kasanın yüzde 6'sında kapanır | yeniden baslatildi | degisen: ai_islem.py ayarlar.env deploy/konus.py deploy/panel.py seri.py sistem.py tests/test_env_dosya.py tests/test_panel.py tests/test_seri.py
