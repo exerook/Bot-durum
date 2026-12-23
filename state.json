@@ -33,39 +33,6 @@
    "ai_R": 5.217160731900009,
    "masraf": 0.0034999999999999996
   },
-  "cb1I98034350O": {
-   "symbol": "O-USDT",
-   "side": "SHORT",
-   "strat": "I",
-   "entry": 0.1696,
-   "stop": 0.197,
-   "stop0": 0.197,
-   "target": 0.12,
-   "dist": 0.027400000000000008,
-   "qty": 182.81,
-   "risk_usdt": 5.008994000000001,
-   "risk_pct": 0.9999800895853226,
-   "opened_ms": 1798034477823,
-   "best": 0.1659,
-   "stop_id": "2135737514748108800",
-   "tp_id": "2135737515998011392",
-   "reasons": [
-    "YZ: BTC y\u00fckselirken 24 saatte %36, 7 g\u00fcnde %83 d\u00fc\u015ft\u00fc; al\u0131c\u0131 mum pay\u0131 %25 ve hacim haftal\u0131\u011f\u0131n 4,6 kat\u0131, sat\u0131\u015f s\u00fcr\u00fcyor. Long/short 1,63 ile al\u0131c\u0131lar d\u00fc\u015fen b\u0131\u00e7a\u011f\u0131 tutmaya \u00e7al\u0131\u015f\u0131yor, 0,1877 direnci alt\u0131nda kald\u0131k\u00e7a y\u00f6n a\u015fa\u011f\u0131."
-   ],
-   "units": [
-    [
-     0.1696,
-     182.81
-    ]
-   ],
-   "ai_id": "o6b2bd391O",
-   "ai_guven": 34,
-   "ai_p": 0.411,
-   "ai_bozan": "0,1877 \u00fcst\u00fcnde saatlik kapan\u0131\u015f",
-   "ai_a24": 0.09626265634306135,
-   "ai_R": 5.168230204951258,
-   "masraf": 0.0051358936484490764
-  },
   "cb1I98034651ZEC": {
    "symbol": "ZEC-USDT",
    "side": "LONG",
@@ -109,21 +76,19 @@
   "boy": 1.0,
   "bas": 0,
   "yarim_n": null,
-  "dur": "",
-  "kum": -2238.13,
+  "dur": "kendi sonucu tepeden 2,241 USDT d\u00fc\u015ft\u00fc (s\u0131n\u0131r hesab\u0131n %20'i)",
+  "kum": -2241.16,
   "tepe": 0.0,
   "son_zarar": {
-   "COMP|SHORT": 1797973628606,
-   "LDO|SHORT": 1797976279592,
-   "NOT|SHORT": 1797976376163,
    "STRK|LONG": 1798022776496,
    "WLFI|LONG": 1798032412076,
    "KAS|SHORT": 1798032422127,
-   "ONDO|SHORT": 1798032422127
+   "ONDO|SHORT": 1798032422127,
+   "O|SHORT": 1798065913797
   },
   "onay": "claude-opus-5-5",
   "aylik": 96.0,
-  "gun_net": -2.187,
+  "gun_net": -6.191,
   "gun": "2026-12-23"
  },
  "ai_plan": {},
@@ -134,8 +99,8 @@
  "gun": {
   "gun": "2026-12-23",
   "bas": 35689.2,
-  "pct": -99.78,
-  "ms": 1798065596397,
+  "pct": -99.79,
+  "ms": 1798066192912,
   "kasa_sifir": "2026-12-21b",
   "bastan": "2026-12-22"
  },
@@ -268,6 +233,19 @@
    "YZ: 30 g\u00fcnde %45, 7 g\u00fcnde %22 d\u00fc\u015fm\u00fc\u015f coin; 0,165 tepesinde ola\u011fan\u0131n 4,9 kat\u0131 hacimle %4 \u00fcst i\u011fne b\u0131rakt\u0131 ve son saatte %4,85 geri verdi, BTC'nin de 1,2 puan gerisinde. Benzer ge\u00e7mi\u015f durumlarda short planlar taban\u0131n \u00fcst\u00fcnde sonu\u00e7 verdi.",
    "o6b2b17b1ONDO",
    12.66
+  ],
+  [
+   1798065913797,
+   "O",
+   "SHORT",
+   -0.59,
+   -3.03,
+   34,
+   8.7,
+   "elle kapat\u0131ld\u0131",
+   "YZ: BTC y\u00fckselirken 24 saatte %36, 7 g\u00fcnde %83 d\u00fc\u015ft\u00fc; al\u0131c\u0131 mum pay\u0131 %25 ve hacim haftal\u0131\u011f\u0131n 4,6 kat\u0131, sat\u0131\u015f s\u00fcr\u00fcyor. Long/short 1,63 ile al\u0131c\u0131lar d\u00fc\u015fen b\u0131\u00e7a\u011f\u0131 tutmaya \u00e7al\u0131\u015f\u0131yor, 0,1877 direnci alt\u0131nda kald\u0131k\u00e7a y\u00f6n a\u015fa\u011f\u0131.",
+   "o6b2bd391O",
+   6.0
   ]
  ],
  "biten": [
@@ -391,6 +369,17 @@
    "cikis": 3598.69,
    "neden": "acil fren: eklemeyle zarar hesab\u0131n %9'ini ge\u00e7ti",
    "gerekce": ""
+  },
+  {
+   "t": 1798065913797,
+   "c": "O",
+   "y": "SHORT",
+   "k": "I",
+   "net": -3.03,
+   "giris": 0.1696,
+   "cikis": 0.186,
+   "neden": "elle kapat\u0131ld\u0131",
+   "gerekce": "BTC y\u00fckselirken 24 saatte %36, 7 g\u00fcnde %83 d\u00fc\u015ft\u00fc; al\u0131c\u0131 mum pay\u0131 %25 ve hacim haftal\u0131\u011f\u0131n 4,6 kat\u0131, sat\u0131\u015f s\u00fcr\u00fcyor. Long/short 1,63 ile al\u0131c\u0131lar d\u00fc\u015fen b\u0131\u00e7a\u011f\u0131 tutmaya \u00e7al\u0131\u015f\u0131yor, 0,1877 direnci alt\u0131nda kald\u0131k\u00e7a y\u00f6n a\u015fa\u011f\u0131."
   }
  ],
  "limit_olcum": [
