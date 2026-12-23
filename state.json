@@ -47,7 +47,7 @@
    "risk_usdt": 334.09370774999985,
    "risk_pct": 0.9999999907933232,
    "opened_ms": 1797984535792,
-   "best": 0.05631,
+   "best": 0.05647,
    "stop_id": "2135528043031650304",
    "tp_id": "2135528044206055424",
    "reasons": [
@@ -71,25 +71,25 @@
    "symbol": "KAS-USDT",
    "side": "SHORT",
    "strat": "I",
-   "entry": 0.02226,
+   "entry": 0.02213,
    "stop": 0.0231,
    "stop0": 0.0231,
    "target": 0.0207,
-   "dist": 0.0008400000000000005,
-   "qty": 85468.0,
-   "risk_usdt": 71.79312000000004,
+   "dist": 0.0009699999999999986,
+   "qty": 376375.0,
+   "risk_usdt": 365.0837499999995,
    "risk_pct": 0.9999997585710377,
    "opened_ms": 1797984810379,
-   "best": 0.02218,
-   "stop_id": "2135529194477150208",
-   "tp_id": "2135529195647361024",
+   "best": 0.0221,
+   "stop_id": "2135531332896907264",
+   "tp_id": "2135531336399151104",
    "reasons": [
     "YZ: BTC %6,65 y\u00fckselirken KAS ancak %6,45 yapt\u0131. G\u00fcnl\u00fck ve 20 g\u00fcnl\u00fck trend a\u015fa\u011f\u0131, hacim haftal\u0131k ortalaman\u0131n 0,16 kat\u0131nda; 4 kez dokunulan 0,02228 direncinin dibinde duruyor. Long/short oran\u0131 1,61'e y\u0131\u011f\u0131lm\u0131\u015f ve a\u00e7\u0131k pozisyon %16 artt\u0131; hacimsiz y\u00fckseli\u015fte longlar s\u0131k\u0131\u015fabilir."
    ],
    "units": [
     [
-     0.02226,
-     85468.0
+     0.02213,
+     376375.0
     ]
    ],
    "ai_id": "o6b2b10eeKAS",
@@ -97,16 +97,8 @@
    "ai_p": 0.398,
    "ai_bozan": "0,0231 \u00fcst\u00fcnde saatlik kapan\u0131\u015f",
    "ai_a24": 0.014443945517138143,
-   "ai_R": 78.45193188000005,
-   "masraf": 0.0034999999999999996,
-   "lim": {
-    "px": 0.02226,
-    "t": 1797984524266,
-    "son": 1797984824266,
-    "oid": "2135528019381456896",
-    "bak": 1797984804379,
-    "qty": 376375.0
-   }
+   "ai_R": 394.23587562499944,
+   "masraf": 0.0034999999999999996
   }
  },
  "giris_bek": {},
@@ -140,8 +132,8 @@
  "gun": {
   "gun": "2026-12-23",
   "bas": 35689.2,
-  "pct": 0.01,
-  "ms": 1797985112363,
+  "pct": -0.0,
+  "ms": 1797985720613,
   "kasa_sifir": "2026-12-21b",
   "bastan": "2026-12-22"
  },
