@@ -1,14 +1,14 @@
-Wed Dec 23 01:55:47 PM UTC 2026
- 13:55:47 up 25 days, 16:02,  0 users,  load average: 0.21, 0.14, 0.10
+Wed Dec 23 02:02:34 PM UTC 2026
+ 14:02:34 up 25 days, 16:09,  0 users,  load average: 0.10, 0.13, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         403          47           4         502         524
+Mem:             927         417          29           4         505         509
 Swap:           2047          51        1996
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 13:52:34 UTC NRestarts=0 MemoryCurrent=148742144 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 13:52:34 UTC NRestarts=0 MemoryCurrent=45477888 
-bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 13:52:34 UTC NRestarts=0 MemoryCurrent=37842944 
-heartbeat: 2026-12-23T13:55:45+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 13:52:34 UTC NRestarts=0 MemoryCurrent=157876224 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 13:52:34 UTC NRestarts=0 MemoryCurrent=45592576 
+bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 13:52:34 UTC NRestarts=0 MemoryCurrent=37855232 
+heartbeat: 2026-12-23T14:02:31+00:00
 kod: 8cc7ea8 Panelin ana ekranı günün kâğıt işlemi, demo düğmenin arkasında; dolmayan kapatma emrine "kapattı" denmez
 oto guncelleme: active
 2026-12-23 11:01:16 guncellendi 81cdca3 Model karşılaştırması: baş tradera giden soru Opus 5.6'ya da sorulur, cevabı yalnız ölçülür (emir yo | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py deploy/durum.sh model_deneme.py plan_olcum.py sistem.py tests/test_model_deneme.py

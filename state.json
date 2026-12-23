@@ -1,6 +1,139 @@
 {
- "trades": {},
- "giris_bek": {},
+ "trades": {
+  "cb1I98034350RIVER": {
+   "symbol": "RIVER-USDT",
+   "side": "LONG",
+   "strat": "I",
+   "entry": 1.2234,
+   "stop": 1.14,
+   "stop0": 1.14,
+   "target": 1.42,
+   "dist": 0.08340000000000014,
+   "qty": 59.501,
+   "risk_usdt": 4.962383400000008,
+   "risk_pct": 0.9999926414636071,
+   "opened_ms": 1798034404660,
+   "best": 1.2263,
+   "stop_id": "2135737207888633856",
+   "tp_id": "2135737209130147840",
+   "reasons": [
+    "YZ: G\u00fcnl\u00fck ve 20 g\u00fcnl\u00fck trend yukar\u0131; 1,148 ve 1,11 diren\u00e7leri k\u0131r\u0131l\u0131p 2-3 saattir \u00fcst\u00fcnde kapan\u0131yor. Son 15 dakikal\u0131k mum 9 kat hacimle %4,5 geri verdi ama fiyat 1,157 deste\u011finin (5 dokunu\u015f) \u00fcst\u00fcnde, yer var."
+   ],
+   "units": [
+    [
+     1.2234,
+     59.501
+    ]
+   ],
+   "ai_id": "o6b2bd391RIVER",
+   "ai_guven": 33,
+   "ai_p": 0.379,
+   "ai_bozan": "1,157 alt\u0131nda saatlik kapan\u0131\u015f",
+   "ai_a24": 0.03324323608129952,
+   "ai_R": 5.217160731900009,
+   "masraf": 0.0034999999999999996
+  },
+  "cb1I98034350O": {
+   "symbol": "O-USDT",
+   "side": "SHORT",
+   "strat": "I",
+   "entry": 0.1696,
+   "stop": 0.197,
+   "stop0": 0.197,
+   "target": 0.12,
+   "dist": 0.027400000000000008,
+   "qty": 182.81,
+   "risk_usdt": 5.008994000000001,
+   "risk_pct": 0.9999800895853226,
+   "opened_ms": 1798034477823,
+   "best": 0.1687,
+   "stop_id": "2135737514748108800",
+   "tp_id": "2135737515998011392",
+   "reasons": [
+    "YZ: BTC y\u00fckselirken 24 saatte %36, 7 g\u00fcnde %83 d\u00fc\u015ft\u00fc; al\u0131c\u0131 mum pay\u0131 %25 ve hacim haftal\u0131\u011f\u0131n 4,6 kat\u0131, sat\u0131\u015f s\u00fcr\u00fcyor. Long/short 1,63 ile al\u0131c\u0131lar d\u00fc\u015fen b\u0131\u00e7a\u011f\u0131 tutmaya \u00e7al\u0131\u015f\u0131yor, 0,1877 direnci alt\u0131nda kald\u0131k\u00e7a y\u00f6n a\u015fa\u011f\u0131."
+   ],
+   "units": [
+    [
+     0.1696,
+     182.81
+    ]
+   ],
+   "ai_id": "o6b2bd391O",
+   "ai_guven": 34,
+   "ai_p": 0.411,
+   "ai_bozan": "0,1877 \u00fcst\u00fcnde saatlik kapan\u0131\u015f",
+   "ai_a24": 0.09626265634306135,
+   "ai_R": 5.168230204951258,
+   "masraf": 0.0051358936484490764
+  }
+ },
+ "giris_bek": {
+  "cb1I98034350ZEC": {
+   "sig": {
+    "symbol": "ZEC-USDT",
+    "side": "LONG",
+    "strat": "I",
+    "entry": 712.61,
+    "dist": 40.610000000000014,
+    "reasons": [
+     "YZ: 684 ve 660 diren\u00e7leri k\u0131r\u0131l\u0131p 17 saattir \u00fcst\u00fcnde kapan\u0131yor, fiyat 10 kez dokunulmu\u015f 708 deste\u011finin hemen \u00fcst\u00fcnde ve hacim 250 milyon dolarla derin. Kalabal\u0131k dengeli (0,96); 735 a\u015f\u0131l\u0131rsa 787 ve 836'ya yol a\u00e7\u0131k."
+    ],
+    "meta": {
+     "stop": 672.0,
+     "hedef": 820.0,
+     "masraf": 0.0034999999999999996,
+     "carpan": 0.5,
+     "ai_id": "o6b2bd391ZEC",
+     "guven": 36,
+     "p": 0.326,
+     "bozan": "684,78 alt\u0131nda saatlik kapan\u0131\u015f",
+     "piyasa": false,
+     "a24": 0.03471091586196572
+    }
+   },
+   "px0": 712.62,
+   "qty": 0.121,
+   "lev": 10,
+   "eq": 524.1083,
+   "rp": 0.9953695772419555,
+   "ms": 1798034350689,
+   "lim": {
+    "px": 712.62,
+    "t": 1798034350689,
+    "son": 1798034650689,
+    "oid": "2135736992592302080",
+    "bak": 1798034544470
+   },
+   "k": {
+    "coin": "ZEC",
+    "karar": "gir",
+    "yon": "LONG",
+    "giris": 711.85,
+    "stop": 672.0,
+    "hedef": 820.0,
+    "guven": 36,
+    "plan": true,
+    "strateji": "seviye geri testi",
+    "inanc": "deneme",
+    "gerekce": "684 ve 660 diren\u00e7leri k\u0131r\u0131l\u0131p 17 saattir \u00fcst\u00fcnde kapan\u0131yor, fiyat 10 kez dokunulmu\u015f 708 deste\u011finin hemen \u00fcst\u00fcnde ve hacim 250 milyon dolarla derin. Kalabal\u0131k dengeli (0,96); 735 a\u015f\u0131l\u0131rsa 787 ve 836'ya yol a\u00e7\u0131k.",
+    "bozan": "684,78 alt\u0131nda saatlik kapan\u0131\u015f",
+    "id": "o6b2bd391ZEC",
+    "a24": 0.03471091586196572,
+    "t": 1798034321036,
+    "hafiza_p": 0.22240608108108123,
+    "kayma": 7.0,
+    "onay": true
+   },
+   "olcu": {
+    "stop_yuzde": 5.7,
+    "hedef_yuzde": 15.07,
+    "kr": 2.43,
+    "p": 0.326,
+    "bek_r": 0.12,
+    "masraf_r": 0.06
+   }
+  }
+ },
  "elle_gor": {},
  "ai_i": {
   "kip": "demo",
@@ -35,7 +168,7 @@
   "gun": "2026-12-23",
   "bas": 35689.2,
   "pct": -98.53,
-  "ms": 1798034134360,
+  "ms": 1798034526555,
   "kasa_sifir": "2026-12-21b",
   "bastan": "2026-12-22"
  },
@@ -443,6 +576,26 @@
    "limit",
    0.9,
    7.2
+  ],
+  [
+   1798034404660,
+   "RIVER",
+   "LONG",
+   1.2238,
+   1.2234,
+   "limit",
+   0.9,
+   3.3
+  ],
+  [
+   1798034477823,
+   "O",
+   "SHORT",
+   0.1692,
+   0.1696,
+   "limit",
+   2.1,
+   23.6
   ]
  ],
  "k_plan": {},
