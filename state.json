@@ -132,6 +132,39 @@
    "ai_a24": 0.034454096954096944,
    "ai_R": 347.54174392671183,
    "masraf": 0.004226847370119396
+  },
+  "cb1I98024044WLFI": {
+   "symbol": "WLFI-USDT",
+   "side": "LONG",
+   "strat": "I",
+   "entry": 0.006958,
+   "stop": 0.00664,
+   "stop0": 0.00664,
+   "target": 0.00754,
+   "dist": 0.0003179999999999997,
+   "qty": 1013862.35,
+   "risk_usdt": 322.4082272999997,
+   "risk_pct": 0.9999999927614203,
+   "opened_ms": 1798024099467,
+   "best": 0.007136,
+   "stop_id": "2135693984788996096",
+   "tp_id": "2135693986009538560",
+   "reasons": [
+    "YZ: 30 g\u00fcnde %84 d\u00fc\u015fm\u00fc\u015f coin dipten %14,5 toparland\u0131 ve 0,00694 direncinin \u00fcst\u00fcne \u00e7\u0131kt\u0131; fonlama -%0,038 ile shortlar \u00f6d\u00fcyor, a\u00e7\u0131k pozisyon %4,2 artarken s\u0131k\u0131\u015fma potansiyeli var. 20 g\u00fcnl\u00fck trend a\u015fa\u011f\u0131 ve son saat mumu \u00fcst i\u011fneli oldu\u011fu i\u00e7in yar\u0131m risk."
+   ],
+   "units": [
+    [
+     0.006958,
+     1013862.35
+    ]
+   ],
+   "ai_id": "o6b2bab4cWLFI",
+   "ai_guven": 34,
+   "ai_p": 0.404,
+   "ai_bozan": "0,00667 alt\u0131nda saatlik kapan\u0131\u015f",
+   "ai_a24": 0.01656539351851851,
+   "ai_R": 347.0988171095497,
+   "masraf": 0.0034999999999999996
   }
  },
  "giris_bek": {},
@@ -165,8 +198,8 @@
  "gun": {
   "gun": "2026-12-23",
   "bas": 35689.2,
-  "pct": -1.28,
-  "ms": 1798024004706,
+  "pct": -0.96,
+  "ms": 1798024272232,
   "kasa_sifir": "2026-12-21b",
   "bastan": "2026-12-22"
  },
@@ -422,6 +455,16 @@
    "limit",
    3.7,
    19.4
+  ],
+  [
+   1798024099467,
+   "WLFI",
+   "LONG",
+   0.006963,
+   0.006958,
+   "limit",
+   0.9,
+   7.2
   ]
  ],
  "k_plan": {},
