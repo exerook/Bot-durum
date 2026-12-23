@@ -1,14 +1,14 @@
-Wed Dec 23 01:42:21 PM UTC 2026
- 13:42:21 up 25 days, 15:49,  0 users,  load average: 0.29, 0.13, 0.10
+Wed Dec 23 01:52:31 PM UTC 2026
+ 13:52:31 up 25 days, 15:59,  0 users,  load average: 0.15, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         447          16           4         488         479
+Mem:             927         419          39           4         493         507
 Swap:           2047          50        1997
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
 bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 12:52:03 UTC NRestarts=0 MemoryCurrent=191713280 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 12:52:03 UTC NRestarts=0 MemoryCurrent=47730688 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 12:52:03 UTC NRestarts=0 MemoryCurrent=47734784 
 bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 12:52:03 UTC NRestarts=0 MemoryCurrent=37761024 
-heartbeat: 2026-12-23T13:42:20+00:00
+heartbeat: 2026-12-23T13:52:31+00:00
 kod: cce09d2 Günün tek işlemi kâğıt üstünde (+%5 / -%5, bütün bakiye); geçmiş kararlar aynı kuralla ölçülür; eski yılların sınavı not edildi
 oto guncelleme: active
 2026-12-23 09:10:32 guncellendi 344a616 Piyasa tarihi: 2013'ten beri dönemler, nedenleri, o havada ne tuttu ve bugüne en çok benzeyen günler baş tr | yeniden baslatildi | degisen: ai_islem.py ai_trader.py deploy/durum.sh deploy/oto_guncelle.sh tarih.py tests/test_tarih.py
