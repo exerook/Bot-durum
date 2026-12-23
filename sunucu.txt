@@ -1,15 +1,15 @@
-Wed Dec 23 11:11:14 AM UTC 2026
- 11:11:14 up 25 days, 13:17,  0 users,  load average: 0.07, 0.11, 0.09
+Wed Dec 23 11:21:23 AM UTC 2026
+ 11:21:23 up 25 days, 13:28,  0 users,  load average: 0.05, 0.08, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         435          40           4         477         492
+Mem:             927         461          41           4         450         466
 Swap:           2047          42        2005
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:01:16 UTC NRestarts=0 MemoryCurrent=188375040 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:01:16 UTC NRestarts=0 MemoryCurrent=43880448 
-bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:01:16 UTC NRestarts=0 MemoryCurrent=37748736 
-heartbeat: 2026-12-23T11:11:13+00:00
-kod: 81cdca3 Model karşılaştırması: baş tradera giden soru Opus 5.6'ya da sorulur, cevabı yalnız ölçülür (emir yok)
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:01:16 UTC NRestarts=0 MemoryCurrent=185131008 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:01:16 UTC NRestarts=0 MemoryCurrent=44277760 
+bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:01:16 UTC NRestarts=0 MemoryCurrent=37752832 
+heartbeat: 2026-12-23T11:21:17+00:00
+kod: b4753b0 Not: 69 TradingView indikatörünün ölçümü
 oto guncelleme: active
 2026-12-22 20:33:27 guncellendi ed570cd Kısmen dolan limit giriş borsada kaybolunca takılmaz: ALGO planın üçte biriyle kalmış, iptal 45 dakika t | yeniden baslatildi | degisen: bot.py tests/test_bot.py
 2026-12-23 06:59:38 guncellendi 5130236 Aynı yöne üçüncü işlem yarım riskle (tek bahis); borsada kaybolan limit emir için iptal tekrarlanmaz, y | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py tests/test_ai_islem.py tests/test_bot.py tests/test_kirilim.py
