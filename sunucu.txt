@@ -1,14 +1,14 @@
-Wed Dec 23 09:59:14 PM UTC 2026
- 21:59:14 up 26 days, 5 min,  0 users,  load average: 0.11, 0.07, 0.08
+Wed Dec 23 10:07:13 PM UTC 2026
+ 22:07:13 up 26 days, 13 min,  0 users,  load average: 0.22, 0.11, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         428          26           4         497         499
+Mem:             927         405          41           4         506         522
 Swap:           2047          69        1978
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 20:56:16 UTC NRestarts=0 MemoryCurrent=182276096 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 20:56:16 UTC NRestarts=0 MemoryCurrent=190570496 
 bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 20:56:16 UTC NRestarts=0 MemoryCurrent=46862336 
 bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 20:56:16 UTC NRestarts=0 MemoryCurrent=37949440 
-heartbeat: 2026-12-23T21:59:08+00:00
+heartbeat: 2026-12-23T22:07:11+00:00
 kod: 032dcc8 Avci icin uc boyutlu canli ekran (yalniz gosterim)
 oto guncelleme: active
 2026-12-23 17:59:48 guncellendi 06debb8 Kâğıt hesaplar: giriş, çıkış, komisyon ve fonlama gerçek BingX borsasından | yeniden baslatildi | degisen: ai_islem.py bingx.py deploy/panel.py gercek_masraf.py gunluk_tek.py seri.py tests/test_ai_islem.py tests/test_gercek_masraf.py tests/test_gunluk_tek.py tests/test_seri.py
