@@ -1,4 +1,4 @@
-# Bot durumu — 2026-12-23 17:59 UTC
+# Bot durumu — 2026-12-23 18:03 UTC
 
 Mod: GERCEK HESAP (yeni işlem açan sistem yok)
-Bakiye: 0.20 USDT · bugün %-23.54 · başlangıçtan (19.12 18:27 UTC, 0.27) beri -0.07
+Bakiye: 0.21 USDT · bugün %-23.58 · başlangıçtan (19.12 18:27 UTC, 0.27) beri -0.06

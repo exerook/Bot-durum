@@ -1,17 +1,17 @@
-Wed Dec 23 05:59:45 PM UTC 2026
- 17:59:45 up 25 days, 20:06,  0 users,  load average: 0.13, 0.09, 0.09
+Wed Dec 23 06:03:13 PM UTC 2026
+ 18:03:13 up 25 days, 20:09,  0 users,  load average: 0.10, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         410          36           4         506         516
+Mem:             927         290         161           4         500         636
 Swap:           2047          67        1980
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 16:47:15 UTC NRestarts=0 MemoryCurrent=194142208 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 16:47:15 UTC NRestarts=0 MemoryCurrent=46391296 
-bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 16:47:15 UTC NRestarts=0 MemoryCurrent=37937152 
-heartbeat: 2026-12-23T17:59:44+00:00
-kod: c6b1695 İkinci kâğıt: günün bütün yükselen ve düşenleri aday, hesap sıfırdan
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 17:59:48 UTC NRestarts=0 MemoryCurrent=45105152 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 17:59:48 UTC NRestarts=0 MemoryCurrent=44630016 
+bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 17:59:48 UTC NRestarts=0 MemoryCurrent=37912576 
+heartbeat: 2026-12-23T18:03:10+00:00
+kod: 06debb8 Kâğıt hesaplar: giriş, çıkış, komisyon ve fonlama gerçek BingX borsasından
 oto guncelleme: active
-2026-12-23 15:14:17 guncellendi 5e76383 İkinci kâğıt hesap: sınırsız işlem, aynı anda tek, 2x, kasanın yüzde 6'sında kapanır | yeniden baslatildi | degisen: ai_islem.py ayarlar.env deploy/konus.py deploy/panel.py seri.py sistem.py tests/test_env_dosya.py tests/test_panel.py tests/test_seri.py
 2026-12-23 15:54:30 guncellendi db14327 Kâğıt işlemin nedeni yarım kelimeyle kesilmez | yeniden baslatildi | degisen: gunluk_tek.py seri.py tests/test_seri.py
 2026-12-23 16:25:51 guncellendi ec27719 Eski açık kayıtlar coini kâğıt seçimden düşürmez | yeniden baslatildi | degisen: ai_islem.py tests/test_seri.py
 2026-12-23 16:47:15 guncellendi c6b1695 İkinci kâğıt: günün bütün yükselen ve düşenleri aday, hesap sıfırdan | yeniden baslatildi | degisen: ai_islem.py ayarlar.env deploy/panel.py seri.py sistem.py tests/test_seri.py
+2026-12-23 17:59:48 guncellendi 06debb8 Kâğıt hesaplar: giriş, çıkış, komisyon ve fonlama gerçek BingX borsasından | yeniden baslatildi | degisen: ai_islem.py bingx.py deploy/panel.py gercek_masraf.py gunluk_tek.py seri.py tests/test_ai_islem.py tests/test_gercek_masraf.py tests/test_gunluk_tek.py tests/test_seri.py
