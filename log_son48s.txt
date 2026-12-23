@@ -1,12 +1,3 @@
-Dec 22 20:09:09 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:09:09 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
-Dec 22 20:09:15 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:09:15 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
-Dec 22 20:09:21 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:09:21 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
-Dec 22 20:09:27 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:09:27 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
-Dec 22 20:09:34 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:09:34 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
-Dec 22 20:09:40 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:09:40 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
-Dec 22 20:09:46 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:09:46 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
-Dec 22 20:09:52 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:09:52 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
-Dec 22 20:09:58 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:09:58 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
 Dec 22 20:10:04 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:10:04 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
 Dec 22 20:10:11 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:10:11 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
 Dec 22 20:10:17 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:10:17 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
@@ -798,3 +789,12 @@ Dec 23 15:54:31 ubuntu-1gb-fsn1-1 python[962160]: 2026-12-23 15:54:31 [I] yapay 
 Dec 23 16:00:18 ubuntu-1gb-fsn1-1 python[962160]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 4 istek (son 10 sn 4): quote/klines 4 | borsa: BingX 100410: Too many requests, please retry later
 Dec 23 16:04:00 ubuntu-1gb-fsn1-1 python[962160]: 2026-12-23 16:04:00 [I] deneyim hafizasi: 314711 gecmis + 47235 canli kayit
 Dec 23 16:19:10 ubuntu-1gb-fsn1-1 python[962160]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 1 istek (son 10 sn 1): quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 23 16:25:51 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 23 16:25:51 ubuntu-1gb-fsn1-1 python[962160]: 2026-12-23 16:25:51 Bot durduruldu (guvenli kapanis)
+Dec 23 16:25:51 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 23 16:25:51 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 23 16:25:51 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 8.096s CPU time over 31min 21.472s wall clock time, 186.1M memory peak.
+Dec 23 16:25:51 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 23 16:25:52 ubuntu-1gb-fsn1-1 python[962774]: 2026-12-23 16:25:52 Bot basladi | DEMO (VST) | bakiye 521.20 USDT | yapay zeka trader (gozlem) | islem basi risk %2 | en cok 4 islem
+Dec 23 16:25:53 ubuntu-1gb-fsn1-1 python[962774]: 2026-12-23 16:25:53 [I] yapay zeka trader acik: kip gozlem, model claude-haiku-5-5, son onay claude-opus-5-5
+Dec 23 16:26:38 ubuntu-1gb-fsn1-1 python[962774]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 1 istek (son 10 sn 1): quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later

@@ -1,17 +1,17 @@
-Wed Dec 23 04:25:49 PM UTC 2026
- 16:25:49 up 25 days, 18:32,  0 users,  load average: 0.03, 0.06, 0.08
+Wed Dec 23 04:29:13 PM UTC 2026
+ 16:29:13 up 25 days, 18:35,  0 users,  load average: 0.06, 0.08, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         397          16           4         538         529
+Mem:             927         293         127           4         531         633
 Swap:           2047          67        1980
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 15:54:29 UTC NRestarts=0 MemoryCurrent=152948736 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 15:54:30 UTC NRestarts=0 MemoryCurrent=45854720 
-bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 15:54:30 UTC NRestarts=0 MemoryCurrent=37937152 
-heartbeat: 2026-12-23T16:25:43+00:00
-kod: db14327 Kâğıt işlemin nedeni yarım kelimeyle kesilmez
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 16:25:51 UTC NRestarts=0 MemoryCurrent=43597824 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 16:25:51 UTC NRestarts=0 MemoryCurrent=43864064 
+bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 16:25:51 UTC NRestarts=0 MemoryCurrent=37920768 
+heartbeat: 2026-12-23T16:29:13+00:00
+kod: ec27719 Eski açık kayıtlar coini kâğıt seçimden düşürmez
 oto guncelleme: active
-2026-12-23 14:12:38 guncellendi d0c1bb9 Yalnız günün tek işlemi: demo kapandı, yapay zekâ günde bir seçer; seçim ve sonuç telefona gider | yeniden baslatildi | degisen: ai_islem.py ayarlar.env deploy/konus.py deploy/panel.py gunluk_tek.py sistem.py tests/test_env_dosya.py tests/test_gunluk_tek.py tests/test_konus.py
 2026-12-23 14:32:44 guncellendi c5f8a42 Yalnız tek işlem kipinde demo haberleri telefona gitmez | yeniden baslatildi | degisen: bot.py tests/test_bot.py
 2026-12-23 15:14:17 guncellendi 5e76383 İkinci kâğıt hesap: sınırsız işlem, aynı anda tek, 2x, kasanın yüzde 6'sında kapanır | yeniden baslatildi | degisen: ai_islem.py ayarlar.env deploy/konus.py deploy/panel.py seri.py sistem.py tests/test_env_dosya.py tests/test_panel.py tests/test_seri.py
 2026-12-23 15:54:30 guncellendi db14327 Kâğıt işlemin nedeni yarım kelimeyle kesilmez | yeniden baslatildi | degisen: gunluk_tek.py seri.py tests/test_seri.py
+2026-12-23 16:25:51 guncellendi ec27719 Eski açık kayıtlar coini kâğıt seçimden düşürmez | yeniden baslatildi | degisen: ai_islem.py tests/test_seri.py
