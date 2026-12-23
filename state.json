@@ -1,170 +1,34 @@
 {
  "trades": {
-  "cb1I97968168ALGO": {
-   "symbol": "ALGO-USDT",
-   "side": "LONG",
-   "strat": "I",
-   "entry": 0.10469,
-   "stop": 0.10507,
-   "stop0": 0.1008,
-   "target": 0.1184,
-   "dist": 0.0038900000000000046,
-   "qty": 31643.8,
-   "risk_usdt": 123.09438200000014,
-   "risk_pct": 0.9999997721632616,
-   "opened_ms": 1797968276420,
-   "best": 0.11139,
-   "stop_id": "2135513017835151360",
-   "tp_id": "2135513021542916096",
-   "reasons": [
-    "YZ: 0,1022 direnci k\u0131r\u0131ld\u0131 ve 4 saattir \u00fcst\u00fcnde kapan\u0131yor; coin 24 saatte BTC'den 5,5 puan g\u00fc\u00e7l\u00fc, 20 g\u00fcnl\u00fck trend yukar\u0131 ve sat\u0131c\u0131lar kalabal\u0131k. Ancak 0,1054-0,1064 b\u00f6lgesinde \u00fcst i\u011fneler var ve ge\u00e7mi\u015f benzer durumlar zay\u0131f, bu y\u00fczden yar\u0131m risk."
-   ],
-   "units": [
-    [
-     0.10469,
-     31643.8
-    ]
-   ],
-   "ai_id": "o6b2ad10eALGO",
-   "ai_guven": 32,
-   "ai_p": 0.308,
-   "ai_bozan": "0,1022 alt\u0131nda saatlik kapan\u0131\u015f",
-   "ai_a24": 0.018724437627811855,
-   "ai_R": 134.68914497700015,
-   "masraf": 0.0034999999999999996,
-   "kostu": 1
-  },
-  "cb1I97984524KAS": {
-   "symbol": "KAS-USDT",
+  "cb1E98032306DIA": {
+   "symbol": "DIA-USDT",
    "side": "SHORT",
-   "strat": "I",
-   "entry": 0.02213,
-   "stop": 0.0231,
-   "stop0": 0.0231,
-   "target": 0.0207,
-   "dist": 0.0009699999999999986,
-   "qty": 376375.0,
-   "risk_usdt": 365.0837499999995,
-   "risk_pct": 0.9999997585710377,
-   "opened_ms": 1797984810379,
-   "best": 0.02152,
-   "stop_id": "2135531332896907264",
-   "tp_id": "2135531336399151104",
+   "strat": "E",
+   "entry": 0.183,
+   "stop": 0.1855,
+   "stop0": 0.1923,
+   "target": null,
+   "dist": 0.01159371790810726,
+   "qty": 999853.24,
+   "opened_ms": 1798032306781,
+   "best": 0.1807,
+   "stop_id": "2135730177152999424",
+   "tp_id": "",
    "reasons": [
-    "YZ: BTC %6,65 y\u00fckselirken KAS ancak %6,45 yapt\u0131. G\u00fcnl\u00fck ve 20 g\u00fcnl\u00fck trend a\u015fa\u011f\u0131, hacim haftal\u0131k ortalaman\u0131n 0,16 kat\u0131nda; 4 kez dokunulan 0,02228 direncinin dibinde duruyor. Long/short oran\u0131 1,61'e y\u0131\u011f\u0131lm\u0131\u015f ve a\u00e7\u0131k pozisyon %16 artt\u0131; hacimsiz y\u00fckseli\u015fte longlar s\u0131k\u0131\u015fabilir."
+    "elle acildi, bot takipte"
    ],
    "units": [
     [
-     0.02213,
-     376375.0
+     0.183,
+     999853.24
     ]
    ],
-   "ai_id": "o6b2b10eeKAS",
-   "ai_guven": 33,
-   "ai_p": 0.398,
-   "ai_bozan": "0,0231 \u00fcst\u00fcnde saatlik kapan\u0131\u015f",
-   "ai_a24": 0.014443945517138143,
-   "ai_R": 394.23587562499944,
-   "masraf": 0.0034999999999999996
-  },
-  "cb1I97986259ETH": {
-   "symbol": "ETH-USDT",
-   "side": "SHORT",
-   "strat": "I",
-   "entry": 1527.02,
-   "stop": 1590.0,
-   "stop0": 1590.0,
-   "target": 1420.0,
-   "dist": 62.98000000000002,
-   "qty": 5.09,
-   "risk_usdt": 320.5682000000001,
-   "risk_pct": 0.9993555953967347,
-   "opened_ms": 1797986334985,
-   "best": 1504.26,
-   "stop_id": "2135535589050114048",
-   "tp_id": "2135535590262267904",
-   "reasons": [
-    "YZ: BTC %6,65 y\u00fckselirken ETH yaln\u0131z %2,96 yapt\u0131, 20 g\u00fcnl\u00fck trend a\u015fa\u011f\u0131 ve longlar 1,62 oranla kalabal\u0131k; son saatte %2,2 d\u00fc\u015f\u00fcp 1534,85 k\u0131r\u0131l\u0131m\u0131n\u0131n alt\u0131na geri indi. Stop 24 saatin tepesi 1583,7'nin \u00fcst\u00fcnde, hedef 1416-1440 aras\u0131ndaki \u00e7ok dokunulmu\u015f destek b\u00f6lgesi."
-   ],
-   "units": [
-    [
-     1527.02,
-     5.09
-    ]
-   ],
-   "ai_id": "o6b2b17b1ETH",
-   "ai_guven": 32,
-   "ai_p": 0.381,
-   "ai_bozan": "1590 \u00fcst\u00fcnde saatlik kapan\u0131\u015f",
-   "ai_a24": 0.012740358441671566,
-   "ai_R": 349.64679058757713,
-   "masraf": 0.003741199307486532
-  },
-  "cb1I97986259ONDO": {
-   "symbol": "ONDO-USDT",
-   "side": "SHORT",
-   "strat": "I",
-   "entry": 0.1552,
-   "stop": 0.1668,
-   "stop0": 0.1668,
-   "target": 0.134,
-   "dist": 0.0116,
-   "qty": 28356.85,
-   "risk_usdt": 328.93945999999994,
-   "risk_pct": 0.999999713222947,
-   "opened_ms": 1797986481380,
-   "best": 0.1513,
-   "stop_id": "2135536203058470912",
-   "tp_id": "2135536204685860864",
-   "reasons": [
-    "YZ: 30 g\u00fcnde %45, 7 g\u00fcnde %22 d\u00fc\u015fm\u00fc\u015f coin; 0,165 tepesinde ola\u011fan\u0131n 4,9 kat\u0131 hacimle %4 \u00fcst i\u011fne b\u0131rakt\u0131 ve son saatte %4,85 geri verdi, BTC'nin de 1,2 puan gerisinde. Benzer ge\u00e7mi\u015f durumlarda short planlar taban\u0131n \u00fcst\u00fcnde sonu\u00e7 verdi."
-   ],
-   "units": [
-    [
-     0.1552,
-     28356.85
-    ]
-   ],
-   "ai_id": "o6b2b17b1ONDO",
-   "ai_guven": 33,
-   "ai_p": 0.416,
-   "ai_bozan": "0,1665 \u00fcst\u00fcnde saatlik kapan\u0131\u015f",
-   "ai_a24": 0.034454096954096944,
-   "ai_R": 347.54174392671183,
-   "masraf": 0.004226847370119396
-  },
-  "cb1I98024044WLFI": {
-   "symbol": "WLFI-USDT",
-   "side": "LONG",
-   "strat": "I",
-   "entry": 0.006958,
-   "stop": 0.00664,
-   "stop0": 0.00664,
-   "target": 0.00754,
-   "dist": 0.0003179999999999997,
-   "qty": 1013862.35,
-   "risk_usdt": 322.4082272999997,
-   "risk_pct": 0.9999999927614203,
-   "opened_ms": 1798024099467,
-   "best": 0.007366,
-   "stop_id": "2135693984788996096",
-   "tp_id": "2135693986009538560",
-   "reasons": [
-    "YZ: 30 g\u00fcnde %84 d\u00fc\u015fm\u00fc\u015f coin dipten %14,5 toparland\u0131 ve 0,00694 direncinin \u00fcst\u00fcne \u00e7\u0131kt\u0131; fonlama -%0,038 ile shortlar \u00f6d\u00fcyor, a\u00e7\u0131k pozisyon %4,2 artarken s\u0131k\u0131\u015fma potansiyeli var. 20 g\u00fcnl\u00fck trend a\u015fa\u011f\u0131 ve son saat mumu \u00fcst i\u011fneli oldu\u011fu i\u00e7in yar\u0131m risk."
-   ],
-   "units": [
-    [
-     0.006958,
-     1013862.35
-    ]
-   ],
-   "ai_id": "o6b2bab4cWLFI",
-   "ai_guven": 34,
-   "ai_p": 0.404,
-   "ai_bozan": "0,00667 alt\u0131nda saatlik kapan\u0131\u015f",
-   "ai_a24": 0.01656539351851851,
-   "ai_R": 347.0988171095497,
-   "masraf": 0.0034999999999999996
+   "fren": true,
+   "net": -483.08,
+   "tepe": 0.0,
+   "cikis_oid": "2135729787147128832",
+   "cikis_neden": "acil fren: eklemeyle zarar hesab\u0131n %9'ini ge\u00e7ti",
+   "kendi_kapatti": 0.1857
   }
  },
  "giris_bek": {},
@@ -177,17 +41,20 @@
   "bas": 0,
   "yarim_n": null,
   "dur": "",
-  "kum": -1831.4,
+  "kum": -2238.13,
   "tepe": 0.0,
   "son_zarar": {
    "COMP|SHORT": 1797973628606,
    "LDO|SHORT": 1797976279592,
    "NOT|SHORT": 1797976376163,
-   "STRK|LONG": 1798022776496
+   "STRK|LONG": 1798022776496,
+   "WLFI|LONG": 1798032412076,
+   "KAS|SHORT": 1798032422127,
+   "ONDO|SHORT": 1798032422127
   },
   "onay": "claude-opus-5-5",
   "aylik": 96.0,
-  "gun_net": -0.984,
+  "gun_net": -2.187,
   "gun": "2026-12-23"
  },
  "ai_plan": {},
@@ -198,8 +65,8 @@
  "gun": {
   "gun": "2026-12-23",
   "bas": 35689.2,
-  "pct": -2.3,
-  "ms": 1798032101240,
+  "pct": -6.17,
+  "ms": 1798032707825,
   "kasa_sifir": "2026-12-21b",
   "bastan": "2026-12-22"
  },
@@ -267,6 +134,71 @@
    "YZ: G\u00fcnl\u00fck, 4 saatlik ve saatlik trend yukar\u0131; 4 saatte %17 \u00e7\u0131kt\u0131 ve 0,0578 tepesinin hemen alt\u0131nda duruyor, 0,0545'e gelen d\u00fc\u015f\u00fc\u015fler hemen al\u0131nd\u0131 (saatlikte %4,3 alt i\u011fne). Kalabal\u0131k dengede ve fonlama d\u00fc\u015f\u00fck, 0,0594 \u00fcst\u00fcnde 0,0635'e kadar seviye az.",
    "o6b2b10eeSTRK",
    15.86
+  ],
+  [
+   1798032412076,
+   "WLFI",
+   "LONG",
+   -0.7,
+   -242.15,
+   34,
+   2.3,
+   "elle kapat\u0131ld\u0131",
+   "YZ: 30 g\u00fcnde %84 d\u00fc\u015fm\u00fc\u015f coin dipten %14,5 toparland\u0131 ve 0,00694 direncinin \u00fcst\u00fcne \u00e7\u0131kt\u0131; fonlama -%0,038 ile shortlar \u00f6d\u00fcyor, a\u00e7\u0131k pozisyon %4,2 artarken s\u0131k\u0131\u015fma potansiyeli var. 20 g\u00fcnl\u00fck trend a\u015fa\u011f\u0131 ve son saat mumu \u00fcst i\u011fneli oldu\u011fu i\u00e7in yar\u0131m risk.",
+   "o6b2bab4cWLFI",
+   20.32
+  ],
+  [
+   1798032422127,
+   "ALGO",
+   "LONG",
+   0.47,
+   62.79,
+   32,
+   17.8,
+   "elle kapat\u0131ld\u0131",
+   "YZ: 0,1022 direnci k\u0131r\u0131ld\u0131 ve 4 saattir \u00fcst\u00fcnde kapan\u0131yor; coin 24 saatte BTC'den 5,5 puan g\u00fc\u00e7l\u00fc, 20 g\u00fcnl\u00fck trend yukar\u0131 ve sat\u0131c\u0131lar kalabal\u0131k. Ancak 0,1054-0,1064 b\u00f6lgesinde \u00fcst i\u011fneler var ve ge\u00e7mi\u015f benzer durumlar zay\u0131f, bu y\u00fczden yar\u0131m risk.",
+   "o6b2ad10eALGO",
+   24.6
+  ],
+  [
+   1798032422127,
+   "KAS",
+   "SHORT",
+   -0.48,
+   -189.08,
+   33,
+   13.2,
+   "elle kapat\u0131ld\u0131",
+   "YZ: BTC %6,65 y\u00fckselirken KAS ancak %6,45 yapt\u0131. G\u00fcnl\u00fck ve 20 g\u00fcnl\u00fck trend a\u015fa\u011f\u0131, hacim haftal\u0131k ortalaman\u0131n 0,16 kat\u0131nda; 4 kez dokunulan 0,02228 direncinin dibinde duruyor. Long/short oran\u0131 1,61'e y\u0131\u011f\u0131lm\u0131\u015f ve a\u00e7\u0131k pozisyon %16 artt\u0131; hacimsiz y\u00fckseli\u015fte longlar s\u0131k\u0131\u015fabilir.",
+   "o6b2b10eeKAS",
+   21.13
+  ],
+  [
+   1798032422127,
+   "ETH",
+   "SHORT",
+   0.11,
+   37.04,
+   32,
+   12.8,
+   "elle kapat\u0131ld\u0131",
+   "YZ: BTC %6,65 y\u00fckselirken ETH yaln\u0131z %2,96 yapt\u0131, 20 g\u00fcnl\u00fck trend a\u015fa\u011f\u0131 ve longlar 1,62 oranla kalabal\u0131k; son saatte %2,2 d\u00fc\u015f\u00fcp 1534,85 k\u0131r\u0131l\u0131m\u0131n\u0131n alt\u0131na geri indi. Stop 24 saatin tepesi 1583,7'nin \u00fcst\u00fcnde, hedef 1416-1440 aras\u0131ndaki \u00e7ok dokunulmu\u015f destek b\u00f6lgesi.",
+   "o6b2b17b1ETH",
+   22.23
+  ],
+  [
+   1798032422127,
+   "ONDO",
+   "SHORT",
+   -0.22,
+   -75.33,
+   33,
+   12.8,
+   "elle kapat\u0131ld\u0131",
+   "YZ: 30 g\u00fcnde %45, 7 g\u00fcnde %22 d\u00fc\u015fm\u00fc\u015f coin; 0,165 tepesinde ola\u011fan\u0131n 4,9 kat\u0131 hacimle %4 \u00fcst i\u011fne b\u0131rakt\u0131 ve son saatte %4,85 geri verdi, BTC'nin de 1,2 puan gerisinde. Benzer ge\u00e7mi\u015f durumlarda short planlar taban\u0131n \u00fcst\u00fcnde sonu\u00e7 verdi.",
+   "o6b2b17b1ONDO",
+   12.66
   ]
  ],
  "biten": [
@@ -313,6 +245,61 @@
    "cikis": 0.05282,
    "neden": "stop",
    "gerekce": "G\u00fcnl\u00fck, 4 saatlik ve saatlik trend yukar\u0131; 4 saatte %17 \u00e7\u0131kt\u0131 ve 0,0578 tepesinin hemen alt\u0131nda duruyor, 0,0545'e gelen d\u00fc\u015f\u00fc\u015fler hemen al\u0131nd\u0131 (saatlikte %4,3 alt i\u011fne). Kalabal\u0131k dengede ve fonlama d\u00fc\u015f\u00fck, 0,0594 \u00fcst\u00fcnde 0,0635'e kadar seviye az."
+  },
+  {
+   "t": 1798032412076,
+   "c": "WLFI",
+   "y": "LONG",
+   "k": "I",
+   "net": -242.15,
+   "giris": 0.006958,
+   "cikis": 0.006726,
+   "neden": "elle kapat\u0131ld\u0131",
+   "gerekce": "30 g\u00fcnde %84 d\u00fc\u015fm\u00fc\u015f coin dipten %14,5 toparland\u0131 ve 0,00694 direncinin \u00fcst\u00fcne \u00e7\u0131kt\u0131; fonlama -%0,038 ile shortlar \u00f6d\u00fcyor, a\u00e7\u0131k pozisyon %4,2 artarken s\u0131k\u0131\u015fma potansiyeli var. 20 g\u00fcnl\u00fck trend a\u015fa\u011f\u0131 ve son saat mumu \u00fcst i\u011fneli oldu\u011fu i\u00e7in yar\u0131m risk."
+  },
+  {
+   "t": 1798032422127,
+   "c": "ALGO",
+   "y": "LONG",
+   "k": "I",
+   "net": 62.79,
+   "giris": 0.10469,
+   "cikis": 0.10678,
+   "neden": "elle kapat\u0131ld\u0131",
+   "gerekce": "0,1022 direnci k\u0131r\u0131ld\u0131 ve 4 saattir \u00fcst\u00fcnde kapan\u0131yor; coin 24 saatte BTC'den 5,5 puan g\u00fc\u00e7l\u00fc, 20 g\u00fcnl\u00fck trend yukar\u0131 ve sat\u0131c\u0131lar kalabal\u0131k. Ancak 0,1054-0,1064 b\u00f6lgesinde \u00fcst i\u011fneler var ve ge\u00e7mi\u015f benzer durumlar zay\u0131f, bu y\u00fczden yar\u0131m risk."
+  },
+  {
+   "t": 1798032422127,
+   "c": "KAS",
+   "y": "SHORT",
+   "k": "I",
+   "net": -189.08,
+   "giris": 0.02213,
+   "cikis": 0.02261,
+   "neden": "elle kapat\u0131ld\u0131",
+   "gerekce": "BTC %6,65 y\u00fckselirken KAS ancak %6,45 yapt\u0131. G\u00fcnl\u00fck ve 20 g\u00fcnl\u00fck trend a\u015fa\u011f\u0131, hacim haftal\u0131k ortalaman\u0131n 0,16 kat\u0131nda; 4 kez dokunulan 0,02228 direncinin dibinde duruyor. Long/short oran\u0131 1,61'e y\u0131\u011f\u0131lm\u0131\u015f ve a\u00e7\u0131k pozisyon %16 artt\u0131; hacimsiz y\u00fckseli\u015fte longlar s\u0131k\u0131\u015fabilir."
+  },
+  {
+   "t": 1798032422127,
+   "c": "ETH",
+   "y": "SHORT",
+   "k": "I",
+   "net": 37.04,
+   "giris": 1527.02,
+   "cikis": 1518.22,
+   "neden": "elle kapat\u0131ld\u0131",
+   "gerekce": "BTC %6,65 y\u00fckselirken ETH yaln\u0131z %2,96 yapt\u0131, 20 g\u00fcnl\u00fck trend a\u015fa\u011f\u0131 ve longlar 1,62 oranla kalabal\u0131k; son saatte %2,2 d\u00fc\u015f\u00fcp 1534,85 k\u0131r\u0131l\u0131m\u0131n\u0131n alt\u0131na geri indi. Stop 24 saatin tepesi 1583,7'nin \u00fcst\u00fcnde, hedef 1416-1440 aras\u0131ndaki \u00e7ok dokunulmu\u015f destek b\u00f6lgesi."
+  },
+  {
+   "t": 1798032422127,
+   "c": "ONDO",
+   "y": "SHORT",
+   "k": "I",
+   "net": -75.33,
+   "giris": 0.1552,
+   "cikis": 0.1577,
+   "neden": "elle kapat\u0131ld\u0131",
+   "gerekce": "30 g\u00fcnde %45, 7 g\u00fcnde %22 d\u00fc\u015fm\u00fc\u015f coin; 0,165 tepesinde ola\u011fan\u0131n 4,9 kat\u0131 hacimle %4 \u00fcst i\u011fne b\u0131rakt\u0131 ve son saatte %4,85 geri verdi, BTC'nin de 1,2 puan gerisinde. Benzer ge\u00e7mi\u015f durumlarda short planlar taban\u0131n \u00fcst\u00fcnde sonu\u00e7 verdi."
   }
  ],
  "limit_olcum": [
