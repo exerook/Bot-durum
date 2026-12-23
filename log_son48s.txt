@@ -1,5 +1,3 @@
-Dec 22 20:07:37 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:07:37 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
-Dec 22 20:07:43 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:07:43 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
 Dec 22 20:07:49 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:07:49 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
 Dec 22 20:07:55 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:07:55 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
 Dec 22 20:08:01 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:08:01 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
@@ -798,3 +796,5 @@ Dec 23 15:14:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piram
 Dec 23 15:14:17 ubuntu-1gb-fsn1-1 python[961484]: 2026-12-23 15:14:17 Bot basladi | DEMO (VST) | bakiye 520.62 USDT | yapay zeka trader (gozlem) | islem basi risk %2 | en cok 4 islem
 Dec 23 15:14:17 ubuntu-1gb-fsn1-1 python[961484]: 2026-12-23 15:14:17 [I] yapay zeka trader acik: kip gozlem, model claude-haiku-5-5, son onay claude-opus-5-5
 Dec 23 15:20:04 ubuntu-1gb-fsn1-1 python[961484]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 1 istek (son 10 sn 1): quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 23 15:30:04 ubuntu-1gb-fsn1-1 python[961484]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 3 istek (son 10 sn 3): quote/klines 3 | borsa: BingX 100410: Too many requests, please retry later
+Dec 23 15:34:01 ubuntu-1gb-fsn1-1 python[961484]: 2026-12-23 15:34:01 [I] deneyim hafizasi: 314711 gecmis + 47234 canli kayit
