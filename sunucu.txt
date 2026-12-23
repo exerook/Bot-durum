@@ -1,14 +1,14 @@
-Wed Dec 23 07:02:41 AM UTC 2026
- 07:02:41 up 25 days,  9:09,  0 users,  load average: 0.15, 0.16, 0.10
+Wed Dec 23 07:07:13 AM UTC 2026
+ 07:07:13 up 25 days,  9:13,  0 users,  load average: 0.22, 0.20, 0.13
                total        used        free      shared  buff/cache   available
-Mem:             927         319          91           4         542         608
+Mem:             927         458          10           4         483         468
 Swap:           2047          42        2005
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 06:59:37 UTC NRestarts=0 MemoryCurrent=45367296 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 06:59:38 UTC NRestarts=0 MemoryCurrent=41566208 
-bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 06:59:38 UTC NRestarts=0 MemoryCurrent=37769216 
-heartbeat: 2026-12-23T07:02:36+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 06:59:37 UTC NRestarts=0 MemoryCurrent=198004736 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 06:59:38 UTC NRestarts=0 MemoryCurrent=43532288 
+bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 06:59:38 UTC NRestarts=0 MemoryCurrent=37781504 
+heartbeat: 2026-12-23T07:07:09+00:00
 kod: 5130236 Aynı yöne üçüncü işlem yarım riskle (tek bahis); borsada kaybolan limit emir için iptal tekrarlanmaz, yarım kalan giriş tamamlanır
 oto guncelleme: active
 2026-12-22 16:44:17 guncellendi ef50146 Haber saati açık yazılır (21 saat sonra, yarın 16:30): yapay zekâ ertesi günün verisini bu akşam sanıp | yeniden baslatildi | degisen: ai_trader.py bot.py tests/test_bot.py yardim.py
