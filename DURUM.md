@@ -1,29 +1,29 @@
-# Bot durumu — 2026-12-23 10:41 UTC
+# Bot durumu — 2026-12-23 10:51 UTC
 
 Mod: DEMO (VST)
-Bakiye: 35,343.18 USDT · bugün %-0.97 · başlangıçtan (22.12 09:56 UTC, 37,007.24) beri -1,664.06
+Bakiye: 35,305.06 USDT · bugün %-1.07 · başlangıçtan (22.12 09:56 UTC, 37,007.24) beri -1,702.18
 Bot tuşu: açık
 Sorun: yok
 Açık: [I] ALGO-USDT LONG 31643.8 adet · giriş 0.10469 · stop 0.10507 · hedef 0.1184 · 22.12 19:37 UTC
-Açık: [I] STRK-USDT LONG 99729.5 adet · giriş 0.05625 · stop 0.0529 · hedef 0.0635 · 23.12 00:08 UTC
 Açık: [I] KAS-USDT SHORT 376375 adet · giriş 0.02213 · stop 0.0231 · hedef 0.0207 · 23.12 00:13 UTC
 Açık: [I] ETH-USDT SHORT 5.09 adet · giriş 1527.02 · stop 1590 · hedef 1420 · 23.12 00:38 UTC
 Açık: [I] ONDO-USDT SHORT 28356.8 adet · giriş 0.1552 · stop 0.1668 · hedef 0.134 · 23.12 00:41 UTC
+Bitti: 23.12 10:46 [I] STRK LONG -347.51 USDT · stop
 Bitti: 22.12 21:52 [I] NOT SHORT -366.16 USDT · stop
 Bitti: 22.12 21:51 [I] LDO SHORT -758.07 USDT · stop
 Bitti: 22.12 21:07 [I] COMP SHORT -359.66 USDT · stop
 
 YAPAY ZEKÂ TRADER (tür I; DEMO işlem açar): çalışıyor · claude-haiku-5-5 · çağrı 314 (hata 1, yarım kalıp yeniden sorulan 5, okunamayan 0) · harcama ~3.94 USD (bugün 0.39) · ön bellek tarama: okunan %89 (849 bin token) · SON ONAY claude-opus-5-5: çağrı 105 (hata 0, okunamayan 0, bütçeden atlanan 128), kendiliğinden fırsat bakışı 14, gir 14 / bekle 52 / girme 74, harcama ~8.44 USD (bugün 0.33 / 1.9) · son 31 gün toplam ~13.56 / 96 USD (konuşma dahil: 1.22)
-YZ tarayıcı: 316 tarama · son 7 dk önce: 62 coin, 156 sn (okunamayan / yeni 0) · en çok yükselen: DIA %+82.7, LONGXIA %+35.7, TOWNS %+31.8, INIT %+28.8, KOMA %+18.6 (çok az işlem görüyor), ZEC %+15.8, STRK %+14.8, FLUX %+13.6 (çok az işlem görüyor), RIVER %+13.4, MEME %+13.1 (çok az işlem görüyor) · en çok düşen: O %-38.5, BTW %-28.5, ALM %-24.6, BMT %-17.1, NAIWA %-14.8, ETCHY %-14.6 (çok az işlem görüyor), ICNT %-13.9, PHAROS %-13.9 (çok az işlem görüyor), CLAWDE %-12.9 (çok az işlem görüyor), AGENC %-12.3 (çok az işlem görüyor) · ani hareket taraması 46 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: yok · öne çıkan: O g- 4s- 1s- 24s-39.5% 7g-81.9% hacim x3.2, BTW g- 4s- 1s- 24s-28.9% 7g-74.7% hacim x2.3, TOWNS g0 4s+ 1s+ 24s+31.5% 7g+19.4% hacim x8.0
+YZ tarayıcı: 316 tarama · son 17 dk önce: 62 coin, 156 sn (okunamayan / yeni 0) · en çok yükselen: DIA %+82.7, LONGXIA %+35.7, TOWNS %+31.8, INIT %+28.8, KOMA %+18.6 (çok az işlem görüyor), ZEC %+15.8, STRK %+14.8, FLUX %+13.6 (çok az işlem görüyor), RIVER %+13.4, MEME %+13.1 (çok az işlem görüyor) · en çok düşen: O %-38.5, BTW %-28.5, ALM %-24.6, BMT %-17.1, NAIWA %-14.8, ETCHY %-14.6 (çok az işlem görüyor), ICNT %-13.9, PHAROS %-13.9 (çok az işlem görüyor), CLAWDE %-12.9 (çok az işlem görüyor), AGENC %-12.3 (çok az işlem görüyor) · ani hareket taraması 46 · demoda alış-satış farkı geniş olduğu için yerine başkası bakılan: yok · öne çıkan: O g- 4s- 1s- 24s-39.5% 7g-81.9% hacim x3.2, BTW g- 4s- 1s- 24s-28.9% 7g-74.7% hacim x2.3, TOWNS g0 4s+ 1s+ 24s+31.5% 7g+19.4% hacim x8.0
 YZ takip listesi (63 coin): BingX demoda 55 · bu taramaya listeden giren: ZK, KAS, BLUR, NOT, SEI, SIREN, AUCTION, LAYER · çok az işlem gören: BIO, ENJ, HMSTR, DEXE, LAB, TREE, SYN, RAVE, RE, BEAT, H, SAHARA, S, XAI, BASED, FLUID, KAT, GENIUS, MEGA, PRL, COAI, MOVE, ZKC, NAORIS, SXT, G, SYRUP, SKL, OPN, SAGA, REZ, GRASS, C, PARTI, CHIP, BLEND, KMNO, JST, BERA, ARPA, XCN · BingX'te yok: CARDS, XDC, EDEN, BELIEVE, VANRY, CITY, TRUMP, SPELL · fiyat: BIO 0.01286, ENJ 0.01517, HOME 0.00731, ZK 0.006096, HMSTR 9.8e-05, DEXE 0.861, LAB 0.02025, TREE 0.02275, SYN 0.0791, BTC 47285.9, SKYAI 0.10623, RAVE 0.05748, RE 0.1389, BEAT 0.04196, H 0.004127, SIREN 0.00959, SAHARA 0.003722, S 0.02507, XAI 0.004272, BASED 0.06194, ADA 0.1278, BLUR 0.002916, FLUID 1.13, KAT 0.00241, GENIUS 0.2024, NOT 0.00027, MEGA 0.03781, PRL 0.05151, COAI 0.1667, MOVE 0.003547, ZKC 0.01746, NAORIS 0.01633, SXT 0.006655, G 0.002332, SYRUP 0.06554, SKL 0.002359, OPN 0.02297, SAGA 0.0122, LAYER 0.03366, SEI 0.0306, AUCTION 1.965, REZ 0.002304, GRASS 0.3011, C 0.04874, PARTI 0.03002, ENA 0.12068, KAS 0.02202, CHIP 0.01749, WLFI 0.006765, BLEND 0.0349, KMNO 0.01703, JST 0.16791, BERA 0.06416, ARPA 0.006814, XCN 0.002526
 YZ deneyim hafızası: 359,783 durum (314,711 geçmiş 2 yıl + 45,072 canlı) · kalıcı karar defteri: 681 sonuç · ölçüm: tek başına masraftan sonra kazandırmıyor (demo -0,02R); yalnız bağlam
-YZ demo işlemleri (masraf sonrası): 3 işlem · kazanma %0 · ort kazanç +0.00R / kayıp -0.96R · kâr faktörü 0.0 · net -2.89R (-1,483.89 USDT) · en büyük düşüş 2.89R · gerçek hesap masrafıyla yaklaşık -2.75R (3 işlem) · kural: 30 işlemde eksiyse boy yarıya iner / durur
+YZ demo işlemleri (masraf sonrası): 4 işlem · kazanma %0 · ort kazanç +0.00R / kayıp -0.97R · kâr faktörü 0.0 · net -3.87R (-1,831.40 USDT) · en büyük düşüş 3.87R · gerçek hesap masrafıyla yaklaşık -3.70R (4 işlem) · kural: 30 işlemde eksiyse boy yarıya iner / durur
   YZ bitti: COMP SHORT -0.92R (-359.66 USDT) · güven %33 · 6.5 saat · stop · plana hiç dokunulmasaydı -1.00R
   YZ bitti: LDO SHORT -1.00R (-758.07 USDT) · güven %37 · 6 saat · stop · plana hiç dokunulmasaydı -1.00R
   YZ bitti: NOT SHORT -0.97R (-366.16 USDT) · güven %33 · 5 saat · stop · plana hiç dokunulmasaydı -1.00R
+  YZ bitti: STRK LONG -0.98R (-347.51 USDT) · güven %36 · 10.6 saat · stop
 YZ yönetim ölçümü (3 işlem): yapay zekânın yönetimiyle ort -0.96R, plana hiç dokunulmasaydı -1.00R
   YZ açık: ALGO LONG giriş 0.10469 · stop 0.10507 · hedef 0.1184 · güven %32 · YZ: 0,1022 direnci kırıldı ve 4 saattir üstünde kapanıyor; coin 24 saatte BTC'den 5,5 puan güçlü, 20 günlük trend yukarı ve satıcılar kalabalık.
-  YZ açık: STRK LONG giriş 0.05625 · stop 0.0529 · hedef 0.0635 · güven %36 · YZ: Günlük, 4 saatlik ve saatlik trend yukarı; 4 saatte %17 çıktı ve 0,0578 tepesinin hemen altında duruyor, 0,0545'e gelen düşüşler hemen alındı (saatlikte…
   YZ açık: KAS SHORT giriş 0.02213 · stop 0.0231 · hedef 0.0207 · güven %33 · YZ: BTC %6,65 yükselirken KAS ancak %6,45 yaptı. Günlük ve 20 günlük trend aşağı, hacim haftalık ortalamanın 0,16 katında; 4 kez dokunulan 0,02228 direncinin…
   YZ açık: ETH SHORT giriş 1527.02 · stop 1590 · hedef 1420 · güven %32 · YZ: BTC %6,65 yükselirken ETH yalnız %2,96 yaptı, 20 günlük trend aşağı ve longlar 1,62 oranla kalabalık; son saatte %2,2 düşüp 1534,85 kırılımının altına…
   YZ açık: ONDO SHORT giriş 0.1552 · stop 0.1668 · hedef 0.134 · güven %33 · YZ: 30 günde %45, 7 günde %22 düşmüş coin; 0,165 tepesinde olağanın 4,9 katı hacimle %4 üst iğne bıraktı ve son saatte %4,85 geri verdi, BTC'nin de 1,2 puan…
@@ -47,4 +47,4 @@ YZ son tarama (23.12 10:34 UTC), küçük modelin piyasa özeti: BTC 47.150 dola
   öneri (küçük model): ICNT girme SHORT güven %38: BTC %3,9 yükselirken 24 saatte %13,8 düştü, 1 ve 4 saatte aşağı; BTC'nin gerisinde LONG tersi kötü. Günlük ve 20 gün yukarı olduğu için fikir zayıf, girme.
   öneri (küçük model): MIRANETWORK girme SHORT güven %35: Günlük ve 4 saat yatay; 0,0264 direncine 11 dokunuş, 0,0241 ve 0,0229 destekleri arasında aralık. Aralık masrafın birkaç katı kadar kazandırmıyor, net yön yok.
 Yaklaşan ABD verisi: 23.12 13:30 UTC Core PCE Price Index m/m, 23.12 13:30 UTC Final GDP q/q
-Durum dosyası alanları: {"trades": 5, "giris_bek": 0, "elle_gor": 0, "ai_i": 14, "ai_plan": 0, "tek_bas": 2, "gun": 6, "haber_ms": 1798009261932, "surum": 2, "haber": 2, "ai_karne": 3, "biten": 3, "limit_olcum": 14, "k_plan": 0, "k_i": 0, "k_karne": 0, "eski": 2}
+Durum dosyası alanları: {"trades": 4, "giris_bek": 0, "elle_gor": 0, "ai_i": 14, "ai_plan": 0, "tek_bas": 2, "gun": 6, "haber_ms": 1798009261932, "surum": 2, "haber": 2, "ai_karne": 4, "biten": 4, "limit_olcum": 14, "k_plan": 0, "k_i": 0, "k_karne": 0, "eski": 2}

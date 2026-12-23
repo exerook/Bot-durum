@@ -34,39 +34,6 @@
    "masraf": 0.0034999999999999996,
    "kostu": 1
   },
-  "cb1I97984524STRK": {
-   "symbol": "STRK-USDT",
-   "side": "LONG",
-   "strat": "I",
-   "entry": 0.05625,
-   "stop": 0.0529,
-   "stop0": 0.0529,
-   "target": 0.0635,
-   "dist": 0.003349999999999999,
-   "qty": 99729.465,
-   "risk_usdt": 334.09370774999985,
-   "risk_pct": 0.9999999907933232,
-   "opened_ms": 1797984535792,
-   "best": 0.05711,
-   "stop_id": "2135528043031650304",
-   "tp_id": "2135528044206055424",
-   "reasons": [
-    "YZ: G\u00fcnl\u00fck, 4 saatlik ve saatlik trend yukar\u0131; 4 saatte %17 \u00e7\u0131kt\u0131 ve 0,0578 tepesinin hemen alt\u0131nda duruyor, 0,0545'e gelen d\u00fc\u015f\u00fc\u015fler hemen al\u0131nd\u0131 (saatlikte %4,3 alt i\u011fne). Kalabal\u0131k dengede ve fonlama d\u00fc\u015f\u00fck, 0,0594 \u00fcst\u00fcnde 0,0635'e kadar seviye az."
-   ],
-   "units": [
-    [
-     0.05625,
-     99729.465
-    ]
-   ],
-   "ai_id": "o6b2b10eeSTRK",
-   "ai_guven": 36,
-   "ai_p": 0.403,
-   "ai_bozan": "0,0530 alt\u0131nda saatlik kapan\u0131\u015f",
-   "ai_a24": 0.030444189332391392,
-   "ai_R": 353.72794617187486,
-   "masraf": 0.0034999999999999996
-  },
   "cb1I97984524KAS": {
    "symbol": "KAS-USDT",
    "side": "SHORT",
@@ -177,18 +144,18 @@
   "bas": 0,
   "yarim_n": null,
   "dur": "",
-  "kum": -1483.89,
+  "kum": -1831.4,
   "tepe": 0.0,
   "son_zarar": {
-   "FOGO|SHORT": 1797912435791,
    "COMP|SHORT": 1797973628606,
    "LDO|SHORT": 1797976279592,
-   "NOT|SHORT": 1797976376163
+   "NOT|SHORT": 1797976376163,
+   "STRK|LONG": 1798022776496
   },
   "onay": "claude-opus-5-5",
   "aylik": 96.0,
-  "gun_net": -4.157,
-  "gun": "2026-12-22"
+  "gun_net": -0.984,
+  "gun": "2026-12-23"
  },
  "ai_plan": {},
  "tek_bas": {
@@ -198,8 +165,8 @@
  "gun": {
   "gun": "2026-12-23",
   "bas": 35689.2,
-  "pct": -0.97,
-  "ms": 1798022437575,
+  "pct": -1.07,
+  "ms": 1798023039278,
   "kasa_sifir": "2026-12-21b",
   "bastan": "2026-12-22"
  },
@@ -254,6 +221,19 @@
    "YZ: 0,000274-0,000277 \u00fcst\u00fcne \u00e7\u0131k\u0131\u015f i\u011fneyle kald\u0131 ve 14 saattir geri alt\u0131nda; g\u00fcnl\u00fck hari\u00e7 b\u00fct\u00fcn dilimler a\u015fa\u011f\u0131, BTC'nin 24 saatte %5,6 gerisinde. Sat\u0131c\u0131lar kalabal\u0131k ve fonlama eksi, s\u0131k\u0131\u015fma riski var; bu y\u00fczden yar\u0131m risk.",
    "o6b2aa9ccNOT",
    20.03
+  ],
+  [
+   1798022776496,
+   "STRK",
+   "LONG",
+   -0.98,
+   -347.51,
+   36,
+   10.6,
+   "stop",
+   "YZ: G\u00fcnl\u00fck, 4 saatlik ve saatlik trend yukar\u0131; 4 saatte %17 \u00e7\u0131kt\u0131 ve 0,0578 tepesinin hemen alt\u0131nda duruyor, 0,0545'e gelen d\u00fc\u015f\u00fc\u015fler hemen al\u0131nd\u0131 (saatlikte %4,3 alt i\u011fne). Kalabal\u0131k dengede ve fonlama d\u00fc\u015f\u00fck, 0,0594 \u00fcst\u00fcnde 0,0635'e kadar seviye az.",
+   "o6b2b10eeSTRK",
+   15.86
   ]
  ],
  "biten": [
@@ -289,6 +269,17 @@
    "cikis": 0.0002708,
    "neden": "stop",
    "gerekce": "0,000274-0,000277 \u00fcst\u00fcne \u00e7\u0131k\u0131\u015f i\u011fneyle kald\u0131 ve 14 saattir geri alt\u0131nda; g\u00fcnl\u00fck hari\u00e7 b\u00fct\u00fcn dilimler a\u015fa\u011f\u0131, BTC'nin 24 saatte %5,6 gerisinde. Sat\u0131c\u0131lar kalabal\u0131k ve fonlama eksi, s\u0131k\u0131\u015fma riski var; bu y\u00fczden yar\u0131m risk."
+  },
+  {
+   "t": 1798022776496,
+   "c": "STRK",
+   "y": "LONG",
+   "k": "I",
+   "net": -347.51,
+   "giris": 0.05625,
+   "cikis": 0.05282,
+   "neden": "stop",
+   "gerekce": "G\u00fcnl\u00fck, 4 saatlik ve saatlik trend yukar\u0131; 4 saatte %17 \u00e7\u0131kt\u0131 ve 0,0578 tepesinin hemen alt\u0131nda duruyor, 0,0545'e gelen d\u00fc\u015f\u00fc\u015fler hemen al\u0131nd\u0131 (saatlikte %4,3 alt i\u011fne). Kalabal\u0131k dengede ve fonlama d\u00fc\u015f\u00fck, 0,0594 \u00fcst\u00fcnde 0,0635'e kadar seviye az."
   }
  ],
  "limit_olcum": [
