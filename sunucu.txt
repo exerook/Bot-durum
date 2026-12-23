@@ -1,17 +1,17 @@
-Wed Dec 23 11:01:14 AM UTC 2026
- 11:01:14 up 25 days, 13:07,  0 users,  load average: 0.16, 0.12, 0.09
+Wed Dec 23 11:04:25 AM UTC 2026
+ 11:04:25 up 25 days, 13:11,  0 users,  load average: 0.25, 0.15, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         431          33           4         488         495
+Mem:             927         436          31           4         485         490
 Swap:           2047          42        2005
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 09:10:32 UTC NRestarts=0 MemoryCurrent=181608448 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 09:10:32 UTC NRestarts=0 MemoryCurrent=47624192 
-bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 09:10:32 UTC NRestarts=0 MemoryCurrent=37797888 
-heartbeat: 2026-12-23T11:01:12+00:00
-kod: ff8ddbc Not: ICT geri çekilme (OTE) ölçümü ve Opus 5.6 notu
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:01:16 UTC NRestarts=0 MemoryCurrent=198692864 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:01:16 UTC NRestarts=0 MemoryCurrent=44122112 
+bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:01:16 UTC NRestarts=0 MemoryCurrent=37720064 
+heartbeat: 2026-12-23T11:04:21+00:00
+kod: 81cdca3 Model karşılaştırması: baş tradera giden soru Opus 5.6'ya da sorulur, cevabı yalnız ölçülür (emir yok)
 oto guncelleme: active
-2026-12-22 18:08:16 guncellendi 8bad76a Kaçan plan yeniden başlamada kaybolmaz: 30 dk'dan yeni kaçış bir kez daha baş tradera bildirilir; sorulama | yeniden baslatildi | degisen: ai_islem.py bot.py tests/test_ai_islem.py
 2026-12-22 20:33:27 guncellendi ed570cd Kısmen dolan limit giriş borsada kaybolunca takılmaz: ALGO planın üçte biriyle kalmış, iptal 45 dakika t | yeniden baslatildi | degisen: bot.py tests/test_bot.py
 2026-12-23 06:59:38 guncellendi 5130236 Aynı yöne üçüncü işlem yarım riskle (tek bahis); borsada kaybolan limit emir için iptal tekrarlanmaz, y | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py tests/test_ai_islem.py tests/test_bot.py tests/test_kirilim.py
 2026-12-23 09:10:32 guncellendi 344a616 Piyasa tarihi: 2013'ten beri dönemler, nedenleri, o havada ne tuttu ve bugüne en çok benzeyen günler baş tr | yeniden baslatildi | degisen: ai_islem.py ai_trader.py deploy/durum.sh deploy/oto_guncelle.sh tarih.py tests/test_tarih.py
+2026-12-23 11:01:16 guncellendi 81cdca3 Model karşılaştırması: baş tradera giden soru Opus 5.6'ya da sorulur, cevabı yalnız ölçülür (emir yo | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py deploy/durum.sh model_deneme.py plan_olcum.py sistem.py tests/test_model_deneme.py
