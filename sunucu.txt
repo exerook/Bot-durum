@@ -1,14 +1,14 @@
-Wed Dec 23 10:07:02 AM UTC 2026
- 10:07:02 up 25 days, 12:13,  0 users,  load average: 0.17, 0.12, 0.09
+Wed Dec 23 10:10:51 AM UTC 2026
+ 10:10:51 up 25 days, 12:17,  0 users,  load average: 0.19, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         440          41           4         471         487
+Mem:             927         457          14           4         480         469
 Swap:           2047          42        2005
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 09:10:32 UTC NRestarts=0 MemoryCurrent=181571584 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 09:10:32 UTC NRestarts=0 MemoryCurrent=47554560 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 09:10:32 UTC NRestarts=0 MemoryCurrent=181563392 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 09:10:32 UTC NRestarts=0 MemoryCurrent=47296512 
 bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 09:10:32 UTC NRestarts=0 MemoryCurrent=37797888 
-heartbeat: 2026-12-23T10:07:02+00:00
+heartbeat: 2026-12-23T10:10:50+00:00
 kod: 344a616 Piyasa tarihi: 2013'ten beri dönemler, nedenleri, o havada ne tuttu ve bugüne en çok benzeyen günler baş tradera gider
 oto guncelleme: active
 2026-12-22 18:08:16 guncellendi 8bad76a Kaçan plan yeniden başlamada kaybolmaz: 30 dk'dan yeni kaçış bir kez daha baş tradera bildirilir; sorulama | yeniden baslatildi | degisen: ai_islem.py bot.py tests/test_ai_islem.py
