@@ -1,17 +1,17 @@
-Wed Dec 23 12:52:00 PM UTC 2026
- 12:52:00 up 25 days, 14:58,  0 users,  load average: 0.10, 0.14, 0.10
+Wed Dec 23 12:55:06 PM UTC 2026
+ 12:55:06 up 25 days, 15:01,  0 users,  load average: 0.09, 0.15, 0.11
                total        used        free      shared  buff/cache   available
-Mem:             927         433          35           4         484         494
-Swap:           2047          48        1999
+Mem:             927         312         166           4         473         614
+Swap:           2047          49        1998
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:41:32 UTC NRestarts=0 MemoryCurrent=191004672 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:41:32 UTC NRestarts=0 MemoryCurrent=46362624 
-bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:41:32 UTC NRestarts=0 MemoryCurrent=37867520 
-heartbeat: 2026-12-23T12:51:59+00:00
-kod: e639bad Not: kullanıcının gerçek hesap planı (1.000 USDT + ayda 200)
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 12:52:03 UTC NRestarts=0 MemoryCurrent=45682688 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 12:52:03 UTC NRestarts=0 MemoryCurrent=41611264 
+bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 12:52:03 UTC NRestarts=0 MemoryCurrent=37736448 
+heartbeat: 2026-12-23T12:55:02+00:00
+kod: cce09d2 Günün tek işlemi kâğıt üstünde (+%5 / -%5, bütün bakiye); geçmiş kararlar aynı kuralla ölçülür; eski yılların sınavı not edildi
 oto guncelleme: active
-2026-12-23 06:59:38 guncellendi 5130236 Aynı yöne üçüncü işlem yarım riskle (tek bahis); borsada kaybolan limit emir için iptal tekrarlanmaz, y | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py tests/test_ai_islem.py tests/test_bot.py tests/test_kirilim.py
 2026-12-23 09:10:32 guncellendi 344a616 Piyasa tarihi: 2013'ten beri dönemler, nedenleri, o havada ne tuttu ve bugüne en çok benzeyen günler baş tr | yeniden baslatildi | degisen: ai_islem.py ai_trader.py deploy/durum.sh deploy/oto_guncelle.sh tarih.py tests/test_tarih.py
 2026-12-23 11:01:16 guncellendi 81cdca3 Model karşılaştırması: baş tradera giden soru Opus 5.6'ya da sorulur, cevabı yalnız ölçülür (emir yo | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py deploy/durum.sh model_deneme.py plan_olcum.py sistem.py tests/test_model_deneme.py
 2026-12-23 11:41:32 guncellendi 4df3d88 Kazandıran yol sınavı: üç aday 2017'den bugüne sunucuda bir kez ölçülür (emir yok) | yeniden baslatildi | degisen: deploy/durum.sh deploy/oto_guncelle.sh tarih.py tests/test_yol_olcum.py yol_olcum.py
+2026-12-23 12:52:03 guncellendi cce09d2 Günün tek işlemi kâğıt üstünde (+%5 / -%5, bütün bakiye); geçmiş kararlar aynı kuralla ölçülür; | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env deploy/oto_guncelle.sh deploy/panel.py gunluk_tek.py plan_olcum.py sistem.py tests/test_gunluk_tek.py
