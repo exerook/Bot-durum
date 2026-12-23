@@ -1,15 +1,15 @@
-Wed Dec 23 09:00:29 AM UTC 2026
- 09:00:29 up 25 days, 11:07,  0 users,  load average: 0.09, 0.14, 0.10
+Wed Dec 23 09:07:08 AM UTC 2026
+ 09:07:08 up 25 days, 11:13,  0 users,  load average: 0.20, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         455          22           4         474         471
+Mem:             927         442          28           4         481         484
 Swap:           2047          42        2005
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.0G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 06:59:37 UTC NRestarts=0 MemoryCurrent=186679296 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 06:59:37 UTC NRestarts=0 MemoryCurrent=157175808 
 bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 06:59:38 UTC NRestarts=0 MemoryCurrent=44072960 
 bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 06:59:38 UTC NRestarts=0 MemoryCurrent=37806080 
-heartbeat: 2026-12-23T09:00:25+00:00
-kod: 5130236 Aynı yöne üçüncü işlem yarım riskle (tek bahis); borsada kaybolan limit emir için iptal tekrarlanmaz, yarım kalan giriş tamamlanır
+heartbeat: 2026-12-23T09:07:05+00:00
+kod: 6e4c808 Not: strateji aileleri dönem dönem
 oto guncelleme: active
 2026-12-22 16:44:17 guncellendi ef50146 Haber saati açık yazılır (21 saat sonra, yarın 16:30): yapay zekâ ertesi günün verisini bu akşam sanıp | yeniden baslatildi | degisen: ai_trader.py bot.py tests/test_bot.py yardim.py
 2026-12-22 18:08:16 guncellendi 8bad76a Kaçan plan yeniden başlamada kaybolmaz: 30 dk'dan yeni kaçış bir kez daha baş tradera bildirilir; sorulama | yeniden baslatildi | degisen: ai_islem.py bot.py tests/test_ai_islem.py
