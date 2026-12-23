@@ -1,14 +1,14 @@
-Wed Dec 23 03:34:24 PM UTC 2026
- 15:34:24 up 25 days, 17:41,  0 users,  load average: 0.22, 0.13, 0.10
+Wed Dec 23 03:44:26 PM UTC 2026
+ 15:44:26 up 25 days, 17:51,  0 users,  load average: 0.13, 0.12, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         367          40           4         544         559
+Mem:             927         428          11           4         512         498
 Swap:           2047          67        1980
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 15:14:16 UTC NRestarts=0 MemoryCurrent=160788480 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 15:14:17 UTC NRestarts=0 MemoryCurrent=46178304 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 15:14:16 UTC NRestarts=0 MemoryCurrent=193449984 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 15:14:17 UTC NRestarts=0 MemoryCurrent=46473216 
 bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 15:14:17 UTC NRestarts=0 MemoryCurrent=37941248 
-heartbeat: 2026-12-23T15:34:22+00:00
+heartbeat: 2026-12-23T15:44:21+00:00
 kod: 5e76383 İkinci kâğıt hesap: sınırsız işlem, aynı anda tek, 2x, kasanın yüzde 6'sında kapanır
 oto guncelleme: active
 2026-12-23 13:52:34 guncellendi 8cc7ea8 Panelin ana ekranı günün kâğıt işlemi, demo düğmenin arkasında; dolmayan kapatma emrine "kapattı" den | yeniden baslatildi | degisen: bot.py deploy/panel.py gunluk_tek.py tests/test_bot.py tests/test_gunluk_tek.py tests/test_panel.py
