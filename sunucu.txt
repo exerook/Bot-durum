@@ -1,14 +1,14 @@
-Wed Dec 23 06:03:13 PM UTC 2026
- 18:03:13 up 25 days, 20:09,  0 users,  load average: 0.10, 0.13, 0.10
+Wed Dec 23 06:07:03 PM UTC 2026
+ 18:07:03 up 25 days, 20:13,  0 users,  load average: 0.10, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         290         161           4         500         636
+Mem:             927         406          36           4         509         520
 Swap:           2047          67        1980
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 17:59:48 UTC NRestarts=0 MemoryCurrent=45105152 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 17:59:48 UTC NRestarts=0 MemoryCurrent=44630016 
-bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 17:59:48 UTC NRestarts=0 MemoryCurrent=37912576 
-heartbeat: 2026-12-23T18:03:10+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 17:59:48 UTC NRestarts=0 MemoryCurrent=207724544 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 17:59:48 UTC NRestarts=0 MemoryCurrent=44994560 
+bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 17:59:48 UTC NRestarts=0 MemoryCurrent=37916672 
+heartbeat: 2026-12-23T18:07:03+00:00
 kod: 06debb8 Kâğıt hesaplar: giriş, çıkış, komisyon ve fonlama gerçek BingX borsasından
 oto guncelleme: active
 2026-12-23 15:54:30 guncellendi db14327 Kâğıt işlemin nedeni yarım kelimeyle kesilmez | yeniden baslatildi | degisen: gunluk_tek.py seri.py tests/test_seri.py
