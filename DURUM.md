@@ -1,7 +1,7 @@
-# Bot durumu — 2026-12-23 21:06 UTC
+# Bot durumu — 2026-12-23 21:07 UTC
 
 Mod: DEMO (VST)
-Bakiye: 77.84 USDT · bugün %-99.78 · başlangıçtan (22.12 09:56 UTC, 37,007.24) beri -36,929.40
+Bakiye: 77.90 USDT · bugün %-99.78 · başlangıçtan (22.12 09:56 UTC, 37,007.24) beri -36,929.34
 Bot tuşu: açık
 Sorun: yok
 Açık: [I] RIVER-USDT LONG 59.501 adet · giriş 1.2234 · stop 1.14 · hedef 1.42 · 23.12 14:00 UTC
