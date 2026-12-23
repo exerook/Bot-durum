@@ -1,17 +1,17 @@
-Wed Dec 23 11:41:28 AM UTC 2026
- 11:41:28 up 25 days, 13:48,  0 users,  load average: 0.17, 0.13, 0.10
+Wed Dec 23 11:44:42 AM UTC 2026
+ 11:44:42 up 25 days, 13:51,  0 users,  load average: 0.10, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         438          31           4         482         489
+Mem:             927         324         138           4         489         602
 Swap:           2047          42        2005
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:01:16 UTC NRestarts=0 MemoryCurrent=165625856 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:01:16 UTC NRestarts=0 MemoryCurrent=44339200 
-bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:01:16 UTC NRestarts=0 MemoryCurrent=37765120 
-heartbeat: 2026-12-23T11:41:27+00:00
-kod: b4753b0 Not: 69 TradingView indikatörünün ölçümü
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:41:32 UTC NRestarts=0 MemoryCurrent=49569792 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:41:32 UTC NRestarts=0 MemoryCurrent=41738240 
+bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:41:32 UTC NRestarts=0 MemoryCurrent=37728256 
+heartbeat: 2026-12-23T11:44:37+00:00
+kod: 4df3d88 Kazandıran yol sınavı: üç aday 2017'den bugüne sunucuda bir kez ölçülür (emir yok)
 oto guncelleme: active
-2026-12-22 20:33:27 guncellendi ed570cd Kısmen dolan limit giriş borsada kaybolunca takılmaz: ALGO planın üçte biriyle kalmış, iptal 45 dakika t | yeniden baslatildi | degisen: bot.py tests/test_bot.py
 2026-12-23 06:59:38 guncellendi 5130236 Aynı yöne üçüncü işlem yarım riskle (tek bahis); borsada kaybolan limit emir için iptal tekrarlanmaz, y | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py tests/test_ai_islem.py tests/test_bot.py tests/test_kirilim.py
 2026-12-23 09:10:32 guncellendi 344a616 Piyasa tarihi: 2013'ten beri dönemler, nedenleri, o havada ne tuttu ve bugüne en çok benzeyen günler baş tr | yeniden baslatildi | degisen: ai_islem.py ai_trader.py deploy/durum.sh deploy/oto_guncelle.sh tarih.py tests/test_tarih.py
 2026-12-23 11:01:16 guncellendi 81cdca3 Model karşılaştırması: baş tradera giden soru Opus 5.6'ya da sorulur, cevabı yalnız ölçülür (emir yo | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py deploy/durum.sh model_deneme.py plan_olcum.py sistem.py tests/test_model_deneme.py
+2026-12-23 11:41:32 guncellendi 4df3d88 Kazandıran yol sınavı: üç aday 2017'den bugüne sunucuda bir kez ölçülür (emir yok) | yeniden baslatildi | degisen: deploy/durum.sh deploy/oto_guncelle.sh tarih.py tests/test_yol_olcum.py yol_olcum.py
