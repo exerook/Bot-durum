@@ -1,14 +1,14 @@
-Wed Dec 23 07:56:22 PM UTC 2026
- 19:56:22 up 25 days, 22:03,  0 users,  load average: 0.42, 0.22, 0.13
+Wed Dec 23 08:04:02 PM UTC 2026
+ 20:04:02 up 25 days, 22:10,  0 users,  load average: 0.28, 0.17, 0.12
                total        used        free      shared  buff/cache   available
-Mem:             927         290         157           4         505         636
+Mem:             927         391          33           4         527         535
 Swap:           2047          69        1978
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 19:53:16 UTC NRestarts=0 MemoryCurrent=44154880 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 19:53:16 UTC NRestarts=0 MemoryCurrent=44449792 
-bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 19:53:16 UTC NRestarts=0 MemoryCurrent=38174720 
-heartbeat: 2026-12-23T19:56:22+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 19:53:16 UTC NRestarts=0 MemoryCurrent=153849856 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 19:53:16 UTC NRestarts=0 MemoryCurrent=45158400 
+bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 19:53:16 UTC NRestarts=0 MemoryCurrent=37949440 
+heartbeat: 2026-12-23T20:03:57+00:00
 kod: 6bec16f Avcı: grafiği gören, fırsat bekleyen kâğıt hesap (Opus 5.6, 3x)
 oto guncelleme: active
 2026-12-23 16:47:15 guncellendi c6b1695 İkinci kâğıt: günün bütün yükselen ve düşenleri aday, hesap sıfırdan | yeniden baslatildi | degisen: ai_islem.py ayarlar.env deploy/panel.py seri.py sistem.py tests/test_seri.py
