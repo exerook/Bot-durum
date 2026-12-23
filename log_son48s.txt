@@ -1,11 +1,3 @@
-Dec 22 20:16:20 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:16:20 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
-Dec 22 20:16:26 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:16:26 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
-Dec 22 20:16:33 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:16:33 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
-Dec 22 20:16:39 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:16:39 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
-Dec 22 20:16:45 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:16:45 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
-Dec 22 20:16:51 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:16:51 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
-Dec 22 20:16:57 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:16:57 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
-Dec 22 20:17:03 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:17:03 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
 Dec 22 20:17:09 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:17:09 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
 Dec 22 20:17:16 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:17:16 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
 Dec 22 20:17:22 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:17:22 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
@@ -798,3 +790,11 @@ Dec 23 19:59:04 ubuntu-1gb-fsn1-1 python[966433]: [ISTEK SINIRI] 100410 su istek
 Dec 23 20:04:00 ubuntu-1gb-fsn1-1 python[966433]: 2026-12-23 20:04:00 [I] deneyim hafizasi: 314711 gecmis + 47824 canli kayit
 Dec 23 20:05:31 ubuntu-1gb-fsn1-1 python[966433]: 2026-12-23 20:05:31 [I] avci bakis: 20 coin · yakin HYPE · alarm BTC 46050, BTC 48050, BTC 45400, HYPE 70.1, HYPE 67, SOL 57.8
 Dec 23 20:34:06 ubuntu-1gb-fsn1-1 python[966433]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 27 istek (son 10 sn 27): quote/klines 23, quote/ticker 2, quote/depth 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 23 20:56:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 23 20:56:16 ubuntu-1gb-fsn1-1 python[966433]: 2026-12-23 20:56:16 Bot durduruldu (guvenli kapanis)
+Dec 23 20:56:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 23 20:56:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 23 20:56:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 16.930s CPU time over 1h 2min 59.663s wall clock time, 209.2M memory peak.
+Dec 23 20:56:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 23 20:56:17 ubuntu-1gb-fsn1-1 python[967573]: 2026-12-23 20:56:17 Bot basladi | DEMO (VST) | bakiye 78.70 USDT | yapay zeka trader (gozlem) | islem basi risk %2 | en cok 4 islem
+Dec 23 20:56:18 ubuntu-1gb-fsn1-1 python[967573]: 2026-12-23 20:56:18 [I] yapay zeka trader acik: kip gozlem, model claude-haiku-5-5, son onay claude-opus-5-5
