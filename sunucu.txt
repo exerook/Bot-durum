@@ -1,17 +1,17 @@
-Wed Dec 23 01:52:31 PM UTC 2026
- 13:52:31 up 25 days, 15:59,  0 users,  load average: 0.15, 0.11, 0.09
+Wed Dec 23 01:55:47 PM UTC 2026
+ 13:55:47 up 25 days, 16:02,  0 users,  load average: 0.21, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         419          39           4         493         507
-Swap:           2047          50        1997
+Mem:             927         403          47           4         502         524
+Swap:           2047          51        1996
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 12:52:03 UTC NRestarts=0 MemoryCurrent=191713280 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 12:52:03 UTC NRestarts=0 MemoryCurrent=47734784 
-bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 12:52:03 UTC NRestarts=0 MemoryCurrent=37761024 
-heartbeat: 2026-12-23T13:52:31+00:00
-kod: cce09d2 Günün tek işlemi kâğıt üstünde (+%5 / -%5, bütün bakiye); geçmiş kararlar aynı kuralla ölçülür; eski yılların sınavı not edildi
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 13:52:34 UTC NRestarts=0 MemoryCurrent=148742144 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 13:52:34 UTC NRestarts=0 MemoryCurrent=45477888 
+bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 13:52:34 UTC NRestarts=0 MemoryCurrent=37842944 
+heartbeat: 2026-12-23T13:55:45+00:00
+kod: 8cc7ea8 Panelin ana ekranı günün kâğıt işlemi, demo düğmenin arkasında; dolmayan kapatma emrine "kapattı" denmez
 oto guncelleme: active
-2026-12-23 09:10:32 guncellendi 344a616 Piyasa tarihi: 2013'ten beri dönemler, nedenleri, o havada ne tuttu ve bugüne en çok benzeyen günler baş tr | yeniden baslatildi | degisen: ai_islem.py ai_trader.py deploy/durum.sh deploy/oto_guncelle.sh tarih.py tests/test_tarih.py
 2026-12-23 11:01:16 guncellendi 81cdca3 Model karşılaştırması: baş tradera giden soru Opus 5.6'ya da sorulur, cevabı yalnız ölçülür (emir yo | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py deploy/durum.sh model_deneme.py plan_olcum.py sistem.py tests/test_model_deneme.py
 2026-12-23 11:41:32 guncellendi 4df3d88 Kazandıran yol sınavı: üç aday 2017'den bugüne sunucuda bir kez ölçülür (emir yok) | yeniden baslatildi | degisen: deploy/durum.sh deploy/oto_guncelle.sh tarih.py tests/test_yol_olcum.py yol_olcum.py
 2026-12-23 12:52:03 guncellendi cce09d2 Günün tek işlemi kâğıt üstünde (+%5 / -%5, bütün bakiye); geçmiş kararlar aynı kuralla ölçülür; | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env deploy/oto_guncelle.sh deploy/panel.py gunluk_tek.py plan_olcum.py sistem.py tests/test_gunluk_tek.py
+2026-12-23 13:52:34 guncellendi 8cc7ea8 Panelin ana ekranı günün kâğıt işlemi, demo düğmenin arkasında; dolmayan kapatma emrine "kapattı" den | yeniden baslatildi | degisen: bot.py deploy/panel.py gunluk_tek.py tests/test_bot.py tests/test_gunluk_tek.py tests/test_panel.py
