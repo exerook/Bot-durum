@@ -1,36 +1,5 @@
 {
- "trades": {
-  "cb1E98032306DIA": {
-   "symbol": "DIA-USDT",
-   "side": "SHORT",
-   "strat": "E",
-   "entry": 0.183,
-   "stop": 0.1855,
-   "stop0": 0.1923,
-   "target": null,
-   "dist": 0.01159371790810726,
-   "qty": 999853.24,
-   "opened_ms": 1798032306781,
-   "best": 0.1807,
-   "stop_id": "2135730177152999424",
-   "tp_id": "",
-   "reasons": [
-    "elle acildi, bot takipte"
-   ],
-   "units": [
-    [
-     0.183,
-     999853.24
-    ]
-   ],
-   "fren": true,
-   "net": -483.08,
-   "tepe": 0.0,
-   "cikis_oid": "2135729787147128832",
-   "cikis_neden": "acil fren: eklemeyle zarar hesab\u0131n %9'ini ge\u00e7ti",
-   "kendi_kapatti": 0.1857
-  }
- },
+ "trades": {},
  "giris_bek": {},
  "elle_gor": {},
  "ai_i": {
@@ -65,8 +34,8 @@
  "gun": {
   "gun": "2026-12-23",
   "bas": 35689.2,
-  "pct": -6.17,
-  "ms": 1798032707825,
+  "pct": -98.53,
+  "ms": 1798033313681,
   "kasa_sifir": "2026-12-21b",
   "bastan": "2026-12-22"
  },
@@ -300,6 +269,28 @@
    "cikis": 0.1577,
    "neden": "elle kapat\u0131ld\u0131",
    "gerekce": "30 g\u00fcnde %45, 7 g\u00fcnde %22 d\u00fc\u015fm\u00fc\u015f coin; 0,165 tepesinde ola\u011fan\u0131n 4,9 kat\u0131 hacimle %4 \u00fcst i\u011fne b\u0131rakt\u0131 ve son saatte %4,85 geri verdi, BTC'nin de 1,2 puan gerisinde. Benzer ge\u00e7mi\u015f durumlarda short planlar taban\u0131n \u00fcst\u00fcnde sonu\u00e7 verdi."
+  },
+  {
+   "t": 1798032762007,
+   "c": "DIA",
+   "y": "SHORT",
+   "k": "E",
+   "net": -447.84,
+   "giris": 0.1833,
+   "cikis": 0.1833,
+   "neden": "stop konamad\u0131, stopsuz kalmas\u0131n diye kapat\u0131ld\u0131",
+   "gerekce": ""
+  },
+  {
+   "t": 1798032949695,
+   "c": "NCCOGOLD2USD",
+   "y": "LONG",
+   "k": "E",
+   "net": -9061.76,
+   "giris": 3610.09,
+   "cikis": 3598.69,
+   "neden": "acil fren: eklemeyle zarar hesab\u0131n %9'ini ge\u00e7ti",
+   "gerekce": ""
   }
  ],
  "limit_olcum": [
