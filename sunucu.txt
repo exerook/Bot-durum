@@ -1,17 +1,17 @@
-Wed Dec 23 02:12:35 PM UTC 2026
- 14:12:35 up 25 days, 16:19,  0 users,  load average: 0.24, 0.19, 0.12
+Wed Dec 23 02:15:52 PM UTC 2026
+ 14:15:52 up 25 days, 16:22,  0 users,  load average: 0.16, 0.22, 0.15
                total        used        free      shared  buff/cache   available
-Mem:             927         418          25           4         508         508
+Mem:             927         451          16           4         485         475
 Swap:           2047          51        1996
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 13:52:34 UTC NRestarts=0 MemoryCurrent=157900800 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 13:52:34 UTC NRestarts=0 MemoryCurrent=45592576 
-bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 13:52:34 UTC NRestarts=0 MemoryCurrent=37859328 
-heartbeat: 2026-12-23T14:12:30+00:00
-kod: 8cc7ea8 Panelin ana ekranı günün kâğıt işlemi, demo düğmenin arkasında; dolmayan kapatma emrine "kapattı" denmez
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 14:12:37 UTC NRestarts=0 MemoryCurrent=187506688 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 14:12:38 UTC NRestarts=0 MemoryCurrent=45490176 
+bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 14:12:37 UTC NRestarts=0 MemoryCurrent=37826560 
+heartbeat: 2026-12-23T14:15:47+00:00
+kod: d0c1bb9 Yalnız günün tek işlemi: demo kapandı, yapay zekâ günde bir seçer; seçim ve sonuç telefona gider
 oto guncelleme: active
-2026-12-23 11:01:16 guncellendi 81cdca3 Model karşılaştırması: baş tradera giden soru Opus 5.6'ya da sorulur, cevabı yalnız ölçülür (emir yo | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env bot.py deploy/durum.sh model_deneme.py plan_olcum.py sistem.py tests/test_model_deneme.py
 2026-12-23 11:41:32 guncellendi 4df3d88 Kazandıran yol sınavı: üç aday 2017'den bugüne sunucuda bir kez ölçülür (emir yok) | yeniden baslatildi | degisen: deploy/durum.sh deploy/oto_guncelle.sh tarih.py tests/test_yol_olcum.py yol_olcum.py
 2026-12-23 12:52:03 guncellendi cce09d2 Günün tek işlemi kâğıt üstünde (+%5 / -%5, bütün bakiye); geçmiş kararlar aynı kuralla ölçülür; | yeniden baslatildi | degisen: ai_islem.py ai_trader.py ayarlar.env deploy/oto_guncelle.sh deploy/panel.py gunluk_tek.py plan_olcum.py sistem.py tests/test_gunluk_tek.py
 2026-12-23 13:52:34 guncellendi 8cc7ea8 Panelin ana ekranı günün kâğıt işlemi, demo düğmenin arkasında; dolmayan kapatma emrine "kapattı" den | yeniden baslatildi | degisen: bot.py deploy/panel.py gunluk_tek.py tests/test_bot.py tests/test_gunluk_tek.py tests/test_panel.py
+2026-12-23 14:12:38 guncellendi d0c1bb9 Yalnız günün tek işlemi: demo kapandı, yapay zekâ günde bir seçer; seçim ve sonuç telefona gider | yeniden baslatildi | degisen: ai_islem.py ayarlar.env deploy/konus.py deploy/panel.py gunluk_tek.py sistem.py tests/test_env_dosya.py tests/test_gunluk_tek.py tests/test_konus.py
