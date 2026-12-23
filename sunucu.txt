@@ -1,14 +1,14 @@
-Wed Dec 23 07:32:14 PM UTC 2026
- 19:32:14 up 25 days, 21:38,  0 users,  load average: 0.08, 0.10, 0.09
+Wed Dec 23 07:43:01 PM UTC 2026
+ 19:43:01 up 25 days, 21:49,  0 users,  load average: 0.20, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         410          36           4         505         516
+Mem:             927         413          34           4         505         514
 Swap:           2047          68        1979
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 18:10:04 UTC NRestarts=0 MemoryCurrent=204804096 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 18:10:04 UTC NRestarts=0 MemoryCurrent=45461504 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 18:10:04 UTC NRestarts=0 MemoryCurrent=195739648 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 18:10:04 UTC NRestarts=0 MemoryCurrent=46067712 
 bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 18:10:04 UTC NRestarts=0 MemoryCurrent=37945344 
-heartbeat: 2026-12-23T19:32:09+00:00
+heartbeat: 2026-12-23T19:42:59+00:00
 kod: 3c0928a Gerçek defter ve fonlama bir kez yoklanır
 oto guncelleme: active
 2026-12-23 16:25:51 guncellendi ec27719 Eski açık kayıtlar coini kâğıt seçimden düşürmez | yeniden baslatildi | degisen: ai_islem.py tests/test_seri.py
