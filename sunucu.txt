@@ -1,14 +1,14 @@
-Wed Dec 23 12:41:57 PM UTC 2026
- 12:41:57 up 25 days, 14:48,  0 users,  load average: 0.05, 0.09, 0.09
+Wed Dec 23 12:52:00 PM UTC 2026
+ 12:52:00 up 25 days, 14:58,  0 users,  load average: 0.10, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         441          29           4         482         485
-Swap:           2047          47        2000
+Mem:             927         433          35           4         484         494
+Swap:           2047          48        1999
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:41:32 UTC NRestarts=0 MemoryCurrent=190844928 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:41:32 UTC NRestarts=0 MemoryCurrent=191004672 
 bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:41:32 UTC NRestarts=0 MemoryCurrent=46362624 
 bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 11:41:32 UTC NRestarts=0 MemoryCurrent=37867520 
-heartbeat: 2026-12-23T12:41:54+00:00
+heartbeat: 2026-12-23T12:51:59+00:00
 kod: e639bad Not: kullanıcının gerçek hesap planı (1.000 USDT + ayda 200)
 oto guncelleme: active
 2026-12-23 06:59:38 guncellendi 5130236 Aynı yöne üçüncü işlem yarım riskle (tek bahis); borsada kaybolan limit emir için iptal tekrarlanmaz, y | yeniden baslatildi | degisen: ai_islem.py ai_trader.py bot.py tests/test_ai_islem.py tests/test_bot.py tests/test_kirilim.py
