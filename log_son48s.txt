@@ -793,3 +793,4 @@ Dec 24 20:40:42 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 28.118s
 Dec 24 20:40:42 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 24 20:40:43 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-24 20:40:43 Bot basladi | DEMO (VST) | bakiye 82.83 USDT | yapay zeka trader (gozlem) | islem basi risk %2 | en cok 4 islem
 Dec 24 20:40:44 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-24 20:40:44 [I] yapay zeka trader acik: kip gozlem, model claude-haiku-5-5, son onay claude-opus-5-5
+Dec 24 20:53:35 ubuntu-1gb-fsn1-1 python[999214]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 4 istek (son 10 sn 4): quote/klines 3, quote/ticker 1 | borsa: BingX 100410: Too many requests, please retry later
