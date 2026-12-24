@@ -1,7 +1,3 @@
-Dec 22 20:19:25 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:19:25 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
-Dec 22 20:19:31 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:19:31 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
-Dec 22 20:19:37 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:19:37 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
-Dec 22 20:19:43 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:19:43 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
 Dec 22 20:19:50 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:19:50 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
 Dec 22 20:19:56 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:19:56 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
 Dec 22 20:20:02 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:20:02 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
@@ -798,3 +794,7 @@ Dec 24 01:01:05 ubuntu-1gb-fsn1-1 python[967573]: 2026-12-24 01:01:05 haber takv
 Dec 24 01:04:05 ubuntu-1gb-fsn1-1 python[967573]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 19 istek (son 10 sn 18): quote/klines 15, quote/ticker 2, quote/depth 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 24 01:34:12 ubuntu-1gb-fsn1-1 python[967573]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 55 istek (son 10 sn 46): quote/klines 34, quote/depth 20, quote/ticker 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 24 02:04:05 ubuntu-1gb-fsn1-1 python[967573]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 21 istek (son 10 sn 20): quote/klines 14, quote/depth 4, quote/ticker 2, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 24 02:07:02 ubuntu-1gb-fsn1-1 python[967573]: 2026-12-24 02:07:02 Hata (1): BingXError: BingX 109500: The current system is busy, please try again later
+Dec 24 02:07:07 ubuntu-1gb-fsn1-1 python[967573]: 2026-12-24 02:07:07 Hata (2): BingXError: BingX 109500: The current system is busy, please try again later
+Dec 24 02:07:18 ubuntu-1gb-fsn1-1 python[967573]: 2026-12-24 02:07:18 Hata (3): BingXError: BingX 109500: The current system is busy, please try again later
+Dec 24 02:07:33 ubuntu-1gb-fsn1-1 python[967573]: 2026-12-24 02:07:33 Hata (4): BingXError: BingX 109500: The current system is busy, please try again later
