@@ -1,14 +1,14 @@
-Thu Dec 24 09:07:14 AM UTC 2026
- 09:07:14 up 26 days, 11:13,  0 users,  load average: 0.04, 0.08, 0.08
+Thu Dec 24 09:18:03 AM UTC 2026
+ 09:18:03 up 26 days, 11:24,  0 users,  load average: 0.09, 0.09, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         512          32           4         407         415
+Mem:             927         461          23           4         466         465
 Swap:           2047          30        2017
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 08:56:33 UTC NRestarts=0 MemoryCurrent=197922816 
-bppanel: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 08:56:33 UTC NRestarts=0 MemoryCurrent=45977600 
-bgercek: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 08:56:33 UTC NRestarts=0 MemoryCurrent=37842944 
-heartbeat: 2026-12-24T09:07:14+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 08:56:33 UTC NRestarts=0 MemoryCurrent=197931008 
+bppanel: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 08:56:33 UTC NRestarts=0 MemoryCurrent=46903296 
+bgercek: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 08:56:33 UTC NRestarts=0 MemoryCurrent=37851136 
+heartbeat: 2026-12-24T09:17:58+00:00
 kod: f7ca989 Panel: yeni ana ekran (Gunde bir, Avci, Konus; canli grafik)
 oto guncelleme: active
 2026-12-23 20:56:16 guncellendi 032dcc8 Avci icin uc boyutlu canli ekran (yalniz gosterim) | yeniden baslatildi | degisen: ai_islem.py avci.py deploy/avci.html deploy/panel.py tests/test_avci.py tests/test_panel.py
