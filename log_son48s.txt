@@ -780,3 +780,7 @@ Dec 24 22:53:46 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-24 22:53:46 [I] kritik
 Dec 24 22:59:06 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-24 22:59:06 [I] avci alarm: BTC 49160 (değip döndü, en uç 49168)
 Dec 24 23:00:08 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-24 23:00:08 [I] avci alarm: HYPE 70.34 (değip döndü, en uç 70.341)
 Dec 24 23:02:08 ubuntu-1gb-fsn1-1 python[999214]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 4 istek (son 10 sn 4): quote/klines 3, quote/ticker 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 24 23:15:55 ubuntu-1gb-fsn1-1 python[999214]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 5 istek (son 10 sn 4): quote/klines 4, quote/ticker 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 24 23:15:55 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-24 23:15:55 [I] avci alarm: HYPE 70.34
+Dec 24 23:16:08 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-24 23:16:08 ntfy bildirimi gitti: Avcı girdi: HYPE LONG
+Dec 24 23:16:08 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-24 23:16:08 [I] avci girdi (emirsiz): HYPE LONG giris 70.1834 stop 69.68 hedef 71.45
