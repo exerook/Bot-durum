@@ -1,14 +1,14 @@
-Thu Dec 24 08:46:14 AM UTC 2026
- 08:46:14 up 26 days, 10:52,  0 users,  load average: 0.16, 0.13, 0.09
+Thu Dec 24 08:56:31 AM UTC 2026
+ 08:56:31 up 26 days, 11:03,  0 users,  load average: 0.12, 0.08, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         471           8           4         471         455
+Mem:             927         444          29           4         477         482
 Swap:           2047          30        2017
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
 bpiramit: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 08:25:15 UTC NRestarts=0 MemoryCurrent=194461696 
-bppanel: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 08:25:16 UTC NRestarts=0 MemoryCurrent=47546368 
+bppanel: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 08:25:16 UTC NRestarts=0 MemoryCurrent=48848896 
 bgercek: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 08:25:16 UTC NRestarts=0 MemoryCurrent=37834752 
-heartbeat: 2026-12-24T08:46:12+00:00
+heartbeat: 2026-12-24T08:56:29+00:00
 kod: bfcffa0 Avci: alarm kaybolmaz, suren mum gorulur, giristen sonraki ilk dakikalar izlenir
 oto guncelleme: active
 2026-12-23 19:53:16 guncellendi 6bec16f Avcı: grafiği gören, fırsat bekleyen kâğıt hesap (Opus 5.6, 3x) | yeniden baslatildi | degisen: ai_islem.py avci.py ayarlar.env bot.py ciz.py deploy/konus.py deploy/panel.py sistem.py tests/test_ai_islem.py tests/test_avci.py tests/test_env_dosya.py
