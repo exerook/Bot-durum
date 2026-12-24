@@ -1,17 +1,17 @@
-Thu Dec 24 02:32:34 PM UTC 2026
- 14:32:34 up 26 days, 16:39,  0 users,  load average: 0.13, 0.11, 0.09
+Thu Dec 24 02:35:43 PM UTC 2026
+ 14:35:43 up 26 days, 16:42,  0 users,  load average: 0.14, 0.15, 0.11
                total        used        free      shared  buff/cache   available
-Mem:             927         469          26           4         456         458
+Mem:             927         421          35           4         495         505
 Swap:           2047          30        2017
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 08:56:33 UTC NRestarts=0 MemoryCurrent=198557696 
-bppanel: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 08:56:33 UTC NRestarts=0 MemoryCurrent=51654656 
-bgercek: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 08:56:33 UTC NRestarts=0 MemoryCurrent=37851136 
-heartbeat: 2026-12-24T14:32:32+00:00
-kod: f7ca989 Panel: yeni ana ekran (Gunde bir, Avci, Konus; canli grafik)
+bpiramit: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 14:32:36 UTC NRestarts=0 MemoryCurrent=189489152 
+bppanel: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 14:32:37 UTC NRestarts=0 MemoryCurrent=46759936 
+bgercek: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 14:32:37 UTC NRestarts=0 MemoryCurrent=38182912 
+heartbeat: 2026-12-24T14:35:41+00:00
+kod: cc14165 Panel: kasa rakami telefonun ust bulanikligina girmesin
 oto guncelleme: active
-2026-12-23 20:56:16 guncellendi 032dcc8 Avci icin uc boyutlu canli ekran (yalniz gosterim) | yeniden baslatildi | degisen: ai_islem.py avci.py deploy/avci.html deploy/panel.py tests/test_avci.py tests/test_panel.py
 2026-12-24 05:07:19 guncellendi 4e25026 Panel: kapali demo sisteminin freni sorun diye gosterilmez | yeniden baslatildi | degisen: deploy/panel.py tests/test_avci.py tests/test_panel.py
 2026-12-24 08:25:16 guncellendi bfcffa0 Avci: alarm kaybolmaz, suren mum gorulur, giristen sonraki ilk dakikalar izlenir | yeniden baslatildi | degisen: ai_islem.py avci.py gunluk_tek.py tests/test_avci.py tests/test_gunluk_tek.py
 2026-12-24 08:56:33 guncellendi f7ca989 Panel: yeni ana ekran (Gunde bir, Avci, Konus; canli grafik) | yeniden baslatildi | degisen: deploy/ana.html deploy/panel.py tests/test_panel.py
+2026-12-24 14:32:37 guncellendi cc14165 Panel: kasa rakami telefonun ust bulanikligina girmesin | yeniden baslatildi | degisen: deploy/ana.html
