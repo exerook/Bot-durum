@@ -1,17 +1,17 @@
-Thu Dec 24 08:40:40 PM UTC 2026
- 20:40:40 up 26 days, 22:47,  0 users,  load average: 0.28, 0.18, 0.12
+Thu Dec 24 08:43:49 PM UTC 2026
+ 20:43:49 up 26 days, 22:50,  0 users,  load average: 0.21, 0.18, 0.12
                total        used        free      shared  buff/cache   available
-Mem:             927         444          35           4         471         482
-Swap:           2047          47        2000
+Mem:             927         321         146           4         483         606
+Swap:           2047          48        1999
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 18:59:57 UTC NRestarts=0 MemoryCurrent=203530240 
-bppanel: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 18:59:58 UTC NRestarts=0 MemoryCurrent=48975872 
-bgercek: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 18:59:58 UTC NRestarts=0 MemoryCurrent=37994496 
-heartbeat: 2026-12-24T20:40:39+00:00
-kod: 449e15a Avci: al-sat (hedef yakin belli yer, 1,5 kat, 2 saatte bir bakis, satinca hemen yeniden)
+bpiramit: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 20:40:42 UTC NRestarts=0 MemoryCurrent=46260224 
+bppanel: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 20:40:43 UTC NRestarts=0 MemoryCurrent=44527616 
+bgercek: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 20:40:43 UTC NRestarts=0 MemoryCurrent=38064128 
+heartbeat: 2026-12-24T20:43:47+00:00
+kod: 55170b0 Avci: tepki icin geri cagirma, her genel bakista bir coine yakindan
 oto guncelleme: active
-2026-12-24 08:25:16 guncellendi bfcffa0 Avci: alarm kaybolmaz, suren mum gorulur, giristen sonraki ilk dakikalar izlenir | yeniden baslatildi | degisen: ai_islem.py avci.py gunluk_tek.py tests/test_avci.py tests/test_gunluk_tek.py
 2026-12-24 08:56:33 guncellendi f7ca989 Panel: yeni ana ekran (Gunde bir, Avci, Konus; canli grafik) | yeniden baslatildi | degisen: deploy/ana.html deploy/panel.py tests/test_panel.py
 2026-12-24 14:32:37 guncellendi cc14165 Panel: kasa rakami telefonun ust bulanikligina girmesin | yeniden baslatildi | degisen: deploy/ana.html
 2026-12-24 18:59:58 guncellendi 449e15a Avci: al-sat (hedef yakin belli yer, 1,5 kat, 2 saatte bir bakis, satinca hemen yeniden) | yeniden baslatildi | degisen: ai_islem.py avci.py deploy/ana.html deploy/avci.html deploy/konus.py tests/test_avci.py
+2026-12-24 20:40:43 guncellendi 55170b0 Avci: tepki icin geri cagirma, her genel bakista bir coine yakindan | yeniden baslatildi | degisen: ai_islem.py avci.py ayarlar.env tests/test_avci.py tests/test_env_dosya.py
