@@ -38,3 +38,4 @@ Dec 24 08:56:33 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bppanel.service - Bot pane
 Dec 24 08:56:33 ubuntu-1gb-fsn1-1 systemd[1]: bppanel.service: Consumed 5.064s CPU time over 31min 16.953s wall clock time, 46.8M memory peak.
 Dec 24 08:56:33 ubuntu-1gb-fsn1-1 systemd[1]: Started bppanel.service - Bot paneli (salt okunur web sayfasi).
 Dec 24 09:35:17 ubuntu-1gb-fsn1-1 python[981467]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 6 istek (son 10 sn 4): user/balance 3, user/positions 2, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 24 09:45:22 ubuntu-1gb-fsn1-1 python[981467]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 44 istek (son 10 sn 9): user/balance 17, user/positions 17, quote/klines 5, quote/price 5 | borsa: BingX 100410: Too many requests, please retry later
