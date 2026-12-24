@@ -1,17 +1,17 @@
-Thu Dec 24 06:59:55 PM UTC 2026
- 18:59:55 up 26 days, 21:06,  0 users,  load average: 0.08, 0.09, 0.09
+Thu Dec 24 07:03:01 PM UTC 2026
+ 19:03:01 up 26 days, 21:09,  0 users,  load average: 0.21, 0.15, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         452          29           4         470         474
+Mem:             927         333         125           4         493         594
 Swap:           2047          30        2017
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 14:32:36 UTC NRestarts=0 MemoryCurrent=197476352 
-bppanel: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 14:32:37 UTC NRestarts=0 MemoryCurrent=51777536 
-bgercek: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 14:32:37 UTC NRestarts=0 MemoryCurrent=37965824 
-heartbeat: 2026-12-24T18:59:49+00:00
-kod: cc14165 Panel: kasa rakami telefonun ust bulanikligina girmesin
+bpiramit: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 18:59:57 UTC NRestarts=0 MemoryCurrent=46981120 
+bppanel: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 18:59:58 UTC NRestarts=0 MemoryCurrent=44687360 
+bgercek: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 18:59:58 UTC NRestarts=0 MemoryCurrent=37810176 
+heartbeat: 2026-12-24T19:02:56+00:00
+kod: 449e15a Avci: al-sat (hedef yakin belli yer, 1,5 kat, 2 saatte bir bakis, satinca hemen yeniden)
 oto guncelleme: active
-2026-12-24 05:07:19 guncellendi 4e25026 Panel: kapali demo sisteminin freni sorun diye gosterilmez | yeniden baslatildi | degisen: deploy/panel.py tests/test_avci.py tests/test_panel.py
 2026-12-24 08:25:16 guncellendi bfcffa0 Avci: alarm kaybolmaz, suren mum gorulur, giristen sonraki ilk dakikalar izlenir | yeniden baslatildi | degisen: ai_islem.py avci.py gunluk_tek.py tests/test_avci.py tests/test_gunluk_tek.py
 2026-12-24 08:56:33 guncellendi f7ca989 Panel: yeni ana ekran (Gunde bir, Avci, Konus; canli grafik) | yeniden baslatildi | degisen: deploy/ana.html deploy/panel.py tests/test_panel.py
 2026-12-24 14:32:37 guncellendi cc14165 Panel: kasa rakami telefonun ust bulanikligina girmesin | yeniden baslatildi | degisen: deploy/ana.html
+2026-12-24 18:59:58 guncellendi 449e15a Avci: al-sat (hedef yakin belli yer, 1,5 kat, 2 saatte bir bakis, satinca hemen yeniden) | yeniden baslatildi | degisen: ai_islem.py avci.py deploy/ana.html deploy/avci.html deploy/konus.py tests/test_avci.py
