@@ -1,17 +1,17 @@
-Thu Dec 24 08:25:14 AM UTC 2026
- 08:25:14 up 26 days, 10:31,  0 users,  load average: 0.04, 0.08, 0.08
+Thu Dec 24 08:28:42 AM UTC 2026
+ 08:28:42 up 26 days, 10:35,  0 users,  load average: 0.07, 0.12, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         449          26           4         477         477
+Mem:             927         327         114           4         510         599
 Swap:           2047          30        2017
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 06:31:29 UTC NRestarts=0 MemoryCurrent=219516928 
-bppanel: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 06:31:27 UTC NRestarts=0 MemoryCurrent=60493824 
-bgercek: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 06:31:29 UTC NRestarts=0 MemoryCurrent=38473728 
-heartbeat: 2026-12-24T08:25:11+00:00
-kod: 4e25026 Panel: kapali demo sisteminin freni sorun diye gosterilmez
+bpiramit: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 08:25:15 UTC NRestarts=0 MemoryCurrent=46002176 
+bppanel: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 08:25:16 UTC NRestarts=0 MemoryCurrent=43364352 
+bgercek: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 08:25:16 UTC NRestarts=0 MemoryCurrent=37810176 
+heartbeat: 2026-12-24T08:28:37+00:00
+kod: bfcffa0 Avci: alarm kaybolmaz, suren mum gorulur, giristen sonraki ilk dakikalar izlenir
 oto guncelleme: active
-2026-12-23 18:10:04 guncellendi 3c0928a Gerçek defter ve fonlama bir kez yoklanır | yeniden baslatildi | degisen: ai_islem.py tests/test_ai_islem.py tests/test_gercek_masraf.py
 2026-12-23 19:53:16 guncellendi 6bec16f Avcı: grafiği gören, fırsat bekleyen kâğıt hesap (Opus 5.6, 3x) | yeniden baslatildi | degisen: ai_islem.py avci.py ayarlar.env bot.py ciz.py deploy/konus.py deploy/panel.py sistem.py tests/test_ai_islem.py tests/test_avci.py tests/test_env_dosya.py
 2026-12-23 20:56:16 guncellendi 032dcc8 Avci icin uc boyutlu canli ekran (yalniz gosterim) | yeniden baslatildi | degisen: ai_islem.py avci.py deploy/avci.html deploy/panel.py tests/test_avci.py tests/test_panel.py
 2026-12-24 05:07:19 guncellendi 4e25026 Panel: kapali demo sisteminin freni sorun diye gosterilmez | yeniden baslatildi | degisen: deploy/panel.py tests/test_avci.py tests/test_panel.py
+2026-12-24 08:25:16 guncellendi bfcffa0 Avci: alarm kaybolmaz, suren mum gorulur, giristen sonraki ilk dakikalar izlenir | yeniden baslatildi | degisen: ai_islem.py avci.py gunluk_tek.py tests/test_avci.py tests/test_gunluk_tek.py
