@@ -1,14 +1,14 @@
-Thu Dec 24 05:49:01 AM UTC 2026
- 05:49:01 up 26 days,  7:55,  0 users,  load average: 0.06, 0.10, 0.09
+Thu Dec 24 05:59:14 AM UTC 2026
+ 05:59:14 up 26 days,  8:05,  0 users,  load average: 0.13, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         393          24           4         535         534
-Swap:           2047          69        1978
+Mem:             927         342          85           4         524         584
+Swap:           2047         124        1923
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 05:07:19 UTC NRestarts=0 MemoryCurrent=165281792 
-bppanel: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 05:07:19 UTC NRestarts=0 MemoryCurrent=47366144 
-bgercek: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 05:07:19 UTC NRestarts=0 MemoryCurrent=37842944 
-heartbeat: 2026-12-24T05:48:57+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 05:07:19 UTC NRestarts=0 MemoryCurrent=120127488 
+bppanel: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 05:07:19 UTC NRestarts=0 MemoryCurrent=37761024 
+bgercek: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 05:07:19 UTC NRestarts=0 MemoryCurrent=33112064 
+heartbeat: 2026-12-24T05:59:13+00:00
 kod: 4e25026 Panel: kapali demo sisteminin freni sorun diye gosterilmez
 oto guncelleme: active
 2026-12-23 18:10:04 guncellendi 3c0928a Gerçek defter ve fonlama bir kez yoklanır | yeniden baslatildi | degisen: ai_islem.py tests/test_ai_islem.py tests/test_gercek_masraf.py
