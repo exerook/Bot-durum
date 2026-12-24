@@ -40,15 +40,15 @@
    "entry": 715.83,
    "stop": 719.0,
    "stop0": 672.0,
-   "target": 820.0,
+   "target": 860.0,
    "dist": 43.83000000000004,
    "qty": 0.114,
    "risk_usdt": 4.9966200000000045,
    "risk_pct": 0.9919842443109971,
    "opened_ms": 1798034651777,
-   "best": 782.73,
+   "best": 791.23,
    "stop_id": "2136118245689221120",
-   "tp_id": "2135738261405523968",
+   "tp_id": "2136153930022346752",
    "reasons": [
     "YZ: 684 ve 660 diren\u00e7leri k\u0131r\u0131l\u0131p 17 saattir \u00fcst\u00fcnde kapan\u0131yor, fiyat 10 kez dokunulmu\u015f 708 deste\u011finin hemen \u00fcst\u00fcnde ve hacim 250 milyon dolarla derin. Kalabal\u0131k dengeli (0,96); 735 a\u015f\u0131l\u0131rsa 787 ve 836'ya yol a\u00e7\u0131k."
    ],
@@ -64,7 +64,8 @@
    "ai_bozan": "684,78 alt\u0131nda saatlik kapan\u0131\u015f",
    "ai_a24": 0.03471091586196572,
    "ai_R": 5.317912581732668,
-   "masraf": 0.003937186175643765
+   "masraf": 0.003937186175643765,
+   "kostu": 1
   }
  },
  "giris_bek": {},
@@ -99,8 +100,8 @@
  "gun": {
   "gun": "2026-12-24",
   "bas": 74.9671,
-  "pct": 10.78,
-  "ms": 1798133291157,
+  "pct": 13.05,
+  "ms": 1798133925923,
   "kasa_sifir": "2026-12-21b",
   "bastan": "2026-12-22"
  },
