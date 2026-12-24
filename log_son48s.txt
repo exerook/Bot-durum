@@ -780,3 +780,8 @@ Dec 24 22:29:27 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-24 22:29:27 [I] avci b
 Dec 24 22:34:12 ubuntu-1gb-fsn1-1 python[999214]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 55 istek (son 10 sn 42): quote/klines 50, quote/ticker 2, quote/depth 2, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 24 22:43:00 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-24 22:43:00 [I] avci alarm: BTC 49070 (değip döndü, en uç 49044.7)
 Dec 24 22:44:00 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-24 22:44:00 [I] avci alarm: HYPE 70.12 (değip döndü, en uç 70.088)
+Dec 24 22:52:04 ubuntu-1gb-fsn1-1 python[999214]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 3 istek (son 10 sn 3): quote/klines 2, quote/ticker 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 24 22:53:46 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-24 22:53:46 [I] kritik an ZEC (fiyat hedefe yolun %70'inden fazlasını aldı): koru · Trend saatlikte yukarı, hacim güçlü ve stop zaten başabaşın üstünde. 817 direncinde küçük bir geri çekilme normal, 860 hedefini bekliyoruz.
+Dec 24 22:59:06 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-24 22:59:06 [I] avci alarm: BTC 49160 (değip döndü, en uç 49168)
+Dec 24 23:00:08 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-24 23:00:08 [I] avci alarm: HYPE 70.34 (değip döndü, en uç 70.341)
+Dec 24 23:02:08 ubuntu-1gb-fsn1-1 python[999214]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 4 istek (son 10 sn 4): quote/klines 3, quote/ticker 1 | borsa: BingX 100410: Too many requests, please retry later
