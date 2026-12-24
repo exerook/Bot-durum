@@ -1,14 +1,14 @@
-Thu Dec 24 08:07:01 PM UTC 2026
- 20:07:01 up 26 days, 22:13,  0 users,  load average: 0.10, 0.11, 0.09
+Thu Dec 24 08:10:29 PM UTC 2026
+ 20:10:29 up 26 days, 22:17,  0 users,  load average: 0.16, 0.09, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         452          42           4         456         475
-Swap:           2047          35        2012
+Mem:             927         451          28           4         471         476
+Swap:           2047          38        2009
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 18:59:57 UTC NRestarts=0 MemoryCurrent=203378688 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 18:59:57 UTC NRestarts=0 MemoryCurrent=203522048 
 bppanel: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 18:59:58 UTC NRestarts=0 MemoryCurrent=48893952 
 bgercek: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 18:59:58 UTC NRestarts=0 MemoryCurrent=37994496 
-heartbeat: 2026-12-24T20:06:57+00:00
+heartbeat: 2026-12-24T20:10:28+00:00
 kod: 449e15a Avci: al-sat (hedef yakin belli yer, 1,5 kat, 2 saatte bir bakis, satinca hemen yeniden)
 oto guncelleme: active
 2026-12-24 08:25:16 guncellendi bfcffa0 Avci: alarm kaybolmaz, suren mum gorulur, giristen sonraki ilk dakikalar izlenir | yeniden baslatildi | degisen: ai_islem.py avci.py gunluk_tek.py tests/test_avci.py tests/test_gunluk_tek.py
