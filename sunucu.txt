@@ -1,14 +1,14 @@
-Thu Dec 24 04:28:04 PM UTC 2026
- 16:28:04 up 26 days, 18:34,  0 users,  load average: 0.06, 0.08, 0.08
+Thu Dec 24 04:38:07 PM UTC 2026
+ 16:38:07 up 26 days, 18:44,  0 users,  load average: 0.06, 0.09, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         448          34           4         468         479
+Mem:             927         451          22           4         478         476
 Swap:           2047          30        2017
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 14:32:36 UTC NRestarts=0 MemoryCurrent=195481600 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 14:32:36 UTC NRestarts=0 MemoryCurrent=196976640 
 bppanel: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 14:32:37 UTC NRestarts=0 MemoryCurrent=50565120 
 bgercek: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 14:32:37 UTC NRestarts=0 MemoryCurrent=37957632 
-heartbeat: 2026-12-24T16:28:03+00:00
+heartbeat: 2026-12-24T16:38:02+00:00
 kod: cc14165 Panel: kasa rakami telefonun ust bulanikligina girmesin
 oto guncelleme: active
 2026-12-24 05:07:19 guncellendi 4e25026 Panel: kapali demo sisteminin freni sorun diye gosterilmez | yeniden baslatildi | degisen: deploy/panel.py tests/test_avci.py tests/test_panel.py
