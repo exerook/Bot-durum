@@ -1,6 +1,3 @@
-Dec 22 20:27:38 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:27:38 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
-Dec 22 20:27:44 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:27:44 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
-Dec 22 20:27:50 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:27:50 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
 Dec 22 20:27:56 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:27:56 ALGO-USDT: limit emir iptali: BingX 109429: over 20 error code:109400 requests within 480000 ms for this api, please verify and fi
 Dec 22 20:28:02 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:28:02 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
 Dec 22 20:28:09 ubuntu-1gb-fsn1-1 python[921907]: 2026-12-22 20:28:09 ALGO-USDT: limit emir iptali: BingX 109400: order not exist
@@ -798,3 +795,6 @@ Dec 24 13:01:08 ubuntu-1gb-fsn1-1 python[981460]: 2026-12-24 13:01:08 haber takv
 Dec 24 13:09:04 ubuntu-1gb-fsn1-1 python[981460]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 4 istek (son 10 sn 1): quote/klines 4 | borsa: BingX 100410: Too many requests, please retry later
 Dec 24 13:19:12 ubuntu-1gb-fsn1-1 python[981460]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 1 istek (son 10 sn 1): quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 24 13:29:18 ubuntu-1gb-fsn1-1 python[981460]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 5 istek (son 10 sn 5): quote/klines 4, quote/ticker 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 24 13:42:45 ubuntu-1gb-fsn1-1 python[981460]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 5 istek (son 10 sn 3): quote/klines 4, quote/ticker 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 24 13:49:49 ubuntu-1gb-fsn1-1 python[981460]: 2026-12-24 13:49:49 ntfy bildirimi gitti: Günün işlemi bitti: VVV SHORT -%5,1
+Dec 24 13:49:49 ubuntu-1gb-fsn1-1 python[981460]: 2026-12-24 13:49:49 [I] gunun tek islemi bitti: VVV -5.12%
