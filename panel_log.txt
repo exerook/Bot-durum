@@ -41,3 +41,4 @@ Dec 24 18:03:48 ubuntu-1gb-fsn1-1 python[986598]:     return self._sock.recv_int
 Dec 24 18:03:48 ubuntu-1gb-fsn1-1 python[986598]:            ~~~~~~~~~~~~~~~~~~~~^^^
 Dec 24 18:03:48 ubuntu-1gb-fsn1-1 python[986598]: ConnectionResetError: [Errno 104] Connection reset by peer
 Dec 24 18:03:48 ubuntu-1gb-fsn1-1 python[986598]: ----------------------------------------
+Dec 24 18:46:04 ubuntu-1gb-fsn1-1 python[986598]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 7 istek (son 10 sn 3): user/balance 3, user/positions 3, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
