@@ -1,7 +1,7 @@
 # Bot durumu — 2026-12-24 05:07 UTC
 
 Mod: DEMO (VST)
-Bakiye: 74.12 USDT · bugün %-1.21 · başlangıçtan (22.12 09:56 UTC, 37,007.24) beri -36,933.12
+Bakiye: 74.21 USDT · bugün %-1.21 · başlangıçtan (22.12 09:56 UTC, 37,007.24) beri -36,933.03
 Bot tuşu: açık
 Sorun: Yapay zekâ yeni işlem açmayı durdurdu: kendi sonucu tepeden 2,241 USDT düştü (sınır hesabın %20'i). Devam etmesi için Claude'a yaz.
 Açık: [I] RIVER-USDT LONG 59.501 adet · giriş 1.2234 · stop 1.14 · hedef 1.42 · 23.12 14:00 UTC
