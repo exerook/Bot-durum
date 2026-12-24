@@ -1,17 +1,17 @@
-Thu Dec 24 05:07:16 AM UTC 2026
- 05:07:16 up 26 days,  7:13,  0 users,  load average: 0.30, 0.13, 0.10
+Thu Dec 24 05:11:00 AM UTC 2026
+ 05:11:00 up 26 days,  7:17,  0 users,  load average: 0.16, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         419          20           4         513         507
+Mem:             927         296         141           4         515         631
 Swap:           2047          69        1978
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 20:56:16 UTC NRestarts=0 MemoryCurrent=179445760 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 20:56:16 UTC NRestarts=0 MemoryCurrent=47394816 
-bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-23 20:56:16 UTC NRestarts=0 MemoryCurrent=37949440 
-heartbeat: 2026-12-24T05:07:11+00:00
-kod: 032dcc8 Avci icin uc boyutlu canli ekran (yalniz gosterim)
+bpiramit: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 05:07:19 UTC NRestarts=0 MemoryCurrent=47173632 
+bppanel: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 05:07:19 UTC NRestarts=0 MemoryCurrent=44081152 
+bgercek: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 05:07:19 UTC NRestarts=0 MemoryCurrent=37818368 
+heartbeat: 2026-12-24T05:10:58+00:00
+kod: 4e25026 Panel: kapali demo sisteminin freni sorun diye gosterilmez
 oto guncelleme: active
-2026-12-23 17:59:48 guncellendi 06debb8 Kâğıt hesaplar: giriş, çıkış, komisyon ve fonlama gerçek BingX borsasından | yeniden baslatildi | degisen: ai_islem.py bingx.py deploy/panel.py gercek_masraf.py gunluk_tek.py seri.py tests/test_ai_islem.py tests/test_gercek_masraf.py tests/test_gunluk_tek.py tests/test_seri.py
 2026-12-23 18:10:04 guncellendi 3c0928a Gerçek defter ve fonlama bir kez yoklanır | yeniden baslatildi | degisen: ai_islem.py tests/test_ai_islem.py tests/test_gercek_masraf.py
 2026-12-23 19:53:16 guncellendi 6bec16f Avcı: grafiği gören, fırsat bekleyen kâğıt hesap (Opus 5.6, 3x) | yeniden baslatildi | degisen: ai_islem.py avci.py ayarlar.env bot.py ciz.py deploy/konus.py deploy/panel.py sistem.py tests/test_ai_islem.py tests/test_avci.py tests/test_env_dosya.py
 2026-12-23 20:56:16 guncellendi 032dcc8 Avci icin uc boyutlu canli ekran (yalniz gosterim) | yeniden baslatildi | degisen: ai_islem.py avci.py deploy/avci.html deploy/panel.py tests/test_avci.py tests/test_panel.py
+2026-12-24 05:07:19 guncellendi 4e25026 Panel: kapali demo sisteminin freni sorun diye gosterilmez | yeniden baslatildi | degisen: deploy/panel.py tests/test_avci.py tests/test_panel.py
