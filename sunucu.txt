@@ -1,14 +1,14 @@
-Fri Dec 25 11:59:59 AM UTC 2026
- 11:59:59 up 27 days, 14:06,  0 users,  load average: 0.05, 0.10, 0.09
+Fri Dec 25 12:07:14 PM UTC 2026
+ 12:07:14 up 27 days, 14:13,  0 users,  load average: 0.09, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         292          98           4         561         635
+Mem:             927         427          61           4         462         499
 Swap:           2047          63        1984
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 11:56:18 UTC NRestarts=0 MemoryCurrent=44711936 
-bppanel: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 11:56:19 UTC NRestarts=0 MemoryCurrent=44507136 
-bgercek: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 11:56:19 UTC NRestarts=0 MemoryCurrent=37793792 
-heartbeat: 2026-12-25T11:59:56+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 11:56:18 UTC NRestarts=0 MemoryCurrent=209334272 
+bppanel: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 11:56:19 UTC NRestarts=0 MemoryCurrent=46899200 
+bgercek: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 11:56:19 UTC NRestarts=0 MemoryCurrent=37810176 
+heartbeat: 2026-12-25T12:07:09+00:00
 kod: 31679de Avci: hedefe yaklasma olcusu kaldiracli kara gore, sattiktan sonra once genel bakis
 oto guncelleme: active
 2026-12-24 14:32:37 guncellendi cc14165 Panel: kasa rakami telefonun ust bulanikligina girmesin | yeniden baslatildi | degisen: deploy/ana.html
