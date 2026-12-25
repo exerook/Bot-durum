@@ -1,14 +1,14 @@
-Fri Dec 25 01:07:04 PM UTC 2026
- 13:07:04 up 27 days, 15:13,  0 users,  load average: 0.05, 0.08, 0.09
+Fri Dec 25 01:09:27 PM UTC 2026
+ 13:09:27 up 27 days, 15:16,  0 users,  load average: 0.33, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         418          38           4         495         508
+Mem:             927         424          36           4         490         502
 Swap:           2047          63        1984
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 12:59:16 UTC NRestarts=0 MemoryCurrent=219037696 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 12:59:16 UTC NRestarts=0 MemoryCurrent=204460032 
 bppanel: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 12:59:17 UTC NRestarts=0 MemoryCurrent=46039040 
 bgercek: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 12:59:17 UTC NRestarts=0 MemoryCurrent=37892096 
-heartbeat: 2026-12-25T13:06:59+00:00
+heartbeat: 2026-12-25T13:09:24+00:00
 kod: 6ca57cb Akinci: 20.000 USDT kagit hesap, yukselen/dusen coinler, 1-20x, koruma boyu kucultur
 oto guncelleme: active
 2026-12-24 18:59:58 guncellendi 449e15a Avci: al-sat (hedef yakin belli yer, 1,5 kat, 2 saatte bir bakis, satinca hemen yeniden) | yeniden baslatildi | degisen: ai_islem.py avci.py deploy/ana.html deploy/avci.html deploy/konus.py tests/test_avci.py
