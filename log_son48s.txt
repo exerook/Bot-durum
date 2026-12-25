@@ -1,12 +1,3 @@
-Dec 23 00:07:51 ubuntu-1gb-fsn1-1 python[925093]: 2026-12-23 00:07:51 [I] yapay zeka cevabi yarim kaldi (boş / yarım cevap (stop_reason=max_tokens)); az dusunerek yeniden soruluyor
-Dec 23 00:08:14 ubuntu-1gb-fsn1-1 python[925093]: 2026-12-23 00:08:14 [I] yapay zeka: 0 gir, 2 bekle, 10 girme; acik islem: koru
-Dec 23 00:08:42 ubuntu-1gb-fsn1-1 python[925093]: 2026-12-23 00:08:42 [I] bas trader (claude-opus-5-5): STRK LONG bekle %40 -> LONG gir %36; ZEC LONG bekle %45 -> SHORT girme %28; KAS LONG girme %30 -> SHORT gir %33
-Dec 23 00:08:47 ubuntu-1gb-fsn1-1 python[925093]: 2026-12-23 00:08:47 [I] STRK-USDT LONG: limit emir 0.05625 bekliyor (99729.5 adet, en cok 5 dk; piyasa 0.05628)
-Dec 23 00:08:50 ubuntu-1gb-fsn1-1 python[925093]: 2026-12-23 00:08:50 [I] KAS-USDT SHORT: limit emir 0.02226 bekliyor (376375 adet, en cok 5 dk; piyasa 0.02223)
-Dec 23 00:08:55 ubuntu-1gb-fsn1-1 python[925093]: 2026-12-23 00:08:55 [I] STRK-USDT LONG: limit emir doldu (99729.5 / 99729.5 adet, 0.05625)
-Dec 23 00:08:56 ubuntu-1gb-fsn1-1 python[925093]: 2026-12-23 00:08:56 ntfy bildirimi gitti: Bot işlem açtı: STRK LONG
-Dec 23 00:08:56 ubuntu-1gb-fsn1-1 python[925093]: 2026-12-23 00:08:56 ACILDI [I] STRK-USDT LONG | giris 0.05625 stop 0.0529 hedef 0.0635 | 99729.5 adet, 10x, risk 334.09 USDT (%1.00)
-Dec 23 00:08:56 ubuntu-1gb-fsn1-1 python[925093]: 2026-12-23 00:08:56 [I] STRK LONG ACILDI: guven %36, stop %5.94, hedef %12.91, beklenen +0.21R · Günlük, 4 saatlik ve saatlik trend yukarı; 4 saatte %17 çıktı ve 0,0578 tepesinin hemen altında duruyor, 0,0545'e gelen düşüşler hemen alındı (saatlikte %4,3 al
 Dec 23 00:13:30 ubuntu-1gb-fsn1-1 python[925093]: 2026-12-23 00:13:30 [I] KAS-USDT SHORT: limit emir doldu (85468 / 376375 adet, 0.02226)
 Dec 23 00:13:31 ubuntu-1gb-fsn1-1 python[925093]: 2026-12-23 00:13:31 ntfy bildirimi gitti: Bot işlem açtı: KAS SHORT
 Dec 23 00:13:31 ubuntu-1gb-fsn1-1 python[925093]: 2026-12-23 00:13:31 ACILDI [I] KAS-USDT SHORT | giris 0.02226 stop 0.0231 hedef 0.0207 | 85468 adet, 10x, risk 71.79 USDT (%1.00)
