@@ -1,7 +1,3 @@
-Dec 23 10:46:18 ubuntu-1gb-fsn1-1 python[946494]: 2026-12-23 10:46:18 STRK-USDT: net TAHMIN, borsanin hesap hareketlerinde kapanis kaydi (REALIZED_PNL) yok: 2 kayit dondu (pencerede 2), turler: FUNDING_FEE; pencere 638 dk
-Dec 23 10:46:18 ubuntu-1gb-fsn1-1 python[946494]: 2026-12-23 10:46:18 [I] STRK LONG bitti: -0.98R (-347.51 USDT) · stop
-Dec 23 10:46:18 ubuntu-1gb-fsn1-1 python[946494]: 2026-12-23 10:46:18 KAPANDI [I] STRK-USDT LONG | net -347.51 USDT (komisyon dahil, tahmin) | stop
-Dec 23 10:46:19 ubuntu-1gb-fsn1-1 python[946494]: 2026-12-23 10:46:19 ntfy bildirimi gitti: İşlem bitti: STRK LONG -348 USDT
 Dec 23 11:01:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 23 11:01:16 ubuntu-1gb-fsn1-1 python[946494]: 2026-12-23 11:01:16 Bot durduruldu (guvenli kapanis)
 Dec 23 11:01:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
