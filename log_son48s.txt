@@ -1,5 +1,3 @@
-Dec 23 19:01:05 ubuntu-1gb-fsn1-1 python[964752]: 2026-12-23 19:01:05 haber takvimi: bu hafta 2 yuksek etkili ABD verisi
-Dec 23 19:01:09 ubuntu-1gb-fsn1-1 python[964752]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 3 istek (son 10 sn 3): quote/klines 3 | borsa: BingX 100410: Too many requests, please retry later
 Dec 23 19:14:04 ubuntu-1gb-fsn1-1 python[964752]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 3 istek (son 10 sn 3): quote/klines 3 | borsa: BingX 100410: Too many requests, please retry later
 Dec 23 19:34:14 ubuntu-1gb-fsn1-1 python[964752]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 51 istek (son 10 sn 39): quote/klines 48, quote/ticker 1, quote/depth 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 23 19:53:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
@@ -322,3 +320,4 @@ Dec 25 18:05:01 ubuntu-1gb-fsn1-1 python[1028892]: 2026-12-25 18:05:01 [I] akinc
 Dec 25 18:35:45 ubuntu-1gb-fsn1-1 python[1028892]: 2026-12-25 18:35:45 ntfy bildirimi gitti: Akıncı girdi: AT LONG 3x
 Dec 25 18:35:45 ubuntu-1gb-fsn1-1 python[1028892]: 2026-12-25 18:35:45 [I] akinci girdi (emirsiz): AT LONG 3x tutar 13039 giris 0.052858 stop 0.0494 hedef 0.0605 (istedigi 3x, kasanin %22)
 Dec 25 18:35:45 ubuntu-1gb-fsn1-1 python[1028892]: 2026-12-25 18:35:45 [I] akinci bakis: 12 grafik, 68 coin, masrafi asan 4 · AT LONG 3x açıldı · sonraki 30 dk
+Dec 25 19:01:22 ubuntu-1gb-fsn1-1 python[1028892]: 2026-12-25 19:01:22 haber takvimi: bu hafta 2 yuksek etkili ABD verisi
