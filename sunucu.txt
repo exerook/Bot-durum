@@ -1,14 +1,14 @@
-Fri Dec 25 10:42:01 PM UTC 2026
- 22:42:01 up 28 days, 48 min,  0 users,  load average: 0.12, 0.09, 0.09
+Fri Dec 25 10:52:04 PM UTC 2026
+ 22:52:04 up 28 days, 58 min,  0 users,  load average: 0.24, 0.11, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         376          46           4         527         550
+Mem:             927         377          38           4         535         549
 Swap:           2047          67        1980
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 22:10:44 UTC NRestarts=0 MemoryCurrent=173203456 
-bppanel: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 22:10:44 UTC NRestarts=0 MemoryCurrent=46342144 
-bgercek: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 22:10:44 UTC NRestarts=0 MemoryCurrent=37888000 
-heartbeat: 2026-12-25T22:41:59+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 22:10:44 UTC NRestarts=0 MemoryCurrent=170430464 
+bppanel: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 22:10:44 UTC NRestarts=0 MemoryCurrent=46346240 
+bgercek: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 22:10:44 UTC NRestarts=0 MemoryCurrent=38137856 
+heartbeat: 2026-12-25T22:52:03+00:00
 kod: 97b1641 Avci + Akinci: emir (fiyat gelince sorulmadan girer), karne, korkak / FOMO degil istem; genel bakis orta efor
 oto guncelleme: active
 2026-12-25 13:40:17 guncellendi 1f98c42 Akinci: islem sayisi siniri ve kotu gun yasagi kalkti, koruma yalniz boyu kucultur | yeniden baslatildi | degisen: ai_islem.py akinci.py deploy/ana.html deploy/konus.py tests/test_akinci.py
