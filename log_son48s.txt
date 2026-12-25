@@ -1,4 +1,3 @@
-Dec 23 22:04:05 ubuntu-1gb-fsn1-1 python[967573]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 17 istek (son 10 sn 16): quote/klines 9, quote/depth 6, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 23 22:34:05 ubuntu-1gb-fsn1-1 python[967573]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 19 istek (son 10 sn 18): quote/klines 14, quote/ticker 2, quote/depth 2, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 23 22:45:08 ubuntu-1gb-fsn1-1 python[967573]: 2026-12-23 22:45:08 O-USDT SHORT: pozisyon bu okumada yok, kapanis kaniti da yok -> islem bir tur daha bekliyor (stop ve hedef borsada)
 Dec 23 22:45:09 ubuntu-1gb-fsn1-1 python[967573]: 2026-12-23 22:45:09 [I] O: isaret fiyati yok, kar / zarar bilinmiyor; fiyat gelene dek kapatma ve stop degisikligi yok, kritik an bakilmaz
