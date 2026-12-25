@@ -783,3 +783,4 @@ Dec 24 23:15:55 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-24 23:15:55 [I] avci a
 Dec 24 23:16:08 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-24 23:16:08 ntfy bildirimi gitti: Avcı girdi: HYPE LONG
 Dec 24 23:16:08 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-24 23:16:08 [I] avci girdi (emirsiz): HYPE LONG giris 70.1834 stop 69.68 hedef 71.45
 Dec 24 23:34:03 ubuntu-1gb-fsn1-1 python[999214]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 12 istek (son 10 sn 12): quote/klines 6, quote/depth 4, quote/ticker 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
+Dec 25 00:02:00 ubuntu-1gb-fsn1-1 python[999214]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 1 istek (son 10 sn 1): quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
