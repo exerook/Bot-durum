@@ -1,14 +1,14 @@
-Fri Dec 25 08:37:14 PM UTC 2026
- 20:37:14 up 27 days, 22:43,  0 users,  load average: 0.13, 0.14, 0.10
+Fri Dec 25 08:48:01 PM UTC 2026
+ 20:48:01 up 27 days, 22:54,  0 users,  load average: 0.19, 0.12, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         390          16           4         545         537
+Mem:             927         365          41           4         544         561
 Swap:           2047         107        1940
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 17:19:52 UTC NRestarts=0 MemoryCurrent=146644992 
-bppanel: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 17:19:53 UTC NRestarts=0 MemoryCurrent=50970624 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 17:19:52 UTC NRestarts=0 MemoryCurrent=146493440 
+bppanel: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 17:19:53 UTC NRestarts=0 MemoryCurrent=51240960 
 bgercek: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 17:19:53 UTC NRestarts=0 MemoryCurrent=37904384 
-heartbeat: 2026-12-25T20:37:13+00:00
+heartbeat: 2026-12-25T20:48:00+00:00
 kod: d53f1fd Akinci: 4 saatlik grafik, keskin istem, kar geri verilince ve hedef uzayinca yeniden bakis
 oto guncelleme: active
 2026-12-25 11:56:19 guncellendi 31679de Avci: hedefe yaklasma olcusu kaldiracli kara gore, sattiktan sonra once genel bakis | yeniden baslatildi | degisen: ai_islem.py tests/test_avci.py
