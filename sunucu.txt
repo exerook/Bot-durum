@@ -1,14 +1,14 @@
-Fri Dec 25 02:12:01 PM UTC 2026
- 14:12:01 up 27 days, 16:18,  0 users,  load average: 0.07, 0.06, 0.07
+Fri Dec 25 02:22:14 PM UTC 2026
+ 14:22:14 up 27 days, 16:28,  0 users,  load average: 0.04, 0.07, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         442          22           4         486         484
+Mem:             927         418          45           4         487         509
 Swap:           2047          64        1983
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 13:40:16 UTC NRestarts=0 MemoryCurrent=223014912 
-bppanel: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 13:40:17 UTC NRestarts=0 MemoryCurrent=46911488 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 13:40:16 UTC NRestarts=0 MemoryCurrent=223158272 
+bppanel: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 13:40:17 UTC NRestarts=0 MemoryCurrent=49164288 
 bgercek: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 13:40:17 UTC NRestarts=0 MemoryCurrent=37908480 
-heartbeat: 2026-12-25T14:11:58+00:00
+heartbeat: 2026-12-25T14:22:14+00:00
 kod: 1f98c42 Akinci: islem sayisi siniri ve kotu gun yasagi kalkti, koruma yalniz boyu kucultur
 oto guncelleme: active
 2026-12-24 20:40:43 guncellendi 55170b0 Avci: tepki icin geri cagirma, her genel bakista bir coine yakindan | yeniden baslatildi | degisen: ai_islem.py avci.py ayarlar.env tests/test_avci.py tests/test_env_dosya.py
