@@ -1,17 +1,17 @@
-Fri Dec 25 05:19:50 PM UTC 2026
- 17:19:50 up 27 days, 19:26,  0 users,  load average: 0.19, 0.11, 0.09
+Fri Dec 25 05:23:14 PM UTC 2026
+ 17:23:14 up 27 days, 19:29,  0 users,  load average: 0.06, 0.10, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         421          38           4         491         505
-Swap:           2047          82        1965
+Mem:             927         292         137           4         521         634
+Swap:           2047          64        1983
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 13:40:16 UTC NRestarts=0 MemoryCurrent=203501568 
-bppanel: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 13:40:17 UTC NRestarts=0 MemoryCurrent=52482048 
-bgercek: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 13:40:17 UTC NRestarts=0 MemoryCurrent=29396992 
-heartbeat: 2026-12-25T17:19:47+00:00
-kod: 1f98c42 Akinci: islem sayisi siniri ve kotu gun yasagi kalkti, koruma yalniz boyu kucultur
+bpiramit: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 17:19:52 UTC NRestarts=0 MemoryCurrent=45436928 
+bppanel: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 17:19:53 UTC NRestarts=0 MemoryCurrent=44101632 
+bgercek: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 17:19:53 UTC NRestarts=0 MemoryCurrent=37875712 
+heartbeat: 2026-12-25T17:23:13+00:00
+kod: d53f1fd Akinci: 4 saatlik grafik, keskin istem, kar geri verilince ve hedef uzayinca yeniden bakis
 oto guncelleme: active
-2026-12-24 20:40:43 guncellendi 55170b0 Avci: tepki icin geri cagirma, her genel bakista bir coine yakindan | yeniden baslatildi | degisen: ai_islem.py avci.py ayarlar.env tests/test_avci.py tests/test_env_dosya.py
 2026-12-25 11:56:19 guncellendi 31679de Avci: hedefe yaklasma olcusu kaldiracli kara gore, sattiktan sonra once genel bakis | yeniden baslatildi | degisen: ai_islem.py tests/test_avci.py
 2026-12-25 12:59:17 guncellendi 6ca57cb Akinci: 20.000 USDT kagit hesap, yukselen/dusen coinler, 1-20x, koruma boyu kucultur | yeniden baslatildi | degisen: ai_islem.py akinci.py ayarlar.env bot.py deploy/ana.html deploy/konus.py deploy/panel.py sistem.py tests/test_akinci.py tests/test_env_dosya.py tests/test_panel.py
 2026-12-25 13:40:17 guncellendi 1f98c42 Akinci: islem sayisi siniri ve kotu gun yasagi kalkti, koruma yalniz boyu kucultur | yeniden baslatildi | degisen: ai_islem.py akinci.py deploy/ana.html deploy/konus.py tests/test_akinci.py
+2026-12-25 17:19:53 guncellendi d53f1fd Akinci: 4 saatlik grafik, keskin istem, kar geri verilince ve hedef uzayinca yeniden bakis | yeniden baslatildi | degisen: ai_islem.py akinci.py tests/test_akinci.py
