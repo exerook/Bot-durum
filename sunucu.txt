@@ -1,17 +1,17 @@
-Fri Dec 25 12:59:14 PM UTC 2026
- 12:59:14 up 27 days, 15:05,  0 users,  load average: 0.05, 0.06, 0.08
+Fri Dec 25 01:03:01 PM UTC 2026
+ 13:03:01 up 27 days, 15:09,  0 users,  load average: 0.13, 0.08, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         424          33           4         493         502
+Mem:             927         289         164           4         498         637
 Swap:           2047          63        1984
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 11:56:18 UTC NRestarts=0 MemoryCurrent=209674240 
-bppanel: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 11:56:19 UTC NRestarts=0 MemoryCurrent=48734208 
-bgercek: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 11:56:19 UTC NRestarts=0 MemoryCurrent=37818368 
-heartbeat: 2026-12-25T12:59:14+00:00
-kod: 31679de Avci: hedefe yaklasma olcusu kaldiracli kara gore, sattiktan sonra once genel bakis
+bpiramit: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 12:59:16 UTC NRestarts=0 MemoryCurrent=44879872 
+bppanel: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 12:59:17 UTC NRestarts=0 MemoryCurrent=43606016 
+bgercek: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 12:59:17 UTC NRestarts=0 MemoryCurrent=37875712 
+heartbeat: 2026-12-25T13:03:00+00:00
+kod: 6ca57cb Akinci: 20.000 USDT kagit hesap, yukselen/dusen coinler, 1-20x, koruma boyu kucultur
 oto guncelleme: active
-2026-12-24 14:32:37 guncellendi cc14165 Panel: kasa rakami telefonun ust bulanikligina girmesin | yeniden baslatildi | degisen: deploy/ana.html
 2026-12-24 18:59:58 guncellendi 449e15a Avci: al-sat (hedef yakin belli yer, 1,5 kat, 2 saatte bir bakis, satinca hemen yeniden) | yeniden baslatildi | degisen: ai_islem.py avci.py deploy/ana.html deploy/avci.html deploy/konus.py tests/test_avci.py
 2026-12-24 20:40:43 guncellendi 55170b0 Avci: tepki icin geri cagirma, her genel bakista bir coine yakindan | yeniden baslatildi | degisen: ai_islem.py avci.py ayarlar.env tests/test_avci.py tests/test_env_dosya.py
 2026-12-25 11:56:19 guncellendi 31679de Avci: hedefe yaklasma olcusu kaldiracli kara gore, sattiktan sonra once genel bakis | yeniden baslatildi | degisen: ai_islem.py tests/test_avci.py
+2026-12-25 12:59:17 guncellendi 6ca57cb Akinci: 20.000 USDT kagit hesap, yukselen/dusen coinler, 1-20x, koruma boyu kucultur | yeniden baslatildi | degisen: ai_islem.py akinci.py ayarlar.env bot.py deploy/ana.html deploy/konus.py deploy/panel.py sistem.py tests/test_akinci.py tests/test_env_dosya.py tests/test_panel.py
