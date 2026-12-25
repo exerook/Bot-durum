@@ -32,40 +32,6 @@
    "ai_a24": 0.03324323608129952,
    "ai_R": 5.217160731900009,
    "masraf": 0.0034999999999999996
-  },
-  "cb1I98034651ZEC": {
-   "symbol": "ZEC-USDT",
-   "side": "LONG",
-   "strat": "I",
-   "entry": 715.83,
-   "stop": 719.0,
-   "stop0": 672.0,
-   "target": 860.0,
-   "dist": 43.83000000000004,
-   "qty": 0.114,
-   "risk_usdt": 4.9966200000000045,
-   "risk_pct": 0.9919842443109971,
-   "opened_ms": 1798034651777,
-   "best": 826.54,
-   "stop_id": "2136118245689221120",
-   "tp_id": "2136153930022346752",
-   "reasons": [
-    "YZ: 684 ve 660 diren\u00e7leri k\u0131r\u0131l\u0131p 17 saattir \u00fcst\u00fcnde kapan\u0131yor, fiyat 10 kez dokunulmu\u015f 708 deste\u011finin hemen \u00fcst\u00fcnde ve hacim 250 milyon dolarla derin. Kalabal\u0131k dengeli (0,96); 735 a\u015f\u0131l\u0131rsa 787 ve 836'ya yol a\u00e7\u0131k."
-   ],
-   "units": [
-    [
-     715.83,
-     0.114
-    ]
-   ],
-   "ai_id": "o6b2bd391ZEC",
-   "ai_guven": 36,
-   "ai_p": 0.326,
-   "ai_bozan": "684,78 alt\u0131nda saatlik kapan\u0131\u015f",
-   "ai_a24": 0.03471091586196572,
-   "ai_R": 5.317912581732668,
-   "masraf": 0.003937186175643765,
-   "kostu": 1
   }
  },
  "giris_bek": {},
@@ -78,7 +44,7 @@
   "bas": 0,
   "yarim_n": null,
   "dur": "kendi sonucu tepeden 2,241 USDT d\u00fc\u015ft\u00fc (s\u0131n\u0131r hesab\u0131n %20'i)",
-  "kum": -2241.16,
+  "kum": -2229.72,
   "tepe": 0.0,
   "son_zarar": {
    "STRK|LONG": 1798022776496,
@@ -89,8 +55,8 @@
   },
   "onay": "claude-opus-5-5",
   "aylik": 96.0,
-  "gun_net": -6.191,
-  "gun": "2026-12-23"
+  "gun_net": 12.991,
+  "gun": "2026-12-25"
  },
  "ai_plan": {},
  "tek_bas": {
@@ -100,8 +66,8 @@
  "gun": {
   "gun": "2026-12-25",
   "bas": 90.1644,
-  "pct": -2.46,
-  "ms": 1798196829180,
+  "pct": -2.05,
+  "ms": 1798197258874,
   "kasa_sifir": "2026-12-21b",
   "bastan": "2026-12-22"
  },
@@ -238,6 +204,19 @@
    "YZ: BTC y\u00fckselirken 24 saatte %36, 7 g\u00fcnde %83 d\u00fc\u015ft\u00fc; al\u0131c\u0131 mum pay\u0131 %25 ve hacim haftal\u0131\u011f\u0131n 4,6 kat\u0131, sat\u0131\u015f s\u00fcr\u00fcyor. Long/short 1,63 ile al\u0131c\u0131lar d\u00fc\u015fen b\u0131\u00e7a\u011f\u0131 tutmaya \u00e7al\u0131\u015f\u0131yor, 0,1877 direnci alt\u0131nda kald\u0131k\u00e7a y\u00f6n a\u015fa\u011f\u0131.",
    "o6b2bd391O",
    6.0
+  ],
+  [
+   1798196979757,
+   "ZEC",
+   "LONG",
+   2.15,
+   11.44,
+   36,
+   45.1,
+   "elle kapat\u0131ld\u0131",
+   "YZ: 684 ve 660 diren\u00e7leri k\u0131r\u0131l\u0131p 17 saattir \u00fcst\u00fcnde kapan\u0131yor, fiyat 10 kez dokunulmu\u015f 708 deste\u011finin hemen \u00fcst\u00fcnde ve hacim 250 milyon dolarla derin. Kalabal\u0131k dengeli (0,96); 735 a\u015f\u0131l\u0131rsa 787 ve 836'ya yol a\u00e7\u0131k.",
+   "o6b2bd391ZEC",
+   15.35
   ]
  ],
  "biten": [
@@ -372,6 +351,17 @@
    "cikis": 0.186,
    "neden": "elle kapat\u0131ld\u0131",
    "gerekce": "BTC y\u00fckselirken 24 saatte %36, 7 g\u00fcnde %83 d\u00fc\u015ft\u00fc; al\u0131c\u0131 mum pay\u0131 %25 ve hacim haftal\u0131\u011f\u0131n 4,6 kat\u0131, sat\u0131\u015f s\u00fcr\u00fcyor. Long/short 1,63 ile al\u0131c\u0131lar d\u00fc\u015fen b\u0131\u00e7a\u011f\u0131 tutmaya \u00e7al\u0131\u015f\u0131yor, 0,1877 direnci alt\u0131nda kald\u0131k\u00e7a y\u00f6n a\u015fa\u011f\u0131."
+  },
+  {
+   "t": 1798196979757,
+   "c": "ZEC",
+   "y": "LONG",
+   "k": "I",
+   "net": 11.44,
+   "giris": 715.83,
+   "cikis": 816.98,
+   "neden": "elle kapat\u0131ld\u0131",
+   "gerekce": "684 ve 660 diren\u00e7leri k\u0131r\u0131l\u0131p 17 saattir \u00fcst\u00fcnde kapan\u0131yor, fiyat 10 kez dokunulmu\u015f 708 deste\u011finin hemen \u00fcst\u00fcnde ve hacim 250 milyon dolarla derin. Kalabal\u0131k dengeli (0,96); 735 a\u015f\u0131l\u0131rsa 787 ve 836'ya yol a\u00e7\u0131k."
   }
  ],
  "limit_olcum": [
