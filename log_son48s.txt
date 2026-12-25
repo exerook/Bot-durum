@@ -1,6 +1,3 @@
-Dec 23 10:34:07 ubuntu-1gb-fsn1-1 python[946494]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 33 istek (son 10 sn 32): quote/klines 28, quote/depth 3, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
-Dec 23 10:36:36 ubuntu-1gb-fsn1-1 python[946494]: 2026-12-23 10:36:36 [I] yapay zeka: 1 gir, 1 bekle, 10 girme; acik islem: koru, koru, koru, koru, koru
-Dec 23 10:36:36 ubuntu-1gb-fsn1-1 python[946494]: 2026-12-23 10:36:36 [I] bas tradera gitmeyen plan: en çok 4 açık işlem: 2 (POWER, OP)
 Dec 23 10:46:18 ubuntu-1gb-fsn1-1 python[946494]: 2026-12-23 10:46:18 STRK-USDT: net TAHMIN, borsanin hesap hareketlerinde kapanis kaydi (REALIZED_PNL) yok: 2 kayit dondu (pencerede 2), turler: FUNDING_FEE; pencere 638 dk
 Dec 23 10:46:18 ubuntu-1gb-fsn1-1 python[946494]: 2026-12-23 10:46:18 [I] STRK LONG bitti: -0.98R (-347.51 USDT) · stop
 Dec 23 10:46:18 ubuntu-1gb-fsn1-1 python[946494]: 2026-12-23 10:46:18 KAPANDI [I] STRK-USDT LONG | net -347.51 USDT (komisyon dahil, tahmin) | stop
