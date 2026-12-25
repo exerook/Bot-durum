@@ -1,5 +1,3 @@
-Dec 23 14:54:06 ubuntu-1gb-fsn1-1 python[959728]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 1 istek (son 10 sn 1): quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 23 15:04:08 ubuntu-1gb-fsn1-1 python[959728]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 17 istek (son 10 sn 17): quote/klines 16, quote/ticker 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 23 15:14:12 ubuntu-1gb-fsn1-1 python[959728]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 1 istek (son 10 sn 1): quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 23 15:14:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 23 15:14:15 ubuntu-1gb-fsn1-1 python[959728]: 2026-12-23 15:14:15 Bot durduruldu (guvenli kapanis)
