@@ -1,39 +1,5 @@
 {
- "trades": {
-  "cb1I98034350RIVER": {
-   "symbol": "RIVER-USDT",
-   "side": "LONG",
-   "strat": "I",
-   "entry": 1.2234,
-   "stop": 1.14,
-   "stop0": 1.14,
-   "target": 1.42,
-   "dist": 0.08340000000000014,
-   "qty": 59.501,
-   "risk_usdt": 4.962383400000008,
-   "risk_pct": 0.9999926414636071,
-   "opened_ms": 1798034404660,
-   "best": 1.3143,
-   "stop_id": "2135737207888633856",
-   "tp_id": "2135737209130147840",
-   "reasons": [
-    "YZ: G\u00fcnl\u00fck ve 20 g\u00fcnl\u00fck trend yukar\u0131; 1,148 ve 1,11 diren\u00e7leri k\u0131r\u0131l\u0131p 2-3 saattir \u00fcst\u00fcnde kapan\u0131yor. Son 15 dakikal\u0131k mum 9 kat hacimle %4,5 geri verdi ama fiyat 1,157 deste\u011finin (5 dokunu\u015f) \u00fcst\u00fcnde, yer var."
-   ],
-   "units": [
-    [
-     1.2234,
-     59.501
-    ]
-   ],
-   "ai_id": "o6b2bd391RIVER",
-   "ai_guven": 33,
-   "ai_p": 0.379,
-   "ai_bozan": "1,157 alt\u0131nda saatlik kapan\u0131\u015f",
-   "ai_a24": 0.03324323608129952,
-   "ai_R": 5.217160731900009,
-   "masraf": 0.0034999999999999996
-  }
- },
+ "trades": {},
  "giris_bek": {},
  "elle_gor": {},
  "ai_i": {
@@ -44,7 +10,7 @@
   "bas": 0,
   "yarim_n": null,
   "dur": "kendi sonucu tepeden 2,241 USDT d\u00fc\u015ft\u00fc (s\u0131n\u0131r hesab\u0131n %20'i)",
-  "kum": -2229.72,
+  "kum": -2226.99,
   "tepe": 0.0,
   "son_zarar": {
    "STRK|LONG": 1798022776496,
@@ -55,7 +21,7 @@
   },
   "onay": "claude-opus-5-5",
   "aylik": 96.0,
-  "gun_net": 12.991,
+  "gun_net": 16.025,
   "gun": "2026-12-25"
  },
  "ai_plan": {},
@@ -66,8 +32,8 @@
  "gun": {
   "gun": "2026-12-25",
   "bas": 90.1644,
-  "pct": -0.23,
-  "ms": 1798206583776,
+  "pct": -0.19,
+  "ms": 1798207249502,
   "kasa_sifir": "2026-12-21b",
   "bastan": "2026-12-22"
  },
@@ -217,6 +183,19 @@
    "YZ: 684 ve 660 diren\u00e7leri k\u0131r\u0131l\u0131p 17 saattir \u00fcst\u00fcnde kapan\u0131yor, fiyat 10 kez dokunulmu\u015f 708 deste\u011finin hemen \u00fcst\u00fcnde ve hacim 250 milyon dolarla derin. Kalabal\u0131k dengeli (0,96); 735 a\u015f\u0131l\u0131rsa 787 ve 836'ya yol a\u00e7\u0131k.",
    "o6b2bd391ZEC",
    15.35
+  ],
+  [
+   1798207211260,
+   "RIVER",
+   "LONG",
+   0.52,
+   2.73,
+   33,
+   48.0,
+   "s\u00fcre doldu",
+   "YZ: G\u00fcnl\u00fck ve 20 g\u00fcnl\u00fck trend yukar\u0131; 1,148 ve 1,11 diren\u00e7leri k\u0131r\u0131l\u0131p 2-3 saattir \u00fcst\u00fcnde kapan\u0131yor. Son 15 dakikal\u0131k mum 9 kat hacimle %4,5 geri verdi ama fiyat 1,157 deste\u011finin (5 dokunu\u015f) \u00fcst\u00fcnde, yer var.",
+   "o6b2bd391RIVER",
+   13.95
   ]
  ],
  "biten": [
@@ -362,6 +341,17 @@
    "cikis": 816.98,
    "neden": "elle kapat\u0131ld\u0131",
    "gerekce": "684 ve 660 diren\u00e7leri k\u0131r\u0131l\u0131p 17 saattir \u00fcst\u00fcnde kapan\u0131yor, fiyat 10 kez dokunulmu\u015f 708 deste\u011finin hemen \u00fcst\u00fcnde ve hacim 250 milyon dolarla derin. Kalabal\u0131k dengeli (0,96); 735 a\u015f\u0131l\u0131rsa 787 ve 836'ya yol a\u00e7\u0131k."
+  },
+  {
+   "t": 1798207211260,
+   "c": "RIVER",
+   "y": "LONG",
+   "k": "I",
+   "net": 2.73,
+   "giris": 1.2234,
+   "cikis": 1.2705,
+   "neden": "s\u00fcre doldu",
+   "gerekce": "G\u00fcnl\u00fck ve 20 g\u00fcnl\u00fck trend yukar\u0131; 1,148 ve 1,11 diren\u00e7leri k\u0131r\u0131l\u0131p 2-3 saattir \u00fcst\u00fcnde kapan\u0131yor. Son 15 dakikal\u0131k mum 9 kat hacimle %4,5 geri verdi ama fiyat 1,157 deste\u011finin (5 dokunu\u015f) \u00fcst\u00fcnde, yer var."
   }
  ],
  "limit_olcum": [
