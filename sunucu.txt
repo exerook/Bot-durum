@@ -1,14 +1,14 @@
-Fri Dec 25 08:51:14 PM UTC 2026
- 20:51:14 up 27 days, 22:57,  0 users,  load average: 0.08, 0.11, 0.09
+Fri Dec 25 08:58:13 PM UTC 2026
+ 20:58:13 up 27 days, 23:04,  0 users,  load average: 0.14, 0.13, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         288         127           4         535         639
+Mem:             927         292         107           4         551         634
 Swap:           2047          65        1982
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 20:48:04 UTC NRestarts=0 MemoryCurrent=44814336 
-bppanel: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 20:48:04 UTC NRestarts=0 MemoryCurrent=43282432 
-bgercek: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 20:48:04 UTC NRestarts=0 MemoryCurrent=37871616 
-heartbeat: 2026-12-25T20:51:10+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 20:48:04 UTC NRestarts=0 MemoryCurrent=44945408 
+bppanel: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 20:48:04 UTC NRestarts=0 MemoryCurrent=43286528 
+bgercek: ActiveState=active ActiveEnterTimestamp=Fri 2026-12-25 20:48:04 UTC NRestarts=0 MemoryCurrent=37883904 
+heartbeat: 2026-12-25T20:58:12+00:00
 kod: 45b0d62 Akinci: bekledigi fiyata alarm, gelince hemen bakis; giris yeri ve stop sozu
 oto guncelleme: active
 2026-12-25 12:59:17 guncellendi 6ca57cb Akinci: 20.000 USDT kagit hesap, yukselen/dusen coinler, 1-20x, koruma boyu kucultur | yeniden baslatildi | degisen: ai_islem.py akinci.py ayarlar.env bot.py deploy/ana.html deploy/konus.py deploy/panel.py sistem.py tests/test_akinci.py tests/test_env_dosya.py tests/test_panel.py
