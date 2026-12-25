@@ -1,12 +1,3 @@
-Dec 23 15:14:12 ubuntu-1gb-fsn1-1 python[959728]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 1 istek (son 10 sn 1): quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 23 15:14:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 23 15:14:15 ubuntu-1gb-fsn1-1 python[959728]: 2026-12-23 15:14:15 Bot durduruldu (guvenli kapanis)
-Dec 23 15:14:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 23 15:14:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 23 15:14:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 12.554s CPU time over 41min 32.225s wall clock time, 189.4M memory peak, 22.1M memory swap peak.
-Dec 23 15:14:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 23 15:14:17 ubuntu-1gb-fsn1-1 python[961484]: 2026-12-23 15:14:17 Bot basladi | DEMO (VST) | bakiye 520.62 USDT | yapay zeka trader (gozlem) | islem basi risk %2 | en cok 4 islem
-Dec 23 15:14:17 ubuntu-1gb-fsn1-1 python[961484]: 2026-12-23 15:14:17 [I] yapay zeka trader acik: kip gozlem, model claude-haiku-5-5, son onay claude-opus-5-5
 Dec 23 15:20:04 ubuntu-1gb-fsn1-1 python[961484]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 1 istek (son 10 sn 1): quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 23 15:30:04 ubuntu-1gb-fsn1-1 python[961484]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 3 istek (son 10 sn 3): quote/klines 3 | borsa: BingX 100410: Too many requests, please retry later
 Dec 23 15:34:01 ubuntu-1gb-fsn1-1 python[961484]: 2026-12-23 15:34:01 [I] deneyim hafizasi: 314711 gecmis + 47234 canli kayit
