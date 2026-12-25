@@ -1,14 +1,14 @@
-Fri Dec 25 01:04:02 AM UTC 2026
- 01:04:02 up 27 days,  3:10,  0 users,  load average: 0.08, 0.10, 0.09
+Fri Dec 25 01:07:14 AM UTC 2026
+ 01:07:14 up 27 days,  3:13,  0 users,  load average: 0.16, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         426          38           4         486         500
+Mem:             927         421          38           4         491         505
 Swap:           2047          62        1985
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 20:40:42 UTC NRestarts=0 MemoryCurrent=205377536 
-bppanel: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 20:40:43 UTC NRestarts=0 MemoryCurrent=50733056 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 20:40:42 UTC NRestarts=0 MemoryCurrent=201412608 
+bppanel: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 20:40:43 UTC NRestarts=0 MemoryCurrent=51048448 
 bgercek: ActiveState=active ActiveEnterTimestamp=Thu 2026-12-24 20:40:43 UTC NRestarts=0 MemoryCurrent=37834752 
-heartbeat: 2026-12-25T01:04:00+00:00
+heartbeat: 2026-12-25T01:07:09+00:00
 kod: 55170b0 Avci: tepki icin geri cagirma, her genel bakista bir coine yakindan
 oto guncelleme: active
 2026-12-24 08:56:33 guncellendi f7ca989 Panel: yeni ana ekran (Gunde bir, Avci, Konus; canli grafik) | yeniden baslatildi | degisen: deploy/ana.html deploy/panel.py tests/test_panel.py
