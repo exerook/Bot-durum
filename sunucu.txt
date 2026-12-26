@@ -1,17 +1,17 @@
-Sat Dec 26 10:39:02 AM UTC 2026
- 10:39:02 up 28 days, 12:45,  0 users,  load average: 0.16, 0.10, 0.09
+Sat Dec 26 10:42:13 AM UTC 2026
+ 10:42:13 up 28 days, 12:48,  0 users,  load average: 0.24, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         452          35           4         463         474
+Mem:             927         321         139           4         490         605
 Swap:           2047          37        2010
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 09:56:16 UTC NRestarts=0 MemoryCurrent=208535552 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 09:56:17 UTC NRestarts=0 MemoryCurrent=50860032 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 09:56:17 UTC NRestarts=0 MemoryCurrent=37883904 
-heartbeat: 2026-12-26T10:39:01+00:00
-kod: 8a8f40e Seviye haritasi + 'coldeki su' istemi: her coinin kendi destek / direnci, igne tasmasi, gunluk yolu ve giris yerine gore oran yapay zekanin onunde (veri + grafik); seviyesinde duran coinler aday; boy = %2,5 / stop uzakligi; su seviyesi freni (gun ici kar kilidi kalkti); yapay zeka parasi gun icine yayildi, bu geceye tek seferlik ek pay; karnede giris yeri
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 10:39:05 UTC NRestarts=0 MemoryCurrent=50647040 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 10:39:05 UTC NRestarts=0 MemoryCurrent=47046656 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 10:39:05 UTC NRestarts=0 MemoryCurrent=37867520 
+heartbeat: 2026-12-26T10:42:11+00:00
+kod: acbcfbf Seviye haritasinin yapay zekaya giden hali kisaltildi (coin basina ~950 -> ~585 karakter): ilk canli bakis 0,229 dolar tuttu; alarm nedeni tek cumle; istemde tekrar eden iki satir cikti
 oto guncelleme: active
-2026-12-26 05:14:51 guncellendi 1fa389c Amac yuksek kar dusuk zarar: pesinden tasinan emir isaretli (Akinci'da yarim boy), karne ort kazanc / zarar, Avc | yeniden baslatildi | degisen: ai_islem.py akinci.py avci.py tests/test_akinci.py tests/test_avci.py
 2026-12-26 07:40:16 guncellendi 0a45ae8 Kar korumasi (kod kurali): kara gecen islem zarara donmez, geri donerse kar alinir | yeniden baslatildi | degisen: akinci.py avci.py tests/test_akinci.py tests/test_avci.py
 2026-12-26 08:33:04 guncellendi a36b493 Balinaya ezilme, vur kac: Akinci islem riski %5 -> %2,5 (toplam %12 -> %7,5), gunun kari yarisi geri verilince k | yeniden baslatildi | degisen: akinci.py avci.py deploy/ana.html deploy/konus.py tests/test_akinci.py tests/test_avci.py
 2026-12-26 09:56:17 guncellendi 8a8f40e Seviye haritasi + 'coldeki su' istemi: her coinin kendi destek / direnci, igne tasmasi, gunluk yolu ve giris yer | yeniden baslatildi | degisen: ai_islem.py akinci.py araclar/gece_olcum.py avci.py ciz.py deploy/ana.html deploy/konus.py harita.py tests/test_akinci.py tests/test_avci.py tests/test_harita.py
+2026-12-26 10:39:05 guncellendi acbcfbf Seviye haritasinin yapay zekaya giden hali kisaltildi (coin basina ~950 -> ~585 karakter): ilk canli bakis 0,229 | yeniden baslatildi | degisen: akinci.py avci.py harita.py tests/test_akinci.py tests/test_avci.py tests/test_harita.py
