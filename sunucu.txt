@@ -1,14 +1,14 @@
-Sat Dec 26 06:07:14 AM UTC 2026
- 06:07:14 up 28 days,  8:13,  0 users,  load average: 0.41, 0.19, 0.12
+Sat Dec 26 06:18:02 AM UTC 2026
+ 06:18:02 up 28 days,  8:24,  0 users,  load average: 0.03, 0.09, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         445          60           4         446         482
+Mem:             927         444          37           4         470         482
 Swap:           2047          37        2010
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 06:01:48 UTC NRestarts=0 MemoryCurrent=217255936 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 06:01:48 UTC NRestarts=0 MemoryCurrent=54579200 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 06:01:49 UTC NRestarts=0 MemoryCurrent=37875712 
-heartbeat: 2026-12-26T06:07:11+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 06:01:48 UTC NRestarts=0 MemoryCurrent=203247616 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 06:01:48 UTC NRestarts=0 MemoryCurrent=54255616 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 06:01:49 UTC NRestarts=0 MemoryCurrent=37892096 
+heartbeat: 2026-12-26T06:17:58+00:00
 kod: 1fa389c Amac yuksek kar dusuk zarar: pesinden tasinan emir isaretli (Akinci'da yarim boy), karne ort kazanc / zarar, Avci payi gune yayilir
 oto guncelleme: active
 2026-12-25 20:48:04 guncellendi 45b0d62 Akinci: bekledigi fiyata alarm, gelince hemen bakis; giris yeri ve stop sozu | yeniden baslatildi | degisen: ai_islem.py akinci.py deploy/ana.html tests/test_akinci.py
