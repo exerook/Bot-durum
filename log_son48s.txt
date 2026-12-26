@@ -333,3 +333,5 @@ Dec 26 00:23:10 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 33.853s
 Dec 26 00:23:10 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
 Dec 26 00:23:11 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 00:23:11 Bot basladi | DEMO (VST) | bakiye 90.00 USDT | yapay zeka trader (gozlem) | islem basi risk %2 | en cok 4 islem
 Dec 26 00:23:12 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 00:23:12 [I] yapay zeka trader acik: kip gozlem, model claude-haiku-5-5, son onay claude-opus-5-5
+Dec 26 00:27:00 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 00:27:00 ntfy bildirimi gitti: Avcı girdi: HYPE LONG
+Dec 26 00:27:00 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 00:27:00 [I] avci girdi (emirle, sorulmadan; emirsiz kagit): HYPE LONG emir 69.58 giris 69.6287 (defter 69.6287) stop 69.26 hedef 70.4
