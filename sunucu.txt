@@ -1,14 +1,14 @@
-Sat Dec 26 09:07:14 PM UTC 2026
- 21:07:14 up 28 days, 23:13,  0 users,  load average: 0.07, 0.08, 0.09
+Sat Dec 26 09:10:09 PM UTC 2026
+ 21:10:09 up 28 days, 23:16,  0 users,  load average: 0.27, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         431          43           4         480         495
+Mem:             927         457          13           4         481         470
 Swap:           2047          71        1976
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 20:39:03 UTC NRestarts=0 MemoryCurrent=222527488 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 20:39:04 UTC NRestarts=0 MemoryCurrent=47382528 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 20:39:03 UTC NRestarts=0 MemoryCurrent=222916608 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 20:39:04 UTC NRestarts=0 MemoryCurrent=50900992 
 bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 20:39:04 UTC NRestarts=0 MemoryCurrent=37896192 
-heartbeat: 2026-12-26T21:07:09+00:00
+heartbeat: 2026-12-26T21:10:08+00:00
 kod: b035d9e Masa: kullanılmayan araç simgesi kalktı (iPhone boyunda kesiliyordu)
 oto guncelleme: active
 2026-12-26 19:58:16 guncellendi 0276877 Canlı masa: panelin ana ekranı artık Akıncı'nın bilgisayarı gibi; imleç kararı adım adım canlandırı | yeniden baslatildi | degisen: ai_islem.py akinci.py avci.py deploy/canli.py deploy/masa.html deploy/masa_ilk.jsonl deploy/masa_yayin.py deploy/panel.py harita.py masa.py tests/test_akinci.py tests/test_masa.py tests/test_panel.py
