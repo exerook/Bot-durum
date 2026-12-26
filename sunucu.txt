@@ -1,14 +1,14 @@
-Sat Dec 26 09:07:14 AM UTC 2026
- 09:07:14 up 28 days, 11:13,  0 users,  load average: 0.07, 0.12, 0.09
+Sat Dec 26 09:15:04 AM UTC 2026
+ 09:15:04 up 28 days, 11:21,  0 users,  load average: 0.05, 0.09, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         477          28           4         444         449
+Mem:             927         452          33           4         465         474
 Swap:           2047          37        2010
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
 bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 08:33:03 UTC NRestarts=0 MemoryCurrent=211300352 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 08:33:04 UTC NRestarts=0 MemoryCurrent=47562752 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 08:33:04 UTC NRestarts=0 MemoryCurrent=38133760 
-heartbeat: 2026-12-26T09:07:11+00:00
+bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 08:33:04 UTC NRestarts=0 MemoryCurrent=47595520 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 08:33:04 UTC NRestarts=0 MemoryCurrent=37892096 
+heartbeat: 2026-12-26T09:14:59+00:00
 kod: a36b493 Balinaya ezilme, vur kac: Akinci islem riski %5 -> %2,5 (toplam %12 -> %7,5), gunun kari yarisi geri verilince kucuk boy, Avci'da masrafina kapanan islem gunu bitirmez, istemde vur kac + balina
 oto guncelleme: active
 2026-12-26 00:23:11 guncellendi 2a6375d Avci: emir siniri 4 -> 8 (ucuncu coinin emri ilkini sessizce dusuruyordu), emrin nedeni kesilmez | yeniden baslatildi | degisen: ai_islem.py akinci.py avci.py tests/test_akinci.py tests/test_avci.py
