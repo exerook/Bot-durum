@@ -1,12 +1,3 @@
-Dec 24 14:25:12 ubuntu-1gb-fsn1-1 python[981460]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 3 istek (son 10 sn 2): quote/klines 2, quote/ticker 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 24 14:32:35 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
-Dec 24 14:32:36 ubuntu-1gb-fsn1-1 python[981460]: 2026-12-24 14:32:36 Bot durduruldu (guvenli kapanis)
-Dec 24 14:32:36 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
-Dec 24 14:32:36 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
-Dec 24 14:32:36 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 1min 22.908s CPU time over 5h 36min 3.301s wall clock time, 215.8M memory peak.
-Dec 24 14:32:36 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
-Dec 24 14:32:37 ubuntu-1gb-fsn1-1 python[986590]: 2026-12-24 14:32:37 Bot basladi | DEMO (VST) | bakiye 77.46 USDT | yapay zeka trader (gozlem) | islem basi risk %2 | en cok 4 islem
-Dec 24 14:32:38 ubuntu-1gb-fsn1-1 python[986590]: 2026-12-24 14:32:38 [I] yapay zeka trader acik: kip gozlem, model claude-haiku-5-5, son onay claude-opus-5-5
 Dec 24 14:34:01 ubuntu-1gb-fsn1-1 python[986590]: 2026-12-24 14:34:01 [I] deneyim hafizasi: 314711 gecmis + 53107 canli kayit
 Dec 24 14:34:06 ubuntu-1gb-fsn1-1 python[986590]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 24 istek (son 10 sn 19): quote/klines 12, quote/depth 9, quote/ticker 2, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 24 14:45:05 ubuntu-1gb-fsn1-1 python[986590]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 4 istek (son 10 sn 4): quote/klines 3, quote/ticker 1 | borsa: BingX 100410: Too many requests, please retry later
@@ -406,3 +397,4 @@ Dec 26 14:01:16 ubuntu-1gb-fsn1-1 python[1054575]: 2026-12-26 14:01:16 [I] akinc
 Dec 26 14:20:54 ubuntu-1gb-fsn1-1 python[1054575]: 2026-12-26 14:20:54 [I] akinci emir SKYAI LONG 0.1018: SKYAI LONG 2x emirle açıldı (sorulmadan)
 Dec 26 14:20:55 ubuntu-1gb-fsn1-1 python[1054575]: 2026-12-26 14:20:55 ntfy bildirimi gitti: Akıncı girdi: SKYAI LONG 2x
 Dec 26 14:20:55 ubuntu-1gb-fsn1-1 python[1054575]: 2026-12-26 14:20:55 [I] akinci girdi (emirle, sorulmadan; emirsiz kagit): SKYAI LONG 2x tutar 6249 emir 0.1018 giris 0.10183 (defter 0.10183) stop 0.0955 hedef 0.1195
+Dec 26 14:33:27 ubuntu-1gb-fsn1-1 python[1054575]: 2026-12-26 14:33:27 [I] avci bakis: 20 coin · yakin - · alarm TAO 180.25, TAO 176.3, BTC 48480, BTC 50080, HYPE 68.45, XRP 0.7955
