@@ -1,14 +1,14 @@
-Sat Dec 26 04:24:24 PM UTC 2026
- 16:24:24 up 28 days, 18:31,  0 users,  load average: 0.07, 0.10, 0.09
+Sat Dec 26 04:34:42 PM UTC 2026
+ 16:34:42 up 28 days, 18:41,  0 users,  load average: 0.28, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         433          21           4         497         493
-Swap:           2047          98        1949
+Mem:             927         430          12           4         509         496
+Swap:           2047         110        1937
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 15:23:50 UTC NRestarts=0 MemoryCurrent=200609792 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 15:23:50 UTC NRestarts=0 MemoryCurrent=47747072 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 15:23:50 UTC NRestarts=0 MemoryCurrent=37416960 
-heartbeat: 2026-12-26T16:24:24+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 15:23:50 UTC NRestarts=0 MemoryCurrent=195076096 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 15:23:50 UTC NRestarts=0 MemoryCurrent=47300608 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 15:23:50 UTC NRestarts=0 MemoryCurrent=36192256 
+heartbeat: 2026-12-26T16:34:39+00:00
 kod: 0b89309 Avci kapandi (kullanici 'Avciyi kaldir'): AI_AVCI=0, yapay zekaya sorulmaz, panelde ve konusmada yok, kaydi durur; payi Akinci'ya (gunde 1,7 -> 2,7 dolar: ~2 saatte bir bakis). Akinci'ya eklenen: alarmda tepkiyi gormek isterse bir kez geri cagri; kalan bakisini ve siradakinin saatini veride gorur, panel ayni saati yazar
 oto guncelleme: active
 2026-12-26 10:39:05 guncellendi acbcfbf Seviye haritasinin yapay zekaya giden hali kisaltildi (coin basina ~950 -> ~585 karakter): ilk canli bakis 0,229 | yeniden baslatildi | degisen: akinci.py avci.py harita.py tests/test_akinci.py tests/test_avci.py tests/test_harita.py
