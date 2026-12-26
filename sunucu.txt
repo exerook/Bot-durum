@@ -1,17 +1,17 @@
-Sat Dec 26 07:40:14 AM UTC 2026
- 07:40:14 up 28 days,  9:46,  0 users,  load average: 0.08, 0.10, 0.09
+Sat Dec 26 07:43:43 AM UTC 2026
+ 07:43:43 up 28 days,  9:50,  0 users,  load average: 0.09, 0.12, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         461          35           4         454         465
+Mem:             927         321         153           4         476         605
 Swap:           2047          37        2010
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 06:01:48 UTC NRestarts=0 MemoryCurrent=213962752 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 06:01:48 UTC NRestarts=0 MemoryCurrent=63397888 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 06:01:49 UTC NRestarts=0 MemoryCurrent=37900288 
-heartbeat: 2026-12-26T07:40:12+00:00
-kod: 1fa389c Amac yuksek kar dusuk zarar: pesinden tasinan emir isaretli (Akinci'da yarim boy), karne ort kazanc / zarar, Avci payi gune yayilir
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 07:40:16 UTC NRestarts=0 MemoryCurrent=47382528 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 07:40:16 UTC NRestarts=0 MemoryCurrent=43311104 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 07:40:16 UTC NRestarts=0 MemoryCurrent=37871616 
+heartbeat: 2026-12-26T07:43:38+00:00
+kod: 0a45ae8 Kar korumasi (kod kurali): kara gecen islem zarara donmez, geri donerse kar alinir
 oto guncelleme: active
-2026-12-25 20:48:04 guncellendi 45b0d62 Akinci: bekledigi fiyata alarm, gelince hemen bakis; giris yeri ve stop sozu | yeniden baslatildi | degisen: ai_islem.py akinci.py deploy/ana.html tests/test_akinci.py
 2026-12-25 22:10:44 guncellendi 97b1641 Avci + Akinci: emir (fiyat gelince sorulmadan girer), karne, korkak / FOMO degil istem; genel bakis orta efor | yeniden baslatildi | degisen: ai_islem.py akinci.py araclar/geri_verme_olcum.py avci.py deploy/ana.html tests/test_akinci.py tests/test_avci.py
 2026-12-26 00:23:11 guncellendi 2a6375d Avci: emir siniri 4 -> 8 (ucuncu coinin emri ilkini sessizce dusuruyordu), emrin nedeni kesilmez | yeniden baslatildi | degisen: ai_islem.py akinci.py avci.py tests/test_akinci.py tests/test_avci.py
 2026-12-26 05:14:51 guncellendi 1fa389c Amac yuksek kar dusuk zarar: pesinden tasinan emir isaretli (Akinci'da yarim boy), karne ort kazanc / zarar, Avc | yeniden baslatildi | degisen: ai_islem.py akinci.py avci.py tests/test_akinci.py tests/test_avci.py
+2026-12-26 07:40:16 guncellendi 0a45ae8 Kar korumasi (kod kurali): kara gecen islem zarara donmez, geri donerse kar alinir | yeniden baslatildi | degisen: akinci.py avci.py tests/test_akinci.py tests/test_avci.py
