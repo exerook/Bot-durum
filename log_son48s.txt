@@ -1,8 +1,3 @@
-Dec 24 07:01:06 ubuntu-1gb-fsn1-1 python[979145]: 2026-12-24 07:01:06 haber takvimi: bu hafta 2 yuksek etkili ABD verisi
-Dec 24 07:04:04 ubuntu-1gb-fsn1-1 python[979145]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 15 istek (son 10 sn 14): quote/klines 9, quote/depth 3, quote/ticker 2, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
-Dec 24 07:05:06 ubuntu-1gb-fsn1-1 python[979145]: 2026-12-24 07:05:06 [I] gercek masraf (2097 USDT gidis-donus): 12 coin, ortanca %0.235, en ucuz XAUT %0.100, en pahali NAIWA %3.994
-Dec 24 07:05:34 ubuntu-1gb-fsn1-1 python[979145]: 2026-12-24 07:05:34 ntfy bildirimi gitti: Günün işlemi: VVV SHORT
-Dec 24 07:05:34 ubuntu-1gb-fsn1-1 python[979145]: 2026-12-24 07:05:34 [I] gunun tek islemi (kagit, emirsiz): VVV SHORT %57, HYPE SHORT %55, TOWNS SHORT %53, ZIL LONG %53, BIRB SHORT %52
 Dec 24 07:34:06 ubuntu-1gb-fsn1-1 python[979145]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 32 istek (son 10 sn 31): quote/depth 23, quote/klines 7, quote/ticker 2 | borsa: BingX 100410: Too many requests, please retry later
 Dec 24 08:07:31 ubuntu-1gb-fsn1-1 python[979145]: 2026-12-24 08:07:31 [I] avci bakis: 20 coin · yakin - · alarm BTC 48750, BTC 47150, BTC 46050, HYPE 70.1, HYPE 67.1, SOL 57.8
 Dec 24 08:25:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
@@ -372,3 +367,7 @@ Dec 26 06:23:58 ubuntu-1gb-fsn1-1 python[1045476]: 2026-12-26 06:23:58 [I] avci 
 Dec 26 06:24:02 ubuntu-1gb-fsn1-1 python[1045476]: 2026-12-26 06:24:02 [I] akinci emir WLFI SHORT 0.0066: WLFI SHORT 5x emirle açıldı (sorulmadan)
 Dec 26 06:24:02 ubuntu-1gb-fsn1-1 python[1045476]: 2026-12-26 06:24:02 ntfy bildirimi gitti: Akıncı girdi: WLFI SHORT 5x
 Dec 26 06:24:02 ubuntu-1gb-fsn1-1 python[1045476]: 2026-12-26 06:24:02 [I] akinci girdi (emirle, sorulmadan; emirsiz kagit): WLFI SHORT 5x tutar 31322 emir 0.0066 giris 0.0066 (defter 0.00661162) stop 0.00672 hedef 0.00632
+Dec 26 07:01:26 ubuntu-1gb-fsn1-1 python[1045476]: 2026-12-26 07:01:26 haber takvimi: bu hafta 2 yuksek etkili ABD verisi
+Dec 26 07:04:54 ubuntu-1gb-fsn1-1 python[1045476]: 2026-12-26 07:04:54 [I] gercek masraf (2087 USDT gidis-donus): 12 coin, ortanca %0.210, en ucuz ENA %0.110, en pahali ETCHY %10.217
+Dec 26 07:05:34 ubuntu-1gb-fsn1-1 python[1045476]: 2026-12-26 07:05:34 ntfy bildirimi gitti: Günün işlemi: ENA SHORT
+Dec 26 07:05:34 ubuntu-1gb-fsn1-1 python[1045476]: 2026-12-26 07:05:34 [I] gunun tek islemi (kagit, emirsiz): ENA SHORT %56, XPL SHORT %53, WLFI SHORT %52, IDOL LONG %52, RECALL SHORT %51
