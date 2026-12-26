@@ -1,14 +1,14 @@
-Sat Dec 26 05:05:12 PM UTC 2026
- 17:05:12 up 28 days, 19:11,  0 users,  load average: 0.11, 0.08, 0.09
+Sat Dec 26 05:07:14 PM UTC 2026
+ 17:07:14 up 28 days, 19:13,  0 users,  load average: 0.12, 0.09, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         410          15           4         525         516
-Swap:           2047         138        1909
+Mem:             927         403          16           4         532         523
+Swap:           2047         139        1908
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 15:23:50 UTC NRestarts=0 MemoryCurrent=176373760 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 15:23:50 UTC NRestarts=0 MemoryCurrent=175353856 
 bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 15:23:50 UTC NRestarts=0 MemoryCurrent=46874624 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 15:23:50 UTC NRestarts=0 MemoryCurrent=33038336 
-heartbeat: 2026-12-26T17:05:11+00:00
+bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 15:23:50 UTC NRestarts=0 MemoryCurrent=33050624 
+heartbeat: 2026-12-26T17:07:12+00:00
 kod: 0b89309 Avci kapandi (kullanici 'Avciyi kaldir'): AI_AVCI=0, yapay zekaya sorulmaz, panelde ve konusmada yok, kaydi durur; payi Akinci'ya (gunde 1,7 -> 2,7 dolar: ~2 saatte bir bakis). Akinci'ya eklenen: alarmda tepkiyi gormek isterse bir kez geri cagri; kalan bakisini ve siradakinin saatini veride gorur, panel ayni saati yazar
 oto guncelleme: active
 2026-12-26 10:39:05 guncellendi acbcfbf Seviye haritasinin yapay zekaya giden hali kisaltildi (coin basina ~950 -> ~585 karakter): ilk canli bakis 0,229 | yeniden baslatildi | degisen: akinci.py avci.py harita.py tests/test_akinci.py tests/test_avci.py tests/test_harita.py
