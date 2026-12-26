@@ -1,14 +1,14 @@
-Sat Dec 26 11:51:14 AM UTC 2026
- 11:51:14 up 28 days, 13:57,  0 users,  load average: 0.03, 0.07, 0.08
+Sat Dec 26 12:01:15 PM UTC 2026
+ 12:01:15 up 28 days, 14:07,  0 users,  load average: 0.18, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         436          28           4         486         490
-Swap:           2047          61        1986
+Mem:             927         436          31           4         482         490
+Swap:           2047          63        1984
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
 bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 10:39:05 UTC NRestarts=0 MemoryCurrent=199094272 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 10:39:05 UTC NRestarts=0 MemoryCurrent=50618368 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 10:39:05 UTC NRestarts=0 MemoryCurrent=50622464 
 bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 10:39:05 UTC NRestarts=0 MemoryCurrent=37888000 
-heartbeat: 2026-12-26T11:51:12+00:00
+heartbeat: 2026-12-26T12:01:12+00:00
 kod: acbcfbf Seviye haritasinin yapay zekaya giden hali kisaltildi (coin basina ~950 -> ~585 karakter): ilk canli bakis 0,229 dolar tuttu; alarm nedeni tek cumle; istemde tekrar eden iki satir cikti
 oto guncelleme: active
 2026-12-26 07:40:16 guncellendi 0a45ae8 Kar korumasi (kod kurali): kara gecen islem zarara donmez, geri donerse kar alinir | yeniden baslatildi | degisen: akinci.py avci.py tests/test_akinci.py tests/test_avci.py
