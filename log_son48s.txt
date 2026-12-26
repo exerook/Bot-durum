@@ -1,4 +1,3 @@
-Dec 24 12:02:51 ubuntu-1gb-fsn1-1 python[981460]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 3 istek (son 10 sn 3): quote/klines 2, quote/ticker 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 24 12:08:24 ubuntu-1gb-fsn1-1 python[981460]: 2026-12-24 12:08:24 [I] avci bakis: 20 coin · yakin - · alarm BTC 49650, BTC 47650, BTC 46950, HYPE 70.3, HYPE 67.3, SOL 57.9
 Dec 24 12:27:03 ubuntu-1gb-fsn1-1 python[981460]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 3 istek (son 10 sn 2): quote/klines 2, quote/ticker 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 24 12:37:42 ubuntu-1gb-fsn1-1 python[981460]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 4 istek (son 10 sn 4): quote/klines 3, quote/ticker 1 | borsa: BingX 100410: Too many requests, please retry later
@@ -391,3 +390,4 @@ Dec 26 11:04:00 ubuntu-1gb-fsn1-1 python[1050412]: 2026-12-26 11:04:00 [I] deney
 Dec 26 11:17:55 ubuntu-1gb-fsn1-1 python[1050412]: 2026-12-26 11:17:55 [I] akinci alarm: ME 0.0336, MOVE 0.00485
 Dec 26 11:48:28 ubuntu-1gb-fsn1-1 python[1050412]: 2026-12-26 11:48:28 ntfy bildirimi gitti: Akıncı bitirdi: WLFI SHORT +338 USDT
 Dec 26 11:48:28 ubuntu-1gb-fsn1-1 python[1050412]: 2026-12-26 11:48:28 [I] akinci bitti: WLFI stop +338 USDT · kasa 20830.54
+Dec 26 12:04:13 ubuntu-1gb-fsn1-1 python[1050412]: 2026-12-26 12:04:13 [I] avci bakis: 20 coin · yakin - · alarm BTC 48480, BTC 50080, TAO 172.8, TAO 178.9, HYPE 68.45, XRP 0.7955
