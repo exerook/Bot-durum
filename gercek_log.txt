@@ -96,3 +96,10 @@ Dec 26 08:33:04 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bgercek.service - USTA bot
 Dec 26 08:33:04 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Consumed 1.280s CPU time over 52min 47.496s wall clock time, 37.8M memory peak.
 Dec 26 08:33:04 ubuntu-1gb-fsn1-1 systemd[1]: Started bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
 Dec 26 08:33:05 ubuntu-1gb-fsn1-1 python[1048122]: 2026-12-26 08:33:05 Bot basladi | GERCEK HESAP | bakiye 0.03 USDT | yeni islem acan sistem YOK; yalniz acik islemler yonetilir
+Dec 26 09:56:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz)...
+Dec 26 09:56:17 ubuntu-1gb-fsn1-1 python[1048122]: 2026-12-26 09:56:17 Bot durduruldu (guvenli kapanis)
+Dec 26 09:56:17 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Deactivated successfully.
+Dec 26 09:56:17 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
+Dec 26 09:56:17 ubuntu-1gb-fsn1-1 systemd[1]: bgercek.service: Consumed 1.853s CPU time over 1h 23min 13.107s wall clock time, 37.7M memory peak.
+Dec 26 09:56:17 ubuntu-1gb-fsn1-1 systemd[1]: Started bgercek.service - USTA bot GERCEK HESAP (ayrı servis; demo bpiramit ile karışmaz).
+Dec 26 09:56:19 ubuntu-1gb-fsn1-1 python[1049563]: 2026-12-26 09:56:19 Bot basladi | GERCEK HESAP | bakiye 0.03 USDT | yeni islem acan sistem YOK; yalniz acik islemler yonetilir

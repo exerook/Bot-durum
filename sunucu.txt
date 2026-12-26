@@ -1,17 +1,17 @@
-Sat Dec 26 09:56:14 AM UTC 2026
- 09:56:14 up 28 days, 12:02,  0 users,  load average: 0.18, 0.13, 0.10
+Sat Dec 26 09:59:19 AM UTC 2026
+ 09:59:19 up 28 days, 12:06,  0 users,  load average: 0.05, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         455          45           4         450         471
+Mem:             927         323         144           4         483         604
 Swap:           2047          37        2010
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 08:33:03 UTC NRestarts=0 MemoryCurrent=211525632 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 08:33:04 UTC NRestarts=0 MemoryCurrent=50601984 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 08:33:04 UTC NRestarts=0 MemoryCurrent=37888000 
-heartbeat: 2026-12-26T09:56:13+00:00
-kod: a36b493 Balinaya ezilme, vur kac: Akinci islem riski %5 -> %2,5 (toplam %12 -> %7,5), gunun kari yarisi geri verilince kucuk boy, Avci'da masrafina kapanan islem gunu bitirmez, istemde vur kac + balina
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 09:56:16 UTC NRestarts=0 MemoryCurrent=47333376 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 09:56:17 UTC NRestarts=0 MemoryCurrent=43737088 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 09:56:17 UTC NRestarts=0 MemoryCurrent=37863424 
+heartbeat: 2026-12-26T09:59:17+00:00
+kod: 8a8f40e Seviye haritasi + 'coldeki su' istemi: her coinin kendi destek / direnci, igne tasmasi, gunluk yolu ve giris yerine gore oran yapay zekanin onunde (veri + grafik); seviyesinde duran coinler aday; boy = %2,5 / stop uzakligi; su seviyesi freni (gun ici kar kilidi kalkti); yapay zeka parasi gun icine yayildi, bu geceye tek seferlik ek pay; karnede giris yeri
 oto guncelleme: active
-2026-12-26 00:23:11 guncellendi 2a6375d Avci: emir siniri 4 -> 8 (ucuncu coinin emri ilkini sessizce dusuruyordu), emrin nedeni kesilmez | yeniden baslatildi | degisen: ai_islem.py akinci.py avci.py tests/test_akinci.py tests/test_avci.py
 2026-12-26 05:14:51 guncellendi 1fa389c Amac yuksek kar dusuk zarar: pesinden tasinan emir isaretli (Akinci'da yarim boy), karne ort kazanc / zarar, Avc | yeniden baslatildi | degisen: ai_islem.py akinci.py avci.py tests/test_akinci.py tests/test_avci.py
 2026-12-26 07:40:16 guncellendi 0a45ae8 Kar korumasi (kod kurali): kara gecen islem zarara donmez, geri donerse kar alinir | yeniden baslatildi | degisen: akinci.py avci.py tests/test_akinci.py tests/test_avci.py
 2026-12-26 08:33:04 guncellendi a36b493 Balinaya ezilme, vur kac: Akinci islem riski %5 -> %2,5 (toplam %12 -> %7,5), gunun kari yarisi geri verilince k | yeniden baslatildi | degisen: akinci.py avci.py deploy/ana.html deploy/konus.py tests/test_akinci.py tests/test_avci.py
+2026-12-26 09:56:17 guncellendi 8a8f40e Seviye haritasi + 'coldeki su' istemi: her coinin kendi destek / direnci, igne tasmasi, gunluk yolu ve giris yer | yeniden baslatildi | degisen: ai_islem.py akinci.py araclar/gece_olcum.py avci.py ciz.py deploy/ana.html deploy/konus.py harita.py tests/test_akinci.py tests/test_avci.py tests/test_harita.py
