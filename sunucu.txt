@@ -1,17 +1,17 @@
-Sat Dec 26 08:08:14 PM UTC 2026
- 20:08:14 up 28 days, 22:14,  0 users,  load average: 0.16, 0.12, 0.09
+Sat Dec 26 08:11:42 PM UTC 2026
+ 20:11:42 up 28 days, 22:18,  0 users,  load average: 0.08, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         429          23           4         499         497
+Mem:             927         303         147           4         500         623
 Swap:           2047          71        1976
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 19:58:16 UTC NRestarts=0 MemoryCurrent=218411008 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 19:58:16 UTC NRestarts=0 MemoryCurrent=50868224 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 19:58:16 UTC NRestarts=0 MemoryCurrent=37875712 
-heartbeat: 2026-12-26T20:08:12+00:00
-kod: 0276877 Canlı masa: panelin ana ekranı artık Akıncı'nın bilgisayarı gibi; imleç kararı adım adım canlandırır, her adımda kısa ders
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 20:08:16 UTC NRestarts=0 MemoryCurrent=48201728 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 20:08:16 UTC NRestarts=0 MemoryCurrent=59387904 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 20:08:16 UTC NRestarts=0 MemoryCurrent=37867520 
+heartbeat: 2026-12-26T20:11:38+00:00
+kod: 99415fd Masa: üst satır iPhone'un bulanık şeridinin altından başlar; kutuda hedef / giriş / stop yazar; Emir dersi "tahmin değil şart" der
 oto guncelleme: active
-2026-12-26 12:42:16 guncellendi dde79ed Karar bakisi once gelir: calan alarm / biten islem bir bakis one gecer (Akinci), calan alarma yakin bakis genel  | yeniden baslatildi | degisen: ai_islem.py tests/test_akinci.py tests/test_avci.py
 2026-12-26 13:33:14 guncellendi 5a65113 Akinci gormeden karar vermez, gece kor kalmaz: emir biraktigi coinin grafigi her bakista gelir; parasi / sozu ol | yeniden baslatildi | degisen: ai_islem.py akinci.py deploy/ana.html tests/test_akinci.py
 2026-12-26 15:23:50 guncellendi 0b89309 Avci kapandi (kullanici 'Avciyi kaldir'): AI_AVCI=0, yapay zekaya sorulmaz, panelde ve konusmada yok, kaydi duru | yeniden baslatildi | degisen: ai_islem.py akinci.py avci.py ayarlar.env deploy/ana.html deploy/konus.py tests/test_akinci.py tests/test_avci.py tests/test_env_dosya.py tests/test_konus.py
 2026-12-26 19:58:16 guncellendi 0276877 Canlı masa: panelin ana ekranı artık Akıncı'nın bilgisayarı gibi; imleç kararı adım adım canlandırı | yeniden baslatildi | degisen: ai_islem.py akinci.py avci.py deploy/canli.py deploy/masa.html deploy/masa_ilk.jsonl deploy/masa_yayin.py deploy/panel.py harita.py masa.py tests/test_akinci.py tests/test_masa.py tests/test_panel.py
+2026-12-26 20:08:16 guncellendi 99415fd Masa: üst satır iPhone'un bulanık şeridinin altından başlar; kutuda hedef / giriş / stop yazar; Emir ders | yeniden baslatildi | degisen: deploy/masa.html
