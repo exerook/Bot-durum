@@ -1,14 +1,14 @@
-Sat Dec 26 01:53:14 PM UTC 2026
- 13:53:14 up 28 days, 15:59,  0 users,  load average: 0.11, 0.07, 0.08
+Sat Dec 26 02:03:18 PM UTC 2026
+ 14:03:18 up 28 days, 16:09,  0 users,  load average: 0.07, 0.07, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         435          37           4         478         491
+Mem:             927         433          38           4         479         494
 Swap:           2047          70        1977
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 13:33:14 UTC NRestarts=0 MemoryCurrent=220573696 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 13:33:14 UTC NRestarts=0 MemoryCurrent=48619520 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 13:33:14 UTC NRestarts=0 MemoryCurrent=37883904 
-heartbeat: 2026-12-26T13:53:10+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 13:33:14 UTC NRestarts=0 MemoryCurrent=217411584 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 13:33:14 UTC NRestarts=0 MemoryCurrent=48361472 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 13:33:14 UTC NRestarts=0 MemoryCurrent=37896192 
+heartbeat: 2026-12-26T14:03:15+00:00
 kod: 5a65113 Akinci gormeden karar vermez, gece kor kalmaz: emir biraktigi coinin grafigi her bakista gelir; parasi / sozu olan coin taramadan dusmez (emri, alarmi sessizce silinmez); olagan bakislar gun SONUNA dek esit yayilir (~4 saatte bir; eskiden son olagan bakis TSI 19:20'de kaliyor, 03:00'e dek 7,5 saat bakilamiyordu); son 0,2 dolar calan alarma da acik; istem ve panel kodun yaptigini soyler
 oto guncelleme: active
 2026-12-26 09:56:17 guncellendi 8a8f40e Seviye haritasi + 'coldeki su' istemi: her coinin kendi destek / direnci, igne tasmasi, gunluk yolu ve giris yer | yeniden baslatildi | degisen: ai_islem.py akinci.py araclar/gece_olcum.py avci.py ciz.py deploy/ana.html deploy/konus.py harita.py tests/test_akinci.py tests/test_avci.py tests/test_harita.py
