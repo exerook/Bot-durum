@@ -352,3 +352,14 @@ Dec 26 03:32:03 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 03:32:03 [I] akinc
 Dec 26 03:32:03 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 03:32:03 ntfy bildirimi gitti: Akıncı girdi: AT LONG 3x
 Dec 26 03:32:03 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 03:32:03 [I] akinci girdi (emirle, sorulmadan; emirsiz kagit): AT LONG 3x tutar 6358 emir 0.055 giris 0.055 (defter 0.0546887) stop 0.0526 hedef 0.0605
 Dec 26 03:41:51 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 03:41:51 [I] akinci bakis: 12 grafik, 64 coin, masrafi asan 2 · AVAX SHORT emri 5.885 fiyatına kuruldu, MOVE LONG emri 0.0045 fiyatına kuruldu, USELESS LONG emri 0.1272 fiyatına kuruldu · sonraki 45 dk
+Dec 26 03:56:10 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 03:56:10 [I] avci alarm: BTC 49110 (değip döndü, en uç 48838.5)
+Dec 26 03:56:26 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 03:56:26 [I] avci emir birakti: BTC SHORT 49220 stop 49530 hedef 48560
+Dec 26 03:56:26 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 03:56:26 [I] avci emir birakti: BTC LONG 48360 stop 48110 hedef 48960
+Dec 26 03:57:11 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 03:57:11 [I] avci alarm: HYPE 68.9 (değip döndü, en uç 68.787)
+Dec 26 03:57:28 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 03:57:28 [I] avci emir birakti: HYPE SHORT 69.25 stop 69.72 hedef 68.42
+Dec 26 03:57:28 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 03:57:28 [I] avci emir birakti: HYPE LONG 68.3 stop 67.98 hedef 68.98
+Dec 26 03:58:12 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 03:58:12 [I] avci alarm: XRP 0.8027 (değip döndü, en uç 0.8019)
+Dec 26 03:58:30 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 03:58:30 [I] avci emir birakti: XRP LONG 0.7952 stop 0.7908 hedef 0.8035
+Dec 26 04:00:13 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 04:00:13 [I] avci alarm: TAO 172.8 (değip döndü, en uç 172.79)
+Dec 26 04:00:34 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 04:00:34 [I] avci emir birakti: TAO SHORT 174.4 stop 175.8 hedef 171.9
+Dec 26 04:00:34 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 04:00:34 [I] avci emir birakti: TAO LONG 171.3 stop 169.9 hedef 174.1
