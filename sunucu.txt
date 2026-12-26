@@ -1,14 +1,14 @@
-Sat Dec 26 10:28:14 AM UTC 2026
- 10:28:14 up 28 days, 12:34,  0 users,  load average: 0.05, 0.08, 0.08
+Sat Dec 26 10:39:02 AM UTC 2026
+ 10:39:02 up 28 days, 12:45,  0 users,  load average: 0.16, 0.10, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         455          36           4         459         471
+Mem:             927         452          35           4         463         474
 Swap:           2047          37        2010
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 09:56:16 UTC NRestarts=0 MemoryCurrent=208650240 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 09:56:17 UTC NRestarts=0 MemoryCurrent=50302976 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 09:56:17 UTC NRestarts=0 MemoryCurrent=37888000 
-heartbeat: 2026-12-26T10:28:13+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 09:56:16 UTC NRestarts=0 MemoryCurrent=208535552 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 09:56:17 UTC NRestarts=0 MemoryCurrent=50860032 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 09:56:17 UTC NRestarts=0 MemoryCurrent=37883904 
+heartbeat: 2026-12-26T10:39:01+00:00
 kod: 8a8f40e Seviye haritasi + 'coldeki su' istemi: her coinin kendi destek / direnci, igne tasmasi, gunluk yolu ve giris yerine gore oran yapay zekanin onunde (veri + grafik); seviyesinde duran coinler aday; boy = %2,5 / stop uzakligi; su seviyesi freni (gun ici kar kilidi kalkti); yapay zeka parasi gun icine yayildi, bu geceye tek seferlik ek pay; karnede giris yeri
 oto guncelleme: active
 2026-12-26 05:14:51 guncellendi 1fa389c Amac yuksek kar dusuk zarar: pesinden tasinan emir isaretli (Akinci'da yarim boy), karne ort kazanc / zarar, Avc | yeniden baslatildi | degisen: ai_islem.py akinci.py avci.py tests/test_akinci.py tests/test_avci.py
