@@ -388,3 +388,11 @@ Dec 26 11:17:55 ubuntu-1gb-fsn1-1 python[1050412]: 2026-12-26 11:17:55 [I] akinc
 Dec 26 11:48:28 ubuntu-1gb-fsn1-1 python[1050412]: 2026-12-26 11:48:28 ntfy bildirimi gitti: Akıncı bitirdi: WLFI SHORT +338 USDT
 Dec 26 11:48:28 ubuntu-1gb-fsn1-1 python[1050412]: 2026-12-26 11:48:28 [I] akinci bitti: WLFI stop +338 USDT · kasa 20830.54
 Dec 26 12:04:13 ubuntu-1gb-fsn1-1 python[1050412]: 2026-12-26 12:04:13 [I] avci bakis: 20 coin · yakin - · alarm BTC 48480, BTC 50080, TAO 172.8, TAO 178.9, HYPE 68.45, XRP 0.7955
+Dec 26 12:42:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 26 12:42:15 ubuntu-1gb-fsn1-1 python[1050412]: 2026-12-26 12:42:15 Bot durduruldu (guvenli kapanis)
+Dec 26 12:42:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 26 12:42:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 26 12:42:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 31.984s CPU time over 2h 3min 10.763s wall clock time, 239.7M memory peak, 13.4M memory swap peak.
+Dec 26 12:42:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 26 12:42:17 ubuntu-1gb-fsn1-1 python[1053404]: 2026-12-26 12:42:17 Bot basladi | DEMO (VST) | bakiye 90.00 USDT | yapay zeka trader (gozlem) | islem basi risk %2 | en cok 4 islem
+Dec 26 12:42:17 ubuntu-1gb-fsn1-1 python[1053404]: 2026-12-26 12:42:17 [I] yapay zeka trader acik: kip gozlem, model claude-haiku-5-5, son onay claude-opus-5-5
