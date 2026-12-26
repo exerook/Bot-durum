@@ -1,17 +1,17 @@
-Sat Dec 26 08:39:01 PM UTC 2026
- 20:39:01 up 28 days, 22:45,  0 users,  load average: 0.05, 0.11, 0.09
+Sat Dec 26 08:42:14 PM UTC 2026
+ 20:42:14 up 28 days, 22:48,  0 users,  load average: 0.05, 0.12, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         447          45           4         458         479
+Mem:             927         281         149           4         521         645
 Swap:           2047          71        1976
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 20:28:46 UTC NRestarts=0 MemoryCurrent=223707136 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 20:28:46 UTC NRestarts=0 MemoryCurrent=60223488 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 20:28:46 UTC NRestarts=0 MemoryCurrent=37883904 
-heartbeat: 2026-12-26T20:38:58+00:00
-kod: 4ab06d6 Panel tam siyah ve yeni görünüm: çerçeve çizgileri kalktı, grafik uçtan uca, araçlar üstünde yüzer; Yerler'de emre yakınlık çubuğu
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 20:39:03 UTC NRestarts=0 MemoryCurrent=46931968 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 20:39:04 UTC NRestarts=0 MemoryCurrent=46350336 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 20:39:04 UTC NRestarts=0 MemoryCurrent=38113280 
+heartbeat: 2026-12-26T20:42:09+00:00
+kod: b035d9e Masa: kullanılmayan araç simgesi kalktı (iPhone boyunda kesiliyordu)
 oto guncelleme: active
-2026-12-26 15:23:50 guncellendi 0b89309 Avci kapandi (kullanici 'Avciyi kaldir'): AI_AVCI=0, yapay zekaya sorulmaz, panelde ve konusmada yok, kaydi duru | yeniden baslatildi | degisen: ai_islem.py akinci.py avci.py ayarlar.env deploy/ana.html deploy/konus.py tests/test_akinci.py tests/test_avci.py tests/test_env_dosya.py tests/test_konus.py
 2026-12-26 19:58:16 guncellendi 0276877 Canlı masa: panelin ana ekranı artık Akıncı'nın bilgisayarı gibi; imleç kararı adım adım canlandırı | yeniden baslatildi | degisen: ai_islem.py akinci.py avci.py deploy/canli.py deploy/masa.html deploy/masa_ilk.jsonl deploy/masa_yayin.py deploy/panel.py harita.py masa.py tests/test_akinci.py tests/test_masa.py tests/test_panel.py
 2026-12-26 20:08:16 guncellendi 99415fd Masa: üst satır iPhone'un bulanık şeridinin altından başlar; kutuda hedef / giriş / stop yazar; Emir ders | yeniden baslatildi | degisen: deploy/masa.html
 2026-12-26 20:28:46 guncellendi 4ab06d6 Panel tam siyah ve yeni görünüm: çerçeve çizgileri kalktı, grafik uçtan uca, araçlar üstünde yüzer;  | yeniden baslatildi | degisen: deploy/masa.html deploy/panel.py
+2026-12-26 20:39:04 guncellendi b035d9e Masa: kullanılmayan araç simgesi kalktı (iPhone boyunda kesiliyordu) | yeniden baslatildi | degisen: deploy/masa.html
