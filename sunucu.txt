@@ -1,14 +1,14 @@
-Sat Dec 26 08:01:34 PM UTC 2026
- 20:01:34 up 28 days, 22:08,  0 users,  load average: 0.08, 0.09, 0.09
+Sat Dec 26 08:07:14 PM UTC 2026
+ 20:07:14 up 28 days, 22:13,  0 users,  load average: 0.23, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         274         116           4         561         653
+Mem:             927         430          35           4         485         496
 Swap:           2047          71        1976
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 19:58:16 UTC NRestarts=0 MemoryCurrent=46919680 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 19:58:16 UTC NRestarts=0 MemoryCurrent=45404160 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 19:58:16 UTC NRestarts=0 MemoryCurrent=37859328 
-heartbeat: 2026-12-26T20:01:32+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 19:58:16 UTC NRestarts=0 MemoryCurrent=218587136 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 19:58:16 UTC NRestarts=0 MemoryCurrent=50868224 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 19:58:16 UTC NRestarts=0 MemoryCurrent=37875712 
+heartbeat: 2026-12-26T20:07:09+00:00
 kod: 0276877 Canlı masa: panelin ana ekranı artık Akıncı'nın bilgisayarı gibi; imleç kararı adım adım canlandırır, her adımda kısa ders
 oto guncelleme: active
 2026-12-26 12:42:16 guncellendi dde79ed Karar bakisi once gelir: calan alarm / biten islem bir bakis one gecer (Akinci), calan alarma yakin bakis genel  | yeniden baslatildi | degisen: ai_islem.py tests/test_akinci.py tests/test_avci.py
