@@ -1,14 +1,14 @@
-Sat Dec 26 12:45:42 PM UTC 2026
- 12:45:42 up 28 days, 14:52,  0 users,  load average: 0.13, 0.09, 0.09
+Sat Dec 26 12:52:24 PM UTC 2026
+ 12:52:24 up 28 days, 14:59,  0 users,  load average: 0.05, 0.07, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         307         148           4         495         619
+Mem:             927         307         129           4         514         619
 Swap:           2047          56        1991
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 12:42:16 UTC NRestarts=0 MemoryCurrent=47931392 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 12:42:16 UTC NRestarts=0 MemoryCurrent=44408832 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 12:42:16 UTC NRestarts=0 MemoryCurrent=37871616 
-heartbeat: 2026-12-26T12:45:37+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 12:42:16 UTC NRestarts=0 MemoryCurrent=48103424 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 12:42:16 UTC NRestarts=0 MemoryCurrent=44417024 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 12:42:16 UTC NRestarts=0 MemoryCurrent=37883904 
+heartbeat: 2026-12-26T12:52:22+00:00
 kod: dde79ed Karar bakisi once gelir: calan alarm / biten islem bir bakis one gecer (Akinci), calan alarma yakin bakis genel bakistan once (Avci); tek seferlik ek pay gune yayilmaz, hemen kullanilir. Pay yayilinca Akinci 13:19'dan sonra 3 saat bakamamisti
 oto guncelleme: active
 2026-12-26 08:33:04 guncellendi a36b493 Balinaya ezilme, vur kac: Akinci islem riski %5 -> %2,5 (toplam %12 -> %7,5), gunun kari yarisi geri verilince k | yeniden baslatildi | degisen: akinci.py avci.py deploy/ana.html deploy/konus.py tests/test_akinci.py tests/test_avci.py
