@@ -1,4 +1,3 @@
-Dec 24 00:34:04 ubuntu-1gb-fsn1-1 python[967573]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 24 istek (son 10 sn 23): quote/depth 21, quote/ticker 2, quote/klines 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 24 01:01:05 ubuntu-1gb-fsn1-1 python[967573]: 2026-12-24 01:01:05 haber takvimi: bu hafta 2 yuksek etkili ABD verisi
 Dec 24 01:04:05 ubuntu-1gb-fsn1-1 python[967573]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 19 istek (son 10 sn 18): quote/klines 15, quote/ticker 2, quote/depth 1, quote/premiumIndex 1 | borsa: BingX 100410: Too many requests, please retry later
 Dec 24 01:34:12 ubuntu-1gb-fsn1-1 python[967573]: [ISTEK SINIRI] 100410 su istekte geldi: /openApi/swap/v3/quote/klines | bu surec son 60 sn 55 istek (son 10 sn 46): quote/klines 34, quote/depth 20, quote/ticker 1 | borsa: BingX 100410: Too many requests, please retry later
@@ -335,3 +334,4 @@ Dec 26 00:23:11 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 00:23:11 Bot basla
 Dec 26 00:23:12 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 00:23:12 [I] yapay zeka trader acik: kip gozlem, model claude-haiku-5-5, son onay claude-opus-5-5
 Dec 26 00:27:00 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 00:27:00 ntfy bildirimi gitti: Avcı girdi: HYPE LONG
 Dec 26 00:27:00 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 00:27:00 [I] avci girdi (emirle, sorulmadan; emirsiz kagit): HYPE LONG emir 69.58 giris 69.6287 (defter 69.6287) stop 69.26 hedef 70.4
+Dec 26 00:34:01 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 00:34:01 [I] deneyim hafizasi: 314711 gecmis + 60326 canli kayit
