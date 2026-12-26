@@ -1,14 +1,14 @@
-Sat Dec 26 03:13:46 PM UTC 2026
- 15:13:46 up 28 days, 17:20,  0 users,  load average: 0.08, 0.10, 0.09
+Sat Dec 26 03:23:47 PM UTC 2026
+ 15:23:47 up 28 days, 17:30,  0 users,  load average: 0.22, 0.12, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         437          37           4         477         490
+Mem:             927         444          45           4         460         482
 Swap:           2047          70        1977
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 13:33:14 UTC NRestarts=0 MemoryCurrent=219017216 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 13:33:14 UTC NRestarts=0 MemoryCurrent=49668096 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 13:33:14 UTC NRestarts=0 MemoryCurrent=218873856 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 13:33:14 UTC NRestarts=0 MemoryCurrent=49680384 
 bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 13:33:14 UTC NRestarts=0 MemoryCurrent=37908480 
-heartbeat: 2026-12-26T15:13:46+00:00
+heartbeat: 2026-12-26T15:23:46+00:00
 kod: 5a65113 Akinci gormeden karar vermez, gece kor kalmaz: emir biraktigi coinin grafigi her bakista gelir; parasi / sozu olan coin taramadan dusmez (emri, alarmi sessizce silinmez); olagan bakislar gun SONUNA dek esit yayilir (~4 saatte bir; eskiden son olagan bakis TSI 19:20'de kaliyor, 03:00'e dek 7,5 saat bakilamiyordu); son 0,2 dolar calan alarma da acik; istem ve panel kodun yaptigini soyler
 oto guncelleme: active
 2026-12-26 09:56:17 guncellendi 8a8f40e Seviye haritasi + 'coldeki su' istemi: her coinin kendi destek / direnci, igne tasmasi, gunluk yolu ve giris yer | yeniden baslatildi | degisen: ai_islem.py akinci.py araclar/gece_olcum.py avci.py ciz.py deploy/ana.html deploy/konus.py harita.py tests/test_akinci.py tests/test_avci.py tests/test_harita.py
