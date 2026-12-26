@@ -1,14 +1,14 @@
-Sat Dec 26 04:54:01 AM UTC 2026
- 04:54:01 up 28 days,  7:00,  0 users,  load average: 0.10, 0.09, 0.09
+Sat Dec 26 05:04:14 AM UTC 2026
+ 05:04:14 up 28 days,  7:10,  0 users,  load average: 0.18, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         461          14           4         475         465
+Mem:             927         425          41           4         484         502
 Swap:           2047          74        1973
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 00:23:10 UTC NRestarts=0 MemoryCurrent=208564224 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 00:23:11 UTC NRestarts=0 MemoryCurrent=51871744 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 00:23:10 UTC NRestarts=0 MemoryCurrent=208334848 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 00:23:11 UTC NRestarts=0 MemoryCurrent=53141504 
 bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 00:23:11 UTC NRestarts=0 MemoryCurrent=37949440 
-heartbeat: 2026-12-26T04:53:57+00:00
+heartbeat: 2026-12-26T05:04:12+00:00
 kod: 2a6375d Avci: emir siniri 4 -> 8 (ucuncu coinin emri ilkini sessizce dusuruyordu), emrin nedeni kesilmez
 oto guncelleme: active
 2026-12-25 17:19:53 guncellendi d53f1fd Akinci: 4 saatlik grafik, keskin istem, kar geri verilince ve hedef uzayinca yeniden bakis | yeniden baslatildi | degisen: ai_islem.py akinci.py tests/test_akinci.py
