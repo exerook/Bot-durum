@@ -1,17 +1,17 @@
-Sat Dec 26 03:23:47 PM UTC 2026
- 15:23:47 up 28 days, 17:30,  0 users,  load average: 0.22, 0.12, 0.09
+Sat Dec 26 03:26:59 PM UTC 2026
+ 15:26:59 up 28 days, 17:33,  0 users,  load average: 0.04, 0.10, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         444          45           4         460         482
+Mem:             927         293         183           4         474         633
 Swap:           2047          70        1977
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 13:33:14 UTC NRestarts=0 MemoryCurrent=218873856 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 13:33:14 UTC NRestarts=0 MemoryCurrent=49680384 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 13:33:14 UTC NRestarts=0 MemoryCurrent=37908480 
-heartbeat: 2026-12-26T15:23:46+00:00
-kod: 5a65113 Akinci gormeden karar vermez, gece kor kalmaz: emir biraktigi coinin grafigi her bakista gelir; parasi / sozu olan coin taramadan dusmez (emri, alarmi sessizce silinmez); olagan bakislar gun SONUNA dek esit yayilir (~4 saatte bir; eskiden son olagan bakis TSI 19:20'de kaliyor, 03:00'e dek 7,5 saat bakilamiyordu); son 0,2 dolar calan alarma da acik; istem ve panel kodun yaptigini soyler
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 15:23:50 UTC NRestarts=0 MemoryCurrent=47960064 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 15:23:50 UTC NRestarts=0 MemoryCurrent=47034368 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 15:23:50 UTC NRestarts=0 MemoryCurrent=37863424 
+heartbeat: 2026-12-26T15:26:56+00:00
+kod: 0b89309 Avci kapandi (kullanici 'Avciyi kaldir'): AI_AVCI=0, yapay zekaya sorulmaz, panelde ve konusmada yok, kaydi durur; payi Akinci'ya (gunde 1,7 -> 2,7 dolar: ~2 saatte bir bakis). Akinci'ya eklenen: alarmda tepkiyi gormek isterse bir kez geri cagri; kalan bakisini ve siradakinin saatini veride gorur, panel ayni saati yazar
 oto guncelleme: active
-2026-12-26 09:56:17 guncellendi 8a8f40e Seviye haritasi + 'coldeki su' istemi: her coinin kendi destek / direnci, igne tasmasi, gunluk yolu ve giris yer | yeniden baslatildi | degisen: ai_islem.py akinci.py araclar/gece_olcum.py avci.py ciz.py deploy/ana.html deploy/konus.py harita.py tests/test_akinci.py tests/test_avci.py tests/test_harita.py
 2026-12-26 10:39:05 guncellendi acbcfbf Seviye haritasinin yapay zekaya giden hali kisaltildi (coin basina ~950 -> ~585 karakter): ilk canli bakis 0,229 | yeniden baslatildi | degisen: akinci.py avci.py harita.py tests/test_akinci.py tests/test_avci.py tests/test_harita.py
 2026-12-26 12:42:16 guncellendi dde79ed Karar bakisi once gelir: calan alarm / biten islem bir bakis one gecer (Akinci), calan alarma yakin bakis genel  | yeniden baslatildi | degisen: ai_islem.py tests/test_akinci.py tests/test_avci.py
 2026-12-26 13:33:14 guncellendi 5a65113 Akinci gormeden karar vermez, gece kor kalmaz: emir biraktigi coinin grafigi her bakista gelir; parasi / sozu ol | yeniden baslatildi | degisen: ai_islem.py akinci.py deploy/ana.html tests/test_akinci.py
+2026-12-26 15:23:50 guncellendi 0b89309 Avci kapandi (kullanici 'Avciyi kaldir'): AI_AVCI=0, yapay zekaya sorulmaz, panelde ve konusmada yok, kaydi duru | yeniden baslatildi | degisen: ai_islem.py akinci.py avci.py ayarlar.env deploy/ana.html deploy/konus.py tests/test_akinci.py tests/test_avci.py tests/test_env_dosya.py tests/test_konus.py
