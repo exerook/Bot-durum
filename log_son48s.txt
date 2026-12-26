@@ -335,3 +335,8 @@ Dec 26 00:34:01 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 00:34:01 [I] deney
 Dec 26 01:01:25 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 01:01:25 haber takvimi: bu hafta 2 yuksek etkili ABD verisi
 Dec 26 01:02:47 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 01:02:47 [I] akinci bakis: 12 grafik, 65 coin, masrafi asan 5 · TAO LONG emri 172.7 fiyatına kuruldu, DIA SHORT emri 0.156 fiyatına kuruldu, AT LONG emri 0.0546 fiyatına kuruldu, CATI SHORT emri 0.0556 fiyatına kuruldu · sonraki 60 dk
 Dec 26 01:27:19 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 01:27:19 [I] avci HYPE: stop değişti: stop 69.42, hedef 70.4
+Dec 26 01:45:27 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 01:45:27 [I] akinci alarm: PLAYSOUT 0.0073
+Dec 26 01:46:07 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 01:46:07 [I] akinci bakis: 12 grafik, 65 coin, masrafi asan 3 · TAO LONG emri 175.8 fiyatına kuruldu, AT LONG emri 0.0619 fiyatına kuruldu, PLAYSOUT SHORT emri 0.0077 fiyatına kuruldu, DIA SHORT emri 0.1548 fiyatına kuruldu · sonraki 60 dk
+Dec 26 01:48:29 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 01:48:29 [I] akinci emir PLAYSOUT SHORT 0.0077: PLAYSOUT SHORT 3x emirle açıldı (sorulmadan)
+Dec 26 01:48:29 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 01:48:29 ntfy bildirimi gitti: Akıncı girdi: PLAYSOUT SHORT 3x
+Dec 26 01:48:29 ubuntu-1gb-fsn1-1 python[1038920]: 2026-12-26 01:48:29 [I] akinci girdi (emirle, sorulmadan; emirsiz kagit): PLAYSOUT SHORT 3x tutar 9143 emir 0.0077 giris 0.0077 (defter 0.00772809) stop 0.00818 hedef 0.00697
