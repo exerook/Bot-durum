@@ -1,17 +1,17 @@
-Sun Dec 27 10:19:14 AM UTC 2026
- 10:19:14 up 29 days, 12:25,  0 users,  load average: 0.05, 0.09, 0.09
+Sun Dec 27 10:22:21 AM UTC 2026
+ 10:22:21 up 29 days, 12:29,  0 users,  load average: 0.15, 0.12, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         466          23           4         462         460
+Mem:             927         281         162           4         507         646
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 07:55:14 UTC NRestarts=0 MemoryCurrent=221200384 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 07:55:15 UTC NRestarts=0 MemoryCurrent=72007680 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 07:55:15 UTC NRestarts=0 MemoryCurrent=37879808 
-heartbeat: 2026-12-27T10:19:09+00:00
-kod: 9f141d8 Günde bir hesabı kapandı, parası Akıncı'ya (27 Aralık 10:42 kullanıcı: "ikiyi yap")
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 10:19:16 UTC NRestarts=0 MemoryCurrent=48353280 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 10:19:16 UTC NRestarts=0 MemoryCurrent=44855296 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 10:19:16 UTC NRestarts=0 MemoryCurrent=37859328 
+heartbeat: 2026-12-27T10:22:17+00:00
+kod: a819a9a Ölçüm: New York 10:00 aralık süpürmesi (kullanıcının videosu) kenar değil
 oto guncelleme: active
-2026-12-26 20:28:46 guncellendi 4ab06d6 Panel tam siyah ve yeni görünüm: çerçeve çizgileri kalktı, grafik uçtan uca, araçlar üstünde yüzer;  | yeniden baslatildi | degisen: deploy/masa.html deploy/panel.py
 2026-12-26 20:39:04 guncellendi b035d9e Masa: kullanılmayan araç simgesi kalktı (iPhone boyunda kesiliyordu) | yeniden baslatildi | degisen: deploy/masa.html
 2026-12-27 07:35:01 guncellendi e295676 Masa: Bitenler SKYAI'den beri sayar (kullanıcının ölçüsü), öncekiler "Daha önce" altında | yeniden baslatildi | degisen: deploy/masa.html
 2026-12-27 07:55:15 guncellendi 9f141d8 Günde bir hesabı kapandı, parası Akıncı'ya (27 Aralık 10:42 kullanıcı: "ikiyi yap") | yeniden baslatildi | degisen: ai_islem.py ayarlar.env deploy/konus.py deploy/masa.html deploy/panel.py gunluk_tek.py tests/test_env_dosya.py tests/test_gunluk_tek.py tests/test_konus.py tests/test_masa.py
+2026-12-27 10:19:16 guncellendi a819a9a Ölçüm: New York 10:00 aralık süpürmesi (kullanıcının videosu) kenar değil | yeniden baslatildi | degisen: araclar/ny_aralik_olcum.py
