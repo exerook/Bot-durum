@@ -370,3 +370,11 @@ Dec 27 18:03:56 ubuntu-1gb-fsn1-1 python[1093579]: 2026-12-27 18:03:56 [I] akinc
 Dec 27 18:53:57 ubuntu-1gb-fsn1-1 python[1093579]: 2026-12-27 18:53:57 ntfy bildirimi gitti: Akıncı bitirdi: AIOT SHORT +426 USDT
 Dec 27 18:53:57 ubuntu-1gb-fsn1-1 python[1093579]: 2026-12-27 18:53:57 [I] akinci bitti: AIOT stop +426 USDT · kasa 22570.04
 Dec 27 19:01:43 ubuntu-1gb-fsn1-1 python[1093579]: 2026-12-27 19:01:43 haber takvimi: bu hafta 1 yuksek etkili ABD verisi
+Dec 27 19:19:10 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 27 19:19:11 ubuntu-1gb-fsn1-1 python[1093579]: 2026-12-27 19:19:11 Bot durduruldu (guvenli kapanis)
+Dec 27 19:19:11 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 27 19:19:11 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 27 19:19:11 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 59.024s CPU time over 4h 8min 54.608s wall clock time, 249.1M memory peak, 49.5M memory swap peak.
+Dec 27 19:19:11 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 27 19:19:12 ubuntu-1gb-fsn1-1 python[1098012]: 2026-12-27 19:19:12 Bot basladi | DEMO (VST) | bakiye 90.00 USDT | yapay zeka trader (gozlem) | islem basi risk %2 | en cok 4 islem
+Dec 27 19:19:13 ubuntu-1gb-fsn1-1 python[1098012]: 2026-12-27 19:19:13 [I] yapay zeka trader acik: kip gozlem, model claude-haiku-5-5, son onay claude-opus-5-5
