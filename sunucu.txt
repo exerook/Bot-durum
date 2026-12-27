@@ -1,14 +1,14 @@
-Sun Dec 27 11:12:02 AM UTC 2026
- 11:12:02 up 29 days, 13:18,  0 users,  load average: 0.17, 0.14, 0.10
+Sun Dec 27 11:22:03 AM UTC 2026
+ 11:22:03 up 29 days, 13:28,  0 users,  load average: 0.15, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         434          33           4         483         493
+Mem:             927         437          29           4         485         490
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 10:19:16 UTC NRestarts=0 MemoryCurrent=222867456 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 10:19:16 UTC NRestarts=0 MemoryCurrent=55513088 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 10:19:16 UTC NRestarts=0 MemoryCurrent=37879808 
-heartbeat: 2026-12-27T11:12:00+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 10:19:16 UTC NRestarts=0 MemoryCurrent=220979200 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 10:19:16 UTC NRestarts=0 MemoryCurrent=55349248 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 10:19:16 UTC NRestarts=0 MemoryCurrent=37871616 
+heartbeat: 2026-12-27T11:22:00+00:00
 kod: a819a9a Ölçüm: New York 10:00 aralık süpürmesi (kullanıcının videosu) kenar değil
 oto guncelleme: active
 2026-12-26 20:39:04 guncellendi b035d9e Masa: kullanılmayan araç simgesi kalktı (iPhone boyunda kesiliyordu) | yeniden baslatildi | degisen: deploy/masa.html
