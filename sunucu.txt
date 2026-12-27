@@ -1,14 +1,14 @@
-Sun Dec 27 10:08:14 AM UTC 2026
- 10:08:14 up 29 days, 12:14,  0 users,  load average: 0.18, 0.11, 0.09
+Sun Dec 27 10:19:14 AM UTC 2026
+ 10:19:14 up 29 days, 12:25,  0 users,  load average: 0.05, 0.09, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         448          54           4         448         478
+Mem:             927         466          23           4         462         460
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 07:55:14 UTC NRestarts=0 MemoryCurrent=221184000 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 07:55:15 UTC NRestarts=0 MemoryCurrent=70967296 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 07:55:15 UTC NRestarts=0 MemoryCurrent=37883904 
-heartbeat: 2026-12-27T10:08:11+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 07:55:14 UTC NRestarts=0 MemoryCurrent=221200384 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 07:55:15 UTC NRestarts=0 MemoryCurrent=72007680 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 07:55:15 UTC NRestarts=0 MemoryCurrent=37879808 
+heartbeat: 2026-12-27T10:19:09+00:00
 kod: 9f141d8 Günde bir hesabı kapandı, parası Akıncı'ya (27 Aralık 10:42 kullanıcı: "ikiyi yap")
 oto guncelleme: active
 2026-12-26 20:28:46 guncellendi 4ab06d6 Panel tam siyah ve yeni görünüm: çerçeve çizgileri kalktı, grafik uçtan uca, araçlar üstünde yüzer;  | yeniden baslatildi | degisen: deploy/masa.html deploy/panel.py
