@@ -1,14 +1,14 @@
-Sun Dec 27 04:55:14 PM UTC 2026
- 16:55:14 up 29 days, 19:01,  0 users,  load average: 0.11, 0.10, 0.09
+Sun Dec 27 05:06:03 PM UTC 2026
+ 17:06:03 up 29 days, 19:12,  0 users,  load average: 0.10, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         445          35           4         470         481
+Mem:             927         466           9           4         475         461
 Swap:           2047          74        1973
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 15:10:16 UTC NRestarts=0 MemoryCurrent=224296960 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 15:10:17 UTC NRestarts=0 MemoryCurrent=64790528 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 15:10:17 UTC NRestarts=0 MemoryCurrent=37871616 
-heartbeat: 2026-12-27T16:55:13+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 15:10:16 UTC NRestarts=0 MemoryCurrent=224817152 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 15:10:17 UTC NRestarts=0 MemoryCurrent=64917504 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 15:10:17 UTC NRestarts=0 MemoryCurrent=38121472 
+heartbeat: 2026-12-27T17:06:01+00:00
 kod: 5dff139 Akıncı: aynı yön tek bahis (riski süren aynı yönlü işlem yeniyi yarıya indirir)
 oto guncelleme: active
 2026-12-27 07:35:01 guncellendi e295676 Masa: Bitenler SKYAI'den beri sayar (kullanıcının ölçüsü), öncekiler "Daha önce" altında | yeniden baslatildi | degisen: deploy/masa.html
