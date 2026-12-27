@@ -1,17 +1,17 @@
-Sun Dec 27 07:55:12 AM UTC 2026
- 07:55:12 up 29 days, 10:01,  0 users,  load average: 0.03, 0.09, 0.08
+Sun Dec 27 07:58:19 AM UTC 2026
+ 07:58:19 up 29 days, 10:05,  0 users,  load average: 0.04, 0.08, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         396          38           4         516         530
+Mem:             927         289         138           4         523         637
 Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 07:35:00 UTC NRestarts=0 MemoryCurrent=176439296 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 07:35:01 UTC NRestarts=0 MemoryCurrent=54697984 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 07:35:01 UTC NRestarts=0 MemoryCurrent=37883904 
-heartbeat: 2026-12-27T07:55:07+00:00
-kod: e295676 Masa: Bitenler SKYAI'den beri sayar (kullanıcının ölçüsü), öncekiler "Daha önce" altında
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 07:55:14 UTC NRestarts=0 MemoryCurrent=47243264 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 07:55:15 UTC NRestarts=0 MemoryCurrent=46882816 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 07:55:15 UTC NRestarts=0 MemoryCurrent=37863424 
+heartbeat: 2026-12-27T07:58:15+00:00
+kod: 9f141d8 Günde bir hesabı kapandı, parası Akıncı'ya (27 Aralık 10:42 kullanıcı: "ikiyi yap")
 oto guncelleme: active
-2026-12-26 20:08:16 guncellendi 99415fd Masa: üst satır iPhone'un bulanık şeridinin altından başlar; kutuda hedef / giriş / stop yazar; Emir ders | yeniden baslatildi | degisen: deploy/masa.html
 2026-12-26 20:28:46 guncellendi 4ab06d6 Panel tam siyah ve yeni görünüm: çerçeve çizgileri kalktı, grafik uçtan uca, araçlar üstünde yüzer;  | yeniden baslatildi | degisen: deploy/masa.html deploy/panel.py
 2026-12-26 20:39:04 guncellendi b035d9e Masa: kullanılmayan araç simgesi kalktı (iPhone boyunda kesiliyordu) | yeniden baslatildi | degisen: deploy/masa.html
 2026-12-27 07:35:01 guncellendi e295676 Masa: Bitenler SKYAI'den beri sayar (kullanıcının ölçüsü), öncekiler "Daha önce" altında | yeniden baslatildi | degisen: deploy/masa.html
+2026-12-27 07:55:15 guncellendi 9f141d8 Günde bir hesabı kapandı, parası Akıncı'ya (27 Aralık 10:42 kullanıcı: "ikiyi yap") | yeniden baslatildi | degisen: ai_islem.py ayarlar.env deploy/konus.py deploy/masa.html deploy/panel.py gunluk_tek.py tests/test_env_dosya.py tests/test_gunluk_tek.py tests/test_konus.py tests/test_masa.py
