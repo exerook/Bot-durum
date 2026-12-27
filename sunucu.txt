@@ -1,14 +1,14 @@
-Sun Dec 27 06:48:28 PM UTC 2026
- 18:48:28 up 29 days, 20:55,  0 users,  load average: 0.26, 0.13, 0.10
+Sun Dec 27 06:58:40 PM UTC 2026
+ 18:58:40 up 29 days, 21:05,  0 users,  load average: 0.14, 0.12, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         448          16           4         486         478
-Swap:           2047         114        1933
+Mem:             927         436          22           4         492         490
+Swap:           2047         118        1929
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 15:10:16 UTC NRestarts=0 MemoryCurrent=187625472 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 15:10:17 UTC NRestarts=0 MemoryCurrent=71991296 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 15:10:16 UTC NRestarts=0 MemoryCurrent=183140352 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 15:10:17 UTC NRestarts=0 MemoryCurrent=72585216 
 bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 15:10:17 UTC NRestarts=0 MemoryCurrent=38121472 
-heartbeat: 2026-12-27T18:48:28+00:00
+heartbeat: 2026-12-27T18:58:39+00:00
 kod: 2c2d7d3 CLAUDE.md: 27 Aralık akşam kontrolü gözlemi (yön dengesi, olay bakışı bekleyişi)
 oto guncelleme: active
 2026-12-27 07:35:01 guncellendi e295676 Masa: Bitenler SKYAI'den beri sayar (kullanıcının ölçüsü), öncekiler "Daha önce" altında | yeniden baslatildi | degisen: deploy/masa.html
