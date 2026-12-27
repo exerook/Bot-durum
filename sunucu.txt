@@ -1,17 +1,17 @@
-Sun Dec 27 07:34:57 AM UTC 2026
- 07:34:57 up 29 days,  9:41,  0 users,  load average: 0.12, 0.13, 0.10
+Sun Dec 27 07:38:14 AM UTC 2026
+ 07:38:14 up 29 days,  9:44,  0 users,  load average: 0.34, 0.20, 0.12
                total        used        free      shared  buff/cache   available
-Mem:             927         379          33           4         538         547
-Swap:           2047         149        1898
+Mem:             927         389          38           4         523         537
+Swap:           2047          72        1975
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 20:39:03 UTC NRestarts=0 MemoryCurrent=176553984 
-bppanel: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 20:39:04 UTC NRestarts=0 MemoryCurrent=61202432 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sat 2026-12-26 20:39:04 UTC NRestarts=0 MemoryCurrent=17084416 
-heartbeat: 2026-12-27T07:34:55+00:00
-kod: b035d9e Masa: kullanılmayan araç simgesi kalktı (iPhone boyunda kesiliyordu)
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 07:35:00 UTC NRestarts=0 MemoryCurrent=193945600 
+bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 07:35:01 UTC NRestarts=0 MemoryCurrent=50761728 
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 07:35:01 UTC NRestarts=0 MemoryCurrent=37859328 
+heartbeat: 2026-12-27T07:38:12+00:00
+kod: e295676 Masa: Bitenler SKYAI'den beri sayar (kullanıcının ölçüsü), öncekiler "Daha önce" altında
 oto guncelleme: active
-2026-12-26 19:58:16 guncellendi 0276877 Canlı masa: panelin ana ekranı artık Akıncı'nın bilgisayarı gibi; imleç kararı adım adım canlandırı | yeniden baslatildi | degisen: ai_islem.py akinci.py avci.py deploy/canli.py deploy/masa.html deploy/masa_ilk.jsonl deploy/masa_yayin.py deploy/panel.py harita.py masa.py tests/test_akinci.py tests/test_masa.py tests/test_panel.py
 2026-12-26 20:08:16 guncellendi 99415fd Masa: üst satır iPhone'un bulanık şeridinin altından başlar; kutuda hedef / giriş / stop yazar; Emir ders | yeniden baslatildi | degisen: deploy/masa.html
 2026-12-26 20:28:46 guncellendi 4ab06d6 Panel tam siyah ve yeni görünüm: çerçeve çizgileri kalktı, grafik uçtan uca, araçlar üstünde yüzer;  | yeniden baslatildi | degisen: deploy/masa.html deploy/panel.py
 2026-12-26 20:39:04 guncellendi b035d9e Masa: kullanılmayan araç simgesi kalktı (iPhone boyunda kesiliyordu) | yeniden baslatildi | degisen: deploy/masa.html
+2026-12-27 07:35:01 guncellendi e295676 Masa: Bitenler SKYAI'den beri sayar (kullanıcının ölçüsü), öncekiler "Daha önce" altında | yeniden baslatildi | degisen: deploy/masa.html

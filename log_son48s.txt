@@ -382,3 +382,15 @@ Dec 27 07:01:36 ubuntu-1gb-fsn1-1 python[1070536]: 2026-12-27 07:01:36 haber tak
 Dec 27 07:19:54 ubuntu-1gb-fsn1-1 python[1070536]: 2026-12-27 07:19:54 ntfy bildirimi gitti: Günün işlemi bitti: ENA SHORT +%0,2
 Dec 27 07:19:54 ubuntu-1gb-fsn1-1 python[1070536]: 2026-12-27 07:19:54 [I] gunun tek islemi bitti: ENA +0.18%
 Dec 27 07:34:32 ubuntu-1gb-fsn1-1 python[1070536]: 2026-12-27 07:34:32 [I] gercek masraf (2091 USDT gidis-donus): 12 coin, ortanca %0.169, en ucuz 1000PEPE %0.107, en pahali CLAWDE %4.206
+Dec 27 07:34:59 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 27 07:35:00 ubuntu-1gb-fsn1-1 python[1070536]: 2026-12-27 07:35:00 Bot durduruldu (guvenli kapanis)
+Dec 27 07:35:00 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 27 07:35:00 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 27 07:35:00 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 2min 37.020s CPU time over 10h 55min 56.766s wall clock time, 232.6M memory peak, 48.8M memory swap peak.
+Dec 27 07:35:00 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 27 07:35:02 ubuntu-1gb-fsn1-1 python[1081970]: 2026-12-27 07:35:02 Bot basladi | DEMO (VST) | bakiye 90.00 USDT | yapay zeka trader (gozlem) | islem basi risk %2 | en cok 4 islem
+Dec 27 07:35:02 ubuntu-1gb-fsn1-1 python[1081970]: 2026-12-27 07:35:02 [I] yapay zeka trader acik: kip gozlem, model claude-haiku-5-5, son onay claude-opus-5-5
+Dec 27 07:35:48 ubuntu-1gb-fsn1-1 python[1081970]: 2026-12-27 07:35:48 [I] deneyim hafizasi: 314711 gecmis + 67652 canli kayit
+Dec 27 07:36:42 ubuntu-1gb-fsn1-1 python[1081970]: 2026-12-27 07:36:42 [I] gercek masraf (2091 USDT gidis-donus): 12 coin, ortanca %0.148, en ucuz ETH %0.101, en pahali CLAWDE %4.207
+Dec 27 07:37:32 ubuntu-1gb-fsn1-1 python[1081970]: 2026-12-27 07:37:32 ntfy bildirimi gitti: Günün işlemi: BTW SHORT
+Dec 27 07:37:32 ubuntu-1gb-fsn1-1 python[1081970]: 2026-12-27 07:37:32 [I] gunun tek islemi (kagit, emirsiz): BTW SHORT %55, BIGTIME LONG %53, 1000PEPE SHORT %52, BLESS SHORT %51, MAGMA LONG %51
