@@ -1,8 +1,3 @@
-Dec 25 18:03:30 ubuntu-1gb-fsn1-1 python[1028892]: 2026-12-25 18:03:30 ntfy bildirimi gitti: Akıncı bitirdi: CATI LONG -125 USDT
-Dec 25 18:03:30 ubuntu-1gb-fsn1-1 python[1028892]: 2026-12-25 18:03:30 [I] akinci bitti: CATI stop -125 USDT · kasa 19747.38
-Dec 25 18:04:43 ubuntu-1gb-fsn1-1 python[1028892]: 2026-12-25 18:04:43 ntfy bildirimi gitti: Günün işlemi bitti: ZRO SHORT +%4,9
-Dec 25 18:04:43 ubuntu-1gb-fsn1-1 python[1028892]: 2026-12-25 18:04:43 [I] gunun tek islemi bitti: ZRO +4.91%
-Dec 25 18:05:01 ubuntu-1gb-fsn1-1 python[1028892]: 2026-12-25 18:05:01 [I] akinci bakis: 12 grafik, 69 coin, masrafi asan 3 · islem yok · sonraki 30 dk
 Dec 25 18:35:45 ubuntu-1gb-fsn1-1 python[1028892]: 2026-12-25 18:35:45 ntfy bildirimi gitti: Akıncı girdi: AT LONG 3x
 Dec 25 18:35:45 ubuntu-1gb-fsn1-1 python[1028892]: 2026-12-25 18:35:45 [I] akinci girdi (emirsiz): AT LONG 3x tutar 13039 giris 0.052858 stop 0.0494 hedef 0.0605 (istedigi 3x, kasanin %22)
 Dec 25 18:35:45 ubuntu-1gb-fsn1-1 python[1028892]: 2026-12-25 18:35:45 [I] akinci bakis: 12 grafik, 68 coin, masrafi asan 4 · AT LONG 3x açıldı · sonraki 30 dk
@@ -373,3 +368,7 @@ Dec 27 15:34:00 ubuntu-1gb-fsn1-1 python[1093579]: 2026-12-27 15:34:00 [I] deney
 Dec 27 15:53:44 ubuntu-1gb-fsn1-1 python[1093579]: 2026-12-27 15:53:44 [I] akinci bakis: 12 grafik (12 seviye haritali), 61 coin, masrafi asan 0 · BEAT LONG emri 0.0468 fiyatına kuruldu, BIGTIME LONG emri 0.00447 fiyatına kuruldu, PIXEL LONG emri 0.00245 fiyatına kuruldu, AIOT SHORT emri 0.0555 fiyatına kuruldu, SAHARA: hedef değişti · sonraki 120 dk
 Dec 27 16:32:05 ubuntu-1gb-fsn1-1 python[1093579]: 2026-12-27 16:32:05 ntfy bildirimi gitti: Akıncı bitirdi: SAHARA LONG -422 USDT
 Dec 27 16:32:05 ubuntu-1gb-fsn1-1 python[1093579]: 2026-12-27 16:32:05 [I] akinci bitti: SAHARA stop -422 USDT · kasa 22143.94
+Dec 27 18:03:10 ubuntu-1gb-fsn1-1 python[1093579]: 2026-12-27 18:03:10 [I] akinci emir AIOT SHORT 0.0555: AIOT SHORT 3x emirle açıldı (sorulmadan)
+Dec 27 18:03:10 ubuntu-1gb-fsn1-1 python[1093579]: 2026-12-27 18:03:10 ntfy bildirimi gitti: Akıncı girdi: AIOT SHORT 3x
+Dec 27 18:03:10 ubuntu-1gb-fsn1-1 python[1093579]: 2026-12-27 18:03:10 [I] akinci girdi (emirle, sorulmadan; emirsiz kagit): AIOT SHORT 3x tutar 8543 emir 0.0555 giris 0.0553824 (defter 0.0553824) stop 0.0588 hedef 0.0486
+Dec 27 18:03:56 ubuntu-1gb-fsn1-1 python[1093579]: 2026-12-27 18:03:56 [I] akinci bakis: 12 grafik (12 seviye haritali), 64 coin, masrafi asan 0 · BEAT LONG emri 0.0468 fiyatına kuruldu, LINK LONG emri 7.77 fiyatına kuruldu, PIXEL LONG emri 0.00245 fiyatına kuruldu, BIGTIME LONG emri 0.00447 fiyatına kuruldu, AIOT: hedef değişti · sonraki 120 dk
