@@ -1,15 +1,3 @@
-Dec 25 11:07:57 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-25 11:07:57 ntfy bildirimi gitti: Avcı bitirdi: HYPE LONG -%2,5
-Dec 25 11:07:57 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-25 11:07:57 [I] avci bitti: HYPE stop -2.54% · kasa 10145.95
-Dec 25 11:07:57 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-25 11:07:57 [I] avci alarm: BTC 49240
-Dec 25 11:08:56 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-25 11:08:56 [I] avci alarm: XRP 0.8225
-Dec 25 11:09:19 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-25 11:09:19 ntfy bildirimi gitti: Avcı girdi: XRP LONG
-Dec 25 11:09:19 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-25 11:09:19 [I] avci girdi (emirsiz): XRP LONG giris 0.8248 stop 0.8215 hedef 0.8332
-Dec 25 11:09:34 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-25 11:09:34 ZEC-USDT LONG: pozisyon bu okumada yok, kapanis kaniti da yok -> islem bir tur daha bekliyor (stop ve hedef borsada)
-Dec 25 11:09:35 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-25 11:09:35 [I] ZEC: isaret fiyati yok, kar / zarar bilinmiyor; fiyat gelene dek kapatma ve stop degisikligi yok, kritik an bakilmaz
-Dec 25 11:09:41 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-25 11:09:41 ZEC-USDT: net TAHMIN, borsanin hesap hareketlerinde kapanis kaydi (REALIZED_PNL) yok: 7 kayit dondu (pencerede 7), turler: FUNDING_FEE, TRADING_FEE; pencere 2706 dk
-Dec 25 11:09:41 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-25 11:09:41 [I] ZEC LONG bitti: +2.15R (+11.44 USDT) · elle kapatıldı
-Dec 25 11:09:41 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-25 11:09:41 KAPANDI [I] ZEC-USDT LONG | net +11.44 USDT (komisyon dahil, tahmin) | elle kapatıldı
-Dec 25 11:09:41 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-25 11:09:41 telefona yazilmadi (demo): İşlem bitti: ZEC LONG +11 USDT
 Dec 25 11:56:17 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 25 11:56:17 ubuntu-1gb-fsn1-1 python[999214]: 2026-12-25 11:56:17 Bot durduruldu (guvenli kapanis)
 Dec 25 11:56:18 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
