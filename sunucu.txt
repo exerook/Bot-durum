@@ -1,14 +1,14 @@
-Mon Dec 28 05:46:14 PM UTC 2026
- 17:46:14 up 30 days, 19:52,  0 users,  load average: 0.06, 0.07, 0.08
+Mon Dec 28 05:56:23 PM UTC 2026
+ 17:56:23 up 30 days, 20:03,  0 users,  load average: 0.10, 0.08, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         447          35           4         468         480
+Mem:             927         458          37           4         456         469
 Swap:           2047          74        1973
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 15:33:14 UTC NRestarts=0 MemoryCurrent=236728320 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 15:33:15 UTC NRestarts=0 MemoryCurrent=57122816 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 15:33:14 UTC NRestarts=0 MemoryCurrent=236871680 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 15:33:15 UTC NRestarts=0 MemoryCurrent=65437696 
 bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 15:33:15 UTC NRestarts=0 MemoryCurrent=38006784 
-heartbeat: 2026-12-28T17:46:12+00:00
+heartbeat: 2026-12-28T17:56:23+00:00
 kod: 4a6b8f6 Masa: açık işlem kaldıracıyla yazılır (LONG 3x açık)
 oto guncelleme: active
 2026-12-27 19:19:12 guncellendi 897740a Bitenler: her işlemin kasaya oranı, SKYAI öncesi gösterilmez | yeniden baslatildi | degisen: akinci.py deploy/masa.html tests/test_masa.py
