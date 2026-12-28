@@ -1,14 +1,14 @@
-Mon Dec 28 07:08:43 PM UTC 2026
- 19:08:43 up 30 days, 21:15,  0 users,  load average: 0.22, 0.12, 0.10
+Mon Dec 28 07:19:04 PM UTC 2026
+ 19:19:04 up 30 days, 21:25,  0 users,  load average: 0.09, 0.10, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         463          35           4         452         463
+Mem:             927         467          41           4         442         459
 Swap:           2047          74        1973
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  29% /
 bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 15:33:14 UTC NRestarts=0 MemoryCurrent=237342720 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 15:33:15 UTC NRestarts=0 MemoryCurrent=70148096 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 15:33:15 UTC NRestarts=0 MemoryCurrent=69894144 
 bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 15:33:15 UTC NRestarts=0 MemoryCurrent=38010880 
-heartbeat: 2026-12-28T19:08:40+00:00
+heartbeat: 2026-12-28T19:19:01+00:00
 kod: 7770a42 CLAUDE.md: akşam kontrolü gözlemi (28 Aralık, yön dengesi)
 oto guncelleme: active
 2026-12-27 19:19:12 guncellendi 897740a Bitenler: her işlemin kasaya oranı, SKYAI öncesi gösterilmez | yeniden baslatildi | degisen: akinci.py deploy/masa.html tests/test_masa.py
