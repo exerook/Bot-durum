@@ -1,14 +1,14 @@
-Mon Dec 28 01:05:05 AM UTC 2026
- 01:05:05 up 30 days,  3:11,  0 users,  load average: 0.37, 0.15, 0.11
+Mon Dec 28 01:07:11 AM UTC 2026
+ 01:07:11 up 30 days,  3:13,  0 users,  load average: 0.12, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         434          37           4         479         492
-Swap:           2047          82        1965
+Mem:             927         428          37           4         485         498
+Swap:           2047          89        1958
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 19:19:11 UTC NRestarts=0 MemoryCurrent=217686016 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 19:19:11 UTC NRestarts=0 MemoryCurrent=215339008 
 bppanel: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 19:19:12 UTC NRestarts=0 MemoryCurrent=57548800 
-bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 19:19:12 UTC NRestarts=0 MemoryCurrent=37363712 
-heartbeat: 2026-12-28T01:05:04+00:00
+bgercek: ActiveState=active ActiveEnterTimestamp=Sun 2026-12-27 19:19:12 UTC NRestarts=0 MemoryCurrent=36601856 
+heartbeat: 2026-12-28T01:07:11+00:00
 kod: 897740a Bitenler: her işlemin kasaya oranı, SKYAI öncesi gösterilmez
 oto guncelleme: active
 2026-12-27 07:55:15 guncellendi 9f141d8 Günde bir hesabı kapandı, parası Akıncı'ya (27 Aralık 10:42 kullanıcı: "ikiyi yap") | yeniden baslatildi | degisen: ai_islem.py ayarlar.env deploy/konus.py deploy/masa.html deploy/panel.py gunluk_tek.py tests/test_env_dosya.py tests/test_gunluk_tek.py tests/test_konus.py tests/test_masa.py
