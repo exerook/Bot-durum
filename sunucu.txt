@@ -1,14 +1,14 @@
-Mon Dec 28 09:39:02 PM UTC 2026
- 21:39:02 up 30 days, 23:45,  0 users,  load average: 0.15, 0.12, 0.09
+Mon Dec 28 09:46:14 PM UTC 2026
+ 21:46:14 up 30 days, 23:52,  0 users,  load average: 0.11, 0.10, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         295         148           4         507         631
+Mem:             927         300          69           4         581         626
 Swap:           2047          75        1972
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 21:35:41 UTC NRestarts=0 MemoryCurrent=47042560 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 21:35:42 UTC NRestarts=0 MemoryCurrent=55304192 
-bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 21:35:42 UTC NRestarts=0 MemoryCurrent=37863424 
-heartbeat: 2026-12-28T21:38:57+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 21:35:41 UTC NRestarts=0 MemoryCurrent=47521792 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 21:35:42 UTC NRestarts=0 MemoryCurrent=60264448 
+bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 21:35:42 UTC NRestarts=0 MemoryCurrent=37879808 
+heartbeat: 2026-12-28T21:46:09+00:00
 kod: 1d3fcc3 Yeni panel (Kadran): özet, bütün coinler, işlemler, karne, takvim, kurallar, sistem tek dokunuşta
 oto guncelleme: active
 2026-12-28 15:33:15 guncellendi 4a6b8f6 Masa: açık işlem kaldıracıyla yazılır (LONG 3x açık) | yeniden baslatildi | degisen: deploy/masa.html tests/test_masa.py
