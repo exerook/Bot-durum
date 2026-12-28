@@ -1,4 +1,3 @@
-Dec 26 13:01:30 ubuntu-1gb-fsn1-1 python[1053404]: 2026-12-26 13:01:30 haber takvimi: bu hafta 2 yuksek etkili ABD verisi
 Dec 26 13:04:01 ubuntu-1gb-fsn1-1 python[1053404]: 2026-12-26 13:04:01 [I] deneyim hafizasi: 314711 gecmis + 64893 canli kayit
 Dec 26 13:05:44 ubuntu-1gb-fsn1-1 python[1053404]: 2026-12-26 13:05:44 [I] akinci bakis: 12 grafik (12 seviye haritali), 64 coin, masrafi asan 2 · SKYAI LONG emri 0.1018 fiyatına kuruldu, SOL SHORT emri 60.5 fiyatına kuruldu · sonraki 90 dk
 Dec 26 13:16:53 ubuntu-1gb-fsn1-1 python[1053404]: 2026-12-26 13:16:53 [I] avci alarm: TAO 178.9 (değip döndü, en uç 179)
@@ -265,3 +264,11 @@ Dec 28 10:31:44 ubuntu-1gb-fsn1-1 python[1121509]: 2026-12-28 10:31:44 ntfy bild
 Dec 28 10:31:44 ubuntu-1gb-fsn1-1 python[1121509]: 2026-12-28 10:31:44 [I] akinci bitti: AIOT stop +699 USDT · kasa 23050.07
 Dec 28 10:34:01 ubuntu-1gb-fsn1-1 python[1121509]: 2026-12-28 10:34:01 [I] deneyim hafizasi: 314711 gecmis + 70627 canli kayit
 Dec 28 12:44:15 ubuntu-1gb-fsn1-1 python[1121509]: 2026-12-28 12:44:15 [I] akinci bakis: 12 grafik (12 seviye haritali), 67 coin, masrafi asan 1 · ZEC SHORT emri 790 fiyatına kuruldu, SOL SHORT emri 59.48 fiyatına kuruldu, CATI LONG emri 0.0478 fiyatına kuruldu, RIVER LONG emri 1.303 fiyatına kuruldu · sonraki 120 dk
+Dec 28 12:58:15 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 28 12:58:16 ubuntu-1gb-fsn1-1 python[1121509]: 2026-12-28 12:58:16 Bot durduruldu (guvenli kapanis)
+Dec 28 12:58:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 28 12:58:16 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 28 12:58:16 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 37.172s CPU time over 2h 47min 31.003s wall clock time, 251.1M memory peak, 2M memory swap peak.
+Dec 28 12:58:16 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 28 12:58:17 ubuntu-1gb-fsn1-1 python[1124346]: 2026-12-28 12:58:17 Bot basladi | DEMO (VST) | bakiye 90.00 USDT | yapay zeka trader (gozlem) | islem basi risk %2 | en cok 4 islem
+Dec 28 12:58:18 ubuntu-1gb-fsn1-1 python[1124346]: 2026-12-28 12:58:18 [I] yapay zeka trader acik: kip gozlem, model claude-haiku-5-5, son onay claude-opus-5-5
