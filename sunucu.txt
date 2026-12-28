@@ -1,14 +1,14 @@
-Mon Dec 28 08:43:14 PM UTC 2026
- 20:43:14 up 30 days, 22:49,  0 users,  load average: 0.14, 0.12, 0.09
+Mon Dec 28 08:54:02 PM UTC 2026
+ 20:54:02 up 30 days, 23:00,  0 users,  load average: 0.07, 0.09, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         428          38           4         484         499
+Mem:             927         434          36           4         480         492
 Swap:           2047          75        1972
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  29% /
 bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 20:22:16 UTC NRestarts=0 MemoryCurrent=216084480 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 20:22:17 UTC NRestarts=0 MemoryCurrent=54444032 
-bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 20:22:17 UTC NRestarts=0 MemoryCurrent=38240256 
-heartbeat: 2026-12-28T20:43:12+00:00
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 20:22:17 UTC NRestarts=0 MemoryCurrent=62926848 
+bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 20:22:17 UTC NRestarts=0 MemoryCurrent=37990400 
+heartbeat: 2026-12-28T20:54:00+00:00
 kod: a7fea20 Akıncı: baktırılan coinin görüş cümlesi kesilmez, yazılmayan yeniden sorulur
 oto guncelleme: active
 2026-12-28 12:58:17 guncellendi 456ac3b Akıncı karnesi: para nereden geliyor (yön, coin türü, hedef, gölge) | yeniden baslatildi | degisen: avci.py tests/test_akinci.py tests/test_avci.py
