@@ -1,14 +1,14 @@
-Mon Dec 28 10:14:13 AM UTC 2026
- 10:14:13 up 30 days, 12:20,  0 users,  load average: 0.24, 0.19, 0.12
+Mon Dec 28 10:21:03 AM UTC 2026
+ 10:21:03 up 30 days, 12:27,  0 users,  load average: 0.16, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         286          96           4         568         640
+Mem:             927         301          78           4         571         625
 Swap:           2047          74        1973
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.1G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 10:10:45 UTC NRestarts=0 MemoryCurrent=48173056 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 10:10:46 UTC NRestarts=0 MemoryCurrent=47480832 
-bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 10:10:46 UTC NRestarts=0 MemoryCurrent=37883904 
-heartbeat: 2026-12-28T10:14:13+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 10:10:45 UTC NRestarts=0 MemoryCurrent=52514816 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 10:10:46 UTC NRestarts=0 MemoryCurrent=54710272 
+bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 10:10:46 UTC NRestarts=0 MemoryCurrent=37900288 
+heartbeat: 2026-12-28T10:20:58+00:00
 kod: efd1fb1 Akıncı: kâr korumasının gölgesi (yalnız ölçüm)
 oto guncelleme: active
 2026-12-27 10:19:16 guncellendi a819a9a Ölçüm: New York 10:00 aralık süpürmesi (kullanıcının videosu) kenar değil | yeniden baslatildi | degisen: araclar/ny_aralik_olcum.py
