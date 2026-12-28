@@ -1,14 +1,14 @@
-Mon Dec 28 08:12:04 PM UTC 2026
- 20:12:04 up 30 days, 22:18,  0 users,  load average: 0.25, 0.11, 0.09
+Mon Dec 28 08:22:14 PM UTC 2026
+ 20:22:14 up 30 days, 22:28,  0 users,  load average: 0.24, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         477          10           4         463         449
-Swap:           2047          75        1972
+Mem:             927         439          44           4         467         487
+Swap:           2047          81        1966
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 19:19:07 UTC NRestarts=0 MemoryCurrent=235499520 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 19:19:07 UTC NRestarts=0 MemoryCurrent=54411264 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 19:19:07 UTC NRestarts=0 MemoryCurrent=230055936 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 19:19:07 UTC NRestarts=0 MemoryCurrent=55652352 
 bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 19:19:07 UTC NRestarts=0 MemoryCurrent=37990400 
-heartbeat: 2026-12-28T20:11:59+00:00
+heartbeat: 2026-12-28T20:22:11+00:00
 kod: 305afe7 Akıncı: sahibinin baktırdığı coinler (AI_AKINCI_BAK=CT,MORPHO)
 oto guncelleme: active
 2026-12-28 10:10:47 guncellendi efd1fb1 Akıncı: kâr korumasının gölgesi (yalnız ölçüm) | yeniden baslatildi | degisen: ai_islem.py akinci.py tests/test_akinci.py
