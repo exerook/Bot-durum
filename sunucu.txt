@@ -1,14 +1,14 @@
-Mon Dec 28 09:57:02 PM UTC 2026
- 21:57:02 up 31 days, 3 min,  0 users,  load average: 0.09, 0.10, 0.09
+Mon Dec 28 10:07:08 PM UTC 2026
+ 22:07:08 up 31 days, 13 min,  0 users,  load average: 0.08, 0.10, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         300          59           4         592         627
+Mem:             927         458          57           4         435         468
 Swap:           2047          75        1972
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 21:35:41 UTC NRestarts=0 MemoryCurrent=47706112 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 21:46:16 UTC NRestarts=0 MemoryCurrent=57720832 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 21:35:41 UTC NRestarts=0 MemoryCurrent=236670976 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 21:46:16 UTC NRestarts=0 MemoryCurrent=59899904 
 bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 21:35:42 UTC NRestarts=0 MemoryCurrent=37888000 
-heartbeat: 2026-12-28T21:57:02+00:00
+heartbeat: 2026-12-28T22:07:08+00:00
 kod: ef913b2 Panel: kadranda bir kerelik ipucu, coin sayfasında en yakın üçer seviye, kopan bağlantı günlüğe hata yazmaz
 oto guncelleme: active
 2026-12-28 19:19:07 guncellendi 305afe7 Akıncı: sahibinin baktırdığı coinler (AI_AKINCI_BAK=CT,MORPHO) | yeniden baslatildi | degisen: ai_islem.py akinci.py ayarlar.env sistem.py tests/test_akinci.py
