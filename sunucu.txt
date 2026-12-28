@@ -1,17 +1,17 @@
-Mon Dec 28 07:19:04 PM UTC 2026
- 19:19:04 up 30 days, 21:25,  0 users,  load average: 0.09, 0.10, 0.09
+Mon Dec 28 07:22:14 PM UTC 2026
+ 19:22:14 up 30 days, 21:28,  0 users,  load average: 0.22, 0.16, 0.11
                total        used        free      shared  buff/cache   available
-Mem:             927         467          41           4         442         459
+Mem:             927         286         201           4         463         640
 Swap:           2047          74        1973
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 15:33:14 UTC NRestarts=0 MemoryCurrent=237342720 
-bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 15:33:15 UTC NRestarts=0 MemoryCurrent=69894144 
-bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 15:33:15 UTC NRestarts=0 MemoryCurrent=38010880 
-heartbeat: 2026-12-28T19:19:01+00:00
-kod: 7770a42 CLAUDE.md: akşam kontrolü gözlemi (28 Aralık, yön dengesi)
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 19:19:07 UTC NRestarts=0 MemoryCurrent=47968256 
+bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 19:19:07 UTC NRestarts=0 MemoryCurrent=50053120 
+bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 19:19:07 UTC NRestarts=0 MemoryCurrent=38211584 
+heartbeat: 2026-12-28T19:22:13+00:00
+kod: 305afe7 Akıncı: sahibinin baktırdığı coinler (AI_AKINCI_BAK=CT,MORPHO)
 oto guncelleme: active
-2026-12-27 19:19:12 guncellendi 897740a Bitenler: her işlemin kasaya oranı, SKYAI öncesi gösterilmez | yeniden baslatildi | degisen: akinci.py deploy/masa.html tests/test_masa.py
 2026-12-28 10:10:47 guncellendi efd1fb1 Akıncı: kâr korumasının gölgesi (yalnız ölçüm) | yeniden baslatildi | degisen: ai_islem.py akinci.py tests/test_akinci.py
 2026-12-28 12:58:17 guncellendi 456ac3b Akıncı karnesi: para nereden geliyor (yön, coin türü, hedef, gölge) | yeniden baslatildi | degisen: avci.py tests/test_akinci.py tests/test_avci.py
 2026-12-28 15:33:15 guncellendi 4a6b8f6 Masa: açık işlem kaldıracıyla yazılır (LONG 3x açık) | yeniden baslatildi | degisen: deploy/masa.html tests/test_masa.py
+2026-12-28 19:19:07 guncellendi 305afe7 Akıncı: sahibinin baktırdığı coinler (AI_AKINCI_BAK=CT,MORPHO) | yeniden baslatildi | degisen: ai_islem.py akinci.py ayarlar.env sistem.py tests/test_akinci.py
