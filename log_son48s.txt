@@ -1,13 +1,3 @@
-Dec 26 00:00:35 ubuntu-1gb-fsn1-1 python[1034717]: 2026-12-26 00:00:35 [I] avci alarm: LTC 41.84 (değip döndü, en uç 42.44)
-Dec 26 00:00:54 ubuntu-1gb-fsn1-1 python[1034717]: 2026-12-26 00:00:54 [I] avci emir birakti: LTC LONG 41.92 stop 41.6 hedef 42.5
-Dec 26 00:00:54 ubuntu-1gb-fsn1-1 python[1034717]: 2026-12-26 00:00:54 [I] avci emir birakti: LTC SHORT 42.62 stop 42.94 hedef 42.08
-Dec 26 00:01:46 ubuntu-1gb-fsn1-1 python[1034717]: 2026-12-26 00:01:46 [I] akinci bakis: 12 grafik, 64 coin, masrafi asan 2 · TAO LONG emri 172.4 fiyatına kuruldu, AT LONG emri 0.0546 fiyatına kuruldu, USELESS LONG emri 0.1262 fiyatına kuruldu, CATI SHORT emri 0.0556 fiyatına kuruldu · sonraki 60 dk
-Dec 26 00:01:48 ubuntu-1gb-fsn1-1 python[1034717]: 2026-12-26 00:01:48 [I] avci alarm: BTC 49780 (değip döndü, en uç 50084.4)
-Dec 26 00:02:07 ubuntu-1gb-fsn1-1 python[1034717]: 2026-12-26 00:02:07 [I] avci emir birakti: BTC LONG 49560 stop 49240 hedef 50180
-Dec 26 00:02:07 ubuntu-1gb-fsn1-1 python[1034717]: 2026-12-26 00:02:07 [I] avci emir birakti: BTC SHORT 50330 stop 50710 hedef 49700
-Dec 26 00:03:23 ubuntu-1gb-fsn1-1 python[1034717]: 2026-12-26 00:03:23 [I] avci bakis: 20 coin · yakin HYPE · alarm BTC 49560, BTC 50330, LTC 41.92, LTC 42.62, HYPE 69.2, HYPE 70.85, BTC 49110, BTC 48620, LTC 41.14, XRP 0.8027
-Dec 26 00:03:38 ubuntu-1gb-fsn1-1 python[1034717]: 2026-12-26 00:03:38 [I] avci emir birakti: HYPE LONG 69.58 stop 69.26 hedef 70.4
-Dec 26 00:03:38 ubuntu-1gb-fsn1-1 python[1034717]: 2026-12-26 00:03:38 [I] avci emir birakti: HYPE SHORT 70.62 stop 71.03 hedef 69.92
 Dec 26 00:23:10 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 26 00:23:10 ubuntu-1gb-fsn1-1 python[1034717]: 2026-12-26 00:23:10 Bot durduruldu (guvenli kapanis)
 Dec 26 00:23:10 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
