@@ -1,4 +1,3 @@
-Dec 26 10:31:09 ubuntu-1gb-fsn1-1 python[1049558]: 2026-12-26 10:31:09 [I] akinci alarm: ME 0.0336
 Dec 26 10:39:04 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 26 10:39:05 ubuntu-1gb-fsn1-1 python[1049558]: 2026-12-26 10:39:05 Bot durduruldu (guvenli kapanis)
 Dec 26 10:39:05 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
@@ -281,3 +280,5 @@ Dec 28 10:11:35 ubuntu-1gb-fsn1-1 python[1121509]: 2026-12-28 10:11:35 [I] akinc
 Dec 28 10:18:39 ubuntu-1gb-fsn1-1 python[1121509]: 2026-12-28 10:18:39 [I] akinci emir AIOT LONG 0.0592: AIOT LONG 2x emirle açıldı (sorulmadan)
 Dec 28 10:18:39 ubuntu-1gb-fsn1-1 python[1121509]: 2026-12-28 10:18:39 ntfy bildirimi gitti: Akıncı girdi: AIOT LONG 2x
 Dec 28 10:18:39 ubuntu-1gb-fsn1-1 python[1121509]: 2026-12-28 10:18:39 [I] akinci girdi (emirle, sorulmadan; emirsiz kagit): AIOT LONG 2x tutar 12253 emir 0.0592 giris 0.0592 (defter 0.0590782) stop 0.0567 hedef 0.0665
+Dec 28 10:26:42 ubuntu-1gb-fsn1-1 python[1121509]: 2026-12-28 10:26:42 ntfy bildirimi gitti: Akıncı bitirdi: HYPE LONG +1 USDT
+Dec 28 10:26:42 ubuntu-1gb-fsn1-1 python[1121509]: 2026-12-28 10:26:42 [I] akinci bitti: HYPE stop +1 USDT · kasa 22350.76
