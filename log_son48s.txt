@@ -1,5 +1,3 @@
-Dec 27 16:32:05 ubuntu-1gb-fsn1-1 python[1093579]: 2026-12-27 16:32:05 ntfy bildirimi gitti: Akıncı bitirdi: SAHARA LONG -422 USDT
-Dec 27 16:32:05 ubuntu-1gb-fsn1-1 python[1093579]: 2026-12-27 16:32:05 [I] akinci bitti: SAHARA stop -422 USDT · kasa 22143.94
 Dec 27 18:03:10 ubuntu-1gb-fsn1-1 python[1093579]: 2026-12-27 18:03:10 [I] akinci emir AIOT SHORT 0.0555: AIOT SHORT 3x emirle açıldı (sorulmadan)
 Dec 27 18:03:10 ubuntu-1gb-fsn1-1 python[1093579]: 2026-12-27 18:03:10 ntfy bildirimi gitti: Akıncı girdi: AIOT SHORT 3x
 Dec 27 18:03:10 ubuntu-1gb-fsn1-1 python[1093579]: 2026-12-27 18:03:10 [I] akinci girdi (emirle, sorulmadan; emirsiz kagit): AIOT SHORT 3x tutar 8543 emir 0.0555 giris 0.0553824 (defter 0.0553824) stop 0.0588 hedef 0.0486
@@ -236,3 +234,4 @@ Dec 29 15:44:29 ubuntu-1gb-fsn1-1 python[1153342]: 2026-12-29 15:44:29 ntfy bild
 Dec 29 15:44:29 ubuntu-1gb-fsn1-1 python[1153342]: 2026-12-29 15:44:29 [I] akinci bitti: ZEC stop +190 USDT · kasa 22341.44
 Dec 29 16:00:39 ubuntu-1gb-fsn1-1 python[1153342]: 2026-12-29 16:00:39 [I] akinci alarm: CLO 0.0715
 Dec 29 16:25:05 ubuntu-1gb-fsn1-1 python[1153342]: 2026-12-29 16:25:05 [I] akinci golge: CATI gercek +4, ilk planla hedef +175 USDT
+Dec 29 16:40:27 ubuntu-1gb-fsn1-1 python[1153342]: 2026-12-29 16:40:27 [I] akinci golge: ZEC gercek +190, ilk planla hedef +572 USDT
