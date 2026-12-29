@@ -1,17 +1,17 @@
-Tue Dec 29 10:31:14 AM UTC 2026
- 10:31:14 up 31 days, 12:37,  0 users,  load average: 0.26, 0.11, 0.10
+Tue Dec 29 10:34:44 AM UTC 2026
+ 10:34:44 up 31 days, 12:41,  0 users,  load average: 0.04, 0.07, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         457          36           4         456         469
+Mem:             927         443          43           4         464         483
 Swap:           2047          75        1972
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  30% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:46:44 UTC NRestarts=0 MemoryCurrent=231706624 
-bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:46:44 UTC NRestarts=0 MemoryCurrent=70549504 
-bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:46:44 UTC NRestarts=0 MemoryCurrent=37883904 
-heartbeat: 2026-12-29T10:31:10+00:00
-kod: 7f3c71f NVDA eklendi: Nvidia hissesinin BingX sözleşmesi hep taranır, bot ilk bakışta görüşünü yazar
+bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:46:44 UTC NRestarts=0 MemoryCurrent=231649280 
+bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 10:31:16 UTC NRestarts=0 MemoryCurrent=62062592 
+bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:46:44 UTC NRestarts=0 MemoryCurrent=37879808 
+heartbeat: 2026-12-29T10:34:40+00:00
+kod: a7f57d8 Panel: aramada 'nvidia', 'nvdıa', 'gold' yazınca da NVDA / ALTIN bulunur
 oto guncelleme: active
-2026-12-28 21:46:19 guncellendi ef913b2 Panel: kadranda bir kerelik ipucu, coin sayfasında en yakın üçer seviye, kopan bağlantı günlüğe hata ya | yalniz panel, bot surdu | degisen: deploy/arayuz/4-ozet.js deploy/arayuz/6-coinler.js deploy/arayuz/stil.css deploy/hepsi.py deploy/panel.py tests/test_arayuz.py
 2026-12-28 22:07:13 guncellendi 97c7687 Panel: alt çubuk arkasını göstermez, yeni simge | yalniz panel, bot surdu | degisen: deploy/arayuz/1-ortak.js deploy/arayuz/2-grafik.js deploy/arayuz/3-masa.js deploy/arayuz/4-ozet.js deploy/arayuz/5-islemler.js deploy/arayuz/6-coinler.js deploy/arayuz/7-diger.js deploy/arayuz/YAZI_LISANS.txt deploy/arayuz/kabuk.html deploy/arayuz/stil.css deploy/arayuz/yazi.woff deploy/panel.py dep
 2026-12-29 08:26:25 guncellendi 0ef4390 Akıncı: emrini bırakıp fiyatın peşinden o anki fiyata girerse yarım boy; biten işlem bakışını öne a | yeniden baslatildi | degisen: ai_islem.py akinci.py avci.py deploy/arayuz/5-islemler.js deploy/arayuz/7-diger.js tests/test_akinci.py tests/test_avci.py
 2026-12-29 08:46:48 guncellendi 7f3c71f NVDA eklendi: Nvidia hissesinin BingX sözleşmesi hep taranır, bot ilk bakışta görüşünü yazar | yeniden baslatildi | degisen: ai_islem.py akinci.py avci.py ayarlar.env tests/test_avci.py tests/test_env_dosya.py
+2026-12-29 10:31:19 guncellendi a7f57d8 Panel: aramada 'nvidia', 'nvdıa', 'gold' yazınca da NVDA / ALTIN bulunur | yalniz panel, bot surdu | degisen: deploy/arayuz/6-coinler.js
