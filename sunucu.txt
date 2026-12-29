@@ -1,14 +1,14 @@
-Tue Dec 29 10:07:14 PM UTC 2026
- 22:07:14 up 32 days, 13 min,  0 users,  load average: 0.20, 0.13, 0.10
+Tue Dec 29 10:12:02 PM UTC 2026
+ 22:12:02 up 32 days, 18 min,  0 users,  load average: 0.08, 0.12, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         446          31           4         473         481
-Swap:           2047          92        1955
+Mem:             927         448          37           4         465         478
+Swap:           2047          94        1953
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  30% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 18:03:35 UTC NRestarts=0 MemoryCurrent=231616512 
-bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 18:03:36 UTC NRestarts=0 MemoryCurrent=69500928 
-bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 18:03:36 UTC NRestarts=0 MemoryCurrent=33148928 
-heartbeat: 2026-12-29T22:07:09+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 18:03:35 UTC NRestarts=0 MemoryCurrent=229597184 
+bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 18:03:36 UTC NRestarts=0 MemoryCurrent=69255168 
+bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 18:03:36 UTC NRestarts=0 MemoryCurrent=32849920 
+heartbeat: 2026-12-29T22:11:58+00:00
 kod: ba134d8 Akıncı: bakış sırasında biten işlem de bakışını öne alır; pay önden harcandıysa yapay zekâ çalan alarmın ne zaman sorulacağını bilir
 oto guncelleme: active
 2026-12-29 16:10:19 guncellendi 67c239c Masa: TradingView düzeninde bilgisayar ekranı, kamera botun imlecini izler | yalniz panel, bot surdu | degisen: deploy/arayuz/1-ortak.js deploy/arayuz/2-grafik.js deploy/arayuz/3-ekran.js deploy/arayuz/3-masa.js deploy/arayuz/kabuk.html deploy/arayuz/stil.css tests/test_arayuz.py
