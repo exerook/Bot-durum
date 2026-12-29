@@ -1,14 +1,14 @@
-Tue Dec 29 08:36:20 AM UTC 2026
- 08:36:20 up 31 days, 10:43,  0 users,  load average: 0.12, 0.14, 0.10
+Tue Dec 29 08:46:42 AM UTC 2026
+ 08:46:42 up 31 days, 10:53,  0 users,  load average: 0.04, 0.08, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         456          41           4         453         470
+Mem:             927         459          42           4         449         467
 Swap:           2047          75        1972
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:26:20 UTC NRestarts=0 MemoryCurrent=237178880 
-bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:26:22 UTC NRestarts=0 MemoryCurrent=69189632 
-bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:26:22 UTC NRestarts=0 MemoryCurrent=38154240 
-heartbeat: 2026-12-29T08:36:17+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:26:20 UTC NRestarts=0 MemoryCurrent=237182976 
+bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:26:22 UTC NRestarts=0 MemoryCurrent=70713344 
+bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:26:22 UTC NRestarts=0 MemoryCurrent=38158336 
+heartbeat: 2026-12-29T08:46:39+00:00
 kod: 0ef4390 Akıncı: emrini bırakıp fiyatın peşinden o anki fiyata girerse yarım boy; biten işlem bakışını öne alır
 oto guncelleme: active
 2026-12-28 21:35:42 guncellendi 1d3fcc3 Yeni panel (Kadran): özet, bütün coinler, işlemler, karne, takvim, kurallar, sistem tek dokunuşta | yeniden baslatildi | degisen: ai_islem.py akinci.py deploy/arayuz/1-ortak.js deploy/arayuz/2-grafik.js deploy/arayuz/3-masa.js deploy/arayuz/4-ozet.js deploy/arayuz/5-islemler.js deploy/arayuz/6-coinler.js deploy/arayuz/7-diger.js deploy/arayuz/YAZI_LISANS.txt deploy/arayuz/kabuk.html deploy/arayuz/stil.css deploy/arayuz/yazi.wo
