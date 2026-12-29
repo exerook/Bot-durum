@@ -1,14 +1,14 @@
-Tue Dec 29 05:53:30 PM UTC 2026
- 17:53:30 up 31 days, 20:00,  0 users,  load average: 0.09, 0.12, 0.09
+Tue Dec 29 06:03:32 PM UTC 2026
+ 18:03:32 up 31 days, 20:10,  0 users,  load average: 0.07, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         369          10           4         570         557
+Mem:             927         368          13           4         569         558
 Swap:           2047         197        1850
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  30% /
 bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:46:44 UTC NRestarts=0 MemoryCurrent=135864320 
-bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 17:43:22 UTC NRestarts=0 MemoryCurrent=62246912 
+bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 17:43:22 UTC NRestarts=0 MemoryCurrent=63037440 
 bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:46:44 UTC NRestarts=0 MemoryCurrent=16130048 
-heartbeat: 2026-12-29T17:53:26+00:00
+heartbeat: 2026-12-29T18:03:31+00:00
 kod: cc23afd Masa: yatayda tam TradingView düzeni (izleme listesi, künye, tablo sekmeleri), RSI göstergesi; yapı + Fibonacci girişi ölçüldü
 oto guncelleme: active
 2026-12-29 10:31:19 guncellendi a7f57d8 Panel: aramada 'nvidia', 'nvdıa', 'gold' yazınca da NVDA / ALTIN bulunur | yalniz panel, bot surdu | degisen: deploy/arayuz/6-coinler.js
