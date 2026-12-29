@@ -1,14 +1,14 @@
-Tue Dec 29 12:38:15 AM UTC 2026
- 00:38:15 up 31 days,  2:44,  0 users,  load average: 0.14, 0.11, 0.09
+Tue Dec 29 12:48:18 AM UTC 2026
+ 00:48:18 up 31 days,  2:54,  0 users,  load average: 0.10, 0.09, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         432          38           4         480         495
-Swap:           2047          95        1952
+Mem:             927         436          32           4         482         490
+Swap:           2047          96        1951
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 21:35:41 UTC NRestarts=0 MemoryCurrent=225382400 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 21:35:41 UTC NRestarts=0 MemoryCurrent=225239040 
 bppanel: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 22:07:10 UTC NRestarts=0 MemoryCurrent=58974208 
-bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 21:35:42 UTC NRestarts=0 MemoryCurrent=27680768 
-heartbeat: 2026-12-29T00:38:15+00:00
+bgercek: ActiveState=active ActiveEnterTimestamp=Mon 2026-12-28 21:35:42 UTC NRestarts=0 MemoryCurrent=25542656 
+heartbeat: 2026-12-29T00:48:15+00:00
 kod: 97c7687 Panel: alt çubuk arkasını göstermez, yeni simge
 oto guncelleme: active
 2026-12-28 20:22:17 guncellendi a7fea20 Akıncı: baktırılan coinin görüş cümlesi kesilmez, yazılmayan yeniden sorulur | yeniden baslatildi | degisen: akinci.py tests/test_akinci.py
