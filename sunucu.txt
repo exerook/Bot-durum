@@ -1,14 +1,14 @@
-Tue Dec 29 10:10:14 AM UTC 2026
- 10:10:14 up 31 days, 12:16,  0 users,  load average: 0.15, 0.10, 0.09
+Tue Dec 29 10:20:14 AM UTC 2026
+ 10:20:14 up 31 days, 12:26,  0 users,  load average: 0.18, 0.09, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         509          16           4         425         417
+Mem:             927         478          43           4         429         448
 Swap:           2047          75        1972
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  30% /
 bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:46:44 UTC NRestarts=0 MemoryCurrent=231288832 
-bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:46:44 UTC NRestarts=0 MemoryCurrent=69074944 
-bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:46:44 UTC NRestarts=0 MemoryCurrent=37883904 
-heartbeat: 2026-12-29T10:10:12+00:00
+bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:46:44 UTC NRestarts=0 MemoryCurrent=69984256 
+bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:46:44 UTC NRestarts=0 MemoryCurrent=37879808 
+heartbeat: 2026-12-29T10:20:12+00:00
 kod: 7f3c71f NVDA eklendi: Nvidia hissesinin BingX sözleşmesi hep taranır, bot ilk bakışta görüşünü yazar
 oto guncelleme: active
 2026-12-28 21:46:19 guncellendi ef913b2 Panel: kadranda bir kerelik ipucu, coin sayfasında en yakın üçer seviye, kopan bağlantı günlüğe hata ya | yalniz panel, bot surdu | degisen: deploy/arayuz/4-ozet.js deploy/arayuz/6-coinler.js deploy/arayuz/stil.css deploy/hepsi.py deploy/panel.py tests/test_arayuz.py
