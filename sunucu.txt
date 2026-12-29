@@ -1,17 +1,17 @@
-Tue Dec 29 05:43:19 PM UTC 2026
- 17:43:19 up 31 days, 19:50,  0 users,  load average: 0.23, 0.13, 0.10
+Tue Dec 29 05:46:29 PM UTC 2026
+ 17:46:29 up 31 days, 19:53,  0 users,  load average: 0.15, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         367          13           4         569         559
+Mem:             927         360          23           4         567         567
 Swap:           2047         197        1850
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  30% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:46:44 UTC NRestarts=0 MemoryCurrent=135872512 
-bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 17:03:05 UTC NRestarts=0 MemoryCurrent=64212992 
-bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:46:44 UTC NRestarts=0 MemoryCurrent=16097280 
-heartbeat: 2026-12-29T17:43:15+00:00
-kod: 4b106e6 Masa: monitör gitti, grafik ekranı doğrudan telefonu dolduruyor; grafik parmakla kayar, büyür, çizilir
+bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:46:44 UTC NRestarts=0 MemoryCurrent=135864320 
+bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 17:43:22 UTC NRestarts=0 MemoryCurrent=57454592 
+bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:46:44 UTC NRestarts=0 MemoryCurrent=16347136 
+heartbeat: 2026-12-29T17:46:25+00:00
+kod: cc23afd Masa: yatayda tam TradingView düzeni (izleme listesi, künye, tablo sekmeleri), RSI göstergesi; yapı + Fibonacci girişi ölçüldü
 oto guncelleme: active
-2026-12-29 08:46:48 guncellendi 7f3c71f NVDA eklendi: Nvidia hissesinin BingX sözleşmesi hep taranır, bot ilk bakışta görüşünü yazar | yeniden baslatildi | degisen: ai_islem.py akinci.py avci.py ayarlar.env tests/test_avci.py tests/test_env_dosya.py
 2026-12-29 10:31:19 guncellendi a7f57d8 Panel: aramada 'nvidia', 'nvdıa', 'gold' yazınca da NVDA / ALTIN bulunur | yalniz panel, bot surdu | degisen: deploy/arayuz/6-coinler.js
 2026-12-29 16:10:19 guncellendi 67c239c Masa: TradingView düzeninde bilgisayar ekranı, kamera botun imlecini izler | yalniz panel, bot surdu | degisen: deploy/arayuz/1-ortak.js deploy/arayuz/2-grafik.js deploy/arayuz/3-ekran.js deploy/arayuz/3-masa.js deploy/arayuz/kabuk.html deploy/arayuz/stil.css tests/test_arayuz.py
 2026-12-29 17:03:08 guncellendi 4b106e6 Masa: monitör gitti, grafik ekranı doğrudan telefonu dolduruyor; grafik parmakla kayar, büyür, çizilir | yalniz panel, bot surdu | degisen: deploy/arayuz/1-ortak.js deploy/arayuz/2-grafik.js deploy/arayuz/3-ekran.js deploy/arayuz/3-masa.js deploy/arayuz/kabuk.html deploy/arayuz/stil.css tests/test_arayuz.py
+2026-12-29 17:43:25 guncellendi cc23afd Masa: yatayda tam TradingView düzeni (izleme listesi, künye, tablo sekmeleri), RSI göstergesi; yapı + Fibona | yalniz panel, bot surdu | degisen: araclar/fib_olcum.py deploy/arayuz/3-ekran.js deploy/arayuz/3-masa.js deploy/arayuz/kabuk.html deploy/arayuz/stil.css tests/test_arayuz.py
