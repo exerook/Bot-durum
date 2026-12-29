@@ -1,17 +1,17 @@
-Tue Dec 29 06:03:32 PM UTC 2026
- 18:03:32 up 31 days, 20:10,  0 users,  load average: 0.07, 0.14, 0.10
+Tue Dec 29 06:06:43 PM UTC 2026
+ 18:06:43 up 31 days, 20:13,  0 users,  load average: 0.10, 0.14, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         368          13           4         569         558
-Swap:           2047         197        1850
+Mem:             927         452          40           4         458         475
+Swap:           2047          75        1972
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  30% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:46:44 UTC NRestarts=0 MemoryCurrent=135864320 
-bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 17:43:22 UTC NRestarts=0 MemoryCurrent=63037440 
-bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:46:44 UTC NRestarts=0 MemoryCurrent=16130048 
-heartbeat: 2026-12-29T18:03:31+00:00
-kod: cc23afd Masa: yatayda tam TradingView düzeni (izleme listesi, künye, tablo sekmeleri), RSI göstergesi; yapı + Fibonacci girişi ölçüldü
+bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 18:03:35 UTC NRestarts=0 MemoryCurrent=240599040 
+bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 18:03:36 UTC NRestarts=0 MemoryCurrent=58642432 
+bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 18:03:36 UTC NRestarts=0 MemoryCurrent=37969920 
+heartbeat: 2026-12-29T18:06:41+00:00
+kod: ba134d8 Akıncı: bakış sırasında biten işlem de bakışını öne alır; pay önden harcandıysa yapay zekâ çalan alarmın ne zaman sorulacağını bilir
 oto guncelleme: active
-2026-12-29 10:31:19 guncellendi a7f57d8 Panel: aramada 'nvidia', 'nvdıa', 'gold' yazınca da NVDA / ALTIN bulunur | yalniz panel, bot surdu | degisen: deploy/arayuz/6-coinler.js
 2026-12-29 16:10:19 guncellendi 67c239c Masa: TradingView düzeninde bilgisayar ekranı, kamera botun imlecini izler | yalniz panel, bot surdu | degisen: deploy/arayuz/1-ortak.js deploy/arayuz/2-grafik.js deploy/arayuz/3-ekran.js deploy/arayuz/3-masa.js deploy/arayuz/kabuk.html deploy/arayuz/stil.css tests/test_arayuz.py
 2026-12-29 17:03:08 guncellendi 4b106e6 Masa: monitör gitti, grafik ekranı doğrudan telefonu dolduruyor; grafik parmakla kayar, büyür, çizilir | yalniz panel, bot surdu | degisen: deploy/arayuz/1-ortak.js deploy/arayuz/2-grafik.js deploy/arayuz/3-ekran.js deploy/arayuz/3-masa.js deploy/arayuz/kabuk.html deploy/arayuz/stil.css tests/test_arayuz.py
 2026-12-29 17:43:25 guncellendi cc23afd Masa: yatayda tam TradingView düzeni (izleme listesi, künye, tablo sekmeleri), RSI göstergesi; yapı + Fibona | yalniz panel, bot surdu | degisen: araclar/fib_olcum.py deploy/arayuz/3-ekran.js deploy/arayuz/3-masa.js deploy/arayuz/kabuk.html deploy/arayuz/stil.css tests/test_arayuz.py
+2026-12-29 18:03:39 guncellendi ba134d8 Akıncı: bakış sırasında biten işlem de bakışını öne alır; pay önden harcandıysa yapay zekâ çala | yeniden baslatildi | degisen: ai_islem.py tests/test_akinci.py
