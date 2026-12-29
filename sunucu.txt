@@ -1,17 +1,17 @@
-Tue Dec 29 08:46:42 AM UTC 2026
- 08:46:42 up 31 days, 10:53,  0 users,  load average: 0.04, 0.08, 0.08
+Tue Dec 29 08:50:14 AM UTC 2026
+ 08:50:14 up 31 days, 10:56,  0 users,  load average: 0.12, 0.09, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         459          42           4         449         467
+Mem:             927         295         175           4         480         631
 Swap:           2047          75        1972
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  29% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:26:20 UTC NRestarts=0 MemoryCurrent=237182976 
-bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:26:22 UTC NRestarts=0 MemoryCurrent=70713344 
-bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:26:22 UTC NRestarts=0 MemoryCurrent=38158336 
-heartbeat: 2026-12-29T08:46:39+00:00
-kod: 0ef4390 Akıncı: emrini bırakıp fiyatın peşinden o anki fiyata girerse yarım boy; biten işlem bakışını öne alır
+bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:46:44 UTC NRestarts=0 MemoryCurrent=46739456 
+bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:46:44 UTC NRestarts=0 MemoryCurrent=53354496 
+bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:46:44 UTC NRestarts=0 MemoryCurrent=37859328 
+heartbeat: 2026-12-29T08:50:11+00:00
+kod: 7f3c71f NVDA eklendi: Nvidia hissesinin BingX sözleşmesi hep taranır, bot ilk bakışta görüşünü yazar
 oto guncelleme: active
-2026-12-28 21:35:42 guncellendi 1d3fcc3 Yeni panel (Kadran): özet, bütün coinler, işlemler, karne, takvim, kurallar, sistem tek dokunuşta | yeniden baslatildi | degisen: ai_islem.py akinci.py deploy/arayuz/1-ortak.js deploy/arayuz/2-grafik.js deploy/arayuz/3-masa.js deploy/arayuz/4-ozet.js deploy/arayuz/5-islemler.js deploy/arayuz/6-coinler.js deploy/arayuz/7-diger.js deploy/arayuz/YAZI_LISANS.txt deploy/arayuz/kabuk.html deploy/arayuz/stil.css deploy/arayuz/yazi.wo
 2026-12-28 21:46:19 guncellendi ef913b2 Panel: kadranda bir kerelik ipucu, coin sayfasında en yakın üçer seviye, kopan bağlantı günlüğe hata ya | yalniz panel, bot surdu | degisen: deploy/arayuz/4-ozet.js deploy/arayuz/6-coinler.js deploy/arayuz/stil.css deploy/hepsi.py deploy/panel.py tests/test_arayuz.py
 2026-12-28 22:07:13 guncellendi 97c7687 Panel: alt çubuk arkasını göstermez, yeni simge | yalniz panel, bot surdu | degisen: deploy/arayuz/1-ortak.js deploy/arayuz/2-grafik.js deploy/arayuz/3-masa.js deploy/arayuz/4-ozet.js deploy/arayuz/5-islemler.js deploy/arayuz/6-coinler.js deploy/arayuz/7-diger.js deploy/arayuz/YAZI_LISANS.txt deploy/arayuz/kabuk.html deploy/arayuz/stil.css deploy/arayuz/yazi.woff deploy/panel.py dep
 2026-12-29 08:26:25 guncellendi 0ef4390 Akıncı: emrini bırakıp fiyatın peşinden o anki fiyata girerse yarım boy; biten işlem bakışını öne a | yeniden baslatildi | degisen: ai_islem.py akinci.py avci.py deploy/arayuz/5-islemler.js deploy/arayuz/7-diger.js tests/test_akinci.py tests/test_avci.py
+2026-12-29 08:46:48 guncellendi 7f3c71f NVDA eklendi: Nvidia hissesinin BingX sözleşmesi hep taranır, bot ilk bakışta görüşünü yazar | yeniden baslatildi | degisen: ai_islem.py akinci.py avci.py ayarlar.env tests/test_avci.py tests/test_env_dosya.py
