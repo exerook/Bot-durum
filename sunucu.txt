@@ -1,14 +1,14 @@
-Tue Dec 29 04:13:41 PM UTC 2026
- 16:13:41 up 31 days, 18:20,  0 users,  load average: 0.04, 0.08, 0.08
+Tue Dec 29 04:20:14 PM UTC 2026
+ 16:20:14 up 31 days, 18:26,  0 users,  load average: 0.15, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         356          25           4         568         570
+Mem:             927         329          36           4         584         597
 Swap:           2047         197        1850
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  30% /
 bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:46:44 UTC NRestarts=0 MemoryCurrent=134324224 
-bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 16:10:16 UTC NRestarts=0 MemoryCurrent=58413056 
+bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 16:10:16 UTC NRestarts=0 MemoryCurrent=56864768 
 bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 08:46:44 UTC NRestarts=0 MemoryCurrent=16248832 
-heartbeat: 2026-12-29T16:13:37+00:00
+heartbeat: 2026-12-29T16:20:11+00:00
 kod: 67c239c Masa: TradingView düzeninde bilgisayar ekranı, kamera botun imlecini izler
 oto guncelleme: active
 2026-12-29 08:26:25 guncellendi 0ef4390 Akıncı: emrini bırakıp fiyatın peşinden o anki fiyata girerse yarım boy; biten işlem bakışını öne a | yeniden baslatildi | degisen: ai_islem.py akinci.py avci.py deploy/arayuz/5-islemler.js deploy/arayuz/7-diger.js tests/test_akinci.py tests/test_avci.py
