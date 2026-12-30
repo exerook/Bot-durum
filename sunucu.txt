@@ -1,14 +1,14 @@
-Wed Dec 30 09:16:14 AM UTC 2026
- 09:16:14 up 32 days, 11:22,  0 users,  load average: 0.08, 0.11, 0.09
+Wed Dec 30 09:22:37 AM UTC 2026
+ 09:22:37 up 32 days, 11:29,  0 users,  load average: 0.07, 0.12, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         325          49           4         576         601
+Mem:             927         306          35           4         609         620
 Swap:           2047          44        2003
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  30% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 09:12:31 UTC NRestarts=0 MemoryCurrent=47800320 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 09:12:32 UTC NRestarts=0 MemoryCurrent=54620160 
-bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 09:12:32 UTC NRestarts=0 MemoryCurrent=37838848 
-heartbeat: 2026-12-30T09:16:09+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 09:12:31 UTC NRestarts=0 MemoryCurrent=47935488 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 09:12:32 UTC NRestarts=0 MemoryCurrent=57647104 
+bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 09:12:32 UTC NRestarts=0 MemoryCurrent=37855232 
+heartbeat: 2026-12-30T09:22:33+00:00
 kod: 0c84714 Akıncı: çalan alarm ne işe yaradı ölçülür (kaç dakikada bakıldı, o coinde ne yapıldı, fiyat ne kadar gitti); yapay zekâ özeti görür
 oto guncelleme: active
 2026-12-29 17:03:08 guncellendi 4b106e6 Masa: monitör gitti, grafik ekranı doğrudan telefonu dolduruyor; grafik parmakla kayar, büyür, çizilir | yalniz panel, bot surdu | degisen: deploy/arayuz/1-ortak.js deploy/arayuz/2-grafik.js deploy/arayuz/3-ekran.js deploy/arayuz/3-masa.js deploy/arayuz/kabuk.html deploy/arayuz/stil.css tests/test_arayuz.py
