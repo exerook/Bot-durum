@@ -190,3 +190,11 @@ Dec 30 15:51:01 ubuntu-1gb-fsn1-1 python[1197597]: 2026-12-30 15:51:01 [I] akinc
 Dec 30 15:51:01 ubuntu-1gb-fsn1-1 python[1197597]: 2026-12-30 15:51:01 [I] akinci MAGMA dönüş emri kalktı: fiyat dönmeden stop seviyesine (5,4) çıktı
 Dec 30 16:00:04 ubuntu-1gb-fsn1-1 python[1197597]: 2026-12-30 16:00:04 [I] akinci bekleme olcumu: MAGMA SHORT emri dolmadi; o an girilseydi stop -1.01R
 Dec 30 16:28:57 ubuntu-1gb-fsn1-1 python[1197597]: 2026-12-30 16:28:57 [I] akinci alarm: STRK 0.0692
+Dec 30 16:57:01 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 30 16:57:01 ubuntu-1gb-fsn1-1 python[1197597]: 2026-12-30 16:57:01 Bot durduruldu (guvenli kapanis)
+Dec 30 16:57:02 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 30 16:57:02 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 30 16:57:02 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 23.160s CPU time over 1h 43min 1.833s wall clock time, 246.3M memory peak.
+Dec 30 16:57:02 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 30 16:57:03 ubuntu-1gb-fsn1-1 python[1200643]: 2026-12-30 16:57:03 Bot basladi | DEMO (VST) | bakiye 27640.57 USDT | yapay zeka trader (gozlem) | islem basi risk %2 | en cok 4 islem
+Dec 30 16:57:03 ubuntu-1gb-fsn1-1 python[1200643]: 2026-12-30 16:57:03 [I] yapay zeka trader acik: kip gozlem, model claude-haiku-5-5, son onay claude-opus-5-5
