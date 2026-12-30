@@ -1,17 +1,17 @@
-Wed Dec 30 01:11:24 PM UTC 2026
- 13:11:24 up 32 days, 15:18,  0 users,  load average: 0.09, 0.10, 0.09
+Wed Dec 30 01:15:05 PM UTC 2026
+ 13:15:05 up 32 days, 15:21,  0 users,  load average: 0.09, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         449          43           4         458         477
-Swap:           2047          99        1948
+Mem:             927         301         157           4         492         626
+Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  30% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 09:12:31 UTC NRestarts=0 MemoryCurrent=231100416 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 09:12:32 UTC NRestarts=0 MemoryCurrent=71811072 
-bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 09:12:32 UTC NRestarts=0 MemoryCurrent=26243072 
-heartbeat: 2026-12-30T13:11:19+00:00
-kod: 0c84714 Akıncı: çalan alarm ne işe yaradı ölçülür (kaç dakikada bakıldı, o coinde ne yapıldı, fiyat ne kadar gitti); yapay zekâ özeti görür
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 13:11:27 UTC NRestarts=0 MemoryCurrent=48435200 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 13:11:28 UTC NRestarts=0 MemoryCurrent=57450496 
+bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 13:11:28 UTC NRestarts=0 MemoryCurrent=37834752 
+heartbeat: 2026-12-30T13:15:04+00:00
+kod: 271c9b8 Akıncı: sahibinin notu (kendi demo işlemi ve sözü) 24 saat yapay zekânın önünde; cevabı 'Sahibime:' paragrafından alınır
 oto guncelleme: active
-2026-12-29 17:03:08 guncellendi 4b106e6 Masa: monitör gitti, grafik ekranı doğrudan telefonu dolduruyor; grafik parmakla kayar, büyür, çizilir | yalniz panel, bot surdu | degisen: deploy/arayuz/1-ortak.js deploy/arayuz/2-grafik.js deploy/arayuz/3-ekran.js deploy/arayuz/3-masa.js deploy/arayuz/kabuk.html deploy/arayuz/stil.css tests/test_arayuz.py
 2026-12-29 17:43:25 guncellendi cc23afd Masa: yatayda tam TradingView düzeni (izleme listesi, künye, tablo sekmeleri), RSI göstergesi; yapı + Fibona | yalniz panel, bot surdu | degisen: araclar/fib_olcum.py deploy/arayuz/3-ekran.js deploy/arayuz/3-masa.js deploy/arayuz/kabuk.html deploy/arayuz/stil.css tests/test_arayuz.py
 2026-12-29 18:03:39 guncellendi ba134d8 Akıncı: bakış sırasında biten işlem de bakışını öne alır; pay önden harcandıysa yapay zekâ çala | yeniden baslatildi | degisen: ai_islem.py tests/test_akinci.py
 2026-12-30 09:12:35 guncellendi 0c84714 Akıncı: çalan alarm ne işe yaradı ölçülür (kaç dakikada bakıldı, o coinde ne yapıldı, fiyat ne kad | yeniden baslatildi | degisen: ai_islem.py akinci.py tests/test_akinci.py
+2026-12-30 13:11:31 guncellendi 271c9b8 Akıncı: sahibinin notu (kendi demo işlemi ve sözü) 24 saat yapay zekânın önünde; cevabı 'Sahibime:' pa | yeniden baslatildi | degisen: ai_islem.py akinci.py tests/conftest.py tests/test_akinci.py
