@@ -1,14 +1,14 @@
-Wed Dec 30 02:33:40 PM UTC 2026
- 14:33:40 up 32 days, 16:40,  0 users,  load average: 0.11, 0.11, 0.09
+Wed Dec 30 02:43:40 PM UTC 2026
+ 14:43:40 up 32 days, 16:50,  0 users,  load average: 0.08, 0.12, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         309          86           4         556         618
+Mem:             927         452          36           4         462         474
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  30% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 14:23:29 UTC NRestarts=0 MemoryCurrent=47656960 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 14:23:30 UTC NRestarts=0 MemoryCurrent=59969536 
-bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 14:23:30 UTC NRestarts=0 MemoryCurrent=37855232 
-heartbeat: 2026-12-30T14:33:36+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 14:23:29 UTC NRestarts=0 MemoryCurrent=248557568 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 14:23:30 UTC NRestarts=0 MemoryCurrent=65724416 
+bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 14:23:30 UTC NRestarts=0 MemoryCurrent=37863424 
+heartbeat: 2026-12-30T14:43:35+00:00
 kod: f7dc25c Akıncı: dönüş emri (değince girmez, dönünce sorulmadan girer) ve beklemenin ölçümü (emir bırakıldığı an girilseydi)
 oto guncelleme: active
 2026-12-29 18:03:39 guncellendi ba134d8 Akıncı: bakış sırasında biten işlem de bakışını öne alır; pay önden harcandıysa yapay zekâ çala | yeniden baslatildi | degisen: ai_islem.py tests/test_akinci.py
