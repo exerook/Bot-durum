@@ -1,14 +1,14 @@
-Wed Dec 30 04:07:13 AM UTC 2026
- 04:07:13 up 32 days,  6:13,  0 users,  load average: 0.26, 0.11, 0.09
+Wed Dec 30 04:11:18 AM UTC 2026
+ 04:11:18 up 32 days,  6:17,  0 users,  load average: 0.13, 0.09, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         368          36           4         546         559
+Mem:             927         389          22           4         539         538
 Swap:           2047         188        1859
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  30% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 18:03:35 UTC NRestarts=0 MemoryCurrent=176091136 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 18:03:35 UTC NRestarts=0 MemoryCurrent=176087040 
 bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 18:03:36 UTC NRestarts=0 MemoryCurrent=60624896 
 bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 18:03:36 UTC NRestarts=0 MemoryCurrent=13479936 
-heartbeat: 2026-12-30T04:07:12+00:00
+heartbeat: 2026-12-30T04:11:15+00:00
 kod: ba134d8 Akıncı: bakış sırasında biten işlem de bakışını öne alır; pay önden harcandıysa yapay zekâ çalan alarmın ne zaman sorulacağını bilir
 oto guncelleme: active
 2026-12-29 16:10:19 guncellendi 67c239c Masa: TradingView düzeninde bilgisayar ekranı, kamera botun imlecini izler | yalniz panel, bot surdu | degisen: deploy/arayuz/1-ortak.js deploy/arayuz/2-grafik.js deploy/arayuz/3-ekran.js deploy/arayuz/3-masa.js deploy/arayuz/kabuk.html deploy/arayuz/stil.css tests/test_arayuz.py
