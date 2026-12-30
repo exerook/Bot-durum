@@ -1,14 +1,14 @@
-Wed Dec 30 04:25:03 PM UTC 2026
- 16:25:03 up 32 days, 18:31,  0 users,  load average: 0.20, 0.15, 0.10
+Wed Dec 30 04:35:14 PM UTC 2026
+ 16:35:14 up 32 days, 18:41,  0 users,  load average: 0.09, 0.10, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         474          36           4         439         452
+Mem:             927         470          53           4         427         456
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  30% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 15:14:00 UTC NRestarts=0 MemoryCurrent=242909184 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 15:14:00 UTC NRestarts=0 MemoryCurrent=74514432 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 15:14:00 UTC NRestarts=0 MemoryCurrent=242929664 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 15:14:00 UTC NRestarts=0 MemoryCurrent=74539008 
 bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 15:14:00 UTC NRestarts=0 MemoryCurrent=37965824 
-heartbeat: 2026-12-30T16:24:59+00:00
+heartbeat: 2026-12-30T16:35:10+00:00
 kod: 3ebeb91 Akıncı: uzak stoplu, düşük kaldıraçlı işlem isteme bilgi ve fikir olarak yazıldı (sahibinin MAGMA işlemi; kural değil, boy aynı)
 oto guncelleme: active
 2026-12-30 13:11:31 guncellendi 271c9b8 Akıncı: sahibinin notu (kendi demo işlemi ve sözü) 24 saat yapay zekânın önünde; cevabı 'Sahibime:' pa | yeniden baslatildi | degisen: ai_islem.py akinci.py tests/conftest.py tests/test_akinci.py
