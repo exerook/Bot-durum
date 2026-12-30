@@ -1,17 +1,17 @@
-Wed Dec 30 02:43:40 PM UTC 2026
- 14:43:40 up 32 days, 16:50,  0 users,  load average: 0.08, 0.12, 0.10
+Wed Dec 30 02:46:49 PM UTC 2026
+ 14:46:49 up 32 days, 16:53,  0 users,  load average: 0.16, 0.12, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         452          36           4         462         474
+Mem:             927         307         150           4         493         620
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  30% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 14:23:29 UTC NRestarts=0 MemoryCurrent=248557568 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 14:23:30 UTC NRestarts=0 MemoryCurrent=65724416 
-bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 14:23:30 UTC NRestarts=0 MemoryCurrent=37863424 
-heartbeat: 2026-12-30T14:43:35+00:00
-kod: f7dc25c Akıncı: dönüş emri (değince girmez, dönünce sorulmadan girer) ve beklemenin ölçümü (emir bırakıldığı an girilseydi)
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 14:43:43 UTC NRestarts=0 MemoryCurrent=49016832 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 14:43:43 UTC NRestarts=0 MemoryCurrent=55779328 
+bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 14:43:43 UTC NRestarts=0 MemoryCurrent=38191104 
+heartbeat: 2026-12-30T14:46:43+00:00
+kod: 4860531 Akıncı: büyük hareketlerde bot neredeydi (taranan her coin, iki yön; işlemde / emri dolmadı / alarm / ters / baktı geçti / hiç bakmadı): yalnız ölçüm
 oto guncelleme: active
-2026-12-29 18:03:39 guncellendi ba134d8 Akıncı: bakış sırasında biten işlem de bakışını öne alır; pay önden harcandıysa yapay zekâ çala | yeniden baslatildi | degisen: ai_islem.py tests/test_akinci.py
 2026-12-30 09:12:35 guncellendi 0c84714 Akıncı: çalan alarm ne işe yaradı ölçülür (kaç dakikada bakıldı, o coinde ne yapıldı, fiyat ne kad | yeniden baslatildi | degisen: ai_islem.py akinci.py tests/test_akinci.py
 2026-12-30 13:11:31 guncellendi 271c9b8 Akıncı: sahibinin notu (kendi demo işlemi ve sözü) 24 saat yapay zekânın önünde; cevabı 'Sahibime:' pa | yeniden baslatildi | degisen: ai_islem.py akinci.py tests/conftest.py tests/test_akinci.py
 2026-12-30 14:23:33 guncellendi f7dc25c Akıncı: dönüş emri (değince girmez, dönünce sorulmadan girer) ve beklemenin ölçümü (emir bırakıld� | yeniden baslatildi | degisen: ai_islem.py akinci.py avci.py deploy/arayuz/1-ortak.js deploy/arayuz/3-masa.js deploy/arayuz/4-ozet.js deploy/arayuz/6-coinler.js deploy/arayuz/7-diger.js masa.py tests/test_akinci.py
+2026-12-30 14:43:46 guncellendi 4860531 Akıncı: büyük hareketlerde bot neredeydi (taranan her coin, iki yön; işlemde / emri dolmadı / alarm / ter | yeniden baslatildi | degisen: ai_islem.py akinci.py tests/test_akinci.py
