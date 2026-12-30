@@ -1,14 +1,14 @@
-Wed Dec 30 03:07:04 PM UTC 2026
- 15:07:04 up 32 days, 17:13,  0 users,  load average: 0.10, 0.12, 0.09
+Wed Dec 30 03:13:58 PM UTC 2026
+ 15:13:58 up 32 days, 17:20,  0 users,  load average: 0.15, 0.13, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         453          29           4         468         473
+Mem:             927         456          32           4         462         470
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  30% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 14:43:43 UTC NRestarts=0 MemoryCurrent=242216960 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 14:43:43 UTC NRestarts=0 MemoryCurrent=63774720 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 14:43:43 UTC NRestarts=0 MemoryCurrent=232660992 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 14:43:43 UTC NRestarts=0 MemoryCurrent=64167936 
 bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 14:43:43 UTC NRestarts=0 MemoryCurrent=37974016 
-heartbeat: 2026-12-30T15:06:59+00:00
+heartbeat: 2026-12-30T15:13:55+00:00
 kod: e1989da Sahibinin notu: 17:27 ve 17:54 sözleri eklendi
 oto guncelleme: active
 2026-12-30 09:12:35 guncellendi 0c84714 Akıncı: çalan alarm ne işe yaradı ölçülür (kaç dakikada bakıldı, o coinde ne yapıldı, fiyat ne kad | yeniden baslatildi | degisen: ai_islem.py akinci.py tests/test_akinci.py
