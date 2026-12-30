@@ -1,14 +1,14 @@
-Wed Dec 30 07:17:38 AM UTC 2026
- 07:17:38 up 32 days,  9:24,  0 users,  load average: 0.04, 0.07, 0.08
+Wed Dec 30 07:27:49 AM UTC 2026
+ 07:27:49 up 32 days,  9:34,  0 users,  load average: 0.29, 0.13, 0.10
                total        used        free      shared  buff/cache   available
-Mem:             927         360          38           4         552         566
+Mem:             927         384          16           4         550         542
 Swap:           2047         305        1742
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  30% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 18:03:35 UTC NRestarts=0 MemoryCurrent=138051584 
-bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 18:03:36 UTC NRestarts=0 MemoryCurrent=54665216 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 18:03:35 UTC NRestarts=0 MemoryCurrent=137908224 
+bppanel: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 18:03:36 UTC NRestarts=0 MemoryCurrent=54714368 
 bgercek: ActiveState=active ActiveEnterTimestamp=Tue 2026-12-29 18:03:36 UTC NRestarts=0 MemoryCurrent=11837440 
-heartbeat: 2026-12-30T07:17:37+00:00
+heartbeat: 2026-12-30T07:27:47+00:00
 kod: ba134d8 Akıncı: bakış sırasında biten işlem de bakışını öne alır; pay önden harcandıysa yapay zekâ çalan alarmın ne zaman sorulacağını bilir
 oto guncelleme: active
 2026-12-29 16:10:19 guncellendi 67c239c Masa: TradingView düzeninde bilgisayar ekranı, kamera botun imlecini izler | yalniz panel, bot surdu | degisen: deploy/arayuz/1-ortak.js deploy/arayuz/2-grafik.js deploy/arayuz/3-ekran.js deploy/arayuz/3-masa.js deploy/arayuz/kabuk.html deploy/arayuz/stil.css tests/test_arayuz.py
