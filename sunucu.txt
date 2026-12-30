@@ -1,14 +1,14 @@
-Wed Dec 30 02:53:43 PM UTC 2026
- 14:53:43 up 32 days, 17:00,  0 users,  load average: 0.12, 0.12, 0.09
+Wed Dec 30 03:03:43 PM UTC 2026
+ 15:03:43 up 32 days, 17:10,  0 users,  load average: 0.06, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         309          74           4         567         617
+Mem:             927         309          10           4         630         617
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  30% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 14:43:43 UTC NRestarts=0 MemoryCurrent=48836608 
-bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 14:43:43 UTC NRestarts=0 MemoryCurrent=60207104 
-bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 14:43:43 UTC NRestarts=0 MemoryCurrent=37965824 
-heartbeat: 2026-12-30T14:53:39+00:00
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 14:43:43 UTC NRestarts=0 MemoryCurrent=49139712 
+bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 14:43:43 UTC NRestarts=0 MemoryCurrent=60174336 
+bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 14:43:43 UTC NRestarts=0 MemoryCurrent=37974016 
+heartbeat: 2026-12-30T15:03:39+00:00
 kod: 4860531 Akıncı: büyük hareketlerde bot neredeydi (taranan her coin, iki yön; işlemde / emri dolmadı / alarm / ters / baktı geçti / hiç bakmadı): yalnız ölçüm
 oto guncelleme: active
 2026-12-30 09:12:35 guncellendi 0c84714 Akıncı: çalan alarm ne işe yaradı ölçülür (kaç dakikada bakıldı, o coinde ne yapıldı, fiyat ne kad | yeniden baslatildi | degisen: ai_islem.py akinci.py tests/test_akinci.py
