@@ -1,14 +1,14 @@
-Wed Dec 30 01:22:14 PM UTC 2026
- 13:22:14 up 32 days, 15:28,  0 users,  load average: 0.59, 0.20, 0.12
+Wed Dec 30 01:33:02 PM UTC 2026
+ 13:33:02 up 32 days, 15:39,  0 users,  load average: 0.04, 0.10, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         302          75           4         574         625
+Mem:             927         302          32           4         615         624
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  30% /
-bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 13:11:27 UTC NRestarts=0 MemoryCurrent=48521216 
+bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 13:11:27 UTC NRestarts=0 MemoryCurrent=48582656 
 bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 13:11:28 UTC NRestarts=0 MemoryCurrent=58408960 
-bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 13:11:28 UTC NRestarts=0 MemoryCurrent=37851136 
-heartbeat: 2026-12-30T13:22:11+00:00
+bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 13:11:28 UTC NRestarts=0 MemoryCurrent=37859328 
+heartbeat: 2026-12-30T13:32:58+00:00
 kod: 271c9b8 Akıncı: sahibinin notu (kendi demo işlemi ve sözü) 24 saat yapay zekânın önünde; cevabı 'Sahibime:' paragrafından alınır
 oto guncelleme: active
 2026-12-29 17:43:25 guncellendi cc23afd Masa: yatayda tam TradingView düzeni (izleme listesi, künye, tablo sekmeleri), RSI göstergesi; yapı + Fibona | yalniz panel, bot surdu | degisen: araclar/fib_olcum.py deploy/arayuz/3-ekran.js deploy/arayuz/3-masa.js deploy/arayuz/kabuk.html deploy/arayuz/stil.css tests/test_arayuz.py
