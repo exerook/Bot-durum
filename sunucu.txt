@@ -1,15 +1,15 @@
-Wed Dec 30 02:13:23 PM UTC 2026
- 14:13:23 up 32 days, 16:20,  0 users,  load average: 0.05, 0.08, 0.08
+Wed Dec 30 02:23:27 PM UTC 2026
+ 14:23:27 up 32 days, 16:30,  0 users,  load average: 0.07, 0.11, 0.09
                total        used        free      shared  buff/cache   available
-Mem:             927         489          34           4         427         437
+Mem:             927         475          48           4         427         451
 Swap:           2047          73        1974
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.2G   13G  30% /
 bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 13:11:27 UTC NRestarts=0 MemoryCurrent=239603712 
 bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 13:11:28 UTC NRestarts=0 MemoryCurrent=67096576 
 bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 13:11:28 UTC NRestarts=0 MemoryCurrent=37855232 
-heartbeat: 2026-12-30T14:13:19+00:00
-kod: 271c9b8 Akıncı: sahibinin notu (kendi demo işlemi ve sözü) 24 saat yapay zekânın önünde; cevabı 'Sahibime:' paragrafından alınır
+heartbeat: 2026-12-30T14:23:24+00:00
+kod: 27aa42b Sahibinin notu: NEAR, STRK, ZEC örnekleri ve sözü eklendi
 oto guncelleme: active
 2026-12-29 17:43:25 guncellendi cc23afd Masa: yatayda tam TradingView düzeni (izleme listesi, künye, tablo sekmeleri), RSI göstergesi; yapı + Fibona | yalniz panel, bot surdu | degisen: araclar/fib_olcum.py deploy/arayuz/3-ekran.js deploy/arayuz/3-masa.js deploy/arayuz/kabuk.html deploy/arayuz/stil.css tests/test_arayuz.py
 2026-12-29 18:03:39 guncellendi ba134d8 Akıncı: bakış sırasında biten işlem de bakışını öne alır; pay önden harcandıysa yapay zekâ çala | yeniden baslatildi | degisen: ai_islem.py tests/test_akinci.py
