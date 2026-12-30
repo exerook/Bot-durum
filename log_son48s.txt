@@ -187,3 +187,11 @@ Dec 30 14:43:44 ubuntu-1gb-fsn1-1 python[1196088]: 2026-12-30 14:43:44 Bot basla
 Dec 30 14:43:45 ubuntu-1gb-fsn1-1 python[1196088]: 2026-12-30 14:43:45 [I] yapay zeka trader acik: kip gozlem, model claude-haiku-5-5, son onay claude-opus-5-5
 Dec 30 15:04:01 ubuntu-1gb-fsn1-1 python[1196088]: 2026-12-30 15:04:01 [I] deneyim hafizasi: 314711 gecmis + 79751 canli kayit
 Dec 30 15:05:45 ubuntu-1gb-fsn1-1 python[1196088]: 2026-12-30 15:05:45 [I] akinci bakis: 12 grafik (12 seviye haritali), 65 coin, masrafi asan 0 · LIGHTER LONG emri 2.255 fiyatına kuruldu, NEAR LONG emri 2.392 fiyatına kuruldu, TAO SHORT emri 162.8 fiyatına kuruldu, MAGMA SHORT dönüş emri kuruldu (4,95 seviyesine değip 4,7 seviyesine dönerse) · sonraki 100 dk
+Dec 30 15:14:00 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
+Dec 30 15:14:00 ubuntu-1gb-fsn1-1 python[1196088]: 2026-12-30 15:14:00 Bot durduruldu (guvenli kapanis)
+Dec 30 15:14:00 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
+Dec 30 15:14:00 ubuntu-1gb-fsn1-1 systemd[1]: Stopped bpiramit.service - B+Piramit trading bot.
+Dec 30 15:14:00 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Consumed 9.314s CPU time over 30min 17.183s wall clock time, 248.9M memory peak.
+Dec 30 15:14:00 ubuntu-1gb-fsn1-1 systemd[1]: Started bpiramit.service - B+Piramit trading bot.
+Dec 30 15:14:01 ubuntu-1gb-fsn1-1 python[1197597]: 2026-12-30 15:14:01 Bot basladi | DEMO (VST) | bakiye 85711.81 USDT | yapay zeka trader (gozlem) | islem basi risk %2 | en cok 4 islem
+Dec 30 15:14:02 ubuntu-1gb-fsn1-1 python[1197597]: 2026-12-30 15:14:02 [I] yapay zeka trader acik: kip gozlem, model claude-haiku-5-5, son onay claude-opus-5-5
