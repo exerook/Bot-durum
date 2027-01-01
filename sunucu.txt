@@ -1,14 +1,14 @@
-Fri Jan  1 07:52:14 AM UTC 2027
- 07:52:14 up 34 days,  9:58,  0 users,  load average: 0.39, 0.15, 0.10
+Fri Jan  1 08:03:02 AM UTC 2027
+ 08:03:02 up 34 days, 10:09,  0 users,  load average: 0.06, 0.07, 0.08
                total        used        free      shared  buff/cache   available
-Mem:             927         359          24           4         568         568
+Mem:             927         345          42           4         563         581
 Swap:           2047         283        1764
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        19G  5.3G   13G  30% /
 bpiramit: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 16:57:02 UTC NRestarts=0 MemoryCurrent=113979392 
 bppanel: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 16:57:03 UTC NRestarts=0 MemoryCurrent=68116480 
-bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 16:57:03 UTC NRestarts=0 MemoryCurrent=12521472 
-heartbeat: 2027-01-01T07:52:12+00:00
+bgercek: ActiveState=active ActiveEnterTimestamp=Wed 2026-12-30 16:57:03 UTC NRestarts=0 MemoryCurrent=12517376 
+heartbeat: 2027-01-01T08:03:01+00:00
 kod: 22d41de Akıncı: bota soru sorma kanalı (sorular.md -> sana_sorulanlar -> soru_cevaplari); ilk yedi soru
 oto guncelleme: active
 2026-12-30 14:23:33 guncellendi f7dc25c Akıncı: dönüş emri (değince girmez, dönünce sorulmadan girer) ve beklemenin ölçümü (emir bırakıld� | yeniden baslatildi | degisen: ai_islem.py akinci.py avci.py deploy/arayuz/1-ortak.js deploy/arayuz/3-masa.js deploy/arayuz/4-ozet.js deploy/arayuz/6-coinler.js deploy/arayuz/7-diger.js masa.py tests/test_akinci.py
