@@ -1,5 +1,3 @@
-Dec 30 03:33:59 ubuntu-1gb-fsn1-1 python[1164491]: 2026-12-30 03:33:59 [I] akinci alarm: NEAR 2.25
-Dec 30 03:34:29 ubuntu-1gb-fsn1-1 python[1164491]: 2026-12-30 03:34:29 [I] akinci bakis: 12 grafik (12 seviye haritali), 69 coin, masrafi asan 0 · HYPE SHORT emri 66.45 fiyatına kuruldu, BTC LONG emri 47350 fiyatına kuruldu, STRK LONG emri 0.0608 fiyatına kuruldu, VVV LONG emri 34.75 fiyatına kuruldu · sonraki 120 dk
 Dec 30 03:56:07 ubuntu-1gb-fsn1-1 python[1164491]: 2026-12-30 03:56:07 [I] akinci alarm: AAVE 89.3
 Dec 30 03:56:38 ubuntu-1gb-fsn1-1 python[1164491]: 2026-12-30 03:56:38 [I] akinci bakis: 12 grafik (12 seviye haritali), 66 coin, masrafi asan 0 · HYPE SHORT emri 66.45 fiyatına kuruldu, BTC LONG emri 47350 fiyatına kuruldu, STRK LONG emri 0.0608 fiyatına kuruldu, VVV LONG emri 34.75 fiyatına kuruldu · sonraki 105 dk
 Dec 30 05:08:47 ubuntu-1gb-fsn1-1 python[1164491]: 2026-12-30 05:08:47 [I] akinci alarm: ZEC 889
@@ -155,3 +153,7 @@ Jan 01 03:16:52 ubuntu-1gb-fsn1-1 python[1200643]: 2027-01-01 03:16:52 [I] akinc
 Jan 01 03:22:54 ubuntu-1gb-fsn1-1 python[1200643]: 2027-01-01 03:22:54 [I] akinci emir M SHORT 0.331: M SHORT 2x emirle açıldı (sorulmadan)
 Jan 01 03:22:54 ubuntu-1gb-fsn1-1 python[1200643]: 2027-01-01 03:22:54 ntfy bildirimi gitti: Akıncı girdi: M SHORT 2x
 Jan 01 03:22:54 ubuntu-1gb-fsn1-1 python[1200643]: 2027-01-01 03:22:54 [I] akinci girdi (emirle, sorulmadan; emirsiz kagit): M SHORT 2x tutar 2578 emir 0.331 giris 0.330754 (defter 0.330754) stop 0.349 hedef 0.285
+Jan 01 03:31:56 ubuntu-1gb-fsn1-1 python[1200643]: 2027-01-01 03:31:56 [I] akinci bekleme olcumu: BANANA LONG emri dolmadi; o an girilseydi hedef +1.09R
+Jan 01 03:36:58 ubuntu-1gb-fsn1-1 python[1200643]: 2027-01-01 03:36:58 ntfy bildirimi gitti: Akıncı bitirdi: M SHORT -147 USDT
+Jan 01 03:36:58 ubuntu-1gb-fsn1-1 python[1200643]: 2027-01-01 03:36:58 [I] akinci bitti: M stop -147 USDT · kasa 21315.77
+Jan 01 03:38:28 ubuntu-1gb-fsn1-1 python[1200643]: 2027-01-01 03:38:28 [I] akinci bakis: 12 grafik (12 seviye haritali), 69 coin, masrafi asan 0 · ONDO SHORT dönüş emri kuruldu (0,1427 seviyesine değip 0,142 seviyesine dönerse), WLD SHORT dönüş emri kuruldu (0,2378 seviyesine değip 0,2362 seviyesine dönerse), HOME LONG dönüş emri kuruldu (0,0097 seviyesine değip 0,0099 seviyesine dönerse) · sonraki 60 dk
