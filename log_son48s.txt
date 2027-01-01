@@ -1,4 +1,3 @@
-Dec 30 14:34:02 ubuntu-1gb-fsn1-1 python[1195121]: 2026-12-30 14:34:02 [I] deneyim hafizasi: 314711 gecmis + 79733 canli kayit
 Dec 30 14:43:42 ubuntu-1gb-fsn1-1 systemd[1]: Stopping bpiramit.service - B+Piramit trading bot...
 Dec 30 14:43:42 ubuntu-1gb-fsn1-1 python[1195121]: 2026-12-30 14:43:42 Bot durduruldu (guvenli kapanis)
 Dec 30 14:43:43 ubuntu-1gb-fsn1-1 systemd[1]: bpiramit.service: Deactivated successfully.
@@ -139,3 +138,7 @@ Jan 01 12:09:44 ubuntu-1gb-fsn1-1 python[1200643]: 2027-01-01 12:09:44 [I] akinc
 Jan 01 13:02:35 ubuntu-1gb-fsn1-1 python[1200643]: 2027-01-01 13:02:35 haber takvimi: bu hafta 1 yuksek etkili ABD verisi
 Jan 01 14:07:46 ubuntu-1gb-fsn1-1 python[1200643]: 2027-01-01 14:07:46 [I] akinci STRK dönüş emri: fiyat 0,0759 seviyesine değdi; 0,0766 seviyesine dönerse alınacak
 Jan 01 14:26:54 ubuntu-1gb-fsn1-1 python[1200643]: 2027-01-01 14:26:54 [I] akinci bekleme olcumu: HOME LONG emri dolmadi; o an girilseydi stop -1.01R
+Jan 01 14:42:03 ubuntu-1gb-fsn1-1 python[1200643]: 2027-01-01 14:42:03 [I] akinci emir STRK LONG 0.0766: STRK LONG 5x dönüş emriyle açıldı (sorulmadan; fiyat 0,0759 seviyesine değip 0,0766 seviyesine döndü)
+Jan 01 14:42:04 ubuntu-1gb-fsn1-1 python[1200643]: 2027-01-01 14:42:04 ntfy bildirimi gitti: Akıncı girdi: STRK LONG 5x
+Jan 01 14:42:04 ubuntu-1gb-fsn1-1 python[1200643]: 2027-01-01 14:42:04 [I] akinci girdi (emirle, sorulmadan; emirsiz kagit): STRK LONG 5x tutar 8633 emir 0.0766 giris 0.0766 (defter 0.0765527) stop 0.0744 hedef 0.084
+Jan 01 14:42:39 ubuntu-1gb-fsn1-1 python[1200643]: 2027-01-01 14:42:39 [I] akinci bakis: 12 grafik (12 seviye haritali), 67 coin, masrafi asan 0 · FARTCOIN LONG dönüş emri kuruldu (0,0697 seviyesine değip 0,0702 seviyesine dönerse), BANANA LONG dönüş emri kuruldu (4,32 seviyesine değip 4,46 seviyesine dönerse), M SHORT dönüş emri kuruldu (0,333 seviyesine değip 0,327 seviyesine dönerse), ONDO SHORT dönüş emri kuruldu (0,1427 seviyesine değip 0,142 seviyesine dönerse), STRK: hedef değişti · sonraki 75 dk
