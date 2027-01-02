@@ -1,4 +1,3 @@
-Dec 31 01:02:13 ubuntu-1gb-fsn1-1 python[1200643]: 2026-12-31 01:02:13 haber takvimi: bu hafta 1 yuksek etkili ABD verisi
 Dec 31 01:24:56 ubuntu-1gb-fsn1-1 python[1200643]: 2026-12-31 01:24:56 [I] akinci emir FF SHORT 0.02345: FF SHORT 2x emirle açıldı (sorulmadan)
 Dec 31 01:24:57 ubuntu-1gb-fsn1-1 python[1200643]: 2026-12-31 01:24:57 ntfy bildirimi gitti: Akıncı girdi: FF SHORT 2x
 Dec 31 01:24:57 ubuntu-1gb-fsn1-1 python[1200643]: 2026-12-31 01:24:57 [I] akinci girdi (emirle, sorulmadan; emirsiz kagit): FF SHORT 2x tutar 5946 emir 0.02345 giris 0.02345 (defter 0.0234614) stop 0.02453 hedef 0.0213
@@ -140,3 +139,5 @@ Jan 02 00:03:45 ubuntu-1gb-fsn1-1 python[1200643]: 2027-01-02 00:03:45 [I] akinc
 Jan 02 00:06:47 ubuntu-1gb-fsn1-1 python[1200643]: 2027-01-02 00:06:47 [I] akinci bekleme olcumu: HYPE LONG emri dolmadi; o an girilseydi stop -1.05R
 Jan 02 00:13:52 ubuntu-1gb-fsn1-1 python[1200643]: 2027-01-02 00:13:52 [I] akinci HYPE dönüş emri kalktı: fiyat dönmeden stop seviyesine (68,95) indi
 Jan 02 00:37:23 ubuntu-1gb-fsn1-1 python[1200643]: 2027-01-02 00:37:23 [I] akinci bekleme olcumu: DOGE SHORT emri dolmadi; o an girilseydi hedef +0.48R
+Jan 02 01:01:55 ubuntu-1gb-fsn1-1 python[1200643]: 2027-01-02 01:01:55 [I] yapay zeka cagrisi (son onay): HTTP 400 invalid_request_error Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+Jan 02 01:02:39 ubuntu-1gb-fsn1-1 python[1200643]: 2027-01-02 01:02:39 haber takvimi: bu hafta 1 yuksek etkili ABD verisi
